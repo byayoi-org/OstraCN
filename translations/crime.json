@@ -1,0 +1,4342 @@
+[
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Galilean Confederacy tribunal for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Port Mojave Brig for a year or three of hard labor.",
+    "zh": "他们把你押到伽利略邦联法庭受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去莫哈韦港监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Galilean Confederacy Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了伽利略邦联安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Port Mojave Brig",
+    "zh": "押往莫哈韦港监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Port Mojave Brig.",
+    "zh": "你被押往莫哈韦港监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "ENCHeatGalConPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Galilean Confederacy Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了伽利略邦联安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrest",
+    "field": "strTitle",
+    "en": "GalCon LEO Begins Arresting Criminal",
+    "zh": "伽利略邦联警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "GalCon LEO Is Interrupted by Crime",
+    "zh": "伽利略邦联警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestEnd",
+    "field": "strTitle",
+    "en": "GalCon LEO Done Arresting Criminal",
+    "zh": "伽利略邦联警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOThreat",
+    "field": "strTitle",
+    "en": "GalCon LEO Attacking Criminal",
+    "zh": "伽利略邦联警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "GalCon LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "伽利略邦联警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAICrimeGalConLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PLGAIReportCrimeGalConThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PSPAIAICrimeGalConLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds GalCon LEO Arrest pledge to us",
+    "zh": "接到伽利略邦联警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PSPAIAICrimeGalConLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] GalCon LEO Arrest pledge.",
+    "zh": "[us]接到了伽利略邦联警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PSPAIAICrimeGalConLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds GalCon LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到伽利略邦联警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PSPAIAICrimeGalConLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] GalCon LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了伽利略邦联警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PSPAIAICrimeGalConLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds GalCon LEO Threat pledge to us",
+    "zh": "接到伽利略邦联警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_BCER.json",
+    "id": "PSPAIAICrimeGalConLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] GalCon LEO Threat pledge.",
+    "zh": "[us]接到了伽利略邦联警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Chinese magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Jade Rabbit Brig for a year or three of hard labor.",
+    "zh": "他们把你押到中国裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去玉兔监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Jade Rabbit Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了玉兔安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Jade Rabbit Brig",
+    "zh": "押往玉兔监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Jade Rabbit Brig.",
+    "zh": "你被押往玉兔监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "ENCHeatEJDRPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Jade Rabbit Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了玉兔安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrest",
+    "field": "strTitle",
+    "en": "EJDR LEO Begins Arresting Criminal",
+    "zh": "玉兔警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "EJDR LEO Is Interrupted by Crime",
+    "zh": "玉兔警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestEnd",
+    "field": "strTitle",
+    "en": "EJDR LEO Done Arresting Criminal",
+    "zh": "玉兔警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOThreat",
+    "field": "strTitle",
+    "en": "EJDR LEO Attacking Criminal",
+    "zh": "玉兔警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "EJDR LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "玉兔警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAICrimeEJDRLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PLGAIReportCrimeEJDRThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PSPAIAICrimeEJDRLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds EJDR LEO Arrest pledge to us",
+    "zh": "接到玉兔警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PSPAIAICrimeEJDRLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] EJDR LEO Arrest pledge.",
+    "zh": "[us]接到了玉兔警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PSPAIAICrimeEJDRLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds EJDR LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到玉兔警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PSPAIAICrimeEJDRLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] EJDR LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了玉兔警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PSPAIAICrimeEJDRLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds EJDR LEO Threat pledge to us",
+    "zh": "接到玉兔警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_EJDR.json",
+    "id": "PSPAIAICrimeEJDRLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] EJDR LEO Threat pledge.",
+    "zh": "[us]接到了玉兔警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Xinhua magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Qincheng Holding Cell for a year or three of hard labor.",
+    "zh": "他们把你押到新华裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去秦城拘留所服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Qincheng Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了秦城安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Qincheng Holding Cell",
+    "zh": "押往秦城拘留所"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Qincheng Holding Cell.",
+    "zh": "你被押往秦城拘留所。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "ENCHeatHQCHPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Qincheng Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了秦城安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrest",
+    "field": "strTitle",
+    "en": "HQCH LEO Begins Arresting Criminal",
+    "zh": "秦城警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "HQCH LEO Is Interrupted by Crime",
+    "zh": "秦城警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestEnd",
+    "field": "strTitle",
+    "en": "HQCH LEO Done Arresting Criminal",
+    "zh": "秦城警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOThreat",
+    "field": "strTitle",
+    "en": "HQCH LEO Attacking Criminal",
+    "zh": "秦城警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "HQCH LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "秦城警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAICrimeHQCHLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PLGAIReportCrimeHQCHThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PSPAIAICrimeHQCHLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds HQCH LEO Arrest pledge to us",
+    "zh": "接到秦城警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PSPAIAICrimeHQCHLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] HQCH LEO Arrest pledge.",
+    "zh": "[us]接到了秦城警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PSPAIAICrimeHQCHLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds HQCH LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到秦城警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PSPAIAICrimeHQCHLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] HQCH LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了秦城警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PSPAIAICrimeHQCHLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds HQCH LEO Threat pledge to us",
+    "zh": "接到秦城警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_HQCH.json",
+    "id": "PSPAIAICrimeHQCHLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] HQCH LEO Threat pledge.",
+    "zh": "[us]接到了秦城警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before an Atlantean magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Atlantis Brig for a year or three of hard labor.",
+    "zh": "他们把你押到亚特兰蒂斯裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去亚特兰蒂斯监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Atlantis Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了亚特兰蒂斯安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Atlantis Brig",
+    "zh": "押往亚特兰蒂斯监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Atlantis Brig.",
+    "zh": "你被押往亚特兰蒂斯监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "ENCHeatJATLPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Atlantis Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了亚特兰蒂斯安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrest",
+    "field": "strTitle",
+    "en": "JATL LEO Begins Arresting Criminal",
+    "zh": "亚特兰蒂斯警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "JATL LEO Is Interrupted by Crime",
+    "zh": "亚特兰蒂斯警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestEnd",
+    "field": "strTitle",
+    "en": "JATL LEO Done Arresting Criminal",
+    "zh": "亚特兰蒂斯警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOThreat",
+    "field": "strTitle",
+    "en": "JATL LEO Attacking Criminal",
+    "zh": "亚特兰蒂斯警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "JATL LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "亚特兰蒂斯警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAICrimeJATLLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PLGAIReportCrimeJATLThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PSPAIAICrimeJATLLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds JATL LEO Arrest pledge to us",
+    "zh": "接到亚特兰蒂斯警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PSPAIAICrimeJATLLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] JATL LEO Arrest pledge.",
+    "zh": "[us]接到了亚特兰蒂斯警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PSPAIAICrimeJATLLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds JATL LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到亚特兰蒂斯警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PSPAIAICrimeJATLLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] JATL LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了亚特兰蒂斯警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PSPAIAICrimeJATLLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds JATL LEO Threat pledge to us",
+    "zh": "接到亚特兰蒂斯警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_JATL.json",
+    "id": "PSPAIAICrimeJATLLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] JATL LEO Threat pledge.",
+    "zh": "[us]接到了亚特兰蒂斯警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Galilean Confederacy tribunal for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Fort Simpson Brig for a year or three of hard labor.",
+    "zh": "他们把你押到伽利略邦联法庭受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去辛普森堡监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Fort Simpson Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了辛普森堡安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Fort Simpson Brig",
+    "zh": "押往辛普森堡监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Fort Simpson Brig.",
+    "zh": "你被押往辛普森堡监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "ENCHeatJFTSPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Fort Simpson Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了辛普森堡安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrest",
+    "field": "strTitle",
+    "en": "JFTS LEO Begins Arresting Criminal",
+    "zh": "辛普森堡警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "JFTS LEO Is Interrupted by Crime",
+    "zh": "辛普森堡警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestEnd",
+    "field": "strTitle",
+    "en": "JFTS LEO Done Arresting Criminal",
+    "zh": "辛普森堡警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOThreat",
+    "field": "strTitle",
+    "en": "JFTS LEO Attacking Criminal",
+    "zh": "辛普森堡警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "JFTS LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "辛普森堡警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAICrimeJFTSLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PLGAIReportCrimeJFTSThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PSPAIAICrimeJFTSLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds JFTS LEO Arrest pledge to us",
+    "zh": "接到辛普森堡警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PSPAIAICrimeJFTSLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] JFTS LEO Arrest pledge.",
+    "zh": "[us]接到了辛普森堡警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PSPAIAICrimeJFTSLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds JFTS LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到辛普森堡警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PSPAIAICrimeJFTSLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] JFTS LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了辛普森堡警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PSPAIAICrimeJFTSLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds JFTS LEO Threat pledge to us",
+    "zh": "接到辛普森堡警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_JFTS.json",
+    "id": "PSPAIAICrimeJFTSLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] JFTS LEO Threat pledge.",
+    "zh": "[us]接到了辛普森堡警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Hangzhou magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Tharsis Landing Brig for a year or three of hard labor.",
+    "zh": "他们把你押到杭州宫裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去塔寺津监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Tharsis Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了塔寺津安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Hangzhou Brig",
+    "zh": "押往杭州宫监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Hangzhou Brig.",
+    "zh": "你被押往杭州宫监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "ENCHeatMHNGPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Hangzhou Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了杭州宫安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrest",
+    "field": "strTitle",
+    "en": "MHNG LEO Begins Arresting Criminal",
+    "zh": "杭州宫警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "MHNG LEO Is Interrupted by Crime",
+    "zh": "杭州宫警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestEnd",
+    "field": "strTitle",
+    "en": "MHNG LEO Done Arresting Criminal",
+    "zh": "杭州宫警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOThreat",
+    "field": "strTitle",
+    "en": "MHNG LEO Attacking Criminal",
+    "zh": "杭州宫警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "MHNG LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "杭州宫警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAICrimeMHNGLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PLGAIReportCrimeMHNGThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PSPAIAICrimeMHNGLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds MHNG LEO Arrest pledge to us",
+    "zh": "接到杭州宫警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PSPAIAICrimeMHNGLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MHNG LEO Arrest pledge.",
+    "zh": "[us]接到了杭州宫警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PSPAIAICrimeMHNGLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds MHNG LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到杭州宫警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PSPAIAICrimeMHNGLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MHNG LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了杭州宫警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PSPAIAICrimeMHNGLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds MHNG LEO Threat pledge to us",
+    "zh": "接到杭州宫警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MHNG.json",
+    "id": "PSPAIAICrimeMHNGLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MHNG LEO Threat pledge.",
+    "zh": "[us]接到了杭州宫警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Suzhou magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Suzhou Brig for a year or three of hard labor.",
+    "zh": "他们把你押到苏州宫裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去苏州宫监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Suzhou Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了苏州宫安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Suzhou Brig",
+    "zh": "押往苏州宫监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Suzhou Brig.",
+    "zh": "你被押往苏州宫监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "ENCHeatMSUZPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Suzhou Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了苏州宫安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrest",
+    "field": "strTitle",
+    "en": "MSUZ LEO Begins Arresting Criminal",
+    "zh": "苏州宫警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "MSUZ LEO Is Interrupted by Crime",
+    "zh": "苏州宫警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestEnd",
+    "field": "strTitle",
+    "en": "MSUZ LEO Done Arresting Criminal",
+    "zh": "苏州宫警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOThreat",
+    "field": "strTitle",
+    "en": "MSUZ LEO Attacking Criminal",
+    "zh": "苏州宫警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "MSUZ LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "苏州宫警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAICrimeMSUZLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PLGAIReportCrimeMSUZThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PSPAIAICrimeMSUZLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds MSUZ LEO Arrest pledge to us",
+    "zh": "接到苏州宫警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PSPAIAICrimeMSUZLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MSUZ LEO Arrest pledge.",
+    "zh": "[us]接到了苏州宫警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PSPAIAICrimeMSUZLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds MSUZ LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到苏州宫警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PSPAIAICrimeMSUZLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MSUZ LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了苏州宫警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PSPAIAICrimeMSUZLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds MSUZ LEO Threat pledge to us",
+    "zh": "接到苏州宫警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MSUZ.json",
+    "id": "PSPAIAICrimeMSUZLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MSUZ LEO Threat pledge.",
+    "zh": "[us]接到了苏州宫警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Xinhua magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Tharsis Landing Brig for a year or three of hard labor.",
+    "zh": "他们把你押到新华裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去塔寺津监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Tharsis Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了塔寺津安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Tharsis Brig",
+    "zh": "押往塔寺津监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Tharsis Landing Brig.",
+    "zh": "你被押往塔寺津监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "ENCHeatMTRSPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Tharsis Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了塔寺津安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrest",
+    "field": "strTitle",
+    "en": "MTRS LEO Begins Arresting Criminal",
+    "zh": "塔寺津警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "MTRS LEO Is Interrupted by Crime",
+    "zh": "塔寺津警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestEnd",
+    "field": "strTitle",
+    "en": "MTRS LEO Done Arresting Criminal",
+    "zh": "塔寺津警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOThreat",
+    "field": "strTitle",
+    "en": "MTRS LEO Attacking Criminal",
+    "zh": "塔寺津警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "MTRS LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "塔寺津警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAICrimeMTRSLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PLGAIReportCrimeMTRSThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PSPAIAICrimeMTRSLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds MTRS LEO Arrest pledge to us",
+    "zh": "接到塔寺津警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PSPAIAICrimeMTRSLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MTRS LEO Arrest pledge.",
+    "zh": "[us]接到了塔寺津警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PSPAIAICrimeMTRSLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds MTRS LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到塔寺津警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PSPAIAICrimeMTRSLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MTRS LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了塔寺津警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PSPAIAICrimeMTRSLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds MTRS LEO Threat pledge to us",
+    "zh": "接到塔寺津警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MTRS.json",
+    "id": "PSPAIAICrimeMTRSLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MTRS LEO Threat pledge.",
+    "zh": "[us]接到了塔寺津警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Xinhua magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Voltaire Brig for a year or three of hard labor.",
+    "zh": "他们把你押到新华裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去伏尔泰监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Voltaire Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了伏尔泰安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Voltaire Brig",
+    "zh": "押往伏尔泰监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Voltaire Brig.",
+    "zh": "你被押往伏尔泰监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "ENCHeatMVOLPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Voltaire Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了伏尔泰安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrest",
+    "field": "strTitle",
+    "en": "MVOL LEO Begins Arresting Criminal",
+    "zh": "伏尔泰警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "MVOL LEO Is Interrupted by Crime",
+    "zh": "伏尔泰警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestEnd",
+    "field": "strTitle",
+    "en": "MVOL LEO Done Arresting Criminal",
+    "zh": "伏尔泰警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOThreat",
+    "field": "strTitle",
+    "en": "MVOL LEO Attacking Criminal",
+    "zh": "伏尔泰警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "MVOL LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "伏尔泰警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAICrimeMVOLLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PLGAIReportCrimeMVOLThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PSPAIAICrimeMVOLLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds MVOL LEO Arrest pledge to us",
+    "zh": "接到伏尔泰警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PSPAIAICrimeMVOLLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MVOL LEO Arrest pledge.",
+    "zh": "[us]接到了伏尔泰警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PSPAIAICrimeMVOLLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds MVOL LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到伏尔泰警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PSPAIAICrimeMVOLLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MVOL LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了伏尔泰警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PSPAIAICrimeMVOLLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds MVOL LEO Threat pledge to us",
+    "zh": "接到伏尔泰警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_MVOL.json",
+    "id": "PSPAIAICrimeMVOLLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] MVOL LEO Threat pledge.",
+    "zh": "[us]接到了伏尔泰警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a Titan martial judge for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Virginia Penitentiary for a year or three of hard labor.",
+    "zh": "他们把你押到土卫六军事法官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去弗吉尼亚监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "简直让人怀疑他们就盼着你违规，好多从你身上榨点罚款。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "简直让人怀疑他们就盼着你违规，好让你在利息里越陷越深。\n\n手铐勒得死紧，你就这么签完了厚厚一摞文件。\n\n这不过是另一种牢狱之灾。脖子上又多了一副枷锁。\n\n新增债务 $15,000，每个班次须还款一次。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Virginia Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了弗吉尼亚安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Virginia Penitentiary",
+    "zh": "押往弗吉尼亚监狱"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Virginia Penitentiary.",
+    "zh": "你被押往弗吉尼亚监狱。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...\n\n",
+    "zh": "一连几个月，你和一群被社会抛弃的人一起服苦役，一分钱工钱也拿不到。他们有的温顺，有的危险。你和近百人挤在一间宿舍里，像一捆捆柴火似的码在三层铺上。\n\n可即便在这种地狱里，也有机会可寻。你听到些风声，结识了些人物，惹了几次麻烦，也交了几个朋友。等到刑满，你仿佛已经活过十几辈子，浑身的伤疤就是明证。\n\n再说了，还管吃管住。换个角度想想，也许倒挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "ENCHeatSVIRPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Virginia Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了弗吉尼亚安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrest",
+    "field": "strTitle",
+    "en": "SVIR LEO Begins Arresting Criminal",
+    "zh": "弗吉尼亚警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "SVIR LEO Is Interrupted by Crime",
+    "zh": "弗吉尼亚警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestEnd",
+    "field": "strTitle",
+    "en": "SVIR LEO Done Arresting Criminal",
+    "zh": "弗吉尼亚警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOThreat",
+    "field": "strTitle",
+    "en": "SVIR LEO Attacking Criminal",
+    "zh": "弗吉尼亚警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "SVIR LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "弗吉尼亚警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAICrimeSVIRLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PLGAIReportCrimeSVIRThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PSPAIAICrimeSVIRLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds SVIR LEO Arrest pledge to us",
+    "zh": "接到弗吉尼亚警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PSPAIAICrimeSVIRLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] SVIR LEO Arrest pledge.",
+    "zh": "[us]接到了弗吉尼亚警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PSPAIAICrimeSVIRLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds SVIR LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到弗吉尼亚警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PSPAIAICrimeSVIRLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] SVIR LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了弗吉尼亚警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PSPAIAICrimeSVIRLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds SVIR LEO Threat pledge to us",
+    "zh": "接到弗吉尼亚警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_crime_SVIR.json",
+    "id": "PSPAIAICrimeSVIRLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] SVIR LEO Threat pledge.",
+    "zh": "[us]接到了弗吉尼亚警方的武力处置任务。"
+  }
+]

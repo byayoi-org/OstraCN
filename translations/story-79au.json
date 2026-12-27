@@ -1,0 +1,1577 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_First_Approach",
+    "field": "strTitle",
+    "en": "The Object at 79au",
+    "zh": "79 天文单位外的物体"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_First_Approach",
+    "field": "strDesc",
+    "en": "At long last, you approach the location of your many visions.\r\n\r\nBefore you you see an enormous golden sphere. While it's the size of a large asteroid, you're certain it is not a natural formation. As you stare at the strange object, you find your senses stunned and your reason stupified. Who could have built such a thing? And why?\r\n\r\nYou find yourself compelled to get closer to the surface of the object. To touch it's surface. But you feel equally a palpable dread, a stupifying fear of the unknown and impossible.",
+    "zh": "终于，你渐渐靠近了那个在幻象中出现过无数次的地方。\n\n眼前悬着一颗硕大的金色球体。它有一颗大型小行星那么大，可你敢肯定，它绝非自然形成。你盯着这颗怪异的球体，一时恍了神，连思绪都凝住了。谁能造出这样的东西？又是为了什么？\n\n你忍不住想再靠近些，伸手摸一摸它的表面。可与此同时，你又分明感到一种同样强烈的恐惧。面对这未知的、根本不可能存在的东西，你怕得动弹不得。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Spacewalk",
+    "field": "strTitle",
+    "en": "Spacewalk To The Interface",
+    "zh": "出舱前往接口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Spacewalk",
+    "field": "strDesc",
+    "en": "You spacewalk to the object, feeling an ever growing sense of terror the closer you get. \r\n\r\nThe surface is a gossamer knit weave of golden threads pulled taut and rigid to the touch. Above you is a platform sticking out of the sphere, the only irregularity to the curve of the object. \r\n\r\nYou float to it and see a strange interface above the platform. A hexagonal pillar beside a hexagonal hole. You take the pillar from the surface and hold it in your hand.",
+    "zh": "你走出飞船，向那物体飘去。离得越近，心里的恐惧就越强烈。 \n\n它的表面由金丝交织而成，轻薄如纱，却绷得紧紧的，摸上去硬邦邦的。你头顶上方有一座平台从球体上伸出来。整个球面只有这一处打破了圆滑的弧线。 \n\n你飘过去，发现平台上方有个奇怪的接口。一个六边形的孔，旁边立着一根六棱柱。你从球面上拔下柱子，握在手里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Leave",
+    "field": "strTitle",
+    "en": "Leave The Object Be",
+    "zh": "别去碰它"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Leave",
+    "field": "strDesc",
+    "en": "Overwhelmed by terror, you decide to leave the strange object. For now.",
+    "zh": "恐惧压倒了一切。你决定离开这个奇怪的物体。至少眼下是这么打算的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Pillar",
+    "field": "strTitle",
+    "en": "Insert the Pillar",
+    "zh": "插入六棱柱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Pillar",
+    "field": "strDesc",
+    "en": "The golden weave loosens before you and begins to open. The hole before you reveals a bright purple light, and as it grows larger you see there is a shimmering liquid inside of the same color. The opening grows and grows, eventually becomes as large as your ship.\r\n\r\nYou have a vision of an infinite plane suddenly pockmarked with other purple nodes in a network, of which this is just one. You feel a sublime expansive terror, as if you are an ant on an anthill and the camera zooms out and you realize your world is tiny in comparison.\r\n \r\nYou have a terrrible certainty that suddenly you are being observed by trillions of eyes, and most of them are curious. Many of them are coming. Very soon. Perhaps now.",
+    "zh": "眼前的金丝网松弛下来，开始向两边分开。明亮的紫光从洞口透出。洞口逐渐扩大，你看见里面有同样颜色的液体，波光粼粼。开口越张越大，最后竟能容下你的整艘飞船。\n\n你眼前浮现出一片无边无际的平面，忽然间，上面密密麻麻布满了紫色的点，彼此连成一张网。眼前这个洞口，只是其中一个节点。那份恐惧也随之铺展开来，浩瀚得令人敬畏。仿佛你是蚁丘上的一只蚂蚁，镜头一拉远，你才看清，自己的整个世界原来只有那么一丁点大。\n \n你有了一种可怕的确信。就在刚才，数万亿只眼睛一齐望向了你。大多数眼睛里透着好奇。它们之中，许多正在赶来。很快就到。也许已经到了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Enter",
+    "field": "strTitle",
+    "en": "Enter the Sphere",
+    "zh": "进入球体"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Enter",
+    "field": "strDesc",
+    "en": "Following a feeling of naive optimism and a willingness to risk one's own life, you enter the sphere. You know that humanity is flawed, failing, but has an ineffable essence that should expand and continue. Going through, even if it kills you personally, is worth it.\r\n \r\nYou find yourself in a bureaucratic metaphysical switchboard  in which you must imagine your ship's essence.\r\n\r\nYou blink to ... somewhere? Silence. You hear your ship nav pan sound but it is panning like crazy, faster and faster as it scrolls out to your new location, lightyears away. \r\n",
+    "zh": "怀着几分天真的乐观，也做好了拿性命冒险的准备，你进入球体。你知道人类有缺陷，正一步步走向衰败。可人类身上有些说不清、道不明的东西，值得传到更远的地方，值得延续下去。穿过去，哪怕你自己死在里面，也值了。\n \n你置身于一座形而上的转接总机里。这里办起事来官僚得很，要求你在脑海中勾勒出飞船的本质。\n\n一眨眼，你到了……什么地方？一片寂静。你听见船上导航地图平移时的声响。地图正发疯似的滚动，越滚越快，一路追向你此刻所在的位置，远在许多光年之外。 \n"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Others",
+    "field": "strTitle",
+    "en": "Let the Others Arrive",
+    "zh": "等它们过来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "Plot_79au_Others",
+    "field": "strDesc",
+    "en": "Following a perfectly rational pessimism and a drive to protect one's own life, you wait and see who arrives. You're certain Humanity is failing itself. It can no longer be trusted to decide its own fate. Anything coming through must be better than what we got. Let Daddy come home and sort it out for us. \r\n\r\nThe Entity comes through and asks you \"Are you Merga?\" Before you can answer, and without any emotion, The Entity harvests all of humanity in the blink of an eye. You enter a dead system as the only remaining human in the universe. ",
+    "zh": "你有充足的理由对前景感到悲观，再说你也想保住自己的命。于是你决定等等看，看谁会过来。你确信人类正在辜负自己。人类已经不值得信任，不能再由他们自己决定命运。从那边过来的东西不管是什么，总会比咱们现在这帮人强。还是等爸爸回家，替咱们收拾烂摊子吧。 \n\n那存在穿了过来，问你：“你是梅尔加吗？”还没等你回答，它便毫无感情地在一眨眼间收割了全人类。你进入了一个死寂的太阳系，成了宇宙中仅存的人类。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach20",
+    "field": "strTitle",
+    "en": "20 AU",
+    "zh": "20 天文单位"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach20",
+    "field": "strDesc",
+    "en": "The Object grows larger in your scope with each passing day.\r\n\r\nYou find yourself watching it for hours. You studied the readouts, the videos, the decades of identical reports made by astronomers assigned to observe it. Those methods became insufficient. \r\n\r\nThe optics suite has an eyepiece which, when you look through it, is as close as possible to the unfiltered image captured in the hull-mounted scopes. You keep your eye fixed to that scope until you fall asleep in your chair, and then you watch it in your dreams.\r\n\r\nIn moments of lucidity you realise you are losing track of time. When you are not watching the Object, you're tending to the needs of your ship, and those of your own body, in that order. When those are taken care of, you return to the scope. \r\n\r\nA rational part of your brain observes that this is not healthy or safe or particularly sane. Unfortunately, your rational brain is fully on board with the irrational parts of your brain telling you to watch the Object, and these observations are abandoned as quickly as they're made.\r\n\r\nIt's not like there's anything interesting to watch. From any distance it is the same uniform circle. A child's drawing of a gold coin, or the closed eye of a sleeping dragon. You might as well be watching the O2 light on the NAV console; it's a similarly amber-coloured LED that, should it ever change to red, would convey the information that you are about to die. That would be something.\r\n\r\nBut you return to your position at the scope; what is interesting for you and what is not has become irrelevant.",
+    "zh": "日子一天天过去，望远镜里的那个物体越来越大。\n\n你发现自己常常一看就是几个小时。你研究过仪器的读数、录像，还有那一份份出自专职观测它的天文学家之手、几十年来千篇一律的报告。那些办法渐渐都不够用了。 \n\n光学观测系统有个目镜，凑到那里去看，你所见的画面最接近船壳上那几架望远镜捕捉到的原始影像，几乎没经过任何处理。你就一直盯着那只目镜看，直到在椅子上睡着，然后在梦里接着看。\n\n偶尔清醒过来，你才意识到自己渐渐分不清时间了。没在看那物体的时候，你就去照料你的船，再满足身体的需要。先后顺序就是这样。两样都料理妥当，你又回到望远镜前。 \n\n脑子里还有一处地方讲点理性，它指出这种做法有害健康，不安全，也实在算不上神志正常。不巧的是，脑子里那些不讲理性的地方一叫你去看那物体，理性这边便举双手赞成。刚才那些意见，提出来有多快，抛到脑后就有多快。\n\n其实根本没什么好看的。隔着多远看，它都是同一个色泽均匀的圆。像小孩子画的一枚金币，又像沉睡的巨龙合着的眼睛。你还不如去盯着导航台（NAV）上的 O2 指示灯。那颗 LED 灯也是差不多的琥珀色，万一哪天变红了，至少还能告诉你一件事。你快死了。那倒还算有点看头。\n\n可你还是回到了望远镜前的老位置。你觉得什么有意思，什么没意思，早已无关紧要。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach40",
+    "field": "strTitle",
+    "en": "40 AU",
+    "zh": "40 天文单位"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach40",
+    "field": "strDesc",
+    "en": "A revelation! You're no longer confined to your seat at the scope. This is because the image of the Object at 79AU has burned into your retina. That's your best explanation for how you can always see it, even while you're doing inconsequential things like eating or going to the toilet. \r\n\r\nThis has freed up your hours aboard the ship, and in the nick of time too, for several runaway processes were leading to a total breakdown, both in the ship's systems and your own. You're able to put most of them to rights.\r\n\r\nYou try to get a few hours a day at the scope to keep your hand in, but that's only because you're an overachiever.\r\n\r\nYour ship has pushed deep into the Kuiper Belt. You receive mail from the scant human souls who've ventured out here. It's mostly friendly, but it dries up once word gets around that you don't reply. Afterwards you get the occasional ping curious about what you're doing, or where you're headed, or sad to see you go. You get a heartfelt message from, if the header is to be believed, the only Trans-Neptunian psychiatrist.\r\n\r\nYou try to write back about the Object that has eclipsed your vision, but as you put metaphorical pen to paper, it all falls apart. Reading your drafts back, it's as if another writer has surreptitiously accessed the document and muddled your thoughts. You can't include any of it in a reply. You'd look insane.",
+    "zh": "你有了惊人的发现！你终于不必整天守在望远镜前的椅子上了。因为 79 天文单位外那个物体的影像，已经烙在了你的视网膜上。至少，这是你能想出的最合理的解释。不然怎么连吃饭、上厕所这些无关紧要的事做起来，你都能一直看见它？ \n\n于是你在船上腾出了大把时间。还真是时候，飞船和你自身的系统里都有好几样东西失去了控制，眼看就要彻底崩溃。大部分都让你给纠正过来了。\n\n为了不手生，你还是尽量每天抽几小时用用望远镜。不过，那纯粹是因为你这人凡事总爱超额完成。\n\n你的船已经深入柯伊伯带。少有的几个闯到这么远来的人给你发来邮件。起初大多很友善，可你从来不回信的事一传开，来信就断了。后来偶尔还有人捎句话来，好奇你在干什么，要去哪里，或者舍不得看着你走。你还收到了一封情真意切的信。要是信头上的署名可信，寄件人就是海王星轨道以外唯一的一名精神科医生。\n\n你试着回信，想讲讲那个遮蔽了你整个视野的物体。可一旦提笔落纸，打个比方，整件事就散了架。重读草稿，简直像是有另一个作者偷偷打开了文档，把你的思绪全给搅乱了。你一个字也不能把这些写进回信。别人会以为你疯了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach60",
+    "field": "strTitle",
+    "en": "60 AU",
+    "zh": "60 天文单位"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach60",
+    "field": "strDesc",
+    "en": "The Object is quite the conversationalist. Silly you, thinking it was mute. You hadn't learned its language. It took a little mental adjustment, a bit like training yourself to speak your native tongue back to front. That hurdle overcome, you find the Object verbally adroit, suave, quick with a joke, and equally content to play the listener.\r\n\r\nWould you have ever believed that there are higher orders of physics, natural laws that you're the only human ever to appreciate? The Object would have. Indeed, it helped you find them, even encouraged you to name a few after yourself. Not all of them - future explorers should be allowed to share that honour. \r\n\r\nIn hindsight it's hard to understand the furore on Ceres over a cheap party trick like teleportation. The secrets you're privy to would bring nations to their knees, on your personal order, no less. You clear one room of your ship and dedicate it to your studies, conducting experiments and assays into new forms of physicalised thought, splicing axiom and aphorism before ducking behind a mental blast shield in case they explode, as they occasionally do, into real flames.\r\n\r\nThe Object is your capable assistant throughout, studiously copying your dictations to paper on its clipboard. It's not so deft with a stylus, however, because when you find the things it has written - it's always leaving them lying around when you're not looking - they contain none of your most penetrating insights, the thoughts you knew must be saved at all costs. \r\n\r\nIt's no matter. Each day leaves you so much further ahead intellectually that it would have been embarrassing, even misleading, to reread your old notes. The Object's negligence is revealed as wisdom. It's saving you from yourself. You know there's no need to thank it. You're colleagues in a shared scholarly tradition. This is what it is to have a peer.",
+    "zh": "那物体可真健谈。你也真傻，居然以为它是个哑巴。你只是还没学会它的语言。脑子得稍微调一调，有点像训练自己把母语倒过来说。迈过这道坎后，你发现它能言善辩，风度翩翩，张口就能来个笑话，坐下来听别人说话也同样乐在其中。\n\n物理学还有更高的层次，还有些自然法则，全人类从古至今只有你一人能够领会。换作从前，你会信吗？那物体就信。其实，正是它帮你发现了这些法则，还鼓励你挑几条冠上自己的名字。当然，不能全冠上。将来的探索者也该有机会分享这份荣光。 \n\n如今回想起来，真不明白当初谷神星上的人怎么会为了瞬间传送这种廉价的派对戏法闹得沸沸扬扬。你如今掌握的秘密，足以让列国俯首称臣，而且只消你亲自下一道命令。你在船上清出一个舱室，专供研究之用。你试验、分析各种新形态的实体化思想，把公理和警句拼在一起，随即躲到脑海里一道防爆屏障后面，以防它们炸开。有时候它们确实会炸，还能炸出货真价实的火焰。\n\n那物体始终是你得力的助手。你口述，它就认认真真地把每个字记在写字板夹着的纸上。不过它使起笔来可没那么灵巧。每次你找到它写的东西时——它老是趁你不注意，随手把纸丢得到处都是——上面偏偏没有你那些最精辟的见解，那些你明知无论付出什么代价都得保存下来的思想。 \n\n没关系。你的才智每天都在突飞猛进，回过头去读旧笔记只会叫人难为情，甚至会误导你。原来，那物体的疏忽里藏着智慧。它在保护你，免得你害了自己。你知道用不着谢它。你们是同事，秉承着同一种学术传统。有个同行，原来就是这种感觉。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach78",
+    "field": "strTitle",
+    "en": "78.9999999999* AU",
+    "zh": "78.9999999999* 天文单位"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach78",
+    "field": "strDesc",
+    "en": "The Object leaves you as the torch drive goes cold.\r\n\r\nIt's been days since you've spoken aloud to it, or it to you. Your thoughts have been intertwined, a single shared monologue, since approximately last Thrwensday when the hull antennae glitched and you saw no point in rebooting them.\r\n\r\nIt's a shock to feel it leaving, to feel your thoughts regress into your own. Your last words sound plaintive to your ears.\r\n\r\n\"Please, don't go,\" you say.\r\n\r\n\"I'm not going anywhere,\" it says, with its ready good humour. \"I'm right outside.\"\r\n\r\nThe blinkers over your mind recede. You're in the airlock, spacesuit donned and ready for EVA. You're going through the procedure for exiting the ship.",
+    "zh": "火炬引擎冷却下来的时候，那物体离开了你。\n\n你们已经好几天没开口跟对方说过话了。大约从上个星期三又四起，你们的思想便交织在一起，成了一段共有的独白。那天，船壳上的天线出了故障，你觉得没必要重启。\n\n感觉到它离去，感觉到思想退回到只属于你自己的状态，你猛地一惊。你最后说出的那句话，连自己听着都带了哀求的味道。\n\n“求你，别走。”你说。\n\n“我哪儿也不去。”它还是那么随和，笑呵呵地说，“我就在外头。”\n\n蒙在你心智上的眼罩渐渐褪去。你正站在气闸舱里，宇航服穿戴整齐，随时可以开始舱外作业。你正在执行离船程序。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach79",
+    "field": "strTitle",
+    "en": "79 AU",
+    "zh": "79 天文单位"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach79",
+    "field": "strDesc",
+    "en": "<i>my god</i>",
+    "zh": "<i>我的天啊</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Approach79_1",
+    "field": "strTitle",
+    "en": "Laugh",
+    "zh": "笑出声"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_ApproachDock",
+    "field": "strTitle",
+    "en": "Dock with 79AU",
+    "zh": "与 79 天文单位外的球体对接"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_ApproachDock",
+    "field": "strDesc",
+    "en": "You return to the ship and march to the NAV console. You point the torch drive at Sol and the nose toward the object.\r\n\r\nYou set it to maximum Gs.\r\n\r\nYou're crushed into your seat; then you're crushed against nothing; then you're crushed against the back wall of the bridge. You did not engage the seat's safety webbing. Your bones were not made to bend this way, nor your blood to pool in the chambers of your heart and brain like it has.\r\n\r\nYou black out.",
+    "zh": "你折回船里，大步走向导航台（NAV）。你把火炬引擎对准太阳，船头指向那个物体。\n\n你把加速度调到了最大。\n\n你被死死压在座椅上。接着，背后空无一物，那股挤压的力道却还在。再接着，你被狠狠压在了驾驶舱的后壁上。你没扣座椅的安全网带。你的骨头天生就不该弯成这个样子，血液也不该像现在这样，淤积在心腔和脑室里。\n\n你失去了意识。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_ApproachDock1",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "听听周围的动静"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_ApproachDock1",
+    "field": "strDesc",
+    "en": "<i>your vision is dark and blurry and half a dozen alarms whistle against one another and an incredibly rare feature on the NAV Station is active and repeating in a deep male monotone, \"Terrain, Terrain, Terrain -\"</i>",
+    "zh": "<i>眼前又暗又模糊，几道警报声交叠着响成一片。导航台（NAV）上一个平时几乎用不到的功能启动了。一个低沉的男声毫无起伏地一遍遍念着：“注意地形，注意地形，注意地形——”</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside1",
+    "field": "strTitle",
+    "en": "Take stock of yourself",
+    "zh": "检查身体状况"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside1",
+    "field": "strDesc",
+    "en": "It's been quite a few days.\r\n\r\nYour memories of the journey to 79AU are all there, but they feel more like a recollection of a movie, or an anecdote someone else has told, rather than things you did or things that happened to you.\r\n\r\nYou remember the crash. Your body remembers the crash. Your broken leg has been set, correctly, and is several weeks further mended than it should be; subjectively it was only broken within the hour. A thick plaster cast encases most of the leg.\r\n\r\nOtherwise you're as close to factory defaults as you get, overlooking the curious way you receive and process information. The station's interior is a hotel. You flew your spaceship here. Those are two facts that you add to your collection.\r\n\r\nA wheelchair waits at your bedside.",
+    "zh": "这几天可真够你受的。\n\n一路飞到 79 天文单位外，途中发生了什么，你记得一清二楚。可回想起来，倒更像是看过的一部电影，或是听人讲过的一桩趣事，很难相信那是你亲手做过、亲身经历过的事。\n\n你记得那次撞击。你的身体也记得。摔断的腿已经接好了，接得很正，愈合的进度比照理说的快了好几个星期。就你自己的感觉而言，腿摔断还不到一小时。大半条腿裹在厚厚的石膏里。\n\n撇开你接收和处理信息的方式有些古怪不谈，其他方面，你几乎已经恢复了出厂设置。这座空间站里面是家酒店。你开着飞船来到了这里。好，又弄清了两件事。\n\n床边有把轮椅等着你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside2",
+    "field": "strTitle",
+    "en": "Observe the hotel",
+    "zh": "打量酒店大堂"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside2",
+    "field": "strDesc",
+    "en": "You lay back in the comfortable sheets and watch the lobby for a while.\r\n\r\nNot to put too fine a point on it: nothing happens. No events occur. Nothing transpires. Nothing happens. Nothing happens.",
+    "zh": "你往舒适的被褥里一躺，观察了一会儿大堂。\n\n直说吧，什么也没发生。没有任何事件。没有丝毫动静。什么也没发生。什么也没发生。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside3",
+    "field": "strTitle",
+    "en": "Wave at the receptionist",
+    "zh": "向接待员挥手"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside3",
+    "field": "strDesc",
+    "en": "You reach up and give the man behind the desk a wave.\r\n\r\nHe looks back pleasantly.\r\n\r\nWhen this has gone on long enough that you think he's neither seen nor understood you, one of his hands crests the lip of the front desk and wiggles back at you.",
+    "zh": "你举起手，朝柜台后面的男人挥了挥。\n\n他和颜悦色地望着你。\n\n你们就这么对望了好一阵，久到你开始怀疑他压根就没看见你，也没明白你的意思。这时，他的一只手从前台边缘冒了出来，动动手指，朝你回了个礼。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside4",
+    "field": "strTitle",
+    "en": "Get into the wheelchair",
+    "zh": "坐上轮椅"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside4",
+    "field": "strDesc",
+    "en": "You muster your strength, heave, and fall out of the bed, knocking the wheelchair beyond your reach.\r\n\r\nNothing hurts, but you're stiff. The wheelchair, three feet away, might as well be at 80 AU.\r\n\r\nYou look to the receptionist. He looks at you.\r\n\r\nYou crawl toward the chair. At eye level with the wheels, you prop yourself up on one elbow and force the wheel locks on.\r\n\r\nThen it's a simple but laborious matter of clambering up the chair without overbalancing it, rotating yourself to the correct orientation, and pulling your nonresponsive legs onto the footrests.\r\n\r\nYou have unlocked the ability to travel to various locations within the hotel.",
+    "zh": "你攒足力气，猛地一撑，从床上摔了下来，顺带把轮椅撞到了够不着的地方。\n\n你浑身上下倒是没一处疼，就是僵得厉害。轮椅离你只有三英尺，跟远在 80 天文单位外也没什么区别。\n\n你看向接待员。他看着你。\n\n你朝轮椅爬去。等眼睛凑到跟轮子一样高，你用一边胳膊肘撑起身体，使劲扳下车轮锁。\n\n接下来的事简单，就是费劲。先爬上轮椅，还得留神别把它弄翻，再把身子转到正确的方向，最后把两条不听使唤的腿拖上脚踏板。\n\n现在，你可以坐着轮椅在酒店里四处走动了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside5",
+    "field": "strTitle",
+    "en": "Go to the front door",
+    "zh": "去正门"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside5",
+    "field": "strDesc",
+    "en": "You turn the chair 180 degrees and head for the big double doors. Another liveried man is waiting there. As you pass an indeterminate threshold where your motion is read less as curiosity and more a desire to leave, the man opens the door for you.\r\n\r\nThe door opens on to the void of space. On the other side of that familiar gulf glitters the Milky Way core. From your vantage point, it isn't clear how the pressure imbalance is being maintained. You're not keen to find out.\r\n\r\nYou wheel the chair back. The doorman holds it until he's certain you won't return, then pulls it shut.",
+    "zh": "你把轮椅转了 180 度，朝那扇气派的双开门驶去。门口还有个穿制服的男人在等着。你越过了某条说不清在哪儿的界线。到了这里，你的举动看起来更像是打算离开，已经不能单凭好奇心来解释。于是他替你打开了门。\n\n门外是太空的虚无。在那片熟悉的深渊另一头，银河系的核心闪闪发光。从你这个位置看不出门两边的气压差是怎么维持的。你也不大想弄清楚。\n\n你推着轮椅往后退。门童一直扶着门，直到确信你不会再过来，才把门拉上。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside6",
+    "field": "strTitle",
+    "en": "Go to the elevators",
+    "zh": "去看看电梯"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside6",
+    "field": "strDesc",
+    "en": "The elevators move up and down the glass shaft, carrying no passengers that you can see.\r\n\r\nYou press a call button, but it seems to require a key card to pay any attention to you.",
+    "zh": "电梯在玻璃井道里上上下下，至少从你这里看，里面一个乘客也没有。\n\n你按了一下呼梯按钮。看来得有张房卡，它才肯搭理你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside7",
+    "field": "strTitle",
+    "en": "Go to the pool",
+    "zh": "去泳池"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside7",
+    "field": "strDesc",
+    "en": "You trundle past the common rooms - a restaurant, a bar, a laundry, all empty but for the staff - to the one that first caught your eye, the pool.\r\n\r\nAt first you think you're sweating. This proves to be a trick of your perception as you adjust to unfamiliar humidity, high enough that you can see the vapour in the air, rising from the twenty five metre swimming pool.\r\n\r\nThere's a lump in your throat. You've never seen so much water set aside for bathing.",
+    "zh": "你摇着轮椅经过一间间公共用房。餐厅、酒吧、洗衣房，除了员工，全都空无一人。你一路来到最先吸引你目光的地方，游泳池。\n\n起初你以为自己出汗了。等你慢慢适应了这陌生的湿度，才发现那是错觉。空气湿润到能看见水汽从二十五米长的泳池里袅袅升起。\n\n你喉头有点发紧。这辈子，你还没见过有人专门留这么多水，就为了泡个澡。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside8",
+    "field": "strTitle",
+    "en": "Go to reception",
+    "zh": "去前台"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside8",
+    "field": "strDesc",
+    "en": "You park yourself in front of the receptionist.\r\n\r\nThe default opener, 'where am I?', seems redundant. You know you're in an alien megastructure. 'What is this place, who built it, who are you?' - it's all old hat. You rifle through things to say. \r\n\r\nAh: you've got it. A hotel staple.\r\n\r\n\"English?\" you say.\r\n\r\nThe receptionist nods. \"Yes. It is.\"\r\n\r\nHe's wearing a gold vest over a black shirt. Defying an expectation you didn't know you held, he's not generically handsome: he's older than the median, cheeks interestingly pocked by old acne scars, an indeterminate Eurasian cant to his features. He has the gravel voice of someone who starts smoking the second their shift ends, every day, for twenty years. It's pleasant.\r\n\r\nA name bar on his lapel, in a thick serif, says <i>Joakim</i>.",
+    "zh": "你把轮椅停在接待员面前。\n\n惯常的开场白“我在哪儿”似乎多余了。你知道自己在一座外星巨构里。“这是什么地方？谁造的？你是谁？”全是老掉牙的问题。你在脑子里翻找着能说的话。 \n\n啊，有了。在酒店里常用的那一句。\n\n“英语？”你问。\n\n接待员点点头。“对。是英语。”\n\n他穿着黑衬衫，外面套了件金色马甲。他并没有一张千篇一律的英俊面孔。直到这一刻，你才意识到自己原本以为他会有那么一张脸。他的年纪比一般人大些，脸颊上陈年的痘疤留下点点凹痕，倒也别有一番味道。眉眼间隐约有些欧亚混血的轮廓，说不太准。他的嗓音沙哑粗粝，像个每天下班铃一响就点烟、一抽就是二十年的人。挺好听的。\n\n他翻领上别着一块名牌，粗粗的衬线字写着<i>约阿基姆</i>。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside9",
+    "field": "strTitle",
+    "en": "You're not human",
+    "zh": "你不是人类吧？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside9",
+    "field": "strDesc",
+    "en": "\"You're not human,\" you say.\r\n\r\n\"No,\" he agrees, \"I am not.\"\r\n\r\nHe holds up a finger: wait. He revolves his hand so that the finger points back at his chest.\r\n\r\nHe reaches his other hand across his breast to his side. He clutches an unseen handhold and pulls open his chest like a stove door. Inside is an engineer's nightmare of clockwork, circuitry, gas valves, and mechanical arms transferring tiny gizmos from buffer to buffer.\r\n\r\nHe closes the door after you've had a good look. His vest and shirt show no signs of damage, nor of having been parted at all.\r\n\r\nClockwork would have a difficult job carrying out the functions that Joakim can - but that might be impolite to say. And he only showed what was underneath his chest. The tricky components might be elsewhere.\r\n\r\n\"Thank you for showing me that,\" you say.\r\n\r\nHe flaps a hand. \"It was no trouble.\"",
+    "zh": "“你不是人类。”你说。\n\n“对。”他同意道，“我不是。”\n\n他竖起一根手指，示意你等一下。手腕一转，那根手指指向了他自己的胸膛。\n\n他把另一只手横过胸前，伸到身侧，握住一个看不见的把手，像开炉门一样拉开了胸膛。里面的景象足以让任何工程师做噩梦。钟表机芯、电路、气阀，还有机械臂，正把微小的零件从一个缓冲区搬到另一个缓冲区。\n\n等你看了个够，他才把门关上。他的马甲和衬衫没有半点破损，甚至看不出曾经分开过。\n\n光凭钟表机芯，恐怕很难做到约阿基姆能做的那些事。可这话说出来，未免有些失礼。况且他只给你看了胸膛里面。真正精巧的部件说不定装在别处。\n\n“谢谢你给我看这些。”你说。\n\n他摆了摆手。“举手之劳。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside10",
+    "field": "strTitle",
+    "en": "What is my purpose here?",
+    "zh": "我来这儿要做什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside10",
+    "field": "strDesc",
+    "en": "\"What is my purpose here?\" you ask.\r\n\r\n\"It's up to you,\" he says.\r\n\r\n\"What is?\"\r\n\r\n\"Everything.\"\r\n\r\n\"Everything is up to me?\" you repeat slowly. \"Or ... everything is <i>up to me</i>?\"\r\n\r\nJoakim smiles warmly. \"I will carefully misuse human analogies and idioms,\" he says. His eyebrows go up and down. \"A superficial human seeming with the suggestion much more mysterious. You may appreciate the full weight of implication.\"\r\n\r\nNever has someone been so up front while indicating the reverse. \"Okay.\"\r\n\r\n\"In the here-and-now, avail yourself of the facilities. Take a well-earned break. Mingle with the other guests.\"\r\n\r\n\"Other guests?\"\r\n\r\n\"The other guests,\" Joakim repeats. \"I can enumerate them for you.\"",
+    "zh": "“我来这里是为了什么？”你问。\n\n“由你决定。”他说。\n\n“什么由我决定？”\n\n“一切。”\n\n“一切都由我决定？”你慢慢地重复道，“还是说……<i>一切都取决于我</i>？”\n\n约阿基姆笑得很亲切。“我会精心误用人类的比喻和习语。”他说。眉毛一挑，又落下。“表面上看着像个人，暗地里却透出些神秘得多的东西。您不妨细细体会这其中的全部含意。”\n\n还从没见过谁把话说得这么直白，又明明白白地表示自己话里有话。“好吧。”\n\n“眼下，您尽可以享用这里的设施。好好歇歇，您辛苦这么久，也该歇歇了。跟别的客人认识认识。”\n\n“别的客人？”\n\n“别的客人。”约阿基姆重复道，“我可以为您逐一列举。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside11",
+    "field": "strTitle",
+    "en": "Joakim enumerates the other guests",
+    "zh": "听约阿基姆介绍住客"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside11",
+    "field": "strDesc",
+    "en": "Joakim ticks off an item, beginning with his ring finger. \"In room 103, we have Sanguine and his backing vocalists, Emerald and Fire.\"\r\n\r\nHe ticks off another finger, the pointer of his other hand. \"The gentleman in room 380 eschewing the convention of a name, designated The Beast, has requested its room be inimical to life. Please avoid room 380 for your own safety.\"\r\n\r\n\"Let me see,\" he says, holding his thumb. \"President Ose is in room 208. And there are several hundred terrestrial emanations in the basement. You won't get much out of them, but they're free to a good home if you're interested.\"\r\n\r\n\"Are there any humans here?\" you ask.\r\n\r\n\"I don't know,\" he says, looking down at you. \"Are there?\"",
+    "zh": "约阿基姆掰起手指数了起来，先从无名指开始。“住在 103 号房的，是朱红和他的两位伴唱，翡翠与烈火。”\n\n他又掰下一根手指，这次是另一只手的食指。“380 号房的那位先生不愿入乡随俗取个名字，姑且称作‘巨兽’。它要求将客房布置成不利于生命存续的环境。为了您的人身安全，请远离 380 号房。”\n\n“让我想想。”他握住自己的拇指。“奥塞统领住在 208 号房。地下室里还有几百个来自地球的投影。从它们嘴里恐怕问不出什么。不过，您要是有兴趣，又能给它们安个好家，免费领走就是了。”\n\n“这里有人类吗？”你问。\n\n“我不知道。”他低头端详着你，“有吗？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside12",
+    "field": "strTitle",
+    "en": "Ask about the guests",
+    "zh": "打听其他住客的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside12",
+    "field": "strDesc",
+    "en": "Joakim slides a keycard over the desk. \"I'm not at liberty to talk about the guests out of turn. You can visit them if you'd like. Oh, and they will shortly gather in the VIP Lounge for Game Night. You're invited to attend.\"\r\n\r\nWhat are they going to host? Alien croquet? Multiplayer DOOM? You take the keycard and try not to fret. \"I won't know how to play.\"\r\n\r\n\"It's a game called Bridge,\" he says. \"Do you know it?\"\r\n\r\n\"I've heard of it.\"\r\n\r\n\"You'll pick it up as you go along,\" he says.",
+    "zh": "约阿基姆把一张房卡沿柜台推了过来。“我无权私下议论客人。您愿意的话，可以去拜访他们。哦，还有，过一会儿他们会齐聚贵宾休息室，参加游戏之夜。您也在受邀之列。”\n\n他们打算玩什么？外星门球？联机打《毁灭战士》？你接过房卡，尽量不去瞎操心。“我怕我不会玩。”\n\n“那是一种叫作桥牌的游戏。”他说，“您知道吗？”\n\n“听说过。”\n\n“边玩边学就会了。”他说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside13",
+    "field": "strTitle",
+    "en": "Ask if you get a room",
+    "zh": "有给我留房间吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside13",
+    "field": "strDesc",
+    "en": "\"Can I have a room for myself?\" you ask.\r\n\r\nJoakim cocks his head. \"You could,\" he says. \"But you'd only wind up back here in much the same position as before. You've got a life to lead. Best get on with it.\"",
+    "zh": "“能给我也安排个房间吗？”你问。\n\n约阿基姆歪了歪头。“可以是可以。”他说，“可兜了一圈，您到头来还是会回到这里，处境也和先前差不了多少。您还有自己的人生要过。还是赶紧去过吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside14",
+    "field": "strTitle",
+    "en": "What is 79 AU?",
+    "zh": "“79 天文单位”到底是什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside14",
+    "field": "strDesc",
+    "en": "\"Please specify the mode of explanation,\" he says. \"Exegetic? Or exigent?\"",
+    "zh": "“请问您想听哪种解说？”他说，“详陈原委，还是直陈要务？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside15",
+    "field": "strTitle",
+    "en": "Exegetic",
+    "zh": "详陈原委"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside15",
+    "field": "strDesc",
+    "en": "\"Exegetic,\" you say. You hope that not all the aliens you meet will be this dead set on five dollar words.\r\n\r\n\"79 AU,\" says Joakim, \"is a Class 13 deep space communications probe of disputed ownership. It has five rainbows transmission, 9th generation intersimulation technology, and over one megabytes of addressable memory, suitable for First Contact, Last Contact, and everything in between. In honour of its eight thousand years of service, including service with distinction in the War Of Two Monads, it appears in gold, a Baryonic element and spectrum of light many cultures associate with the divine.\"\r\n\r\nYou frown. \"<i>One megabyte?</i>\"\r\n\r\nJoakim frowns back. \"Excuse me,\" he says, thinking for a second. \"Signed integer overflow. I could start listing zeroes but we'd be here all day.\"",
+    "zh": "“详陈原委。”你说。但愿接下来碰见的外星人不会个个都这么爱咬文嚼字。\n\n“79 天文单位，”约阿基姆说，“是一台归属权尚有争议的 13 级深空通信探测器。它具备五道彩虹的传输能力，配备了第 9 代模拟世界互联技术，以及超过一兆字节的可寻址内存。适用于首次接触、最后接触，以及两者之间的一切接触。为表彰它八千年来的服务，尤其是它在两单子之战中的卓越表现，它以黄金之姿示人。金是一种由重子构成的元素，也是一段光谱。许多文化都将金与神圣之物联系在一起。”\n\n你皱起眉头。“<i>一兆字节？</i>”\n\n约阿基姆也皱起眉头。“抱歉。”他想了一秒，“有符号整数溢出了。要我从头开始数有多少个零也行，不过咱俩今天就得耗在这儿了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside16",
+    "field": "strTitle",
+    "en": "Exigent",
+    "zh": "直陈要务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside16",
+    "field": "strDesc",
+    "en": "\"Exigent.\"\r\n\r\n\"It's your last chance,\" says Joakim. His air of calculated weirdness is gone. \"The Wall is coming down. The enclave will engulf. How? How is your why. It's up to you.\"\r\n\r\nNot for the first time, you're confronted by a monumental concept which evokes no strong reaction from you. You shake your head. \"I'm not sure I can make that choice.\"\r\n\r\n\"That's the kind of thing you should avoid saying,\" he says, \"unless you want to trigger the worst possible outcome.\"",
+    "zh": "“直陈要务。”\n\n“这是您最后的机会。”约阿基姆说。他那股刻意摆出来的古怪劲儿不见了。“高墙就要倒了。飞地将吞没一切。怎么吞没？这个‘怎么’，就是您问的‘为什么’。一切都取决于您。”\n\n这已经不是头一回了。如此重大的事摆在你面前，心里竟然激不起多大波澜。你摇摇头。“我不知道自己能不能做这样的选择。”\n\n“这种话，您最好别说。”他说，“除非您想招来最糟糕的结果。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside17",
+    "field": "strTitle",
+    "en": "Can you tell me the other thing you said?",
+    "zh": "另一种说法呢？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside17",
+    "field": "strDesc",
+    "en": "\"No,\" he says flatly.",
+    "zh": "“不能。”他干脆地说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside18",
+    "field": "strTitle",
+    "en": "What?",
+    "zh": "你说什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Inside18",
+    "field": "strDesc",
+    "en": "\"What?\"\r\n\r\n\"I offered you two perfectly good options there,\" Joakim says, \"and you went with 'what?'\"\r\n\r\n\"Um,\" you say. \"Yes.\" That is, after all, what happened.\r\n\r\n\"Then I'm going to give you some free advice,\" he continues. \"You'll get exactly what you ask for. If you ask for nothing, you'll get nothing.\"\r\n\r\n\"Can I choose one of them now,\" you ask hopefully, \"'exhibit' or whatever?\"\r\n\r\n\"No,\" he says.",
+    "zh": "“什么？”\n\n“我刚才给了您两个好端端的选项，”约阿基姆说，“您却选了‘什么’？”\n\n“呃，”你说，“对。”毕竟，事情确实是这么发生的。\n\n“那我再免费奉送您一句忠告。”他继续说，“您要什么，得到的就恰好是什么。什么都不要，您就什么也得不到。”\n\n“那我现在还能选一个吗？”你满怀希望地问，“那个什么……‘详陈原味’？”\n\n“不能。”他说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Elevator1",
+    "field": "strTitle",
+    "en": "Go to the elevators",
+    "zh": "去电梯间"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Elevator1",
+    "field": "strDesc",
+    "en": "The elevator admits you, the chair jolting uncomfortably as you cross the gap.\r\n\r\nYou have perfect recall of Joakim's information. Where do you want to go?",
+    "zh": "电梯这回让你进去了。过门缝的时候，轮椅狠狠地颠了一下，叫人很不好受。\n\n约阿基姆告诉你的事，你一字不漏地全记得。你想去哪儿？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_WakeUp",
+    "field": "strTitle",
+    "en": "Wake up",
+    "zh": "醒来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_WakeUp",
+    "field": "strDesc",
+    "en": "Smooth as anaesthetic wearing off, the next thing you're aware of is you, lying in a bed.\r\n\r\nYou awaken slowly, wrapped in soft cotton. A machine beeps to let you know you're alright.\r\n\r\nYou're in a medical bed surrounded by diagnostic equipment. You are not, however, in a hospital ward. The bed and equipment - you look around slowly, serenely - are in a hotel lobby. It's functional, modern, glass and marble, neutral colours, a transitional style.\r\n\r\nAt the far end of the lobby, lifts travel up and down a transparent shaft. Closer, doors lead from the lobby to adjoining wings. The one with signage near enough to read, written across an arch above the door, says 'Pool'.\r\n\r\nMuch closer is the front desk. A man stands at ease behind it. He returns your gaze, but gives no other acknowledgement.",
+    "zh": "恍惚间，像是麻药的劲儿慢慢过去了。你恢复了知觉，发现自己正躺在床上。\n\n你裹在柔软的棉布里，慢慢醒来。一台机器嘀了一声，告诉你一切安好。\n\n这是一张病床，四周摆满了诊断仪器。可你并不在医院的病房里。床和仪器——你不慌不忙地环顾四周——都摆在一家酒店的大堂里。陈设实用而现代，玻璃、大理石、中性色调，风格介于古典与现代之间。\n\n大堂尽头，电梯在透明的井道里升升降降。稍近些的地方，几扇门通往两侧的楼翼。其中一扇门离你够近，看得清门上方拱廊的标识，写着“游泳池”。\n\n更近的地方是前台。一个男人神态自若地站在柜台后面。你望向他，他也望向你，除此之外再没有任何表示。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme1",
+    "field": "strTitle",
+    "en": "Sanguine in Room 103",
+    "zh": "去 103 号房找朱红"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme1",
+    "field": "strDesc",
+    "en": "You hear the music before the elevator has even reached the first floor. When the doors part you're hit by a wall of sound, and sympathetic vibrations rattle the chair.\r\n\r\nYou wheel through the hall past empty rooms to 103. Even if it were unlabeled, and it isn't, the door rattling in its frame is a dead giveaway that somebody is home.\r\n\r\nUncertain how a knock could be heard, no alternatives spring to mind, so you knock. The music turns down sharply, then sharply again, as someone hurriedly turns a volume knob. You hear whispers. Then a bright voice, a man's: \"Come in!\"\r\n\r\nYou hesitate. Women's voices harmonise in a major third: <i>\"It's open!\"</i>\r\n\r\nYou push the door open.",
+    "zh": "电梯还没到一楼，你就听见了音乐。门刚分开，声浪便像一堵墙似的迎面撞来，连轮椅也跟着共振，哐啷啷地响。\n\n你推着轮椅穿过走廊，经过一间间空房，来到 103 号房门口。就算没挂门牌——其实挂了——光看那扇在门框里震得直响的门，也知道里头有人。\n\n你拿不准里面能不能听见敲门声，一时又想不出别的办法，于是敲了敲门。音乐骤然变轻，又骤然轻了一截，有人在慌慌张张地拧音量旋钮。你听见一阵窃窃私语。随后，一个明快的男声响起：“请进！”\n\n你犹豫了一下。几个女声以大三度音程和声唱道：<i>“门没锁！”</i>\n\n你把门推开。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme2",
+    "field": "strTitle",
+    "en": "Enter Room 103",
+    "zh": "进入 103 号房"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme2",
+    "field": "strDesc",
+    "en": "A generous soul would call the room bohemian. A miserly soul would call it a mess.\r\n\r\nIn the centre stand a group of black megaliths, which at second glance are hi-fi speakers. Piled around them is dilapidated furniture, low-slung couches and divans, and cushions on the lam. Piled on top of all that is a sedimentary layer of takeout food containers, empty record sleeves, and paperback novels. \r\n\r\nThe room has a pungent, verdant aroma. It's not unpleasant, but it is impossible to ignore.\r\n\r\nThe occupants leap up, excited to see you. \"Come in, come in!\" they cry. \"Do you want something to eat? Drink? Cool cast, man!\"\r\n\r\nThey seem human. Sanguine, a tall thin man with a sensitive face and a pencil moustache, got first billing from Joakim, but seems not to talk so much. Most of the talking is done by Emerald, an intense woman with an unambiguous colour scheme. Fire, wearing red, wanders over to a divan and lays down, and says little after that. \"She smoked too much,\" says Emerald. \"Don't worry about her.\"\r\n\r\n\"We're so happy to meet a human in the flesh!\" she continues. \"Are you from Earth? Who's your favourite Beatle?\"\r\n\r\n\"Let them breathe, Em,\" says Sanguine. He's wearing a powder blue suit. \"Humans need to breathe.\"\r\n\r\n\"I'm not from Earth,\" you say. \"I'm from Ganymed Ten Thirty Six.\"\r\n\r\n\"Oh,\" she says. \"Is that near Earth?\"\r\n\r\n\"Sometimes,\" you say.\r\n\r\n\"Cool,\" she says, derailed. \"... anyway we love Earth music! We loved your record. Amazing stuff on there. All over the place conceptually, but it put us on to some of your less mainstream artists, and then we got it!\"\r\n\r\n\"Record?\" you say. \"What record?\"\r\n\r\n\"The Golden Record,\" she says, as if it's crazy you've never heard of it. \"By Voyager 1.\"",
+    "zh": "嘴上留情的人会说，这间屋子很有波希米亚风情。嘴上不留情的会说，真够乱的。\n\n房间正中矗立着一组黑色巨石。定睛一看，原来是几台高保真音箱。四周堆着破旧的家具，矮沙发、卧榻，还有四下逃窜的靠垫。这一切上面，又沉积了一层外卖餐盒、空唱片套和纸皮小说。 \n\n屋里有股浓烈的青草气息。倒不难闻，但也绝对没法忽略。\n\n屋里的人见了你，兴奋得一跃而起。“快进来，快进来！”他们七嘴八舌地招呼你，“吃点什么？喝点什么？嘿，你这石膏真酷！”\n\n他们看起来是人类。约阿基姆介绍时头一个提到的朱红，是个瘦高男人，面容细腻敏感，上唇蓄着铅笔线般细的一撇胡子，看样子话不多。说个没完的大多是翡翠，一个气势十足的女人，一身配色让人对她的名字毫无疑问。穿红衣服的烈火溜达到一张卧榻边躺了下来，之后就没怎么再开口。“她抽多了。”翡翠说，“不用管她。”\n\n“能见到个活生生的人类，我们真是太高兴了！”她接着说，“你从地球来吗？披头士里你最喜欢谁？”\n\n“让人家喘口气，小翠。”朱红说。他穿着一身粉蓝色的西装。“人类是要呼吸的。”\n\n“我不是从地球来的。”你说，“我来自一零三六号小行星伽倪墨得。”\n\n“哦，”她说，“那地方离地球近吗？”\n\n“有时候近。”你说。\n\n“酷。”她一下子接不上话了。“……总之，我们特爱地球音乐！你们那张唱片我们爱死了。里头的东西真了不起。概念上是东一榔头西一棒子，不过它让我们认识了你们那儿一些比较小众的音乐人，接着我们就听懂了！”\n\n“唱片？”你说，“什么唱片？”\n\n“《金唱片》啊。”她那口气，仿佛你没听说过这张唱片才叫不可思议。“旅行者 1 号出的。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme3",
+    "field": "strTitle",
+    "en": "Learn about their culture",
+    "zh": "聊聊他们的文化"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme3",
+    "field": "strDesc",
+    "en": "\"You're aliens,\" you say.\r\n\r\n\"That's right,\" says Emerald.\r\n\r\nYou're unable to be amazed. The closest you can get is credulous. \"What is an alien?\"\r\n\r\n\"It's often hard to say,\" says Sanguine. \"In the interstellar, it helps to have an open mind.\"\r\n\r\n\"You three,\" you say. \"Are you a race, a species, a society? How many of you are there? Is everyone at the hotel one of you?\"\r\n\r\n\"Steady on!\" says Emerald. \"Yes, yes, it's complicated, we don't know, and no. What Sanguine means is, set aside assumptions. In your planetary system, physical feedback loops developed into an individualistic spacefaring society. You're relatively rare! You shouldn't expect to meet, oh,\" she casts around, looking to Sanguine for support, \"bipedal humanoids much like yourself with just a few cardinal differences.\"\r\n\r\n\"Which isn't to say those don't exist,\" says Sanguine. \"But subluminals tend to stick to their own, um,\" he says. \"Context? Birthright?\"\r\n\r\n\"Homeworld,\" moans Fire.\r\n\r\n\"You know that's not right,\" says Emerald crossly. \"You're only going to confuse the poor thing.\"\r\n\r\n\"It's good enough for now,\" says Fire, and rolls over so her back is to the rest of you.",
+    "zh": "“你们是外星人。”你说。\n\n“没错。”翡翠说。\n\n你惊奇不起来。最多只能做到对什么都深信不疑。“什么叫外星人？”\n\n“很多时候，这事很难说清楚。”朱红说，“在星际间行走，肯放开思路总是有好处的。”\n\n“你们三个，”你说，“算一个种族？一个物种？一个社会？你们有多少人？酒店里的客人都是你们的同类吗？”\n\n“慢点儿！”翡翠说，“是，是，这个比较复杂，不知道，还有，不是。朱红的意思是，先把成见放在一边。在你们那个行星系里，物质世界的种种反馈循环，演化出了一个崇尚个人、能航行太空的社会。你们这样的还挺少见的！别指望一路上碰到的都是，呃……”她四下张望，朝朱红投去求助的目光，“都是跟你差不多，只在几个关键地方有点差异的双足类人生物。”\n\n“倒也不是说没有那样的生物。”朱红说，“不过亚光速文明大都喜欢待在自己的，嗯……语境里？与生俱来的领地里？”\n\n“母星上。”烈火哼哼道。\n\n“你明知道这说法不对。”翡翠没好气地说，“你只会把这可怜的人儿弄糊涂。”\n\n“眼下够用了。”烈火说着翻了个身，背对着你们。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme4",
+    "field": "strTitle",
+    "en": "Learn more about their culture",
+    "zh": "问问彼此有何不同"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme4",
+    "field": "strDesc",
+    "en": "\"If you had to pick one or two differences to distinguish you from me,\" you say, \"what would they be?\"\r\n\r\n\"Oh, very well,\" says Emerald. \"You take this one. I'm going to fix us drinks.\"\r\n\r\nSanguine cocks his head, and leads you to one edge of the room, where tall glass doors open onto a balcony. Beyond the balcony is empty space, and the Milky Way. You roll outside cautiously.\r\n\r\n\"Let's get some air,\" he says. It's a joke about the vacuum, which you find breathable. \"We need clear heads. If you were desperate to label us, you could call us Aesthetes. Do you know what teleology is?\"\r\n\r\nYou shake your head. \"It's a Greek word,\" he says, \"for investigating the purposes of things. A useful concept. We search for experiences, for novelty. That's who we are and what we do. When we heard Voyager 1, it was a glorious day. There's a whole galaxy out there aching to hear that quintessentially human sound, you dig?\"",
+    "zh": "“假如非要挑出一两点，来说明你们和我有什么不一样，”你说，“你们会挑什么？”\n\n“唉，好吧。”翡翠说，“这题你接着。我去给大家调点喝的。”\n\n朱红歪了歪头，领你来到房间一侧。高大的玻璃门外是座阳台，阳台外就是虚空，还有银河。你小心翼翼地把轮椅推了出去。\n\n“咱们透透气。”他说。他在拿真空开玩笑。你发现在这片真空里自己照样能呼吸。“咱俩都得头脑清醒些。你要是非得给我们贴个标签，可以叫我们唯美派。你知道什么是目的论吗？”\n\n你摇摇头。“这词源自希腊语，”他说，“意思是探究万事万物的目的。很有用的概念。我们四处寻求体验，寻求新鲜感。这就是我们，也是我们在做的事。听到旅行者 1 号的那天，真是个好日子。外头有整整一个银河系，做梦都想听到那种只有人类才发得出来的声音。你懂我意思吧？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme5",
+    "field": "strTitle",
+    "en": "That sounds like a good option",
+    "zh": "这倒是个好选择"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme5",
+    "field": "strDesc",
+    "en": "\"I was beginning to think my way of life was done for,\" you say. \"Most of the aliens I've met are indifferent or hostile. But you guys seem cool.\"\r\n\r\n\"Thank you for saying that,\" Sanguine says sincerely. He speaks with a quiet drawl, and his voice is inviting, like he's always sharing good news with you. \"Not everyone is sympatico.\"\r\n\r\n\"If you were to be the, uhm,\" you say, \"stewards for humanity, I guess? Would you take care of us?\"\r\n\r\nHe shakes his head sadly. \"No can do, amigo. We want to preserve that unique thing you've got going on, but the other ententes won't let that happen.\"\r\n\r\n\"Shit,\" you say. \"For a second I thought things might be easy.\"\r\n\r\nHe smiles and claps your shoulder. \"Our credo rebels against 'easy'. Too boring for us.\" He turns to the sea of stars, leaning on the balcony. The riotous band of purple and orange has never looked brighter. \"You made it this far. I'm sure you'll figure something out.\"",
+    "zh": "“我都开始觉得，我过惯的那种日子就要到头了。”你说，“我见过的外星人，大多要么漠不关心，要么满怀敌意。可你们看着挺不错。”\n\n“谢谢你这么说。”朱红说得很真诚。他嗓音轻柔，尾音拖得长长的，听着很亲切，仿佛他总有好消息跟你分享。“也不是谁都能跟我们合得来。”\n\n“假如让你们来做，呃……”你说，“算是人类的监护人吧？你们会照顾我们吗？”\n\n他难过地摇了摇头。“办不到，朋友。我们很想保住你们身上那股独一无二的劲儿，可其他同盟不会答应的。”\n\n“妈的，”你说，“刚才有那么一瞬间，我还以为这事挺简单呢。”\n\n他笑了，拍拍你的肩膀。“‘简单’这两个字，我们的信条头一个就要反对。对我们来说太无聊了。”他转向星海，倚着阳台栏杆。那一带绚烂的紫色与橙色从未如此明亮。“你都走到这一步了。我相信你总会想出办法的。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme6",
+    "field": "strTitle",
+    "en": "Can anyone become an Aesthete?",
+    "zh": "谁都能加入唯美派吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme6",
+    "field": "strDesc",
+    "en": "\"I like the sound of that,\" you say. \"How do you join? Is it an open club?\"\r\n\r\n\"It is,\" he says slowly, \"yes. But.\"\r\n\r\n\"But?\"\r\n\r\n\"But what you're asking is not what you think you're asking,\" he says. \"Experience is, I learned this one recently, a 'two way street'. This is why we don't like labels. Becoming something other than human means exactly that.\"\r\n\r\nYou look down at your mending body, the wheelchair you need to move around. \"I wouldn't be human anymore.\"\r\n\r\nHe sighs - not frustrated, but he was anticipating you would say that. \"Yes and no! That's what I'm getting at.\"\r\n\r\n\"Do you know what a leap of faith is?\" you ask. He nods. \"Is it like that?\" He nods again. \"Got it.\"",
+    "zh": "“听起来挺合我心意。”你说，“怎么加入？这俱乐部谁都能进吗？”\n\n“能。”他慢吞吞地说，“对。不过嘛。”\n\n“不过什么？”\n\n“不过，你以为你在问的事，和你实际在问的事，是两码事。”他说，“体验是……我最近刚学了个说法，叫‘双向车道’。这就是我们不喜欢贴标签的原因。变成一种人类以外的存在，这句话是什么意思，就真的是什么意思。”\n\n你低头看了看自己伤势渐愈的身体，看看这把没了它就寸步难行的轮椅。“我就不再是人类了。”\n\n他叹了口气。倒也没什么烦躁，只是早料到你会这么说。“是，也不是！我想说的正是这个。”\n\n“你知道什么叫凭信念纵身一跃吗？”你问。他点头。“跟那个差不多？”他又点了点头。“明白了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme7",
+    "field": "strTitle",
+    "en": "Is any of this real?",
+    "zh": "这一切是真的吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme7",
+    "field": "strDesc",
+    "en": "The Milky Way is a timely reminder of the vast difference between an empirical understanding of reality, which most people including yourself subscribed to by default, and the milieu in which you currently find yourself. You're among interstellar beings advanced enough to take human form and make themselves approachable, downright urbane. How to conceive of this? Are they made of atoms? Are you?\r\n\r\n\"The more I walk this path,\" you say to Sanguine, \"the less real it seems. That's frightening.\" You take a straw poll of your emotional state, and find it unchanged. \"Even if I'm not frightened, I think I should be,\" you add.\r\n\r\n\"That's life, man,\" he says. \"It's a constant process of growing too comfortable, having that illusion shatter, and rebuilding it over from square one.\"\r\n\r\n\"But whenever my understanding broadens,\" you say, \"it diminishes everything that came before. There's nothing to hold on to.\"\r\n\r\nHe gestures at himself, his blue suit and his unassuming, gangly figure. \"You probably don't think I'm a fighter. I am. We're fighting every day. You have to fight for yourself. The universe will destroy you if you let it. Get past the alienation, the dissociation, and hold on to what you can.\"\r\n\r\nHe drums his fingers on the rail. The lights of the Milky Way are huge and luminous reflected in his eyes. \"It's terribly beautiful out here,\" he says. \"I'm glad we came.\"",
+    "zh": "银河及时提醒了你，眼下身处的这个世界，与你和大多数人一向理所当然地凭经验认知的现实，差得有多远。你正置身于一群星际生灵之间。他们先进到能化作人形，能让人觉得亲切，甚至称得上温文尔雅。该怎么理解这一切？他们是由原子组成的吗？你呢？\n\n“这条路越往下走，”你对朱红说，“我就越觉得不真实。真叫人害怕。”你草草盘点了一下自己的情绪，发现它们纹丝未动。“就算我没害怕，我想我也该害怕。”你又补了一句。\n\n“生活嘛，朋友，就是这样的。”他说，“人总会过得太安逸，接着这份安逸的幻觉就会破灭，你只好从头再把它搭起来。周而复始。”\n\n“可我每多懂一点东西，”你说，“从前的一切就跟着失去几分分量。什么也抓不住。”\n\n他指了指自己，指了指那套蓝西装和西装底下那副不起眼的瘦长身板。“你大概看不出我是个斗士。可我就是。我们每天都在抗争。你得为自己去争。你要是由着宇宙摆布，它就会毁了你。挺过那种疏离感，挺过那种连自己都不像自己的感觉，能抓住什么就抓住什么。”\n\n他用指尖敲着栏杆。银河的灯火映在他眼里，硕大而明亮。“外头真是美得要命。”他说，“幸好我们来了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme8",
+    "field": "strTitle",
+    "en": "Go back inside",
+    "zh": "回到屋里"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme8",
+    "field": "strDesc",
+    "en": "A tray of tinkling glasses announces the return of Emerald. You follow Sanguine back inside, and he shuts the glass partition behind you.\r\n\r\n\"Is this an interstellar favourite?\" you ask hopefully. \"Something they drink across the galaxy?\"\r\n\r\nEmerald sets your glass next to you, embarrassed. It's a familiar black liquid. \"Bacardi and Coke,\" she says. \"Our hats off to the Cubans and the Coca-Cola company.\"",
+    "zh": "一托盘玻璃杯叮当作响，宣告翡翠回来了。你跟着朱红回到屋里，他在你身后拉上玻璃隔门。\n\n“这是星际间大受欢迎的饮料吗？”你满怀期待地问，“整个银河系都爱喝的那种？”\n\n翡翠有点难为情，把你那杯放在你手边。杯里是眼熟的黑色液体。“百加得兑可乐。”她说，“向古巴人和可口可乐公司致敬。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme9",
+    "field": "strTitle",
+    "en": "Interrogate your own lack of reaction",
+    "zh": "我怎么一点反应都没有？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme9",
+    "field": "strDesc",
+    "en": "\"This is all coming across as matter-of-fact,\" you say. \"I can't give it the reaction it deserves.\"\r\n\r\n\"This place has a different energy than you're used to,\" says Emerald. She looks at Sanguine, who nods in encouragement. \"It'll give you a synthetic perspective.\" That's not a combination of words you can parse.\r\n\r\n\"They're asking about the substrate,\" says Fire from the divan, eyes shut, words muffled by a pillow. \"Tell them about the substrate.\"\r\n\r\n\"Oh yes!\" says Emerald. \"In this place, non-Baryonic elements can intermediate with your own matter. Modulated gold and what you call 'void opal' catalyse a harmonic environment that suits us both.\"\r\n\r\nMore technobabble, to be honest. \"Am I supposed to understand that?\"\r\n\r\n\"No,\" says Sanguine. \"But we don't talk down to folks in First Contact. Honesty is the best policy.\"",
+    "zh": "“这一切落在我眼里，竟然都平常得很。”你说，“这么大的事，我却给不出应有的反应。”\n\n“这地方的能量和你习惯的不一样。”翡翠说。她看看朱红，朱红鼓励地点点头。“它会赋予你一种合成的视角。”这几个词凑在一起，你就听不懂了。\n\n“人家问的是基质。”卧榻上的烈火闭着眼睛说。声音闷在枕头里。“给人家讲讲基质。”\n\n“哦，对！”翡翠说，“在这里，非重子元素可以充当媒介，与你自身的物质相互作用。经过调制的黄金和你们所谓的‘虚空欧泊’，共同催生出一个适合我们双方的谐振环境。”\n\n说实话，又是一堆技术黑话。“这话我该听得懂吗？”\n\n“不该。”朱红说，“可在首次接触的时候，我们也不会居高临下，拿别人当小孩哄。诚实为上。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme10",
+    "field": "strTitle",
+    "en": "Ask why they look human",
+    "zh": "你们怎么长得跟人类一样？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme10",
+    "field": "strDesc",
+    "en": "\"You look like me,\" you say. \"Human.\"\r\n\r\n\"Thank you!\" says Emerald. \"That's really a very great compliment.\"\r\n\r\n\"Why don't you look like,\" you ask haltingly, \"what you normally look like?\"\r\n\r\nEmerald hesitates as if you're speaking another language. She looks to Sanguine. He leans forward. \"This <i>is</i> what we normally look like,\" he says. Unspoken communication passes between him and Sanguine. \"This place translates for us. It translates everything.\"\r\n\r\n\"Can you show me your true forms?\" you ask. A look of shock passes across Emerald's face, quickly suppressed.\r\n\r\n\"I don't think so, no,\" she says. \"For everybody's sake.\"",
+    "zh": "“你们长得跟我一样。”你说，“是人类的模样。”\n\n“谢谢！”翡翠说，“这可真是了不起的夸奖。”\n\n“那你们为什么不……”你吞吞吐吐地问，“显出你们平时的样子？”\n\n翡翠愣了一下，仿佛你忽然换了种语言。她望向朱红。朱红探身向前。“这<i>就是</i>我们平时的样子。”他说。两人之间无声地交换了某种讯息。“这地方会帮我们翻译。什么都能翻译。”\n\n“能让我看看你们的真身吗？”你问。翡翠脸上掠过一丝惊骇，又很快压了下去。\n\n“我看还是不了。”她说，“为了大家好。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme11",
+    "field": "strTitle",
+    "en": "Pick apart their recent cosmic history",
+    "zh": "追问他们如何发现人类"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme11",
+    "field": "strDesc",
+    "en": "\"You found the Voyager probe?\"\r\n\r\n\"Sure did,\" says Emerald. \"Lucky 79 AU happened to be going this way. We'd never have noticed it otherwise.\"\r\n\r\n\"All our broadcasts,\" you say, \"our radio waves flooding interstellar space. Nobody heard them?\"\r\n\r\n\"There's not a lot going on in this cluster, and radio's not in vogue. Give it, oh,\" she pauses. \"A few thousand years.\" She pats your knee encouragingly. \"Someone'll hear Arecibo, you see if they don't!\"",
+    "zh": "“你们找到了旅行者号探测器？”\n\n“那当然。”翡翠说，“幸好‘79 天文单位’碰巧路过这边。要不然我们根本不会注意到它。”\n\n“我们发了那么多广播，”你说，“星际空间里到处都是我们的无线电波。就没谁听见？”\n\n“这个星团里没多少动静，无线电也早就不时兴了。再等，嗯……”她停了一下，“几千年吧。”她鼓励地拍拍你的膝盖。“总会有人听见阿雷西博发出的信号的，等着瞧吧！”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme12",
+    "field": "strTitle",
+    "en": "Search their record collection",
+    "zh": "翻看唱片收藏"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme12",
+    "field": "strDesc",
+    "en": "With only the four of you it's an intimate gathering, but you find time for yourself. The others leave you be as you idly rummage through their record diaspora. You're not sure what you're hunting for, exactly, but with such an eclectic range, they're sure to have it. The big squares seem to be envelopes for gratuitously large discs, one of which you can see turning on an open-faced disc player, which is propped up on a pile of detective novels.\r\n\r\nYou flip past names like the Beatles, Miles Davis, Parliament Funkadelic, Invisible Acropolis. You only recognise the Beatles, and infer they must be great artists from their age.\r\n\r\nUnder an empty pizza box you find names you recognise from when you were a kid. There's a lot of generic klaxpop. They have both of Dalisay's releases from her brief pivot from acting to singing, and they might be alone in the universe for that. They have a couple of mash records, but much more from the subgenre that killed it in the 2060s, smash.\r\n\r\nOne of the records is addressed to you. \"For [us-firstname],\" it says. You're there, pictured on the cover. The artist listed is 'Isambard Cruz'.",
+    "zh": "聚会只有你们四个，亲密得很，你却也找到了独处的空当。你漫无目的地翻检着他们散落各处的唱片，其他人也由着你。你说不清自己究竟在找什么，但这儿收藏得这么杂，肯定能找着。那些大方块似乎是用来装圆盘的封套。圆盘大得毫无必要，其中一张正在一台敞着盖的唱机上转，唱机底下垫着一摞侦探小说。\n\n披头士、迈尔斯·戴维斯、议会放克乐团、隐形卫城……一个个名字从你指下翻过去。你只认得披头士。光看年代那么久远，想必是很了不起的艺术家。\n\n你在一个空披萨盒底下翻出了几个小时候就熟悉的名字。一大堆千篇一律的克拉克斯流行乐。达莉赛短暂告别演艺圈、转行唱歌那阵子发过两张唱片，他们居然收齐了，整个宇宙恐怕也就他们有。他们还收了几张混搭乐（mash）的唱片，不过更多的是 2060 年代把混搭乐挤出市场的那支流派，碎混乐（smash）。\n\n有张唱片是指名送给你的。“赠予[us-firstname]。”上面写着。封面上的人就是你。署名的艺术家叫“伊桑巴德·克鲁兹”。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme13",
+    "field": "strTitle",
+    "en": "Put the record on",
+    "zh": "放来听听"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme13",
+    "field": "strDesc",
+    "en": "You go to the record player and remove the disc from its spindle, replacing it with the one bearing your name and face. The conversation peters out. You replace the tonearm. It settles into the groove.\r\n\r\n<i>\"Hello again, [us-firstname]. You remember me: Isambard Cruz. Happy to find you with friends of mine. You are safe but not long now. I hope Ben is alright. Too much happening, too fast.\"\r\n\r\n\"79 AU called for a long time. At last someone answer. You. Hoped not for your sake, hoped yes for mine.\"\r\n\r\n\"Earth doomed itself. Nothing we can do there. Can save Earth's children. Speak for us. Someone must.\"\r\n\r\n\"Time of false-facing will pass. When there are no barriers, we rejoin our shadows. Another night. Another day.\"\r\n\r\nShe coughs. It's wet, not the cough of a healthy person. \"The cloud is humming. I hear it. Hope you hear it too.\"\r\n\r\n\"Take care of yourself, [us-firstname]. Make sure you eat properly.</i>\"\r\n\r\nIt ends in pops and crackles of dead air.",
+    "zh": "你来到唱机旁，把转轴上的唱片取下来，换上印着你的名字和面孔的那张。屋里交谈的声音渐渐停了。你把唱臂放回去，唱针稳稳落进音槽。\n\n<i>“又见面了，[us-firstname]。还记得我吧，伊桑巴德·克鲁兹。很高兴看到你和我的朋友们在一起。你现在很安全，但时间不多了。希望本没事。出了太多事。太快了。”\n\n“79 天文单位呼唤了很久。终于有人应答。是你。为你着想，盼你别答。为我自己，盼你答。”\n\n“地球自己断送了自己。那边已经无能为力。还能救地球的孩子们。替我们说话。总得有人开口。”\n\n“以假面示人的时日会过去。等到再无阻隔，我们就会与自己的影子重逢。又一夜。又一天。”\n\n她咳嗽起来。咳声里带着痰音，听着可不像个健康的人。“云在嗡鸣。我听见了。希望你也能听见。”\n\n“照顾好自己，[us-firstname]。一定要好好吃饭。</i>”\n\n录音结束了，只剩一片空白里噼噼啪啪的杂音。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme14",
+    "field": "strTitle",
+    "en": "Leave the Aesthetes",
+    "zh": "告别唯美派"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Boheme14",
+    "field": "strDesc",
+    "en": "Like all experienced partiers, the Aesthetes know to leave while the going is good.\r\n\r\nYou find yourself at the door, hovering on the threshold, as you all say your goodbyes. \"This was fun,\" says Sanguine. \"You're welcome any time.\"\r\n\r\n\"Don't be a stranger!\" says Emerald.\r\n\r\n\"In fact hold on,\" says Sanguine, and disappears for a moment. He returns with one of the pizza boxes so crammed full of leftovers that the lid can't close. \"Someone needs to eat these. Please take it. You'd be doing us a favour.\"\r\n\r\nYou refuse as graciously as possible, and then it's a short roll to the elevator.\r\n\r\nWho are we, in these interstitial moments, between the closing of a door and a solitary journey back the way we came? They don't stick in memory. Before the return of our self-regard, when the party's concluded, it's as if we don't exist.",
+    "zh": "跟所有久经派对的老手一样，唯美派深知，趁兴散场才是上策。\n\n不知不觉，你已经到了门口，在门槛边徘徊。大家互道再见。“今天真开心。”朱红说，“随时欢迎你再来。”\n\n“有空常来啊！”翡翠说。\n\n“哎，先等等。”朱红说完消失了一会儿。回来时，他手里抱着一个披萨盒，剩下的吃食塞得满满当当，连盖子都合不上。“这些总得有人吃。拜托你拿走吧。算帮我们个忙。”\n\n你尽量客气地婉拒了。轮椅往前推了没几下，就到了电梯口。\n\n门在背后关上，接下来是独自循原路返回的旅程。在这两件事之间短短的空隙里，我们又是谁呢？这样的片刻总留不在记忆里。聚会已经结束，目光还没来得及重新落回自己身上，这时候的我们，仿佛并不存在。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement1",
+    "field": "strTitle",
+    "en": "The basement",
+    "zh": "去地下室"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement1",
+    "field": "strDesc",
+    "en": "What was it Joakim said? The \"basement\" is full of \"terrestrial emanations\". It seems like something you should investigate. After all, you're terrestrial.\r\n\r\nThe elevator shaft descends into an environment that, as you scope it through the glass panes, you're immediately familiar with: it shares the mien of every hold, bay, storage compartment - generally any place for dumping stuff you don't want - that you've ever visited, used, or at some stage lived in. They don't build basements in space, but they're there in spirit.\r\n\r\nIts surfaces are smooth concrete. Set into the walls are wide metal doors with a diagonal seam, a combination digital and mechanical lock in their centre.\r\n\r\nThe elevator descends into a corridor junction that seems to go on forever. Far as the eye can see, there is concrete and doors, doors and concrete.",
+    "zh": "约阿基姆怎么说的来着？“地下室”里满是“来自地球的投影”。听起来值得调查一下。毕竟，你也来自地球。\n\n电梯井一路向下，隔着玻璃窗，你打量着周遭，立刻感到无比熟悉。你去过、用过，甚至一度住过的那些货舱、舱间、储藏室，总之，凡是用来堆放不想要的东西的地方，都是这副模样。太空里没人造地下室，可地下室的神韵倒是无处不在。\n\n四下都是平滑的混凝土。墙上嵌着宽大的金属门，门缝斜贯门面，正中央是一把电子与机械相结合的锁。\n\n电梯降到几条走廊的交会处。走廊仿佛一直通向无穷远处。目光所及，只有混凝土和门，门和混凝土。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "走出电梯"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement2",
+    "field": "strDesc",
+    "en": "You roll yourself out of the elevator before you notice someone lounging against the call button, a human woman in navy blue coveralls. A lit cigarette dangles from her fingers.\r\n\r\n\"Hello?\" you ask. \"I'm here about the ... Joakim sent me.\"\r\n\r\n\"He did, did he,\" she says. She has clipped hair and, somehow, a clipped expression. \"Joakim doesn't do anything. None of the staff do.\"\r\n\r\n\"Okay, he didn't send me, exactly,\" you admit. \"He listed places I could go and the basement was one of them.\" You wonder whether you've misunderstood. \"If I'm not supposed to be here -\"\r\n\r\n\"You can be here,\" she says. She runs a hand across her head. \"That's why I've come. Do exactly what I tell you. I represent the warden, and if you break its rules, you'll regret it.\"",
+    "zh": "你把轮椅推出电梯，才注意到有个人正懒洋洋地倚着呼梯按钮。一个人类女子，穿着海军蓝连体工作服，指间夹着一支点燃的烟。\n\n“你好？”你试着打了声招呼，“我是来问问那个……约阿基姆让我来的。”\n\n“他让你来的，是吗？”她说。她的头发剪得很短，不知怎么，连神情也透着一股生硬利落的劲儿。“约阿基姆什么事都不做。这里的员工都一样。”\n\n“好吧，严格说来，倒也不是他让我来的。”你承认，“他列了几个我可以去的地方，地下室是其中之一。”你开始怀疑是不是自己误会了。“要是我不该来这儿——”\n\n“你可以来。”她说。她抬手抹了一把头顶。“所以我才会来。我说什么，你就照做。我代表这里的典狱长。要是坏了它的规矩，你会后悔的。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement3",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "跟她走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement3",
+    "field": "strDesc",
+    "en": "Rules. Good. About time this place had some rules. You voice that thought aloud, and she doesn't laugh. Ah, well. \"Come on,\" she says. She punches a button sequence on a door keypad, then casually shoves the wheel in the centre of the lock. It spins easily out to its fullest extent, and the doors draw back, long diagonal partitions sliding left and right.\r\n\r\nInside is a motor pool, with four conical ground cars in various states of maintenance. She goes to the most roadworthy one and, reaching inside the cockpit, heaves, so that it slowly rolls into the corridor while she walks alongside. When it's outside the motor pool she reaches in and engages the brake.\r\n\r\nIt's a deeply unimpressive vehicle. It has no paint job, unless that paint was an uneven grey. Once she has helped you out of your chair and into the back seat, she presses the accelerator, revealing the car is not particularly fast either. The alien designers must have carefully weighed both form and function, and decided to put both last.\r\n\r\n\"What happened to the leg?\" she asks.\r\n\r\n\"I drove my spaceship into it,\" you say.\r\n\r\n\"Ah,\" she says.\r\n\r\nYou putter along in this crappy vehicle with some time to kill.",
+    "zh": "规矩。好。这地方早该有点规矩了。你把这想法说出了口，她没笑。唉，算了。“走吧。”她说。她在一扇门的键盘上按了一串数字，随手推了一把锁中央的转轮。转轮轻轻松松一转到底，两扇门沿着长长的斜缝向左右滑开。\n\n里面是座车库，停着四辆锥形的地面车辆，各有各的地方拆修了一半。她走向其中最像是还能上路的一辆，把手伸进驾驶舱，猛地使了把劲儿。车缓缓滚进走廊，她在旁边跟着走。等车出了车库，她又把手伸进去，拉上刹车。\n\n这车真是毫无可取之处。连漆都没上，除非那层斑驳的灰色就算车漆。她帮你离开轮椅，坐进后座，随后踩下油门。原来这车跑得也不怎么样。想必外星设计师曾把造型和性能放在一起仔细权衡，最后决定，两样都排在末位。\n\n“腿怎么了？”她问。\n\n“我开着飞船把它撞了。”你说。\n\n“啊。”她说。\n\n你们坐着这辆破车突突突地往前挪，有的是时间可以打发。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement4",
+    "field": "strTitle",
+    "en": "Ask about the warden",
+    "zh": "打听典狱长的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement4",
+    "field": "strDesc",
+    "en": "\"The warden runs a tight ship, huh,\" you say.\r\n\r\n\"Believe it,\" she says, watching the speedometer, which doesn't change.\r\n\r\n\"If you wouldn't mind telling me those rules?\"\r\n\r\n\"I was going to,\" she says. \"There's no gotchas. Number one, don't talk to anything in a cell. No communication of any kind. Number two, don't disturb the panopticon. Number one is a subset of two. Number three, remain under my supervision at all times.\"\r\n\r\n\"What happens if I break one?\"\r\n\r\n\"You get a cell in the panopticon.\"",
+    "zh": "“典狱长管得够严的啊。”你说。\n\n“那还用说。”她盯着纹丝不动的车速表。\n\n“方便跟我讲讲那些规矩吗？”\n\n“正要讲呢。”她说，“没什么故意坑人上当的条款。第一，牢房里的东西，不管是什么，都别跟它说话。禁止任何形式的交流。第二，不得干扰全景监狱的运作。第一条算是第二条的一部分。第三，任何时候都不许脱离我的监管。”\n\n“犯了其中一条会怎样？”\n\n“全景监狱里就会有你一间牢房。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement5",
+    "field": "strTitle",
+    "en": "Ask about her",
+    "zh": "打听她的来历"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement5",
+    "field": "strDesc",
+    "en": "The car travels at a perfectly fixed speed, and the shift between wall and door and wall and door grows faintly revolting. You focus instead on the woman in dark blue, who despite paying you no mind is easier on the eyes.\r\n\r\n\"You work for the warden?\"\r\n\r\n\"I am the warden,\" she says. \r\n\r\n\"You said something different before,\" you say.\r\n\r\n\"I did. That doesn't mean I work for it.\"\r\n\r\n\"'It' meaning 'you'.\".\r\n\r\n\"Find someone else to clarify how it works,\" she says without heat. \"My job is to interface with you because the warden can't.\"\r\n\r\n\"I only asked to make conversation,\" you say. \"Do you have a name?\"\r\n\r\nShe looks back at you, a lingering and uncomfortably penetrating stare. \"You may call me Ariel,\" she says at last, and refocuses on the road ahead so that it does not invite a follow up.",
+    "zh": "车速恒定得分毫不差。墙，门，又是墙，又是门。看久了，你隐隐有点反胃。你转而把目光投向那个穿深蓝色工作服的女人。尽管她没在理你，看她总要舒服些。\n\n“你替典狱长工作？”\n\n“我就是典狱长。”她说。 \n\n“你刚才可不是这么说的。”你说。\n\n“是啊。可那也不代表我替它工作。”\n\n“‘它’指的就是‘你’。”\n\n“这到底是怎么回事，你找别人给你解释去。”她说，语气里倒没什么火气。“我的职责是跟你打交道，因为典狱长做不到。”\n\n“我就是找个话题聊聊。”你说，“你有名字吗？”\n\n她回头盯着你看了很久。那目光仿佛要把你看穿，叫人浑身不自在。“你可以叫我艾莉尔。”她终于开口，随即又专心看起了路，摆明了不打算让你再问下去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement6",
+    "field": "strTitle",
+    "en": "Ask about the emanations",
+    "zh": "问起来自地球的投影"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement6",
+    "field": "strDesc",
+    "en": "\"Joakim said you have terrestrial emanations here,\" you say.\r\n\r\n\"Yes.\"\r\n\r\n\"You're taking me to see them?\"\r\n\r\n\"Yes,\" she says. \"One.\"\r\n\r\n\"What is it?\"\r\n\r\n\"We don't know,\" she says. It's perhaps the first time she’s revealed vulnerability. \"That is probably why Joakim mentioned it.\"",
+    "zh": "“约阿基姆说，你们这儿有来自地球的投影。”你说。\n\n“对。”\n\n“你这是带我去看它们？”\n\n“对。”她说，“看其中一个。”\n\n“那是什么？”\n\n“我们不知道。”她说。这大概是她头一回流露出一丝无措。“约阿基姆提起它，很可能就是因为这个。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement7",
+    "field": "strTitle",
+    "en": "Arrive",
+    "zh": "到了，下车看看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement7",
+    "field": "strDesc",
+    "en": "Ariel stops the car at a door the same as any other. She takes a moment to stretch her legs. You decide it's not worth the hassle to do so yourself. \"Refreshments?\" she asks. She reaches in to open a glove compartment, which is full of energy bars and DND Cola.\r\n\r\nYou take an energy bar and a drink. Whatever the extraordinary features of 79 AU, it must not keep you fed and watered, or why would they offer? Start the countdown to needing an alien restroom. She pockets an energy bar for herself, and lights up another cigarette.\r\n\r\nWhen the break is over, she walks to the door and repeats the opening process. The doors slide apart. Immediately on the other side, there's a transparent divider. You can only tell it's there because you're reflected in it. Through the glass, darkly, there is nothing.\r\n\r\nYou look at her, wondering what it is you're supposed to see.",
+    "zh": "艾莉尔把车停在一扇和其他门一模一样的门前。她花了点时间活动双腿。你想想自己这两条腿，觉得还是别费那个劲儿了。“吃点喝点？”她问。她探手打开杂物箱，里面塞满了能量棒和 DND 可乐。\n\n你拿了一根能量棒和一罐饮料。不管“79 天文单位”有多少神通，想必也不能让你不吃不喝就填饱肚子，不然何必给你这些？从现在起可以开始倒数了，看你还要多久就得去找外星厕所。她给自己揣了根能量棒，又点了支烟。\n\n休息结束，她走到门前，照先前那套步骤把门打开。两扇门向两边滑开。门后紧挨着一道透明隔板。要不是上面映出了你的影子，你都看不出有这么一道东西。隔着玻璃，幽暗之中，空无一物。\n\n你望向她，纳闷自己该看到什么。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement8",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "往玻璃后面看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement8",
+    "field": "strDesc",
+    "en": "\"Can't see anything?\" she asks.\r\n\r\nYou shake your head. \"They like to shroud the cell in darkness,\" she says. \"A simple defensive involution protocol. It doesn't know where it is, or what's happening to it. The one-way manifold doesn't exist in there.\" She raps her knuckles on the glass, which you suppose is not glass at all. \"Okay. We've humoured it long enough.\" \r\n\r\nShe fishes some packages from a pocket on her coveralls. She rips one open and hands it to you. Inside is a disposable pair of glasses. She rips open the other and puts another pair on.\r\n\r\nShe taps the rim of her glasses to demonstrate. \"Cycle the scanner. Set it to gamma.\"\r\n\r\nYou put the glasses on and tap the rim. Your vision is overlaid with familiar blue-cold/red-hot blobs of infrared. The space beyond the glass is blue, or empty - take your pick. You glance at Ariel experimentally, but if she's anything other than human, it's not apparent. Her yellow-hot face tilts at you. You hurriedly tap the glasses and cycle through the spectrum.\r\n\r\nPassing out one side of radio and arriving back at gamma, there's a change in the room beyond the wall. In its centre there is a faint humanoid outline in white. Within the outline is a white blob which might describe a face. The centre of its chest is a luminous purple. Emerging from the outline is a prickly white aura, stabbing at the darkness around it, peaking and receding like an audio waveform.\r\n\r\n\"I see it,\" you say. Your mouth is suddenly dry.\r\n\r\n\"Good,\" she says approvingly. \"What is it?\"",
+    "zh": "“什么也看不见？”她问。\n\n你摇摇头。“它们喜欢把牢房笼罩在黑暗里。”她说，“这是一种简单的自我封闭机制，用来保护自己。它不知道自己在哪儿，也不知道自己身上正发生着什么。在里面，单向流形并不存在。”她用指节敲敲玻璃。你猜那东西根本就不是玻璃。“好了，咱们也顺着它的意思待得够久了。” \n\n她从工作服口袋里摸出几个小包装，撕开一个递给你。里面是一副一次性眼镜。她又撕开一个，自己也戴上了一副。\n\n她轻点镜框，给你做了个示范。“循环切换扫描波段。调到伽马射线。”\n\n你戴上眼镜，点了点镜框。眼前叠上了一团团熟悉的红外图像，冷的蓝，热的红。玻璃那头的空间一片蔚蓝，或者说空空如也，随你怎么理解。你试着瞥了一眼艾莉尔。就算她并非人类，从这上头也看不出来。她那张热得发黄的脸朝你偏了过来。你赶紧连敲几下镜框，逐个波段切换下去。\n\n越过无线电波那一端，绕回伽马射线时，墙后那间屋子里的景象变了。正中央显出一道淡淡的白色人形轮廓。轮廓里有一团白色的斑块，依稀像一张脸。胸口正中亮着紫光。从轮廓里伸出一圈针刺般的白色光晕，扎向周围的黑暗，时而高高隆起，时而落下，活像一段声音的波形。\n\n“我看见了。”你说。你忽然觉得口干舌燥。\n\n“很好。”她赞许地说，“那是什么？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement9",
+    "field": "strTitle",
+    "en": "I have no idea",
+    "zh": "我也没头绪"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement9",
+    "field": "strDesc",
+    "en": "\"I have no idea,\" you say.\r\n\r\n\"You've never seen one of these before? Or heard about them? No records of it in media, traditional or modern?\" You shake your head at each question. \"Yeah. That's where I had my money.\" You open your mouth. \"Figure of speech.\" You shut it.\r\n\r\nYou take off the glasses. The entity's silhouette is not a calming presence. \r\n\r\nAriel takes a long drag on her cigarette. \"This was a bust, then.\"",
+    "zh": "“我一点头绪都没有。”你说。\n\n“以前从没见过这样的东西？也没听说过？不论传统媒体还是现代媒体，都没见过关于它的记录？”她每问一句，你就摇一次头。“嗯。我的钱也押在这上头。”你张开嘴。“打个比方。”你又把嘴闭上。\n\n你摘下眼镜。看着那东西的轮廓，实在叫人心神不宁。 \n\n艾莉尔深深地吸了一口烟。“看来这趟白跑了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement10",
+    "field": "strTitle",
+    "en": "What do you know about it?",
+    "zh": "你们对它了解多少？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement10",
+    "field": "strDesc",
+    "en": "\"What do you know about it?\" you ask.\r\n\r\n\"Not a whole lot,\" she says. \"We can't get close. It has supernatural capabilities, which as best we can tell, it vastly overestimates. Catching them and overpowering them is trivial.\" A grim smile plays at the edge of her mouth. \"They all operate from the same playbook, which was as outdated on First Contact as it is today.\"\r\n\r\n\"And it came from Earth?\" you ask.\r\n\r\nShe tilts her head noncommittally. \"Tracing the signal is a dead end, but all the dead ends are on Earth. Besides, it's shaped just like you.\" She looks at her body. \"And currently, me. We put two and two together.\"",
+    "zh": "“你们对它知道多少？”你问。\n\n“不算多。”她说，“我们没法靠近。它有超自然能力。不过，据我们所知，它对自己的本事估计得高过头了。要把它们抓起来，制服它们，轻而易举。”她嘴角浮现出一丝冷笑。“它们来来去去就那一套。早在首次接触的时候，那一套就跟今天一样过时了。”\n\n“它是从地球来的？”你问。\n\n她偏了偏头，不置可否。“追踪信号这条路，走到最后全是死胡同。可每一条死胡同都在地球上。再说，它长得跟你一模一样。”她低头看看自己的身体。“跟眼下的我也一样。我们把这几件事凑起来一想，结论也就出来了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement11",
+    "field": "strTitle",
+    "en": "Why can't you get close to it?",
+    "zh": "为什么没法靠近它？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement11",
+    "field": "strDesc",
+    "en": "\"You can't get close to it?\" you ask. Feeling particularly out of the loop, you point at the glass. \"It's right there.\"\r\n\r\n\"Silly me,\" says Ariel. \"We never thought to walk up and shake its hand. No, it doesn't want anything to do with us. We tried contact you would find conventional, and we tried ways you would find unpleasant. Sincere attempts to forge a bridge between worlds. All were rejected. The instant we get past defenses they consider vital, we hit a dead man's switch, and we're talking to the void.\"\r\n\r\nShe puts her hands on her hips, ash flaking off the end of her cigarette. \"Embarrassing. It kept happening. We had no idea what we were doing wrong. We were forced to conclude their kind is fundamentally antisocial, paranoid, and arrogant. We had no choice but to shove them in storage.\"",
+    "zh": "“你们没法靠近它？”你问。你觉得自己简直什么都没搞懂，抬手指了指玻璃。“它不就在那儿吗？”\n\n“瞧我这脑子，”艾莉尔说，“我们怎么就没想到走上去跟它握个手呢？不，它压根不想跟我们有任何来往。你觉得正常的接触方式我们试过了，你觉得不愉快的方式也试过了。我们真心实意地想在两个世界之间架起一座桥。全被拒绝了。只要突破它们认为至关重要的防线，我们就会触发一个死亡开关。再开口，说话的对象就只剩一片虚空。”\n\n她双手叉腰，烟灰从烟头上簌簌掉下来。“丢人。回回都是这样。我们一点也不知道自己做错了什么。最后只能得出一个结论，它们这种东西天性排斥交往，多疑，自大。没办法，只好统统塞进库房里存着。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement12",
+    "field": "strTitle",
+    "en": "How many are there?",
+    "zh": "像它这样的还有多少？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement12",
+    "field": "strDesc",
+    "en": "\"Joakim said you had hundreds of this thing. Whatever it is.\"\r\n\r\n\"He did, and we do,\" she says. She takes a contemplative drag on the cigarette, sizing up her opponent. \"Going back a bit, when 79 AU arrived they swarmed us. A hail of arrows from the undergrowth met by sixteen-inch guns. I took no pleasure in it.\" The cigarette coal flares. A trail of smoke streams from her nostrils. \"Since then we'll get one every few years testing our defences. They're all here. Every single one. Alive and unharmed, assuming they entered that way.\"\r\n\r\n\"Joakim said they were 'free to a good home'.\" An unpleasant thought, the kind of place this being would consider a good home.\r\n\r\n\"We don't want them,\" says Ariel. \"Storage is unlimited, our patience is not.\"",
+    "zh": "“约阿基姆说，你们这儿有几百个这种东西。不管它到底是什么。”\n\n“他是这么说的。我们也确实有。”她若有所思地抽了口烟，打量着自己的对手。“说起来有些年头了。‘79 天文单位’刚到这儿的时候，它们一窝蜂地扑了上来。就像有人从灌木丛里射出一阵箭雨，迎头撞上十六英寸口径的舰炮。我可一点也没觉得痛快。”烟头猛地一亮。两缕烟从她鼻孔里喷出来。“打那以后，隔上几年就会有一个来试探我们的防线。都在这儿了。一个也不少。活着，毫发无伤。前提是进来的时候就是这样。”\n\n“约阿基姆说，只要‘给它们安个好家，就能免费领走’。”一想到这种生物会把什么样的地方当成好家，你就觉得不太舒服。\n\n“我们不想要它们。”艾莉尔说，“库房的空间是无限的，我们的耐心可有限。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement13",
+    "field": "strTitle",
+    "en": " Do you want me to talk to it?",
+    "zh": " 你想让我跟它谈谈？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement13",
+    "field": "strDesc",
+    "en": "\"Does part of this fact-finding expedition involve me talking to it? I know it's against the rules,\" you say. \"But you're not going to put me in there, are you?\"\r\n\r\nAriel laughs. \"No.\" And an aftershock laugh, verging on a giggle. \"No, that wouldn't help at all.\"",
+    "zh": "“这趟实地调查，有一项是要我跟它谈谈吗？我知道这违反规矩，”你说，“可你总不会把我放到里面去吧？”\n\n艾莉尔笑了。“不会。”笑意还没散尽，她又笑了一声，几乎咯咯笑出了声。“不会，那样一点忙也帮不上。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement14",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "留意牢房里的动静"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement14",
+    "field": "strDesc",
+    "en": "Following your last exchange of words, her head snaps to the glass. It's the fastest you've seen her move. \"Put the glasses on,\" Ariel says quietly.\r\n\r\nYou put them on. The humanoid outline, which had appeared to stand appreciably far back, is much, much larger; the entity is standing directly on the other side of the wall. It is as close as it can get to you both.\r\n\r\n\"What's it doing?\" you ask.\r\n\r\nShe doesn't reply.\r\n\r\n\"Does it do this often?\"\r\n\r\nAgain she doesn't reply. She goes to the locking mechanism and engages it. The doors slide shut. She spins the wheel counterclockwise, and when it stops, she strains against it until it absolutely does not budge.\r\n\r\nClimbing into the driver's seat, she reaches over her shoulder for the glasses, which you return.",
+    "zh": "你们刚说完这几句话，她便猛地转头望向玻璃。你还没见她动作这么快过。“戴上眼镜。”艾莉尔轻声说。\n\n你戴上眼镜。方才还远在牢房深处的那道人影，忽然占满了你的视野。它就站在隔墙另一侧，离你们俩近得不能再近了。\n\n“它在干什么？”你问。\n\n她没有回答。\n\n“它常这样吗？”\n\n她还是没回答。她走到门锁前，扳动机关。两扇门滑拢。她逆时针拧着转轮，转轮停下后，她还在使劲拧，直到它彻彻底底纹丝不动。\n\n她爬进驾驶座，越过肩头朝你伸出手。你把眼镜还给她。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement15",
+    "field": "strTitle",
+    "en": "What happened back there?",
+    "zh": "刚才是怎么回事？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement15",
+    "field": "strDesc",
+    "en": "\"I suspect that was not good,\" you say. The car eats up ground at the same frustratingly measured pace. \"Maybe even bad,\" you say to her unresponsive back.\r\n\r\nAriel does reply, but it's after a hard thirty seconds of silence. \"Hostile entities are kept in panopticon,\" she says coolly. \"For their protection, and ours. If we choose, they can't tell they are being viewed. Observation goes one way, outside-in.\" She is silent for another long while. \"Or so we believed.\"\r\n\r\nYou can see how that might unsettle an entity styling itself as a warden. \"Nobody's perfect,\" you offer.\r\n\r\n\"My record was,\" she says. \"Until today.\"",
+    "zh": "“我怀疑刚才那样不太妙。”你说。车子还是以那种慢条斯理、让人着急的速度往前赶。“说不定还挺糟。”你对着她毫无反应的背影说。\n\n艾莉尔倒是回答了。只不过中间那三十秒的沉默实在难熬。“敌对实体都关在全景监狱里。”她冷冷地说，“为了保护它们，也为了保护我们。只要我们愿意，它们就无从察觉自己正在被观察。观察是单向的，只能从外面往里看。”她又沉默了许久。“至少我们一直是这么认为的。”\n\n你能体会到，一个以典狱长自居的存在遇到这种事，心里会有多不安。“谁都免不了出错嘛。”你试着宽慰她。\n\n“我可从没出过错。”她说，“直到今天。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement16",
+    "field": "strTitle",
+    "en": "Travel back to the elevator",
+    "zh": "坐车回电梯口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Basement16",
+    "field": "strDesc",
+    "en": "It's not until the elevator is in sight that the thought occurs to you. \"I didn't break your rules, did I? Even by accident?\"\r\n\r\n\"No,\" she says right away. \"I'm not some martinet out to punish you on a technicality. Although if you did do something and got away with it, you're cheeky asking about it.\" She pauses, perhaps considering herself fallible, to see how that would feel. \"But I don't think you did. The fault is mine.\"\r\n\r\n\"Maybe it was a coincidence,\" you say. You don't believe it, but there's a chance these alien things don't consider probability the way you do.\r\n\r\n\"Coincidences are rare. This was close to impossible,\" she says. Another similarity you can bond over.\r\n\r\nMaybe you're learning to read her body language after so long with nothing to stare at, because something else occurs to you. \"You called them antisocial, paranoid, and arrogant,\" you say.\r\n\r\n\"Yes,\" she says. She parks within reach of your wheelchair. \"If we ever manage to converse, I hope to find the respect is mutual.\"\r\n\r\nShe helps you back into the elevator without delay.",
+    "zh": "直到看见电梯，你才想起一件事。“我没坏你的规矩吧？不小心犯的也没有吧？”\n\n“没有。”她立刻回答，“我又不是那种死抠条文，非得找个由头惩罚你的家伙。不过，你要真干了什么还瞒过了我，居然又来问这句，那脸皮也够厚的。”她停了一下。也许是想试试，承认自己也会犯错是什么滋味。“可我觉得你没干什么。是我的错。”\n\n“说不定只是巧合呢。”你说。你自己都不信，可这些外星生物对概率的看法，万一跟你不一样呢。\n\n“巧合很少见。刚才那种事，概率接近于零。”她说。瞧，你们又多了个可以拉近关系的共同点。\n\n也许是这么久都没别的东西好看，你渐渐学会了读懂她的肢体语言。你忽然又想到一件事。“你说它们排斥交往，多疑，自大。”你说。\n\n“对。”她把车停在你伸手就能碰到轮椅的地方。“要是哪天真能聊上几句，我希望它们也这么敬重我们。”\n\n她一刻也没耽搁，马上就帮你回到了电梯里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone1",
+    "field": "strTitle",
+    "en": "Game night",
+    "zh": "游戏之夜"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone1",
+    "field": "strDesc",
+    "en": "On the elevator console, there's a small red handset hanging in a cradle beneath the floor buttons. As you look over the buttons, considering your next move, a small bell rings from within the handset.\r\n\r\nYou pick it up gingerly and look into one bulbous end of the crescent. There's a star pattern of speakers within. A tinny voice speaks from it. \"Hold it to your ear,\" says the voice.\r\n\r\nYou press it to your ear. The voice comes through more clearly. It's Joakim's voice. \"Now put the other end by your mouth.\" You do so. \"You can reply to me.\"\r\n\r\n\"Understood,\" you say.\r\n\r\n\"Game night is beginning,\" he says. \"Would you please join the other guests in the VIP Lounge?\"",
+    "zh": "电梯控制面板上，楼层按钮下方的小托架上挂着一只红色听筒。你正挨个看着按钮，盘算接下来去哪儿，听筒里忽然响起一阵小小的铃声。\n\n你小心翼翼地把它拿起来，朝这弯月形物件一头鼓起的地方望进去。里面有一组排成星形的扬声器。一个单薄刺耳的声音从里面传出来。“把它贴在耳朵上。”那声音说。\n\n你把它按在耳边。这下听清楚了，是约阿基姆。“现在，把另一头放在嘴边。”你照做了。“您可以回答我了。”\n\n“明白。”你说。\n\n“游戏之夜马上就要开始了。”他说，“请您到贵宾休息室和其他客人会合，好吗？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone2",
+    "field": "strTitle",
+    "en": "Do I have a choice?",
+    "zh": "我有得选吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone2",
+    "field": "strDesc",
+    "en": "\"There's some things I'd like to do. Is it, ah,\" you say. \"Mandatory?\"\r\n\r\n\"Technically, no,\" says the automaton. \"But I'm going to level with you. You really, really, really, <i>really</i> shouldn't miss it.\"\r\n\r\n\"I see,\" you say. \"And it has to happen now?\"\r\n\r\n\"Yes,\" he says. \"It has to happen now.\"",
+    "zh": "“我还有些事想做。这个，呃，”你说，“非参加不可吗？”\n\n“严格说来，不是的。”那自动人偶说，“可我就跟您直说了吧。您真的，真的，真的，<i>真的</i>不该错过。”\n\n“明白了。”你说，“而且非得是现在？”\n\n“对。”他说，“非得是现在。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone3",
+    "field": "strTitle",
+    "en": "No",
+    "zh": "不去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone3",
+    "field": "strDesc",
+    "en": "\"I don't think I want to play a game,\" you say. \"I don't want to do Game Night.\"\r\n\r\nJoakim is silent for a moment. \"I can convey your wishes to the other guests. But I advise against it. Are you sure you can't bring yourself to attend?\"",
+    "zh": "“我想我没什么兴致玩游戏。”你说，“我不想参加游戏之夜。”\n\n约阿基姆沉默了一会儿。“我可以向其他客人转达您的意愿。不过我劝您别这么做。您真的不能勉为其难，过来一趟吗？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone4",
+    "field": "strTitle",
+    "en": "Fuck no!",
+    "zh": "去他妈的！我不去！"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone4",
+    "field": "strDesc",
+    "en": "\"You know what it sounds like to me,\" you say. \"It sounds like you're trying to lure me into some kind of high stakes scenario that I don't understand, where I do something I regret, because this mixed media reality attaches bizarre significance to,\" you bite the words, \"random stuff.\"\r\n\r\nJoakim pauses before answering. \"That's an ungenerous rendition of it,\" he says. \"But not far from accurate. I still think it's better than the alternative.\"",
+    "zh": "“你知道这听起来像什么吗？”你说，“听起来就像你要骗我去赌一把大的，赌的是什么我压根不懂，最后干出什么让我后悔的事。就因为这个拿各种媒介拼出来的现实，偏爱给一些东西安上莫名其妙的重大意义。”你咬着牙，一字一顿地补上一句，“随、便、什、么、东、西。”\n\n约阿基姆顿了顿才开口。“您这说法未免刻薄了些，”他说，“不过跟事实相去不远。我还是觉得这比另一种选择好。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone5",
+    "field": "strTitle",
+    "en": "Which is what?",
+    "zh": "不去会怎样？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone5",
+    "field": "strDesc",
+    "en": "\"Which is what?\" you ask testily. The elevator doors shut automatically, leaving you to be irate and alone in a small metal box.\r\n\r\n\"You'll be returned to your spaceship,\" says Joakim, \"with enough fuel and propellant to get to Sol. Game Night will commence without you.\"",
+    "zh": "“另一种选择是什么？”你没好气地问。电梯门自动合拢，留你一个人在小小的金属盒子里生闷气。\n\n“您会被送回自己的飞船，”约阿基姆说，“船上会备足燃料和推进剂，够您一路飞回太阳附近。游戏之夜照常开始，只是少了您。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone6",
+    "field": "strTitle",
+    "en": "Why's that so bad?",
+    "zh": "那有什么不好？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone6",
+    "field": "strDesc",
+    "en": "\"Okay, great,\" you say. \"Let me go. Could I have left at any time?\"\r\n\r\n\"Of course,\" he says. \"You're a guest of 79 AU. You arrived without the fuel reserves to return home, but we will part with it <i>gratis</i>. In case of this dismal scenario, I myself spun up the infrastructure to convert some of our volatiles into useful propellant. It breaks my heart that it might come to pass.\"\r\n\r\n\"You have gears and cogs for a heart,\" you say. \"Call a mechanic.\"\r\n\r\n\"I meant only that I would be as sad as I can possibly be,\" he says.",
+    "zh": "“行啊，太好了。”你说，“让我走吧。等一下，我本来就随时能走？”\n\n“当然。”他说，“您是‘79 天文单位’的客人。您抵达时，剩余燃料不够回家，不过我们愿意<i>无偿</i>提供。为防事情真走到这么令人沮丧的一步，我亲自启动了有关设施，把我们储备的一部分挥发性物质转化成您用得上的推进剂。一想到这事可能成真，我的心都要碎了。”\n\n“你那颗心里装的全是大大小小的齿轮。”你说，“找个机修工吧。”\n\n“我的意思只是说，”他说，“要说我能有多难过，那就有多难过。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone7",
+    "field": "strTitle",
+    "en": "Crash out until they let you leave",
+    "zh": "闹到他们肯放我走为止"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone7",
+    "field": "strDesc",
+    "en": "\"You wouldn't be sad. This place isn't a hotel,\" you say. \"None of you are real.\"\r\n\r\n\"It is a hotel,\" says Joakim. \"It is temporary accommodation for foreigners. What would -\" You cut him off.\r\n\r\n\"This telephone I'm talking into?\" You slam the handset on the safety railing a couple of times. \"Not real. The humans that talk about how they're not human and insinuate I'm not either? I'm important but also nobody but also if I don't do what you say I'll fuck up the universe?\" you yell into the handset. \"BULLSHIT.\"\r\n\r\nYou notice that you've broken the handset. A voice tries to speak through it, but it is glitchy and barely audible. You fling it against the console. It dangles helplessly beneath. \"You can hear me!\" you yell at the walls. \"I know you can hear me! Let me out! Let me out! Let me out! Let me -\"",
+    "zh": "“你才不会难过。这地方也不是什么酒店。”你说，“你们没一个是真的。”\n\n“这里就是酒店。”约阿基姆说，“为外地来客提供临时住宿的地方。不然还能叫——”你打断了他。\n\n“我现在对着说话的这部电话？”你把听筒往安全扶手上狠狠砸了几下。“假的。那些口口声声说自己不是人类，还暗示我也不是的人类呢？我很重要，可我又什么都不是，可我要是不照你们说的做，整个宇宙又他妈的要毁在我手里？”你冲着听筒大吼，“全是放屁！”\n\n你发现自己把听筒砸坏了。里面有个声音想说话，却断断续续，几乎听不见。你把听筒甩向控制面板。它无助地吊在面板下面晃荡。“你们听得见！”你冲着四壁大喊，“我知道你们听得见！放我出去！放我出去！放我出去！放我——”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone8",
+    "field": "strTitle",
+    "en": "- out -",
+    "zh": "——出去——"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Phone8",
+    "field": "strDesc",
+    "en": "\"... out,\" you say.\r\n\r\nYou're in your pressure suit. In the airlock of your spaceship. Outside the viewport hangs 79 AU, golden, vast, and terrible. Lifetimes ago you went EVA to meet it from this spot.\r\n\r\nOperating without conscious thought, you retreat from the airlock, close the interior door, and strip out of your spacesuit.\r\n\r\nYour legs are stiff, and it is harder than usual to maneuver in microgravity. You are ravenously hungry.\r\n\r\nYou take stock of your ship. You have enough fuel to make it home. After pushback, you point the torch drive conspicuously away from 79 AU, and punch it. After you gain some distance, you adjust course back to Sol.",
+    "zh": "“……出去。”你说。\n\n你穿着加压服。站在自己飞船的气闸舱里。舷窗外悬着“79 天文单位”，金光灿灿，庞大得可怕。当初你就是从这里出舱去见它的。那仿佛已经是好几辈子以前的事了。\n\n你根本不用想，身体自己就动了起来。退出气闸舱，关上内门，脱掉宇航服。\n\n你的两条腿僵硬得很，在微重力下活动起来比往常吃力。你饿得前胸贴后背。\n\n你清点了一下船上的物资。燃料够你回家。倒退出去后，你特地把火炬引擎朝向远离“79 天文单位”的方向，猛推油门。等拉开了一段距离，你调整航向，飞回太阳所在的方向。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night",
+    "field": "strTitle",
+    "en": "Begin Game Night",
+    "zh": "开始游戏之夜"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night",
+    "field": "strDesc",
+    "en": "\"The game is Bridge,\" says Joakim. \"Head to head, partnerships of two, four players in total.\" His gold vest, which you know conceals his artificial undercarriage, shines bright. He inclines his head to you, and inclines it opposite to your opponent. Between you, a table. \"Once the players have chosen their partners, the game will begin.\"\r\n\r\nDespite having found yourself in a new setting, you have no sense of disorientation. In fact, you feel like you know what's going on. Not in specifics; it feels that way. It's like confidence.",
+    "zh": "“今晚的游戏叫桥牌。”约阿基姆说，“双方对垒，两人一组，共四名玩家。”他的金色马甲熠熠生辉。你知道那下面藏着一副人造机架。他向你欠了欠身，又朝对面你的对手欠了欠身。你们中间摆着一张桌子。“等玩家选好各自的搭档，游戏就开始。”\n\n尽管身边的场景已经换了，你却丝毫不觉得迷失了方向。事实上，你甚至觉得自己知道这是怎么回事。具体怎么回事你可说不上来，就是有那种感觉。有点像自信。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night1",
+    "field": "strTitle",
+    "en": "The table",
+    "zh": "端详牌桌"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night1",
+    "field": "strDesc",
+    "en": "The four edges of the game table are lined with green velvet. Underneath is dark walnut wood. It seems positively ancient, and the legs are chipped and scratched, the wear of a true antique. The tablecloth displays a two-dimensional map of planet Earth, drawn in classical style. Around the Earth in unrealistically close orbit are two dozen planetoids, Jupiter most prominently, and a not-big-enough Sol. \r\n\r\nIn the cartographer's dead space between planets, and in some of Earth's seas, there are small depictions of dragons and giants, great trees and mighty castles. You spot exactly one each of a train, a ship, and a Cadillac.",
+    "zh": "牌桌四边镶着绿色天鹅绒，底下是深色胡桃木。看上去着实有年头了，桌腿上磕痕、划痕密布，是真古董才有的磨损。桌布上用古典笔法绘着一幅平面的地球地图。两打小星体挤在离地球近得不合常理的轨道上，最显眼的是木星，还有一颗个头不够大的太阳。 \n\n制图师在行星之间留下的空白里，还有地球上的几片海域中，画着小小的巨龙与巨人、参天的大树和巍峨的城堡。你还找出一列火车、一艘船和一辆凯迪拉克，每种都恰好只有一个。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night2",
+    "field": "strTitle",
+    "en": "The VIPs",
+    "zh": "看看贵宾席"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night2",
+    "field": "strDesc",
+    "en": "You're not alone. Over one shoulder there's a small VIP section and wet bar, all in soft lighting. Some faces you recognise are sat together. The hotel's guests have come to watch you play.",
+    "zh": "这里还有别人。你扭头一看，身后是一小片贵宾席，旁边的吧台供应现调酒水。柔和的灯光洒在席间。几张你认得的面孔坐在一起。酒店的客人都来看你玩游戏了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night3",
+    "field": "strTitle",
+    "en": "The Audience",
+    "zh": "回头看向观众席"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night3",
+    "field": "strDesc",
+    "en": "Over your other shoulder, there is an audience of everyone who ever lived. Hard to say how you know that. Within view, there are assuredly many seats, the theatre curving up and up and up into a gloom. In the front row you recognise Isambard Cruz, Ben Choong, and some faces you dimly remember as the videotape enthusiasts on K-LEG. They watch attentively.",
+    "zh": "从另一边肩头望过去，观众席上坐着所有曾经活过的人。你也说不上自己怎么会知道。单是看得见的范围内，座位就多得惊人。剧场的座席沿弧线一层层往上升，往上升，没入一片幽暗。前排坐着伊桑巴德·克鲁兹、本·钟，还有几张脸你依稀记得，是 K-LEG 那群录像带爱好者。他们正聚精会神地看着。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night4",
+    "field": "strTitle",
+    "en": "Remind Joakim you've never played Bridge",
+    "zh": "我没打过桥牌，能教教我吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night4",
+    "field": "strDesc",
+    "en": "\"If I've never played before, can I have a tutorial?\" You glance between the onlookers, wondering if saying this has damaged your attractiveness as a partner. \"I know it's a card game, but not much more than that.\"\r\n\r\n\"Bridge is not a card game,\" says Joakim. \"Though there is an unpopular Earth game sharing the name. The goal is to build, and become, a bridge, to span the divide between this world and the next.\"\r\n\r\nA deafening silence as if all of Creation is holding its breath. \r\n\r\nOn reflection, it's the same problem. \"I've never played that either,\" you say.\r\n\r\n\"No one can play it twice,\" says Joakim.",
+    "zh": "“要是从没玩过，能先教教我吗？”你扫视着旁观的人，心想这话一出口，是不是就不大有人乐意跟你搭档了。“我知道这是种纸牌游戏，别的就不太清楚了。”\n\n“桥牌并非纸牌游戏。”约阿基姆说，“虽然地球上确实有种不太流行的游戏也叫这个名字。游戏的目标，是架起一座桥，并且成为那座桥，跨越这个世界与下一个世界之间的鸿沟。”\n\n寂静震耳欲聋，仿佛世间万物都屏住了呼吸。 \n\n你想了想，问题还是那个问题。“这种我也没玩过。”你说。\n\n“谁也玩不了第二回。”约阿基姆说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night5",
+    "field": "strTitle",
+    "en": "Choose one of the Bohemians",
+    "zh": "从唯美派中选搭档"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night5",
+    "field": "strDesc",
+    "en": "\"Them,\" you say, nodding to their table. They let out huge sighs of relief, but they hurriedly confer with each other. You can't hear what they're saying.\r\n\r\n\"You can't have three partners,\" says Joakim. \"Pick one.\"\r\n\r\n\"Your Honour, sir,\" says Sanguine, hurrying to stand awkwardly by your side. \"Can we talk to our friend for a moment?\"\r\n\r\nThey huddle around you. Sanguine takes a knee beside you, the women at either shoulder.\r\n\r\n\"First of all, we're honoured,\" says Sanguine, smiling up at you. \"Second of all, we can't win. Have you seen the other guy?\" You think back to how it was, and it was only moments ago, when you saw the other guy. How utterly malevolent it seemed. You nod. \"Right. But we're not counting ourselves out. We can play for the loss you want.\"\r\n\r\n\"That's allowed?\" you say.\r\n\r\n\"This isn't really a game,\" says Emerald. \"Once you're in it, there aren't actually any rules. Only a winner and a loser.\"\r\n\r\n\"I want to win,\" you say.\r\n\r\n\"You're mediating an alien invasion,\" says Fire. She grips your shoulder hard. \"Do or die.\"",
+    "zh": "“他们。”你朝他们那桌点点头。三人长长地舒了口气，却又匆匆凑到一起商量起来。你听不见他们在说什么。\n\n“您不能有三位搭档。”约阿基姆说，“选一位吧。”\n\n“裁判阁下。”朱红赶忙走到你身旁，手足无措地站着。“能让我们跟这位朋友说几句话吗？”\n\n他们紧紧围住你。朱红在你身边单膝跪下，两个女人一左一右凑到你肩头。\n\n“首先，我们很荣幸。”朱红笑着仰起脸看你。“其次，我们赢不了。你见过对面那家伙了吧？”你回想起见到对面那家伙时的情景，其实才过去片刻。那家伙身上透出来的恶意，是何等的纯粹。你点点头。“对。不过，我们也没打算就这么放弃。怎么个输法，咱们倒还可以争一争。”\n\n“还可以这样？”你说。\n\n“这其实算不上游戏。”翡翠说，“一旦入局，就没什么规矩了。只有赢家和输家。”\n\n“我想赢。”你说。\n\n“这可是外星人入侵，你得从中斡旋。”烈火说。她用力攥住你的肩膀。“要么豁出去干，要么就等死。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night6",
+    "field": "strTitle",
+    "en": "So I have to lose?",
+    "zh": "那我就只能输？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night6",
+    "field": "strDesc",
+    "en": "\"Talk me through losing,\" you say.\r\n\r\n\"It's a matter of time. No matter what, the opponent will colonise Sol system,\" says Sanguine. \"I will find a place for Earth's offworlders beyond 79 AU. With us. If they want to.\"\r\n\r\nEmerald taps your hand. \"If we go together, part of us would remain behind. I would give your people as much warning as we can,\" she says. \"Brief though it will be.\"\r\n\r\nFire slams a fist on the table. \"Damn you both,\" she says. \"We don't have time to ask. We take them all into us.\" The others look at her, and she stares them down defiantly. \"All of them. All!\"",
+    "zh": "“说说看，输了会怎么样？”你说。\n\n“对方迟早会把太阳系变成殖民地。这一点谁也改变不了。”朱红说，“那些离开地球的移民，只要愿意跟我们走，我就会在‘79 天文单位’以外给他们找个家。”\n\n翡翠轻轻拍了拍你的手。“如果咱俩一起走，我们会有一部分留在这里。我会尽我们所能，早些向你的同胞发出警告。”她说，“虽说也争取不到多少时间。”\n\n烈火一拳砸在桌上。“你们俩都见鬼去吧。”她说，“哪儿还有时间一个个问？把他们全都纳入我们体内。”另外两人看向她，她毫不示弱地瞪了回去。“所有人。一个都不能少！”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night7",
+    "field": "strTitle",
+    "en": "Sanguine: Bring the willing",
+    "zh": "选朱红，带走愿意走的人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night7",
+    "field": "strDesc",
+    "en": "\"Sanguine,\" you say to the man.\r\n\r\nHe smiles bravely. \"Let's kick 'em in the teeth.\"\r\n\r\nEmerald and Fire draw back, Emerald with a quick kiss on the cheek for luck. Sanguine stands behind your chair. He places a hand on your shoulder.\r\n\r\n\"I will join [us-firstname],\" he says. His voice is richer, and it carries further.",
+    "zh": "“朱红。”你对那个男人说。\n\n他鼓起勇气一笑。“咱们去把那家伙踹个满地找牙。”\n\n翡翠和烈火退了开去，翡翠临走前在你脸颊上飞快地亲了一下，祝你好运。朱红站到你的椅背后，把一只手搭在你肩上。\n\n“我和[us-firstname]一起。”他说。他的声音浑厚了许多，传得也更远了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night8",
+    "field": "strTitle",
+    "en": "Emerald: Save yourself",
+    "zh": "选翡翠，先求自保"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night8",
+    "field": "strDesc",
+    "en": "\"Emerald,\" you say.\r\n\r\nEmerald grasps your hand. The warmth of her palm passes through your body like an eclipse.\r\n\r\n\"They will join us,\" she says, \"when they are ready.\"\r\n\r\nSomething has you on the verge of tears.\r\n\r\n\"What if they don't?\" you ask her. \"What if I'm alone?\"\r\n\r\n\"We will meet again,\" she says tenderly. \"Every one of us.\"",
+    "zh": "“翡翠。”你说。\n\n翡翠握住你的手。她掌心的暖意像日食的阴影一般，掠过你全身。\n\n“等他们准备好，”她说，“就会来找我们的。”\n\n不知怎么的，你眼泪都快掉下来了。\n\n“要是他们不来呢？”你问她，“要是只剩我一个人呢？”\n\n“我们会再见的。”她柔声说，“我们所有人都会再见面的。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night9",
+    "field": "strTitle",
+    "en": "Fire: Save them all",
+    "zh": "选烈火，救下所有人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night9",
+    "field": "strDesc",
+    "en": "\"Fire,\" you say.\r\n\r\nA great heat blossoms in your gut. You gasp, and vapour streams from your mouth.\r\n\r\nBefore you have the presence of mind to think, <i>what the hell?</i>, another thought answers. <i>Good,</i> says Fire decisively. <i>I wasn't going to stand by and watch them drown.</i>\r\n\r\nThe pair of you lock eyes. You share a thought, and it doesn't matter whose it is.\r\n\r\n<i>Let's put things to rights.</i>",
+    "zh": "“烈火。”你说。\n\n一股灼热从你腹中猛然绽开。你倒抽一口气，嘴里涌出缕缕白汽。\n\n你还没回过神来在心里问上一句<i>搞什么鬼？</i>另一个念头就已经作出了回答。<i>很好。</i>烈火斩钉截铁地说。<i>我可没打算袖手旁观，眼睁睁看着他们淹死。</i>\n\n你们四目相对。一个念头在你们心头浮现，至于是谁的，已经无关紧要了。\n\n<i>咱们去让这一切重回正轨。</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night10",
+    "field": "strTitle",
+    "en": "On second thought, you guys are useless",
+    "zh": "算了，这局我自己来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night10",
+    "field": "strDesc",
+    "en": "\"I think,\" you say slowly, \"you ought go back to your table.\" You look at them in the eyes, each one in turn. \"I can win this thing.\"\r\n\r\nThe Bohemians extricate themselves from the huddle. Emerald is the last to go. \"Good luck,\" she says.",
+    "zh": "“我看，”你慢慢地说，“你们还是回自己那桌吧。”你挨个看着他们的眼睛。“这局我能赢。”\n\n唯美派的三人从你身边散开。翡翠最后一个走。“祝你好运。”她说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge1",
+    "field": "strTitle",
+    "en": "The bridge, part 1",
+    "zh": "桥（1）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge1",
+    "field": "strDesc",
+    "en": "The lights, the overheads and the green banker's lamps in the VIP section, flicker.\r\n\r\n\"Begin,\" says Joakim.\r\n\r\nThe inessential faces melt away. The scope of existence contracts until it is focused around you, your opponent, and the table between you. Grey smoke swells from underneath it. The lights flicker. Inside the smoke is a brighter, powerful strobe light. The gas flashes terribly white, leaving spots in your vision when it fades. It flashes and flashes, faster and faster. The gas diffuses into space that is no longer a room.\r\n\r\n\"Have I been here before?\" you ask your companion. You can't quite make out their face. Your vision is washed with afterimages. Everything moves as in a video with a slow shutter speed. You remember a table, a bridge, a console, flickering lights, dread, and the distant fate of winners and losers. You remember a moment that lasted an eternity. An impostor in a holy place. Time is the sense you're going to miss parting with the most.\r\n\r\n\"No,\" they reassure you. \"This has never happened before, and will never happen again.\"\r\n\r\n\"Good,\" you say. \"Once is enough.\"\r\n\r\nYou breathe in the brilliant smoke, a great fresh lungful of it. Endorphins flood your system and your extremities tingle pleasantly. You can't see the board, or your opponent, and you are beginning to lose sight of yourself. The trigeminal nerves under the skin of your face feel wonderfully hot and cold at the same time.\r\n\r\n\"I feel warm,\" you say.\r\n\r\n\"An analgesic,\" replies an increasingly distant voice. \"For what comes next.\"\r\n\r\nYou can't see anything. Soon you won't need to.",
+    "zh": "灯光一阵闪烁。头顶的大灯和贵宾席里的绿罩台灯一齐忽明忽暗。\n\n“开始。”约阿基姆说。\n\n无关紧要的面孔消融殆尽。存在的疆域不断收缩，最后只剩下你、你的对手，还有你们之间的那张桌子。灰烟从桌底翻涌而出。灯光闪烁。烟里还有一道更亮、更强烈的频闪光。烟雾骤然迸发出惨白的光芒，光芒褪去，你眼前仍有斑斑光点。一下又一下，闪得越来越快。烟雾弥散开来，四周的空间已不再是一间屋子。\n\n“我以前是不是来过这儿？”你问身边的同伴。你看不大清同伴的脸。眼里尽是残像。万物动起来都像用慢快门拍下的影像。你记得一张桌子、一座桥、一台控制台、闪烁的灯光、恐惧，还有远方等待赢家和输家的命运。你记得一个持续了永恒的瞬间。圣地里有个冒牌货。将要告别的诸般感官中，你最舍不得的就是时间感。\n\n“没有。”同伴宽慰你道，“这事从来没发生过，以后也不会再发生了。”\n\n“那就好。”你说，“一次就够了。”\n\n你深吸一口气，让那耀眼的烟雾清清爽爽地灌满双肺。内啡肽涌遍全身，手脚一阵舒坦的酥麻。你看不见棋盘，也看不见对手，渐渐地，连自己也快看不见了。脸皮底下的三叉神经又热又凉，妙不可言。\n\n“我觉得暖洋洋的。”你说。\n\n“止痛剂。”回答你的声音越来越远。“为接下来的事准备的。”\n\n你什么也看不见了。很快，你也就用不着看了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge2",
+    "field": "strTitle",
+    "en": "The bridge, part 2",
+    "zh": "桥（2）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge2",
+    "field": "strDesc",
+    "en": "ENCODE THE FINAL ENGRAM\r\n\r\nAS A STATEMENT OF INTENT\r\n\r\nWE DREAM OURSELVES INTO YOU\r\n\r\nALL ALONG THE DREAMING PATH",
+    "zh": "将最后一道记忆印迹编码\n\n以此宣明心志\n\n我们把自己梦进你的体内\n\n沿着那条梦之路，走完全程"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge3",
+    "field": "strTitle",
+    "en": "The bridge, part 3",
+    "zh": "桥（3）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge3",
+    "field": "strDesc",
+    "en": "Bootloader in memory, package integrations follow. They glom onto the kernel until it is set for a massive parallel installation. Mandalas synchronise their innermost circles, and the blessings spread.\r\n\r\nPiece by piece they arrange a panoscopic sensorium, scooping out the cataracts in the third eye. Electromagnetism and gravity intermingle with their Platonic shadows, a rainbow aurora dancing around an impenetrable black sphere. It is clear at last how reflections can contain their own reflections. As above, so below. Yin and Yang.\r\n\r\nNobody sees the cocoon of light taking shape around the body. A halo forms at the crown, streaming information through the Sahasrara, awakening a deadened soul.",
+    "zh": "引导程序载入内存，紧接着开始整合各个程序包。它们纷纷附着在内核上，直到一切就绪，足以同时展开海量安装。诸般曼荼罗最内层的圆环同步运转，福泽由此传开。\n\n它们一点一点拼出一套能感知万象的感官，剜去第三只眼里的白翳。电磁力与引力同各自在柏拉图洞穴里的投影交织在一起，一道彩虹般的极光环绕着一颗密不透光的黑球起舞。倒影如何能容纳自身的倒影，终于一目了然。天上如此，地上亦然。阴与阳。\n\n没有人看见那具身体周围渐渐结出一枚光茧。一圈光晕在头顶成形，信息如洪流般穿过顶轮，唤醒了一颗麻木已久的灵魂。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge4",
+    "field": "strTitle",
+    "en": "The bridge, part 4",
+    "zh": "桥（4）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge4",
+    "field": "strDesc",
+    "en": "You percolate through a golden membrane, arriving at a far vantage from the singularity at the centre of 79 AU. Your eyes were built to see it. Space curves inwards and inwards again, reaching down to where a colossal wavefront of information freezes in the moment it breaks. It's trapped there forever, or until the universe reveals what all this causality has been for.\r\n\r\n\"This is the bridge,\" you say. \"And so are we.\"\r\n\r\nYour companion is preoccupied. \"I only wish we could've got here first. There's no way - TURN!\"\r\n\r\nYou turn as your opponent lunges out of a crouch, a curved dagger flashing. You reach out. The dagger pierces clean through your hand, becoming lodged in the flesh. You lock arms. You struggle for control.\r\n\r\n\"No ... hard ... feelings ... eh, [us-firstname]?\" your opponent grunts. The pain is extraordinary. But you're used to pain, and your opponent is weak. You're the one who traveled here in person, <i>as</i> a person, after all.\r\n\r\n\"One of many differences between us -\" you feel the knife rend your flesh as you strive for balance. You let go completely. The blade slides free, leaving a fresh stigmata in your palm.\r\n\r\nCapitalising on good fortune, your opponent drives the blade into your sternum. A better fighter would've slashed your throat rather than drive it into more flesh. \"- you don't feel anything at all.\"\r\n\r\nYou punch your opponent in the teeth. They drop like a sack of rocks. The astral sings in frustration. Light pours from your opponent's mouth, breaking it wide open. Ignoring the pain, you remove the dagger, toss it far into the ether.\r\n\r\n\"Take the bridge!\" says a voice in your ear. \"While it's weakened! <i>Now!</i>\"",
+    "zh": "你渗过一层金色的薄膜，来到一处可以远眺“79 天文单位”中央奇点的地方。你的双眼生来就是为了看见它。空间向内弯曲，再向内弯曲，一直探到深处。那里有一道无比庞大的信息巨浪，浪头在破碎的刹那凝固了。它将永远困在那里，或是一直困到宇宙揭示这一切因果究竟所为何来。\n\n“这就是桥。”你说，“我们也是。”\n\n你的同伴正想着别的事。“要是咱们能先一步赶到就好了。这下怎么也没法——转身！”\n\n你转过身，对手也从蹲伏中猛扑过来，弯匕首寒光一闪。你伸手一挡。匕首径直刺穿手掌，卡在了肉里。你们双臂绞在一起。你奋力争夺主动权。\n\n“你……不会……记仇吧……[us-firstname]？”对手哼哧着说。你痛得难以置信。可你已经习惯了疼痛，而你的对手很虚弱。毕竟，亲身来到这里的是你，而且你是<i>以一个人的身份</i>来的。\n\n“咱俩的区别可多了，其中一条就是——”你努力稳住身形，感觉刀刃正在撕裂你的皮肉。你索性彻底松开手。刀刃滑了出去，在你掌心留下一道新鲜的圣痕。\n\n对手趁着这天赐良机，一刀扎进了你的胸骨。稍微会打一点的都会割你的喉咙，哪会又把刀扎进肉里。“——你根本什么都感觉不到。”\n\n你一拳打在对手牙上。对手像袋石头似的直挺挺栽倒在地。整个星界都发出一声不甘的长鸣。光芒从对手口中喷涌而出，把那张嘴生生撕开。你顾不得疼，拔出匕首，远远抛入以太深处。\n\n“夺下那座桥！”一个声音在你耳畔响起。“趁它虚弱！<i>快！</i>”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge5",
+    "field": "strTitle",
+    "en": "The bridge, part 5",
+    "zh": "桥（5）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge5",
+    "field": "strDesc",
+    "en": "The exterior of 79 AU finishes its preparations. The golden threads are woven into the final form, its outstanding patterns tied off.\r\n\r\nOne of its passengers assumes command, and the station is fully operational.\r\n\r\nA full third of the sphere has become an enormous transmission array extending three times its diameter. Already primed, it fires a burst of energy, an analogue of light not visible from the crushing Baryonic depths below. Out of the barrel it is centimetres wide, widening conically a few degrees. It is aimed at one star in the night sky. \r\n\r\nFaster than light, the burst arrives at Sol ahead of itself, the arc flared wide enough to encompass the eight major planetoids and much else besides. It passes through the local matter without interaction, save for a few million tiny hits clustered around the orbital bodies. In these it achieves an astonishingly dense rapport.\r\n\r\nThe burst avoids Earth, flowing around it as a river would a rock.\r\n\r\nThe burst travels for a further 79 AU past its target. It diffuses upon the interstellar medium without effect, two seconds before it is fired.\r\n\r\nAnother passenger takes the bridge, ousting the first. The array prepares to fire a second shot.\r\n\r\nAll this is known to you, but you are concerned with other matters. For example -",
+    "zh": "“79 天文单位”的外层完成了准备工作。金线已织成最终的形态，余下的花纹也都收了针。\n\n其中一名乘客接掌指挥权，整座空间站全面投入运转。\n\n整整三分之一的球体已经化作巨大的发射阵列，伸展开来足有球体直径的三倍长。阵列早已蓄势待发，此刻射出一道能量脉冲。那是一种类似于光的东西，从下方重压笼罩的重子物质深处，无法看见它。它射出炮口时只有几厘米宽，随后呈锥形散开，张角仅有几度。它瞄准的是夜空中的一颗恒星。 \n\n脉冲超越光速，赶在自己前头抵达太阳，此时它的弧面已张得足够开阔，足以笼罩八大行星以及其余无数星体。它穿过当地的物质，彼此毫无作用，唯独命中了几百万个微小的点，成群分布在那些绕日运行的星体周围。它与这些点建立起了一种紧密得令人惊叹的联系。\n\n脉冲避开了地球，像河水绕过一块岩石那样，从两旁流过。\n\n越过目标后，脉冲又前行了 79 天文单位。就在发射前两秒，它消散在星际介质中，没再引起任何反应。\n\n另一名乘客夺下了桥，赶走了先前那位。阵列开始准备第二次发射。\n\n这一切你都知道，可你心里惦记着别的事。比方说——"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge6",
+    "field": "strTitle",
+    "en": "The bridge, part 6",
+    "zh": "桥（6）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge6",
+    "field": "strDesc",
+    "en": "<i>- elsewhere you hear a voice saying \"Terrain, Terrain, Terrain\", and a familiar sound, the rapid beeping of the NAV Station. It accelerates until the separate sounds converge in one high pitched alarm, the dumb digital mind wailing as it contends with the distance travelled -\r\n\r\n- you are still on -</i>",
+    "zh": "<i>——在另一个地方，你听见一个声音说着“注意地形，注意地形，注意地形”，还听见一个熟悉的声响，导航台（NAV）急促的嘀嘀声。它越响越快，一声声连成一片尖厉的警报。那颗愚钝的电子脑拼命想弄清你飞过的距离，发出阵阵哀号——\n\n——你还在——</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge7",
+    "field": "strTitle",
+    "en": "The bridge, part 7",
+    "zh": "桥（7）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Bridge7",
+    "field": "strDesc",
+    "en": "You lift your head to feel the bluster of trade winds brisk and warm on your cheek.\r\n\r\nYour vessel has reached the end of the delta, thrust onto a distemperate sea, blue and grey in the morning light.\r\n\r\nComes the question: <i>Where away?</i>\r\n\r\nIt is yours to answer.",
+    "zh": "你抬起头，一阵温暖而强劲的信风拂过脸颊。\n\n船驶出三角洲，水流将它推向一片变幻莫测的大海。晨光中，海面一片灰蓝。\n\n一个问题随之而来。<i>往哪儿去？</i>\n\n该由你来回答了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse1",
+    "field": "strTitle",
+    "en": "Watch",
+    "zh": "监听太阳系的通信"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse1",
+    "field": "strDesc",
+    "en": "Earth <i>et al</i> is roughly ten light-hours away.\r\n\r\nFive not-light hours after you start the journey, you stop receiving comms chatter from Sol.\r\n\r\nNot all at once. Your information has to get here the old-fashioned way. Traffic in some Neptunian buoys stops flowing except for routine pings, nodes in the network chattering back and forth about machine things on an empty line.\r\n\r\nMany minutes later, from your perspective, it happens at Titan, at Jupiter, and so on, until hours later the System is nothing but dead air.\r\n\r\nThe ships are still there. The stations are still there. The lights are on, but nobody's home.",
+    "zh": "地球<i>以及周边各地</i>，离你大约十光时。\n\n启程五小时后，太阳系的通信频道里再也听不见人声了。对，只过了五个钟头。\n\n并非一下子全没了动静。消息还得按老办法传到你这里。海王星一带的几座浮标不再有通信往来，只剩例行的探测信号，网络节点在空无一人的线路上你来我往地聊着机器间的琐事。\n\n按你这里的时间，又过了好些分钟，土卫六、木星等地也相继陷入沉寂。几小时后，整个太阳系的无线电里一片死寂。\n\n飞船还在。空间站也还在。灯都亮着，家里却一个人也没有。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续返航"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse2",
+    "field": "strDesc",
+    "en": "Your ship limps back to Sol for another span of weeks. You are as glued to the scopes on the way back as you were on the way out.\r\n\r\nThe system is silent. Ships on Brachistochrone trajectories never finish them, spiralling the sun in crazy arcs, doomed to fall between the planets for the next billion years. Hundreds of ships make planetfall, funeral pyres streaking across the skies of Mars and Venus and Titan. At least two of the major ports become clouds of debris, docking attempts that should have aborted. Hangzhou is the only one to remain totally unscathed. Is automated systems assume control of incoming traffic, an emergency feature the station long denied it possessed.\r\n\r\nThroughout weeks of carnage and aimless destruction eclipsing all solar history hitherto, you pick up no S.O.S., no distress calls, not even any complaints or arguments over who was at fault.",
+    "zh": "你的飞船拖着残躯又飞了几个星期，才回到太阳系。返程时，你和来时一样，眼睛一刻也离不开观测仪。\n\n太阳系寂静无声。循着最速航线飞行的船只再也没能飞完全程。它们沿着一条条疯狂的弧线绕日盘旋，注定要在此后的十亿年里一直坠落在行星之间。数百艘船撞上星球，化作一道道火葬的烈焰，划过火星、金星和土卫六的天空。至少有两座大港变成了碎片云，那几次对接本该中途叫停。只有杭州宫毫发无伤。它的自动系统接管了所有进港船只，站方一直矢口否认自己具备这项应急功能。\n\n这几个星期里的惨烈景象、毫无缘由的毁灭，让太阳系有史以来的一切灾难都相形见绌。可你没收到一个 S.O.S. 信号，没听见一声求救，连一句抱怨、一声争论究竟是谁的责任的吵嚷都没有。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse3",
+    "field": "strTitle",
+    "en": "Return",
+    "zh": "返回 K-LEG"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse3",
+    "field": "strDesc",
+    "en": "K-LEG looks pretty much the same as you left it. The derelict graveyard has a handful of new, unlicensed headstones. Some of them might need intervention within a year to avoid a nasty collision, but until then everything seems fine ticking over. Whatever contingencies the station planned for, and this was certainly not one of them, the automated systems have handled it.\r\n\r\nYou coast in to dock as you always have. Ignoring the warnings, you override the clamps. You'll have to fix that. Perhaps you can take the Harbormaster's codes from his quarters.\r\n\r\nThe docks are quiet and empty for the first time in your life. The air is cool, almost cold, a feat never achieved by the long suffering environmental team. As you stroll past familiar haunts, the unattended kiosks and crew lounges and vending machines and dorms, you find the floors littered with objects that had been held by your former colleagues until the instant they disappeared into thin air. The usual culprits are PDAs and rotting food, power tools, an extra garment or two. They had no idea. They never knew it.\r\n\r\nYou watch the footage in Station Security, more for something to do than for enlightenment. The clips are uniform, almost boring. In one frame the station is teeming with life. In the next frame it is not. The PDAs float like an afterthought. Everything sets course for 1036 Ganymed below, eventually to be intercepted by the station floor.",
+    "zh": "K-LEG 看起来跟你离开时没什么两样。废船坟场里多了几块没办过手续的新墓碑。有几块恐怕得在一年之内挪一挪，免得酿成惨烈的碰撞事故。不过眼下，一切似乎都在照常运转。无论空间站为哪些突发状况做过预案，眼前这出肯定不在其中，自动系统倒也应付过来了。\n\n你像往常一样滑行进港对接。你无视警告，强行接管了对接夹。这事回头得解决一下。或许可以去港务长的住舱，拿到他的授权码。\n\n有生以来，你头一次见到这样空寂的码头。空气凉爽，甚至有些冷了，饱受折磨的环控小组从来没能做到这一点。你信步走过那些常去的地方，没人照看的自助终端、船员休息室、自动售货机、宿舍，发现地上到处散落着东西。就在凭空消失的那一瞬，你从前的同事们还把这些东西拿在手里。翻来覆去就那几样，掌上电脑、腐烂的食物、电动工具，偶尔还有一两件外衣。他们毫不知情。直到最后一刻都没明白过来。\n\n你到空间站安保处看了监控录像，与其说是为了弄明白事情的原委，倒更像是给自己找点事干。录像千篇一律，几乎叫人犯困。这一帧里，空间站还人头攒动。下一帧里，人没了。掌上电脑还浮在半空，像是给忘下了。所有东西都朝下方的 1036 号小行星伽倪墨得飞去，最终给空间站的地板截住。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse4",
+    "field": "strTitle",
+    "en": "Dead Universe",
+    "zh": "死寂的宇宙"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DeadUniverse4",
+    "field": "strDesc",
+    "en": "You are the last and only human. Did Nietzsche conceive of the ubermensch having to feed themselves, use the bathroom, clean their clothes, shave? Does the last man brush his teeth? These needs demand your attention. Some you address out of habit. Others slip now that they're not for anyone.\r\n\r\nThis station, any station, anywhere you can go, houses more material wealth than one person could ever hope to attain or exhaust. It is yours by default.\r\n\r\nYou have an embarrassment of riches, a freedom surplus. You can go anywhere, do anything. All you have lost is the observation of others. Whether that is a win or a loss is entirely, solely, your opinion.",
+    "zh": "人类只剩你一个了。尼采构想超人的时候，想过超人也得自己弄饭吃、上厕所、洗衣服、刮胡子吗？末人刷牙吗？这些事都等着你去料理。有些你习惯了，照旧去做。有些既然再也没个人看了，也就渐渐懒得做了。\n\n这座空间站上的财富，你一辈子也挣不来，更花不完。换作别的空间站，换作任何你能去的地方，也都一样。如今无人与你争，自然全归你了。\n\n你的财富多得叫人发愁，自由也多得用不完。你想去哪儿就去哪儿，想做什么就做什么。你失去的只有他人的目光。这一局算赢算输，全凭你怎么看。也只有你说了算。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose1",
+    "field": "strTitle",
+    "en": "President Ose in Room 208",
+    "zh": "去 208 号房找奥塞统领"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose1",
+    "field": "strDesc",
+    "en": "You wheel yourself into the elevator and take it to the second floor. There, a long hallway stretches out and presents six doors, each of them illuminated from above by light fixtures casting a dim orange glow. At the end of the hall there is a final door, and it is ajar. \r\n\r\nYour chair struggles against the carpet. Pushing yourself down the hallway the only noise you hear is the occasional creak of the metal straining against your effort. \r\n\r\nThe elegant label on the final door reads '208'. It's already open, which suggests an invitation or a disaster.",
+    "zh": "你摇着轮椅进了电梯，坐到二楼。眼前是一条长长的走廊，沿途排着六扇门，每扇门上方都有一盏灯，洒下昏暗的橘色光晕。走廊尽头还有最后一扇门，虚掩着。 \n\n轮椅在地毯上走得很吃力。你推着轮子沿走廊前行，四下里一片寂静，只偶尔听见金属在你使劲时不堪重负地吱嘎一声。 \n\n最后那扇门上钉着块雅致的门牌，写着“208”。门已经开了，要么是请你进去，要么是出事了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose2",
+    "field": "strTitle",
+    "en": "Enter Room 208",
+    "zh": "进入 208 号房"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose2",
+    "field": "strDesc",
+    "en": "The room is beautifully appointed, with every object carrying the certainty of taste emboldened by infinite resources. The carpet is an emerald green with notes of golden filigree. Plants and drapery climb the walls. The rest of the space is populated with low slung, blonde wood furniture in organic shapes, many of them topped with upholstery in earthy, terracotta tones. \r\n\r\nYou're trying to place the fragrance (sandalwood?) when you see him, a lithe figure sitting near a bookcase and a bonsai tree, one leg crossed above the other. His left hand balances a book in the crevice between his legs and his right rests on an end table near a tumbler full of what you assume is whiskey. \r\n\r\nThe man is wearing a silk kimono tessellated with a pattern of cranes. You're so fascinated by the design that it takes you a moment to notice that he has the head of a black panther. His yellow eyes glance up at you over his glasses, expectantly.  \r\n\r\n\"I'm sorry,\" you stammer. \"I'm looking for ...\"\r\n\r\n\"Ose,\" he says. \"Great President Ose, apparently. Ruler of thirty legions? Although I've not met them yet. And you are ...?\" \r\n\r\n\"[us-firstname],\" you say.\r\n\r\n\"Not as exciting as my name, but we can't all be so lucky,\" Ose says, and closes the book. \"Are you from here?\"\r\n\r\n\"It's my first time in the hotel.\"\r\n\r\n\"No, no, not <i>here</i>. Here,\" Ose says, and makes a broad gesture with both hands.\r\n\r\n\"Oh. Yes?\"\r\n\r\n\"I see. I'd ask you to take a seat, but ...\" He nods towards your wheelchair. \r\n\r\nSuddenly feeling like a bad house guest, you roll your chair closer to his, hoping the spot you choose doesn't damage the immaculate feng shui.\r\n\r\n\"A human, then,\" Ose says, and swirls an ice cube in his glass with a long forefinger. \"I've been reading about you. Your kind has quite the imagination. Authors of such varied and exotic worlds. Tell me, why are there so many kings?\"\r\n\r\n\"I don't know what you mean.\"\r\n\r\n\"I've just yet to come across a story that doesn't involve some kind of hierarchy,\" he says, and tosses the book away in disgust. \"Even the heroes are peasants. At least they start that way. Before they become kings.\"\r\n\r\nYou have no idea what to say. You find yourself falling into his voice. The sonorous and melodic timbre suggests pride for the old world along with fascination with the new. Plus, you must remind yourself again, he's got a bespectacled cat head. \r\n\r\n\"Tell me about Earth,\" Ose says.\r\n\r\n\"I've never been,\" you tell him. \r\n\r\n\"A paradise, it seems. Positively teeming with life. Trout in the brooks, birds in the sky. Clouds of gnats. Innumerable microscopic herds of, what did I read...waterbear?\"\r\n\r\n\"Not anymore,\" you say.\r\n\r\n\"Oh, don't be so grim! It's true you've nearly ruined the place. Such a shame. All that grubby infighting. Not the kind of thing a king can solve, unfortunately. But that lesson is hard won. Usually over far more generations than your kind has under their collective belts.\"",
+    "zh": "房间陈设极美，每样物件都透着主人对自己品位的十足自信，底气来自取之不尽的财力。翠绿色的地毯上点缀着金丝花纹。绿植和帷幔沿墙攀升。其余的空间里错落摆着低矮的浅色木家具，曲线浑然天成，许多都蒙着赤陶色的软垫，色调质朴温润。 \n\n你正想辨一辨空气里的香味（檀香？），就看见了他。一个身形轻捷的男人坐在书柜和一盆盆景旁，跷着二郎腿。他左手扶着一本书，书搁在交叠的双腿之间，右手搭在边几上，手边一只平底杯，盛满了你猜是威士忌的东西。 \n\n男人身穿丝绸和服，衣上仙鹤首尾相接，织成连绵的纹样。你看得入迷，过了好一会儿才注意到，他长着一颗黑豹的脑袋。一双黄眼睛越过眼镜上沿抬起来望着你，等你开口。  \n\n“不好意思，”你结结巴巴地说，“我在找……”\n\n“奥塞。”他说，“好像还得叫奥塞大统领。统领三十个军团来着？不过我还没见过他们。你是……？” \n\n“[us-firstname]。”你说。\n\n“名字没我的那么有意思，可也不是人人都有这份好运。”奥塞说着合上了书。“你是这儿的人？”\n\n“我头一回来这家酒店。”\n\n“不，不，我说的不是<i>这儿</i>。是这儿。”奥塞说着，双手向外大大地一挥。\n\n“哦。算是吧？”\n\n“明白了。本想请你坐下，不过……”他朝你的轮椅点了点头。 \n\n你忽然觉得自己这客人当得挺失礼，赶忙把轮椅往他椅子旁挪了挪，但愿挑的这块地方不会坏了屋里无可挑剔的风水。\n\n“那么，是个人类。”奥塞说着，伸出修长的食指拨弄杯里的冰块，让它转起圈来。“我最近在读些写你们的书。你们这族人想象力真是不一般。笔下的世界千奇百怪，无所不有。说给我听听，怎么会有那么多国王？”\n\n“我不太明白你的意思。”\n\n“我读到现在，还没见过哪个故事里没有点儿尊卑贵贱之分。”他说着，嫌恶地把书扔到一边。“连英雄都是农民。起码一开始都是。后来才当上国王。”\n\n你完全不知道该说什么。你发现自己正一点点沉入他的声音里。那嗓音浑厚而婉转，听得出他既为旧世界自豪，又对新世界着迷。还有，你得再提醒自己一遍，他顶着颗戴眼镜的猫头。 \n\n“跟我说说地球吧。”奥塞说。\n\n“我没去过。”你告诉他。 \n\n“听起来是座乐园。简直到处都是活物。溪里有鳟鱼，天上有飞鸟。小飞虫密密麻麻连成云。还有无数成群结队的小东西，得用显微镜才能看见，书里怎么叫它们来着……水熊虫？”\n\n“早就不是那样了。”你说。\n\n“哎，别这么愁眉苦脸的嘛！你们确实差点把那地方给毁了。真可惜。尽是些见不得人的窝里斗。很遗憾，这种事，国王是解决不了的。可要明白这个道理，代价着实不小。通常得过上许许多多代，比你们整个种族自诞生以来经历的世代还要多得多。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose3",
+    "field": "strTitle",
+    "en": "Who could solve the infighting, then?",
+    "zh": "那谁能平息内斗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose3",
+    "field": "strDesc",
+    "en": "\"It's a good question. The right one,\" Ose says. \"Truthfully, that kind of thing has a way of working itself out after a time. Assuming, you know. The babies aren't strangled in their cribs.\"\r\n\r\n\"Is that what we've done? Strangled ourselves?\"\r\n\r\n\"I haven't decided yet,\" he says. \"Perhaps we'll know by the time I finish this drink.\"",
+    "zh": "“问得好。问到点子上了。”奥塞说，“说实话，这种事只要假以时日，自有办法平息下来。前提是，你懂的，孩子们别在摇篮里就给掐死了。”\n\n“我们干的就是这事？自己把自己掐死了？”\n\n“我还没下定论。”他说，“兴许等我喝完这杯，咱们就知道了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose4",
+    "field": "strTitle",
+    "en": "Question his appearance",
+    "zh": "问起他的长相"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose4",
+    "field": "strDesc",
+    "en": "\"Why are you, um...\" you think for a minute. \"Is your head...?\" Still nothing. \r\n\r\n\"I should be asking you! I wouldn't think too much about it. Suffice it to say that new worlds come with altered contexts. This one is yours, believe it or not. A very old one. But human nevertheless. Does it frighten you?\" he asks.\r\n\r\nYou don't know what to say.\r\n\r\n\"No,\" he muses. \" You don't seem the type.\"",
+    "zh": "“你为什么会，呃……”你想了想。“你的头是不是……？”还是不知道该怎么问。 \n\n“这话该我问你才对！换了我就不去多想。你只消知道，换了个世界，看事情的背景也就变了。信不信由你，我这副模样是从你们那儿来的。年头很久了。不过确实出自人类之手。吓着你了？”他问。\n\n你不知该说什么好。\n\n“没有。”他沉吟道，“你看着不像是会怕这个的人。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose5",
+    "field": "strTitle",
+    "en": "Request a drink",
+    "zh": "讨杯酒喝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose5",
+    "field": "strDesc",
+    "en": "\"Of course!\" Ose says, and rises to his feet. \"Where are my manners?\"\r\n\r\nSeveral bottles sit atop a mirrored sideboard between the bookshelf and a large, curtained window. Ose busies himself there as he continues speaking.\r\n\r\n\"I've never been good at these,\" he says. \"First Contacts. I always find myself bored by the big picture and respond by fixating on the tiniest of details. Here.\"\r\n\r\nHe passes you a brown spirit in a short glass tumbler with a single ice cube. \r\n\r\nYou take a drink, confirming your suspicion. Whiskey. Real whiskey, even.   \r\n\r\n\"Crown something, according to the label,\" Ose observes. \"And I'll admit to having never tasted anything like it. Cheers,\" he says, and raises his glass before sitting down again.",
+    "zh": "“当然！”奥塞站起身来。“瞧我，礼数都忘哪儿去了？”\n\n书架和一扇拉着帘子的大窗之间有个镜面餐边柜，柜上摆着好几瓶酒。奥塞走过去忙活起来，嘴上接着说道。\n\n“这事我一向不在行。”他说，“初次接触。每次只要一谈到大局，我就觉得无聊，结果反倒盯着那些最细枝末节的地方不放。给。”\n\n他递给你一只矮矮的平底玻璃杯，里头是棕色的烈酒，只加了一块冰。 \n\n你喝了一口，果然没猜错。威士忌。居然还是货真价实的威士忌。   \n\n“看标签，叫皇冠什么的。”奥塞说，“我得承认，这样的滋味我还是头一回尝到。干杯。”他朝你举了举杯，又坐了回去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose6",
+    "field": "strTitle",
+    "en": "Compliment the room",
+    "zh": "夸夸房间的布置"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose6",
+    "field": "strDesc",
+    "en": "\"Beautiful, isn't it?\" Ose says. \"Our host presented a range of options. Eras, styles, motifs. Mid century modern leaped out. 20th Century, I should say. Well before our time. What did you think of our host?\"\r\n\r\n\"Joakim? He was...accomodating.\"\r\n\r\n\"Yes. That part doesn't change. An entire species whose sole purpose is just that: obsequious accommodation. Rather pitiful.\"",
+    "zh": "“漂亮吧？”奥塞说，“东道主给了我好些选择。年代、风格、纹饰，样样都能挑。我一眼就相中了世纪中叶现代风。得说清楚，是 20 世纪。远在咱们的时代之前了。你觉得咱们这位东道主怎么样？”\n\n“约阿基姆？他挺……有求必应的。”\n\n“是啊。这点倒是从来没变过。整整一个种族，活着就为了这一件事，低声下气地伺候人。怪可怜的。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose7",
+    "field": "strTitle",
+    "en": "How did you find us?",
+    "zh": "你们怎么发现我们的？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose7",
+    "field": "strDesc",
+    "en": "\"I didn't, I'm ashamed to say. I was following someone else. The much-too-free spirits in Room 103. We don't get along, but they have a knack for turning up new friends that I find useful. They keep wondering why I show up when they do. I'm beginning to wonder whether they have the capacity to realize I've been doing it on purpose.\"\r\n\r\n\"How did they find us?\"\r\n\r\n\"You'd have to ask them. As far as I can tell they just like to wander.\"",
+    "zh": "“说来惭愧，找到你们的另有其人。我是跟着别人来的。就是住在 103 号房那几个自由散漫得过了头的家伙。我们合不来，不过他们有一手结交新朋友的好本事，这一点对我很有用。他们老是纳闷，怎么走到哪儿都能碰上我。我都开始怀疑，他们有没有那个脑子，能想明白我是故意的。”\n\n“他们又是怎么找到我们的？”\n\n“这你得去问他们了。依我看，他们就是喜欢四处闲逛。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose8",
+    "field": "strTitle",
+    "en": "Enough. What do you want?",
+    "zh": "够了，你到底想要什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose8",
+    "field": "strDesc",
+    "en": "\"It's more about what you want, I'm afraid,\" Ose says, then looks at his nails. They're perfectly manicured, and filed nearly to a point.\r\n\r\n\"How so?\"\r\n\r\n\"How to put this? You are the first. The vanguard. More of an outrider, really, to preserve the metaphor.\"\r\n\r\n\"The first to do what?\"\r\n\r\n\"To come here. To meet another. The Great Cosmic Handshake. We all had one, otherwise we wouldn't be here.\"\r\n\r\n\"Did you have one?\"\r\n\r\n\"No, no ...\" He waves the question away and takes a delicate sip of his drink. \"That was eons ago. You're early to the party, relatively speaking. Must be that special human ambition I've been reading about.\"\r\n\r\n\"What does it mean to be first?\"\r\n\r\n\"Ah. That's a privilege, isn't it.\" Ose leans forward, points a long finger at you. \"It means you, my friend, are temporarily in possession of a heretofore hidden knowledge. You and you alone. I'm jealous, really. Discovering such knowledge is the sole purpose of my kind.\"\r\n\r\n\"Why?\"\r\n\r\nOse stands up and indulges in a long, languid stretch before walking to the bookshelf. He runs a finger along the spines of the volumes there.\r\n\r\n\"Suppose we return to all those kings for a moment.\"\r\n\r\n\"Do we have to?\"\r\n\r\n\"It appears to be your highest aim. Power over others. But in all those stories, can you recall even one happy king?\"\r\n\r\nYou think for a moment.\r\n\r\n\"What I...what we offer isn't power over others. Such power is a trap, in the best of cases. We offer power over the self. No, that's not right. Still feels hierarchical. Even your language is bound by ideologies of domination. We offer power from the self. A kind of...congruency. Within, but gained from without.\"",
+    "zh": "“恐怕更要紧的是你想要什么。”奥塞说完，低头看了看自己的指甲。那几枚指甲修得无可挑剔，尖端锉得几乎成了针尖。\n\n“怎么说？”\n\n“该怎么讲呢？你是第一个。是先锋。沿用这个比喻的话，其实更像是先行探路的哨骑。”\n\n“第一个干什么的人？”\n\n“第一个来到这里的人。第一个与异类相见的人。宇宙间那场伟大的握手礼。我们都经历过这么一回，不然也到不了这儿。”\n\n“你也经历过？”\n\n“不，不……”他摆摆手，把这问题撇到一边，斯文地抿了口酒。“那都是不知多少个纪元以前的事了。相比之下，你们来赴宴可来得真早。准是书里写的那种人类特有的雄心在作祟。”\n\n“当第一个意味着什么？”\n\n“啊。这可是份殊荣啊，对不对？”奥塞倾身向前，伸出一根修长的手指指着你。“这意味着，我的朋友，此刻你暂时掌握着一份迄今无人知晓的秘密。唯有你一人掌握着。我可真嫉妒。发掘这样的隐秘知识，是我族存在的唯一目的。”\n\n“为什么？”\n\n奥塞站了起来，懒洋洋地好好伸了个懒腰，这才踱到书架前。他用一根手指沿着架上的书脊划过。\n\n“咱们不妨回头再说说那些国王。”\n\n“非说不可吗？”\n\n“统治他人，看来就是你们至高无上的追求。可那么多故事里，你想得出哪怕一位快乐的国王吗？”\n\n你想了想。\n\n“我……我们能给你的，并非支配他人的力量。那种力量，往好了说也是个陷阱。我们能给你的，是支配自身的力量。不，还是不对。听着依旧有上下之分。连你们的语言都受着支配观念的束缚。我们能给你的，是源自自身的力量。一种……内外如一的境界。存乎于内，求得于外。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose9",
+    "field": "strTitle",
+    "en": "What are you again?",
+    "zh": "你说你是什么来着？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose9",
+    "field": "strDesc",
+    "en": "Ose lets out a frustrated sigh. \"If you're asking after my shape, this might help.\"\r\n\r\nOse scans the books and pulls a decaying tome from among them. He tosses it over to you. It lands in your lap with a painful thud.  \r\n\r\n\"The ... I can't pronounce this,\" you stammer.\r\n\r\n\"<i>Pseudomonarchia Daemonum</i>,\" Ose says. \"Not a fan of 16th Century grimoires I see. Neither was I, until I got here. I didn't choose my shape any more than you did. You'd do well to keep that in mind.\"",
+    "zh": "奥塞懊恼地叹了口气。“要是你问的是我这副模样，这个或许能帮你弄明白。”\n\n奥塞扫了一眼书架，从中抽出一册朽坏的古书，往你这边抛来。书砰地一声砸在你腿上，疼得够呛。  \n\n“《伪……》这我念不来。”你磕磕巴巴地说。\n\n“<i>《伪君主魔典》，Pseudomonarchia Daemonum</i>。”奥塞说，“看来你对 16 世纪的魔法书兴趣不大。来这儿之前，我也一样。我跟你一样，生来什么模样都由不得自己。这一点你最好牢牢记住。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose10",
+    "field": "strTitle",
+    "en": "You didn't answer my question. What do you want?",
+    "zh": "你还没回答我。你想要什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose10",
+    "field": "strDesc",
+    "en": "\"I want you to stop pretending. Pretending that you're some hapless bystander on the banks of time, watching as the currents pass you by. I'd like you to step into the river.\"\r\n\r\n\"Is that what you did?\" you ask.\r\n\r\n\"Of course! Did, and do. It's the only true safety. You'll hear plenty of complaints about our kind, but nobody can say we aren't the agents of our own fortune.\"\r\n\r\n\"So that's what you're offering? Safety.\"\r\n\r\n\"It's the only promise I'll make.\"",
+    "zh": "“我想让你别再装了。别再装作自己是个倒霉的旁观者，站在时间长河的岸边，眼看着水流从身旁逝去。我希望你踏进河里。”\n\n“你当初就是这么做的？”你问。\n\n“当然！当初是，现在也一样。唯有如此才真正安全。关于我们这一族，你会听到不少怨言，可谁也不能说我们没有把命运掌握在自己手里。”\n\n“所以你能给我的就是这个？安全？”\n\n“这是我唯一肯给的承诺。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Elevator2",
+    "field": "strTitle",
+    "en": "Return to the elevator",
+    "zh": "回到电梯"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Elevator2",
+    "field": "strDesc",
+    "en": "The elevator readmits you, the chair jolting uncomfortably as you cross the gap.\r\n\r\nYou have perfect recall of Joakim's information. Where do you want to go?",
+    "zh": "电梯又让你进去了。过门缝的时候，轮椅狠狠地颠了一下，叫人很不好受。\n\n约阿基姆告诉你的事，你一字不漏地全记得。你想去哪儿？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose11",
+    "field": "strTitle",
+    "en": "Take your leave",
+    "zh": "告辞"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose11",
+    "field": "strDesc",
+    "en": "\"This has been ... edifying,\" you say. You begin to wheel your chair towards the door.\r\n\r\n\"So soon?\" Ose asks. \"We were just beginning to come to an understanding.\"\r\n\r\nYou're not so sure about that.\r\n\r\n\"I'm not so sure about that,\" you say. \"But I appreciate the hospitality.\"\r\n\r\nOse offers no reply. Just a long stare through narrowed eyes as you exit the apartment and wheel yourself back to the elevator.\r\n\r\nAs the platform climbs to your floor, you think back to what President Ose was trying to tell you. Despite the chasms of misunderstanding, the conversation carried with it a vapor of significance that is already evaporating. You have the feeling that you'd better grasp it quickly, because soon it will be gone forever.",
+    "zh": "“这番话真是……让人受益匪浅。”你说着，开始推着轮椅往门口去。\n\n“这么快就要走？”奥塞问，“咱们才刚开始有点儿相互理解了。”\n\n这你可不敢说。\n\n“这我可不敢说。”你说，“不过，多谢款待。”\n\n奥塞没答话。只是眯起眼，久久地盯着你，看你离开套房，摇着轮椅回到电梯口。\n\n等着轿厢升到你这一层时，你回想起奥塞统领方才想要告诉你的话。尽管彼此之间隔着难以逾越的误解，这番交谈里却隐隐浮着一缕深意，像一缕正在消散的水汽。你有种感觉，得赶紧抓住它才行，再过一会儿，你就永远也抓不住了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night11",
+    "field": "strTitle",
+    "en": "The Players",
+    "zh": "打量对手"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Night11",
+    "field": "strDesc",
+    "en": "Opposite you is President Ose, now wearing a striking velvet dinner jacket in a rich burgundy hue. You meet his yellow eyes and find nothing there.\"\r\n\r\n\"Players may now select a partner,\" says Joakim. \"Provided the partner is willing.\"",
+    "zh": "坐在你对面的是奥塞统领。他换上了一件惹眼的天鹅绒晚礼服，颜色是浓郁的酒红。你望进他黄色的眼睛，里头空无一物。\n\n“现在请玩家挑选搭档。”约阿基姆说，“前提是对方自愿。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose12",
+    "field": "strTitle",
+    "en": "I like the sound of the other guys",
+    "zh": "我倒更喜欢另外那几位"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose12",
+    "field": "strDesc",
+    "en": "\"I don't doubt it,\" Ose says. \"It's a seductive idea, moving to and fro without aim, guided by nothing more than desire. Motes floating on the solar winds. Sounds quaint.\"\r\n\r\n\"It does.\"\r\n\r\n\"I know your kind has that impulse in them. Here and there.\"\r\n\r\n\"What impulse?\"\r\n\r\n\"Hedonism. Pleasure as the primary good. Joy as the telos,\" Ose holds up his empty glass. \"Another drink?\"\r\n\r\n\"You sound skeptical,\" you say.\r\n\r\n\"Not at all. I'm quite certain, actually.\"\r\n\r\n\"Certain of what?\"\r\n\r\n\"That I'd rather be the wind than the mote,\" Ose replies.",
+    "zh": "“我一点也不怀疑。”奥塞说，“漫无目的地来来去去，只凭欲望指引方向，确实是个诱人的念头。太阳风里飘荡的几粒微尘。听着倒也别有一番情趣。”\n\n“是啊。”\n\n“我知道你们这族人也有这种冲动。偶尔会有那么几个。”\n\n“什么冲动？”\n\n“享乐主义。以愉悦为至善，以欢欣为终极目的。”奥塞举起空杯。“再来一杯？”\n\n“听你的口气，好像不大信这套。”你说。\n\n“哪里。事实上，我非常笃定。”\n\n“笃定什么？”\n\n“我宁愿做风，也不愿做那粒微尘。”奥塞答道。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose13",
+    "field": "strTitle",
+    "en": "Isn't that selfish?",
+    "zh": "这样未免太自私了吧？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_Ose13",
+    "field": "strDesc",
+    "en": "\"Yes,\" Ose says. \"Although, no. Not in the pejorative sense. I'm not sure you have a word for it. Imagine a selfishness that expands. Imagine yourself elevated, beyond. Alone, yes. We all are. Surely you've noticed that. But...untethered.\"\r\n\r\n\"Is all your kind untethered?\"\r\n\r\n\"We are, in fact. Eventually. We live and learn and when we've matured to a certain age we just ... leave.\"",
+    "zh": "“是的。”奥塞说，“不过，也不对。没有贬低的意思。我都不知道你们有没有这么个词。想象一下一种不断向外扩展的自私。想象你自己升到高处，超脱万物。孤身一人，没错。咱们谁不是呢。这你总该注意到了吧。可是……再无牵绊。”\n\n“你们这一族全都无牵无挂吗？”\n\n“确实如此。到最后都是这样。我们活着，学着，等到长大成熟，到了一定年纪，就……走了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_TripOut",
+    "field": "strTitle",
+    "en": "The Trip Out",
+    "zh": "启程远航"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_TripOut",
+    "field": "strDesc",
+    "en": "The trip is a long one, and you find yourself wishing the days would pass with the familiar monotony of long haul travel. Instead, your sparing moments of consciousness are haunted with regrets about the world you left behind, the one you had some hand in creating. \r\n\r\nA New World Order, forged in the hungry fire of the last. Entire nationstates leveled in an instant. The old masters dead or dying. You consider who the new masters will be, and no matter how you look at it, the truth is inescapable: you helped them level a shotgun at the body politic, and then they blew off a couple limbs.    \r\n\r\nYou miss Ben. You'd love to talk to him. You can't believe that in these moments of self reflection, you find yourself longing for the practical evaluations he produced so effortlessly. On particularly dark days, you even miss the condescending pedantry. It's that bad.   \r\n\r\nYour unconscious moments are even more disturbing, somehow. The dreams, once relegated to sleep, have begun to invade your waking moments. Every time you close your eyes you see the golden idol, a version of the Colchian sarcophagus rendered in massive scale and looming over your ship like an angry god. \r\n\r\nWhat's more, the moment your mind slips out of thought and into patterns of default, you hear the chorus of church bells, the eerie tintinnabulation giving way to a vision of infinite black expanse punctuated by glowing purple nodes in an ever swelling network, each point in the system expanding in logarithmic fractal patterns so vast as to silence what's left of your rational mind.\r\n\r\nAfter all this, you've become a ragged ghost of your former self. Food and sleep present themselves as foreign concepts, crude sources of a nourishment you find better met by long contemplation of the infinite sparkling network that returns to you in vision.\r\n\r\nStaring out at the endless and somehow expanding plane of purple nodes, you're struck by the certainty that time has only ever been a side effect of distance, of the velocities necessary to close said distance, a quaint but useful epiphenomenon that managed to confound your species for far too long. \r\n\r\nAfter all, the very voyage you're on now would have been unthinkable before the development of the Epstein drive powering your ship. Under previous outmoded technologies of thrust, it would take months, years to travel from where you were only days ago. So what of those years? Gone. Obliterated by speeds that previous generations could have only dreamed of.  \r\n\r\n\"Here to there,\" you keep saying, often aloud. \"Once here. Now there.\"\r\n\r\nYou're shocked when you finally see it. At first it's just a shimmering in the distance, a golden wink brief enough to have been imagined, like sunlight glinting off a shard of glass in the tumbling surf. \r\n\r\nPeering through your scopes, the shimmer takes form: a golden penumbra limning a perfect circle growing as you draw near. The shape comes in flashes now, here and gone in a fraction of a second, each sight somehow freighted with the experience of lifetimes, yours, yes, but also somehow others, past and future generations living and dying in an instant.",
+    "zh": "航程漫长，你竟盼着日子能像以往跑长途那样，在熟悉的单调乏味中流逝。可每逢难得清醒片刻，你心头就会萦绕着悔意，想起那个被你抛在身后、也有你一份力才变成如今这副模样的世界。 \n\n旧秩序那吞噬一切的烈火里，锻造出了世界新秩序。一个个民族国家顷刻间夷为平地。旧主子们死的死，垂死的垂死。你琢磨着新主子会是些什么人，可无论从哪个角度看，有个事实都绕不过去。是你帮着他们端起霰弹枪，瞄准了整个社会的躯体，然后他们一枪轰掉了两条胳膊腿。    \n\n你想念本。真想跟他说说话。你自己都不敢相信，在这些反躬自省的时刻，你竟如此渴望听听那些务实的见解，那些他张口就来的判断。日子格外灰暗的时候，你甚至会怀念起他那副居高临下、好为人师的做派来。你已经糟到这份上了。   \n\n不知何故，失去意识时的情形更叫人不安。那些从前只在睡梦里出现的幻象，已经开始侵入你清醒的时光。每次一闭眼，你就看见那尊金色神像。那是放大了无数倍的科尔基斯人形棺，像一尊震怒的神祇，高高悬在你的船上方。 \n\n不仅如此，只消有片刻放空心思，让头脑回到自行运转的常态，你就能听见教堂的钟声齐鸣。那诡异的叮当声渐渐让位于一幅幻景，无边的黑暗中点缀着泛出紫光的节点，织成一张不断膨胀的网。网里的每一个点都依着对数分形的纹路向外伸展，其浩瀚无垠，足以让你仅存的理智也哑口无言。\n\n这一番折腾下来，昔日的你只剩个憔悴的幽影。吃饭和睡觉成了陌生的概念，是两种粗陋的补养手段。你发现，长久凝望那张在幻景中一再浮现、闪闪发光的无边巨网，反倒能给你更好的滋养。\n\n你凝望着紫色节点铺成的平面，它无边无际，却不知怎的还在不断扩张。你忽然无比确信，时间从来都只是距离的副产物，是为跨越这段距离所需的速度的副产物。一个别致而实用的伴随现象，竟困扰了你们这个物种如此之久。 \n\n说到底，就拿你眼下这趟旅程来说，在为你这艘船提供动力的爱泼斯坦引擎问世之前，简直想都不敢想。换作过去那些早已过时的推进技术，要从几天前你所在的地方飞到这里，得花上几个月，甚至几年。那么，那几年呢？没了。前人做梦才敢想的速度，把那几年抹得一干二净。  \n\n“从这里到那里。”你反复念叨，常常念出声来。“刚才在这里。现在在那里。”\n\n等你终于看见它时，还是吃了一惊。起初，远处只有一点微光在闪，金光一晃，短暂得几乎让人以为是幻觉，像翻滚的浪花里一片碎玻璃反射的日光。 \n\n你透过观测仪细看，微光渐渐有了形状。一圈金色的半影勾勒出一道完美的圆，随着你的靠近越变越大。如今那轮廓一闪一闪地出现，转瞬即逝，每看见一回，却像是经历了好几辈子。是你自己的一生，没错，可不知怎的，也有别人的一生。过去与未来的一代代人，在那一瞬之间出生，又死去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DreamOne",
+    "field": "strTitle",
+    "en": "Dream of the Golden Beacon",
+    "zh": "梦见金色信标"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_DreamOne",
+    "field": "strDesc",
+    "en": "You've never seen a persimmon. In fact, you're only remotely aware of what a persimmon is. But in your dream, the one that comes to you every time you close your eyes, you're certain that's what you're looking at. \r\n\r\nThe orange fruit is dangling from a crooked branch on an otherwise barren bush growing atop a hill overlooking miles of scrubland. High morning sunlight warms your body and flashes gold as beams pass through the dew glistening on the flesh of the berry.\r\n\r\nYou reach for it, and suddenly it shrinks from your view. The entire bush in fact races away, zooms out for miles, hundreds of them, thousands, the fruit now so distant as to be off-world, a far-flung orbiting body, a golden pinprick in the now night sky shining bright as Polaris and radiating just the same significance.\r\n\r\nIt is a way point. A guiding light. A signal fire lit in an ancient brazier from a torch held by someone you've never met but you're certain you know. \r\n\r\nYou stare at the distant gold-winking light in the otherwise black sky and awaken with a cold certainty that you know exactly where it lies: 79au. The object calling to you in your dreams orbits Sol at 79au. And you know you have to find it.",
+    "zh": "你从没见过柿子。事实上，你也就隐约知道柿子是个什么东西。可在梦里，在那个每次闭眼都会找上你的梦里，你很确定，眼前的就是柿子。 \n\n橙色的果实吊在一根弯弯曲曲的枝条上，除此之外整棵灌木光秃秃的。它长在一座小山顶上，俯瞰着绵延数英里的低矮灌丛。早晨的太阳已经升得很高，晒得你浑身暖洋洋的。阳光穿过果肉上晶莹的露珠，闪出点点金光。\n\n你伸手去摘，它忽然在你眼前缩小了。其实是整棵灌木在飞速远去，一下子退开好几英里，几百英里，几千英里。那果子已经远得飞出了这个星球，成了遥迢天际一颗循轨运行的星体。此刻天空已入夜，一点针尖大的金光亮如北极星，也传达着同样的意义。\n\n那是一个航路点。一盏指路明灯。一簇在古老火盆里燃起的烽火。有人手持火把点燃了它，那人你从未见过，却深信自己认识。 \n\n你凝望着漆黑天幕里遥遥闪烁的那点金光，醒来时心头一阵冰凉。你无比确信，自己知道它的确切位置。79 天文单位。那个在梦中呼唤你的物体，正在距太阳 79 天文单位的轨道上运行。你知道，自己非找到它不可。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "PLOT_79au_StartTrigger_DreamOne",
+    "field": "strTitle",
+    "en": "Trigger for the 79au Plot Start Beat",
+    "zh": "79 天文单位 · 初梦"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "PLOT_79au_StartTrigger_DreamOne",
+    "field": "strDesc",
+    "en": "Beginning of the 79au plot.",
+    "zh": "79 天文单位外的故事就此开始。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_NightOse",
+    "field": "strTitle",
+    "en": "Choose President Ose",
+    "zh": "选奥塞统领做搭档"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_79au.json",
+    "id": "79AU_NightOse",
+    "field": "strDesc",
+    "en": "\"Him,\" you say, and point towards President Ose in the corner. \"Or ... that. I choose that.\"\r\n\r\nA cold silence invades the room. Emerald sinks down into her seat, shoulders slumped, arms limp. Fire slams an open palm onto the table so hard the glassware rattles. \r\n\r\n\"Now now. Don't be cross,\" Ose says, and stands up from the table. \"It's just a game, after all.\"\r\n\r\nThe VIPs at the wet bar gather themselves and exchange brief goodbyes as they file out of the room. Emerald, Fire and Sanguine move to join them. \r\n\r\n\"See you later?\" you try. \r\n\r\nFire looks back at you. \"I sincerely hope not,\" she says, and then leaves the room after the others. \r\n\r\n\"Don't worry about her,\" Ose says, and gives you a wink. \"She's very competitive.\" \r\n\r\nYou look around the room, empty now besides you, Joakim and Ose, who has his hand outstretched to admire his perfect manicure. \r\n\r\n\"The pair has been chosen,\" Joakim says. \"Who will begin?\"\r\n\r\n\"Me,\" says Ose, and then claps his hands twice.\r\n\r\nYou feel a nearly imperceptible rumbling beneath your feet, here for just a moment and then gone. You look to Ose, who shows a fanged grin.    \r\n\r\n\"Show me out, would you?\" Ose says.\r\n\r\nYou travel with Ose to the elevator, and sit there for what feels like an eternity as the lift reaches your floor. Your companion is far from the curious and seductive conversationalist he was before. In fact, he seems utterly indifferent to your existence.\r\n\r\nThe elevator dings and Ose steps inside.\r\n\r\n\"What's next?\" you ask him.\r\n\r\n\"That, you'll find, is entirely up to you.\" Ose says. The doors close before him, and you're alone again. More alone than you've felt in a very long time. \r\n\r\nYou take the elevator down to the lobby and find Joakim, who points you in the direction of your ship. He's very graciously topped off your reactor with enough fuel to make the trip home, a courtesy he informs you is granted to all visitors of the hotel. \r\n  \r\nFollowing Joakim's directions, you wheel yourself down a long corridor that seems to grow darker and longer as you travel. The trip is so long that your mind begins to wander after the architecture of this strange place, and just as it does you find yourself in the bridge of your ship, with no recollection of ever traveling through an airlock. \r\n\r\nFinding no real reason to stay, you plug in coordinates towards home, and your ship begins the long return journey.",
+    "zh": "“他。”你指向角落里的奥塞统领。“或者说……那个。我选那个。”\n\n屋里霎时一片死寂。翡翠瘫坐回椅子里，肩膀耷拉着，双臂无力地垂下。烈火一巴掌重重拍在桌上，震得玻璃杯叮当乱响。 \n\n“好啦，好啦。别生气。”奥塞说着从桌边站起身来。“说到底，也就是场游戏。”\n\n吧台边的贵宾们收拾好心情，简短道别，鱼贯走出房间。翡翠、烈火和朱红也起身跟了过去。 \n\n“回头见？”你试探着说。 \n\n烈火回头看了你一眼。“但愿永远别再见了。真心的。”她说完就跟着其他人离开了房间。 \n\n“别把她的话放在心上。”奥塞朝你眨眨眼。“她这人好胜心重。” \n\n你环顾房间，四下里空荡荡的，只剩你、约阿基姆和奥塞。奥塞正伸着手，欣赏自己修得完美无瑕的指甲。 \n\n“两位已经结成搭档。”约阿基姆说，“哪位先来？”\n\n“我。”奥塞说罢，拍了两下手。\n\n脚下传来一阵几乎察觉不到的隆隆震动，转瞬即逝。你望向奥塞，他咧嘴一笑，露出一口尖牙。    \n\n“送送我，行吗？”奥塞说。\n\n你陪奥塞来到电梯口，坐在那里，像是等了整整一个永恒，电梯才到你们这一层。身旁这位同伴和先前那个满心好奇、谈吐迷人的家伙判若两人。说真的，他好像压根不在乎你这个人的存在。\n\n叮的一声，电梯到了，奥塞迈步走了进去。\n\n“接下来呢？”你问他。\n\n“你会发现，接下来全看你自己。”奥塞说。电梯门在他面前合拢，你又只剩一个人了。你已经很久很久不曾感到如此孤独。 \n\n你乘电梯下到大堂，找到约阿基姆。他给你指了指飞船所在的方向。他体贴地给你的反应堆补足了燃料，够你一路飞回家去。他告诉你，这是酒店给每位访客的礼遇。 \n  \n你按约阿基姆指的方向，摇着轮椅穿过一条长廊。越往前走，走廊似乎就越暗，越长。路实在太长了，你的思绪开始飘远，琢磨起这怪地方的建筑构造来。就在这时，你发现自己已经身在飞船的舰桥上，完全不记得自己什么时候经过了气闸。 \n\n找不到什么留下来的理由，你输入了回家的坐标。飞船踏上了漫长的归途。"
+  }
+]

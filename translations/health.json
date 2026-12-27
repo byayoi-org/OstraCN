@@ -1,0 +1,3614 @@
+[
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicAsthma",
+    "field": "strDesc",
+    "en": "[us] ocassionally suffers from blocked airways due to asthma.",
+    "zh": "[us]患有哮喘，气道偶尔会阻塞。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicEmphysema",
+    "field": "strDesc",
+    "en": "[us] ocassionally [suffers] from short-windedness, chest tightness, and wheezing productive cough due to emphysema.",
+    "zh": "[us]患有肺气肿，偶尔会气短、胸闷，还会喘息、咳痰。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicEmphysemaFAF",
+    "field": "strDesc",
+    "en": "[us] ocassionally [suffers] from short-windedness, chest tightness, and wheezing productive cough due to emphysema.",
+    "zh": "[us]患有肺气肿，偶尔会气短、胸闷，还会喘息、咳痰。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicSilicosis",
+    "field": "strDesc",
+    "en": "[us] ocassionally [suffers] from shortness of breath and wheezing cough due to long-term inhalation of rock dust.",
+    "zh": "[us]长期吸入岩尘，偶尔会呼吸急促，咳嗽时还伴有喘息。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicCPOD",
+    "field": "strDesc",
+    "en": "[us] ocassionally [suffers] from breathing difficulty due to Chronic obstructive pulmonary disease (CPOD).",
+    "zh": "[us]患有慢性阻塞性肺病，偶尔会呼吸困难。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTuberculosis",
+    "field": "strDesc",
+    "en": "[us] ocassionally [suffers] from breathing difficulty due to tuberculosis of the lungs.",
+    "zh": "[us]患有肺结核，偶尔会呼吸困难。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicAllergicSensitivity",
+    "field": "strDesc",
+    "en": "[us] [tends] to react more strongly to allergens than most.",
+    "zh": "[us]对过敏原的反应往往比常人更强烈。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicHerniatedDisc",
+    "field": "strDesc",
+    "en": "[us] [has] previously suffered a herniated disc and now [has] a bad back.",
+    "zh": "[us]以前得过椎间盘突出，落下了腰背疼的毛病。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicMangledHand",
+    "field": "strDesc",
+    "en": "[us] [has] previously suffered a maiming hand injury that now hampers work speed.",
+    "zh": "[us]曾因手部重伤致残，如今干活比以前慢了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTornACL",
+    "field": "strDesc",
+    "en": "[us] [has] previously suffered a torn ACL that ocassionally painfully hampers movement speed.",
+    "zh": "[us]曾经前交叉韧带撕裂，偶尔会疼得走不快。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTornMCL",
+    "field": "strDesc",
+    "en": "[us] [has] previously suffered a torn MCL that ocassionally painfully hampers movement speed.",
+    "zh": "[us]曾经内侧副韧带撕裂，偶尔会疼得走不快。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTornMeniscus",
+    "field": "strDesc",
+    "en": "[us] [has] previously suffered a torn meniscus that ocassionally painfully hampers movement speed.",
+    "zh": "[us]曾经半月板撕裂，偶尔会疼得走不快。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicPatellerTendonitis",
+    "field": "strDesc",
+    "en": "[us] [suffers] from pateller tendonitis that ocassionally hampers movement speed.",
+    "zh": "[us]患有髌腱炎，有时会走得慢些。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicCarpalTunnelSyndrome",
+    "field": "strDesc",
+    "en": "[us] [suffers] from carpal tunnel syndrome that ocassionally hampers work speed.",
+    "zh": "[us]患有腕管综合征，有时会影响干活的速度。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTendonitis",
+    "field": "strDesc",
+    "en": "[us] [suffers] from tendonitis that ocassionally hampers work speed.",
+    "zh": "[us]患有肌腱炎，有时会影响干活的速度。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicArthritis",
+    "field": "strDesc",
+    "en": "[us] [has] occasional generalized joint and muscle pain due to autoimmune rheumatism.",
+    "zh": "[us]患有自身免疫性风湿病，偶尔会全身关节和肌肉疼痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarKnife",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty knife wound.",
+    "zh": "[us]曾挨过一刀，伤得不轻。如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarGunshot",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty gunshot wound.",
+    "zh": "[us]曾中过一枪，伤得不轻。如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCrossbow",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty crossbow wound.",
+    "zh": "[us]曾中过一支弩箭，伤得不轻。如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarSnooker",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty snooker injury.",
+    "zh": "[us]曾在打斯诺克时受了重伤。如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarFightClub",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty brawl injury.",
+    "zh": "[us]曾在打群架时受了重伤。如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarDart",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty dart wound.",
+    "zh": "[us]曾被飞镖扎成重伤。如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarAppendectomy",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a mostly sterile appendectomy.",
+    "zh": "[us]做过阑尾切除术，手术环境还算无菌。如今切口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarHeartSurgery",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a mostly sterile heart surgery.",
+    "zh": "[us]做过心脏手术，手术环境还算无菌。如今切口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBrainSurgery",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a mostly sterile brain surgery.",
+    "zh": "[us]做过脑部手术，手术环境还算无菌。如今切口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCyberneticsSurgery",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a mostly sterile cybernetic surgery.",
+    "zh": "[us]做过义体手术，手术环境还算无菌。如今切口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarSkinGraftSurgery",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a mostly sterile skin graft surgery.",
+    "zh": "[us]做过植皮手术，手术环境还算无菌。如今切口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCuffs",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scars from needlessly tight restraints.",
+    "zh": "[us]曾被镣铐勒伤，伤口已基本愈合，只留下几道疤。其实当时根本没必要铐那么紧。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBurns",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a former severe burn.",
+    "zh": "[us]曾被严重烧伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarHuntCat",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a nasty Hunt Cat injury.",
+    "zh": "[us]曾被猎猫弄成重伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarHardTransfer",
+    "field": "strDesc",
+    "en": "[us] [has] mostly healed scarring from making an ill-advised hard transfer through vacuum without an adequate suit.",
+    "zh": "[us]曾在防护服不合用的情况下冒险穿越真空。伤口已基本愈合，疤痕却留了下来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarSports",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a sports accident.",
+    "zh": "[us]曾在运动时受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBreakout",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a Breakout injury.",
+    "zh": "[us]曾在突围时受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarRacing",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a racing accident.",
+    "zh": "[us]曾在竞速时受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCargo",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a cargo accident.",
+    "zh": "[us]曾在搬运货物时受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarAirlock",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a airlock \"accident\".",
+    "zh": "[us]曾在一次气闸舱“事故”中受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarMining",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a mining accident.",
+    "zh": "[us]曾因采矿事故受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarIndustrial",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from an industrial accident.",
+    "zh": "[us]曾因工业事故受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCooking",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a cooking accident.",
+    "zh": "[us]曾在做饭时受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarActivism",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a heated confrontation with LEO.",
+    "zh": "[us]曾在与执法人员激烈冲突时受伤，如今伤口已基本愈合，留下了一道疤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBotchedCosmetic",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a botched cosmetic procedure. It almost looked so good.",
+    "zh": "[us]做过一次失败的整容手术，伤口已基本愈合，留下了一道疤。明明差一点儿就好看了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBrandThief",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a punitive brand for being accused of theft.",
+    "zh": "[us]曾被指控盗窃，为此受了烙刑。烫伤已基本愈合，烙印却留了下来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBrandPiracy",
+    "field": "strDesc",
+    "en": "[us] [has] a mostly healed scar from a punitive brand for being accused of piracy.",
+    "zh": "[us]曾被指控从事海盗活动，为此受了烙刑。烫伤已基本愈合，烙印却留了下来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement01",
+    "field": "strDesc",
+    "en": "[us] [is] feeling triumphant.",
+    "zh": "[us]沉浸在胜利的喜悦中。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement02",
+    "field": "strDesc",
+    "en": "[us] [is] feeling accomplished.",
+    "zh": "[us]很有成就感。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement03",
+    "field": "strDesc",
+    "en": "[us] [is] feeling adequate.",
+    "zh": "[us]觉得自己做得还算过得去。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement04",
+    "field": "strDesc",
+    "en": "[us] [feels] [us-subj] [is] unsuccessful.",
+    "zh": "[us]觉得[us-subj]一事无成。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement05",
+    "field": "strDesc",
+    "en": "[us] [is] feeling useless.",
+    "zh": "[us]觉得自己毫无用处。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging01",
+    "field": "strDesc",
+    "en": "[us] [feels] youthful.",
+    "zh": "[us]觉得自己还很年轻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging02",
+    "field": "strDesc",
+    "en": "[us] [has] grown into a young adult.",
+    "zh": "[us]已经长大成人，正值青春年华。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging03",
+    "field": "strDesc",
+    "en": "[us] [has] reached halfway to life expectancy for [us-pos] demographic, and no longer [feels] young.",
+    "zh": "[us]的年龄已达到[us-pos]所属人群预期寿命的一半，不再觉得自己年轻了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging04",
+    "field": "strDesc",
+    "en": "[us] [is] feeling old and nearing life expectancy.",
+    "zh": "[us]觉得自己老了，年纪也接近预期寿命了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging05",
+    "field": "strDesc",
+    "en": "[us] [has] surpassed life expectancy for [us-pos] demographic and [feels] very old.",
+    "zh": "[us]的年龄已超过[us-pos]所属人群的预期寿命，感觉自己真的老了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism01",
+    "field": "strDesc",
+    "en": "[us] [feels] [us-subj] put others first.",
+    "zh": "[us]认为[us-subj]凡事都先为别人着想。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism02",
+    "field": "strDesc",
+    "en": "[us] [feels] [us-subj] [is] being helpful.",
+    "zh": "[us]觉得[us-subj]帮上了忙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism03",
+    "field": "strDesc",
+    "en": "[us] [is] cool and distant.",
+    "zh": "[us]待人冷淡，和谁都不亲近。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism04",
+    "field": "strDesc",
+    "en": "[us] [is] feeling selfish.",
+    "zh": "[us]觉得自己有些自私。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism05",
+    "field": "strDesc",
+    "en": "[us] [feels] [us-contractIs] too greedy.",
+    "zh": "[us]觉得[us-subj]太贪心了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose01",
+    "field": "strDesc",
+    "en": "[us] [has] taken 1 of 5 doses of Anti-HypoV medication.",
+    "zh": "[us]已服用 1 剂 Anti-HypoV 药物，整个疗程共 5 剂。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose02",
+    "field": "strDesc",
+    "en": "[us] [has] taken 2 of 5 doses of Anti-HypoV medication.",
+    "zh": "[us]已服用 2 剂 Anti-HypoV 药物，整个疗程共 5 剂。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose03",
+    "field": "strDesc",
+    "en": "[us] [has] taken 3 of 5 doses of Anti-HypoV medication.",
+    "zh": "[us]已服用 3 剂 Anti-HypoV 药物，整个疗程共 5 剂。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose04",
+    "field": "strDesc",
+    "en": "[us] [has] taken 4 of 5 doses of Anti-HypoV medication.",
+    "zh": "[us]已服用 4 剂 Anti-HypoV 药物，整个疗程共 5 剂。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose05",
+    "field": "strDesc",
+    "en": "[us] [has] taken 5 of 5 doses of Anti-HypoV medication and will be permanently cured once this dose completes its effect.",
+    "zh": "[us]已服用 5 剂 Anti-HypoV 药物，整个疗程共 5 剂。等这剂药完全起效，就能彻底治愈。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose06",
+    "field": "strDesc",
+    "en": "[us] [has] taken a full course of Anti-HypoV medication.",
+    "zh": "[us]已完成 Anti-HypoV 的整个疗程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAtrophy01",
+    "field": "strDesc",
+    "en": "[us] [is] not experiencing any atrophy.",
+    "zh": "[us]没有出现肌肉萎缩。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAtrophy02",
+    "field": "strDesc",
+    "en": "[us] [has] minor atrophy.",
+    "zh": "[us]有轻度肌肉萎缩。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAtrophy03",
+    "field": "strDesc",
+    "en": "[us] [has] severe atrophy.",
+    "zh": "[us]有严重的肌肉萎缩。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy01",
+    "field": "strDesc",
+    "en": "[us] [is] feeling empowered.",
+    "zh": "[us]觉得自己能当家作主。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy02",
+    "field": "strDesc",
+    "en": "[us] [feels] in control of [us-pos] destiny.",
+    "zh": "[us]感到[us-pos]命运掌握在自己手里。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy03",
+    "field": "strDesc",
+    "en": "[us] [has] impositions and leeway in equal measure.",
+    "zh": "[us]有些事能自己做主，有些事得听别人的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy04",
+    "field": "strDesc",
+    "en": "[us] [wishes] people would stop nagging [us-obj].",
+    "zh": "[us]希望别人别再对[us-obj]唠叨个没完。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy05",
+    "field": "strDesc",
+    "en": "[us] [feels] oppressed.",
+    "zh": "[us]觉得处处受人压制。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood01",
+    "field": "strDesc",
+    "en": "[us] [has] normal blood volume.",
+    "zh": "[us]的血容量正常。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood02",
+    "field": "strDesc",
+    "en": "[us] [has] minor blood loss, affecting [us-pos] activities somewhat.",
+    "zh": "[us]有少量失血，[us-pos]行动受到了一些影响。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood03",
+    "field": "strDesc",
+    "en": "[us] [has] lost a lot of blood, and will likely need hospital care soon.",
+    "zh": "[us]大量失血，可能很快就得去医院。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood04",
+    "field": "strDesc",
+    "en": "[us] died of blood loss.",
+    "zh": "[us]因失血过多而死亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink01",
+    "field": "strDesc",
+    "en": "[us] [has] never drunk blood.",
+    "zh": "[us]从未喝过血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink02",
+    "field": "strDesc",
+    "en": "[us] [drinks] blood on occasion.",
+    "zh": "[us]偶尔喝血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink03",
+    "field": "strDesc",
+    "en": "[us] [dabbles] in blood tasting.",
+    "zh": "[us]偶尔会品尝鲜血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink04",
+    "field": "strDesc",
+    "en": "[us] frequently [savors] a good blood vintage.",
+    "zh": "[us]常常细品年份上佳的血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp01",
+    "field": "strDesc",
+    "en": "[us] froze to death.",
+    "zh": "[us]已经冻死了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp02",
+    "field": "strDesc",
+    "en": "[us] [has] severe hypothermia.",
+    "zh": "[us]出现了重度低体温症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp03",
+    "field": "strDesc",
+    "en": "[us] [has] moderate hypothermia.",
+    "zh": "[us]出现了中度低体温症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp04",
+    "field": "strDesc",
+    "en": "[us] [is] feeling cold.",
+    "zh": "[us]觉得冷。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp05",
+    "field": "strDesc",
+    "en": "[us] [is] warm.",
+    "zh": "[us]觉得暖和。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp06",
+    "field": "strDesc",
+    "en": "[us] [is] overheating.",
+    "zh": "[us]体温过高。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp07",
+    "field": "strDesc",
+    "en": "[us] [is] suffering from heat exhaustion.",
+    "zh": "[us]出现了热衰竭。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp08",
+    "field": "strDesc",
+    "en": "[us] [is] dizzy with heat stroke.",
+    "zh": "[us]因热射病而头晕。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp09",
+    "field": "strDesc",
+    "en": "[us] [is] suffering organ failure due to heat stroke.",
+    "zh": "[us]正因热射病出现器官衰竭。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTempFatal",
+    "field": "strDesc",
+    "en": "[us] suffered organ failure due to heat stroke.",
+    "zh": "[us]因热射病导致器官衰竭。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning01",
+    "field": "strDesc",
+    "en": "[us] [feels] vaguely unwell and flushed.",
+    "zh": "[us]隐隐觉得不舒服，脸也有些发烫。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning02",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing mild hypercapnia.",
+    "zh": "[us]出现了轻度高碳酸血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning02a",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing mild hypercapnia.",
+    "zh": "[us]出现了轻度高碳酸血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning03",
+    "field": "strDesc",
+    "en": "[us] [is] suffering from moderate hypercapnia.",
+    "zh": "[us]出现了中度高碳酸血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning04",
+    "field": "strDesc",
+    "en": "[us] [is] suffering advanced impacts of hypercapnia.",
+    "zh": "[us]的高碳酸血症进一步恶化了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning05",
+    "field": "strDesc",
+    "en": "[us] [is] dizzy with carbon hypercapnia.",
+    "zh": "[us]因高碳酸血症而头晕。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning06",
+    "field": "strDesc",
+    "en": "[us] [is] suffering muscle tremors and [us-pos] body [is] shutting down due to hypercapnia.",
+    "zh": "[us]因高碳酸血症出现肌肉震颤，[us-pos]身体机能正在衰竭。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoning07",
+    "field": "strDesc",
+    "en": "[us] [is] asphyxiating due to hypercapnia.",
+    "zh": "[us]正因高碳酸血症而窒息。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoningFatal",
+    "field": "strDesc",
+    "en": "[us] [has] asphyxiated due to hypercapnia.",
+    "zh": "[us]因高碳酸血症窒息身亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning01",
+    "field": "strDesc",
+    "en": "[us] [feels] vaguely unwell and flushed.",
+    "zh": "[us]隐隐觉得不舒服，脸也有些发烫。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning02",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing mild hypercapnia.",
+    "zh": "[us]出现了轻度高碳酸血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning02a",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing mild hypercapnia.",
+    "zh": "[us]出现了轻度高碳酸血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning03",
+    "field": "strDesc",
+    "en": "[us] [is] suffering from moderate hypercapnia.",
+    "zh": "[us]出现了中度高碳酸血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning04",
+    "field": "strDesc",
+    "en": "[us] [is] suffering advanced impacts of hypercapnia.",
+    "zh": "[us]的高碳酸血症进一步恶化了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning05",
+    "field": "strDesc",
+    "en": "[us] [is] dizzy with carbon hypercapnia.",
+    "zh": "[us]因高碳酸血症而头晕。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning06",
+    "field": "strDesc",
+    "en": "[us] [is] suffering muscle tremors and [us-pos] body [is] shutting down due to hypercapnia.",
+    "zh": "[us]因高碳酸血症出现肌肉震颤，[us-pos]身体机能正在衰竭。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning07",
+    "field": "strDesc",
+    "en": "[us] [is] asphyxiating due to hypercapnia.",
+    "zh": "[us]正因高碳酸血症而窒息。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2PoisoningFatal",
+    "field": "strDesc",
+    "en": "[us] [has] asphyxiated due to hypercapnia.",
+    "zh": "[us]因高碳酸血症窒息身亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcH2SO4Poisoning01",
+    "field": "strDesc",
+    "en": "[us] [feels] that the acidic air stings [us-pos] eyes and throat.",
+    "zh": "[us]感觉空气中的酸雾刺痛了[us-pos]眼睛和喉咙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcH2SO4Poisoning02",
+    "field": "strDesc",
+    "en": "[us] [feels] that the acidic air is burning [us-pos] eyes and throat.",
+    "zh": "[us]感觉酸雾正在灼伤[us-pos]眼睛和喉咙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcH2SO4Poisoning03",
+    "field": "strDesc",
+    "en": "[us] [has] suffered lethal acidic burning of [us-pos] skin, eyes, and throat. Death is imminent.",
+    "zh": "[us]遭到酸雾侵蚀，[us-pos]皮肤、眼睛和喉咙受到致命灼伤，已命在旦夕。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcNH3Poisoning01",
+    "field": "strDesc",
+    "en": "[us] [feels] that the astringent air stings [us-pos] skin, eyes, and throat.",
+    "zh": "[us]感觉空气中的刺激性气体刺痛了[us-pos]皮肤、眼睛和喉咙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcNH3Poisoning02",
+    "field": "strDesc",
+    "en": "[us] [feels] that the astringent air is burning [us-pos], skin, eyes, and throat.",
+    "zh": "[us]感觉刺激性气体正在灼伤[us-pos]皮肤、眼睛和喉咙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcNH3Poisoning03",
+    "field": "strDesc",
+    "en": "[us] [has] suffered lethal astringent burning of [us-pos] skin, eyes, and throat. Death is imminent.",
+    "zh": "[us]接触了刺激性气体，[us-pos]皮肤、眼睛和喉咙受到致命灼伤，已命在旦夕。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSmokePoisoning01",
+    "field": "strDesc",
+    "en": "[us] [feels] that the smokey air stings [us-pos] skin, eyes, and throat.",
+    "zh": "[us]感觉烟雾刺痛了[us-pos]皮肤、眼睛和喉咙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSmokePoisoning02",
+    "field": "strDesc",
+    "en": "[us] [feels] that the smokey air is burning [us-pos], skin, eyes, and throat.",
+    "zh": "[us]感觉烟雾正在灼伤[us-pos]皮肤、眼睛和喉咙。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSmokePoisoning03",
+    "field": "strDesc",
+    "en": "[us] [has] suffered lethal smoke inhalation of [us-pos] skin, eyes, and throat. Death is imminent.",
+    "zh": "[us]吸入了致命浓烟，[us-pos]皮肤、眼睛和喉咙也已受损，眼看就要没命了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact01",
+    "field": "strDesc",
+    "en": "[us] [feels] like the center of attention.",
+    "zh": "[us]觉得自己是众人瞩目的焦点。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact02",
+    "field": "strDesc",
+    "en": "[us] [has] a social life.",
+    "zh": "[us]有自己的社交圈。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact03",
+    "field": "strDesc",
+    "en": "[us] [is] unremarkably social.",
+    "zh": "[us]和别人来往不多不少。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact04",
+    "field": "strDesc",
+    "en": "[us] [isn't] saying much to anyone.",
+    "zh": "[us]和谁都不怎么说话。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact05",
+    "field": "strDesc",
+    "en": "[us] [wishes] someone would talk to [us-obj].",
+    "zh": "[us]希望有人能陪[us-obj]说说话。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate01",
+    "field": "strDesc",
+    "en": "[us] [has] a fully-evacuated rectum.",
+    "zh": "[us]的直肠已完全排空。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate02",
+    "field": "strDesc",
+    "en": "[us] [has] the urge to defecate.",
+    "zh": "[us]有了便意。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate03",
+    "field": "strDesc",
+    "en": "[us] [has] to defecate urgently.",
+    "zh": "[us]急需上厕所大便。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate04",
+    "field": "strDesc",
+    "en": "[us] [is] straining to avoid defecating.",
+    "zh": "[us]正拼命忍住便意。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate05",
+    "field": "strDesc",
+    "en": "[us] [has] fecal impaction.",
+    "zh": "[us]出现了粪便嵌塞。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance01",
+    "field": "strDesc",
+    "en": "[us] [is] unburdened by what [us-contractIs] carrying.",
+    "zh": "[us]觉得[us-subj]带的东西一点也不重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance02",
+    "field": "strDesc",
+    "en": "[us] [is] carrying a moderate load, and [us-pos] movement rate is slower. [us] also [fatigues] faster.",
+    "zh": "[us]背着些东西，[us-pos]移动速度有所下降。[us]也更容易疲劳了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance03",
+    "field": "strDesc",
+    "en": "[us] [is] carrying a heavy load, and [us-pos] movement rate is much slower. [us] also [fatigues] much faster.",
+    "zh": "[us]负重很大，[us-pos]移动速度大幅下降。[us]也比平时更容易疲劳。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance04",
+    "field": "strDesc",
+    "en": "[us] [is] carrying too much weight, and unable to move.",
+    "zh": "[us]带的东西太重，已经迈不开步了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem01",
+    "field": "strDesc",
+    "en": "[us] [feels] like a celebrity.",
+    "zh": "[us]觉得自己像个名人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem02",
+    "field": "strDesc",
+    "en": "[us] [feels] liked by others.",
+    "zh": "[us]觉得自己挺招人喜欢的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem03",
+    "field": "strDesc",
+    "en": "[us] [feels] like another face in the crowd.",
+    "zh": "[us]觉得自己只是芸芸众生中的一员。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem04",
+    "field": "strDesc",
+    "en": "[us] [doesn't] feel respected by others.",
+    "zh": "[us]觉得别人不尊重自己。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem05",
+    "field": "strDesc",
+    "en": "[us] [feels] humiliated.",
+    "zh": "[us]觉得受了羞辱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily01",
+    "field": "strDesc",
+    "en": "[us] [feels] a powerful, familial bond.",
+    "zh": "[us]感受到家人般的深厚情谊。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily02",
+    "field": "strDesc",
+    "en": "[us] [feels] that there are others watching out for [us-obj].",
+    "zh": "[us]觉得有人在照顾[us-obj]。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily03",
+    "field": "strDesc",
+    "en": "[us] [is] feeling nostalgic for family and belonging.",
+    "zh": "[us]怀念和家人在一起时的归属感。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily04",
+    "field": "strDesc",
+    "en": "[us] [feels] a bit disconnected from others.",
+    "zh": "[us]觉得和周围人有些疏远。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily05",
+    "field": "strDesc",
+    "en": "[us] [feels] like an outcast.",
+    "zh": "[us]觉得自己被大家排斥了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue01",
+    "field": "strDesc",
+    "en": "[us] [is] fully rested.",
+    "zh": "[us]已经休息好了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue02",
+    "field": "strDesc",
+    "en": "[us] [is] winded.",
+    "zh": "[us]累得气喘吁吁。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue03",
+    "field": "strDesc",
+    "en": "[us] [is] fatigued from prolonged exertion.",
+    "zh": "[us]长时间出力，已经累了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue04",
+    "field": "strDesc",
+    "en": "[us] [is] nearing [us-pos] physical limits.",
+    "zh": "[us]快到[us-pos]体力极限了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue05",
+    "field": "strDesc",
+    "en": "[us] [is] too exhausted to move.",
+    "zh": "[us]累得动弹不得。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood01",
+    "field": "strDesc",
+    "en": "[us] [is] well-fed.",
+    "zh": "[us]吃得好，营养充足。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood02",
+    "field": "strDesc",
+    "en": "[us] [is] sufficiently fed.",
+    "zh": "[us]吃得还算够。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood03",
+    "field": "strDesc",
+    "en": "[us] [is] malnourished.",
+    "zh": "[us]营养不良。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood04",
+    "field": "strDesc",
+    "en": "[us] [is] wasting away.",
+    "zh": "[us]正在日渐消瘦。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood05",
+    "field": "strDesc",
+    "en": "[us] [has] starved to death.",
+    "zh": "[us]已经饿死了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav01",
+    "field": "strDesc",
+    "en": "[us] [is] in micro gravity.",
+    "zh": "[us]处于微重力环境。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav02",
+    "field": "strDesc",
+    "en": "[us] [is] in normal gravity.",
+    "zh": "[us]处于正常重力环境。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav03",
+    "field": "strDesc",
+    "en": "[us] [is] at risk of G-induced loss of consciousness.",
+    "zh": "[us]可能因过载而失去意识。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav04",
+    "field": "strDesc",
+    "en": "[us] [is] being crushed by gravitic forces.",
+    "zh": "[us]正承受巨大的重力挤压。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav05",
+    "field": "strDesc",
+    "en": "[us] [is] being lethally crushed by gravitic forces.",
+    "zh": "[us]正承受致命的重力挤压。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration01",
+    "field": "strDesc",
+    "en": "[us] [has] slaked thirst.",
+    "zh": "[us]喝足了水，已经不渴了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration02",
+    "field": "strDesc",
+    "en": "[us] [is] thirsty.",
+    "zh": "[us]口渴了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration03",
+    "field": "strDesc",
+    "en": "[us] [is] weak with thirst.",
+    "zh": "[us]渴得浑身没力气。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration04",
+    "field": "strDesc",
+    "en": "[us] [is] dying of thirst.",
+    "zh": "[us]快渴死了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration05",
+    "field": "strDesc",
+    "en": "[us] died of dehydration.",
+    "zh": "[us]因脱水而死亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene01",
+    "field": "strDesc",
+    "en": "[us] [is] well-groomed.",
+    "zh": "[us]把自己收拾得干净利落。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene02",
+    "field": "strDesc",
+    "en": "[us] could use some freshening up.",
+    "zh": "[us]该洗漱一下了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene03",
+    "field": "strDesc",
+    "en": "[us] [looks] messy and smells bad.",
+    "zh": "[us]看起来邋里邋遢，身上还有股臭味。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene04",
+    "field": "strDesc",
+    "en": "[us] [has] a body that is an assault on the senses.",
+    "zh": "[us]浑身又脏又臭，实在让人受不了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection01",
+    "field": "strDesc",
+    "en": "[us] [has] a healthy immune system.",
+    "zh": "[us]的免疫系统很健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection02",
+    "field": "strDesc",
+    "en": "[us] [is] fighting off an infection.",
+    "zh": "[us]正在抵抗感染。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection03",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing [us-pos] whole body in an inflammatory, potentially fatal state.",
+    "zh": "[us]出现了全身性炎症反应，可能危及[us-pos]生命。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection04",
+    "field": "strDesc",
+    "en": "[us] died of septicemia.",
+    "zh": "[us]死于败血症。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy01",
+    "field": "strDesc",
+    "en": "[us] [feels] a sense of deep intimacy with others.",
+    "zh": "[us]觉得和别人十分亲密。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy02",
+    "field": "strDesc",
+    "en": "[us] [feels] a connection with others.",
+    "zh": "[us]觉得自己和别人有了联系。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy03",
+    "field": "strDesc",
+    "en": "[us] [has] no intimate needs right now.",
+    "zh": "[us]眼下不需要亲密接触。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy04",
+    "field": "strDesc",
+    "en": "[us] [is] searching for intimacy.",
+    "zh": "[us]在寻求亲密关系。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy05",
+    "field": "strDesc",
+    "en": "[us] [is] desperate for intimacy.",
+    "zh": "[us]迫切渴望亲密关系。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning01",
+    "field": "strDesc",
+    "en": "[us] [feels] [us-pos] dreams are in sync with reality.",
+    "zh": "[us]觉得[us-pos]梦想与现实相符。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning02",
+    "field": "strDesc",
+    "en": "[us] [feels] like the world makes sense.",
+    "zh": "[us]觉得世事都合乎情理。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning03",
+    "field": "strDesc",
+    "en": "[us] [is] going through the motions.",
+    "zh": "[us]只是在按部就班地过日子。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning04",
+    "field": "strDesc",
+    "en": "[us] [is] feeling unfulfilled.",
+    "zh": "[us]觉得生活空虚。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning05",
+    "field": "strDesc",
+    "en": "[us] [feels] as if nothing matters anymore.",
+    "zh": "[us]觉得一切都失去了意义。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga01",
+    "field": "strDesc",
+    "en": "[us] [feels] nothing existentially special.",
+    "zh": "[us]觉得自己的存在没什么特别的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga02",
+    "field": "strDesc",
+    "en": "[us] [feels] connected to something cosmic.",
+    "zh": "[us]觉得自己和宇宙中的某种存在有了联系。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga03",
+    "field": "strDesc",
+    "en": "[us] [feels] like something is stirring.",
+    "zh": "[us]感觉有什么东西在蠢蠢欲动。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga04",
+    "field": "strDesc",
+    "en": "[us] [feels] watched.",
+    "zh": "[us]感觉自己正被监视。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga05",
+    "field": "strDesc",
+    "en": "[us] ominously [feels] that something is coming for [us-obj].",
+    "zh": "[us]有种不祥的预感，觉得有什么东西正冲着[us-obj]来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga06",
+    "field": "strDesc",
+    "en": "[us] [feels] like a predator is about to pounce.",
+    "zh": "[us]觉得有头猛兽随时会扑上来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcOxygen02",
+    "field": "strDesc",
+    "en": "[us] [is] suffering from hypoxia.",
+    "zh": "[us]出现了缺氧症状。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcOxygen03",
+    "field": "strDesc",
+    "en": "[us] [is] suffering from critical hypoxia.",
+    "zh": "[us]缺氧严重，情况危急。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcOxygen04",
+    "field": "strDesc",
+    "en": "[us] [has] asphyxiated.",
+    "zh": "[us]已经窒息身亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain00",
+    "field": "strDesc",
+    "en": "[us] [is] not experiencing any pain.",
+    "zh": "[us]一点也不觉得疼。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain01",
+    "field": "strDesc",
+    "en": "[us] [is] noticing slight pain.",
+    "zh": "[us]隐约感觉到一点疼。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain02",
+    "field": "strDesc",
+    "en": "[us] [is] in minor pain.",
+    "zh": "[us]有些疼。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain03",
+    "field": "strDesc",
+    "en": "[us] [is] in severe pain.",
+    "zh": "[us]正忍受着剧痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain04",
+    "field": "strDesc",
+    "en": "[us] passed out from unbearable pain.",
+    "zh": "[us]痛得昏了过去。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting00",
+    "field": "strDesc",
+    "en": "[us] [has] bad piloting skills.",
+    "zh": "[us]驾驶技术很差。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting01",
+    "field": "strDesc",
+    "en": "[us] [has] below average piloting skills.",
+    "zh": "[us]驾驶技术低于平均水平。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting02",
+    "field": "strDesc",
+    "en": "[us] [has] average piloting skills.",
+    "zh": "[us]驾驶技术一般。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting03",
+    "field": "strDesc",
+    "en": "[us] [has] good piloting skills.",
+    "zh": "[us]驾驶技术不错。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting04",
+    "field": "strDesc",
+    "en": "[us] [has] excellent piloting skills.",
+    "zh": "[us]驾驶技术十分出色。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison01",
+    "field": "strDesc",
+    "en": "[us] [has] no poison in [us-pos] system.",
+    "zh": "[us]没有中毒，[us-pos]体内没有毒素。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison02",
+    "field": "strDesc",
+    "en": "[us] [has] minor poisoning.",
+    "zh": "[us]轻微中毒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison03",
+    "field": "strDesc",
+    "en": "[us] [has] moderate poisoning.",
+    "zh": "[us]中度中毒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison04",
+    "field": "strDesc",
+    "en": "[us] [has] severe poisoning.",
+    "zh": "[us]严重中毒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison05",
+    "field": "strDesc",
+    "en": "[us] [was] poisoned to death.",
+    "zh": "[us]中毒身亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy01",
+    "field": "strDesc",
+    "en": "[us] [has] all the personal space [us-subj] [needs].",
+    "zh": "[us]有充足的私人空间，完全能满足[us-subj]的需要。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy02",
+    "field": "strDesc",
+    "en": "[us] [has] personal space to [us-reflexive].",
+    "zh": "[us]有一片只属于[us-reflexive]的私人空间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy03",
+    "field": "strDesc",
+    "en": "[us] [has] enough personal space.",
+    "zh": "[us]有足够的私人空间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy04",
+    "field": "strDesc",
+    "en": "[us] [needs] more personal space.",
+    "zh": "[us]需要更多私人空间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy05",
+    "field": "strDesc",
+    "en": "[us] [feels] like [us-contractIs] a sardine in a can.",
+    "zh": "[us]觉得[us-subj]就像被挤在罐头里的沙丁鱼。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad01",
+    "field": "strDesc",
+    "en": "[us] [has] a normal level of radiation exposure.",
+    "zh": "[us]所受的辐射剂量处于正常水平。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad02",
+    "field": "strDesc",
+    "en": "[us] [has] an elevated level of radiation exposure.",
+    "zh": "[us]所受的辐射剂量偏高。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad03",
+    "field": "strDesc",
+    "en": "[us] [has] a dangerous level of radiation exposure.",
+    "zh": "[us]所受的辐射剂量已达危险水平。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad04",
+    "field": "strDesc",
+    "en": "[us] [has] a life-threatening level of radiation exposure.",
+    "zh": "[us]所受的辐射剂量已危及生命。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad05",
+    "field": "strDesc",
+    "en": "[us] [has] a lethal level of radiation exposure.",
+    "zh": "[us]已受到致死剂量的辐射。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad06",
+    "field": "strDesc",
+    "en": "[us] will die of radiation exposure soon.",
+    "zh": "[us]很快就会因辐射而死。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety01",
+    "field": "strDesc",
+    "en": "[us] [is] feeling hungry.",
+    "zh": "[us]觉得饿了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety02",
+    "field": "strDesc",
+    "en": "[us] [is] sated.",
+    "zh": "[us]吃饱了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety03",
+    "field": "strDesc",
+    "en": "[us] [is] feeling stuffed, and can't eat any more.",
+    "zh": "[us]吃撑了，再也吃不下了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety04",
+    "field": "strDesc",
+    "en": "[us] [is] sick from feeling too full.",
+    "zh": "[us]吃得太饱，胃里直犯恶心。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity01",
+    "field": "strDesc",
+    "en": "[us] [is] feeling calm.",
+    "zh": "[us]心情平静。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity02",
+    "field": "strDesc",
+    "en": "[us] [is] keeping [us-pos] composure.",
+    "zh": "[us]仍保持着[us-pos]一贯的镇定。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity03",
+    "field": "strDesc",
+    "en": "[us] [has] a handle on [us-pos] fears.",
+    "zh": "[us]能控制住[us-pos]恐惧。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity04",
+    "field": "strDesc",
+    "en": "[us] [is] feeling anxious.",
+    "zh": "[us]感到焦虑。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity05",
+    "field": "strDesc",
+    "en": "[us] [is] terrified.",
+    "zh": "[us]吓坏了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect01",
+    "field": "strDesc",
+    "en": "[us] [radiates] inner strength.",
+    "zh": "[us]浑身透着一股内在的力量。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect02",
+    "field": "strDesc",
+    "en": "[us] [feels] confident in [us-reflexive].",
+    "zh": "[us]对[us-reflexive]充满信心。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect03",
+    "field": "strDesc",
+    "en": "[us] [feels] [us-subj] [is] competent.",
+    "zh": "[us]觉得[us-subj]能胜任。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect04",
+    "field": "strDesc",
+    "en": "[us] [has] doubts in [us-reflexive].",
+    "zh": "[us]对[us-reflexive]心存疑虑。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect05",
+    "field": "strDesc",
+    "en": "[us] [feels] worthless.",
+    "zh": "[us]觉得自己一文不值。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep00",
+    "field": "strDesc",
+    "en": "[us] [is] very well-rested.",
+    "zh": "[us]休息得很好，神清气爽。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep01",
+    "field": "strDesc",
+    "en": "[us] [is] adequately rested.",
+    "zh": "[us]休息得还算充分。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep02",
+    "field": "strDesc",
+    "en": "[us] [is] tired and ready for sleep after being awake all day.",
+    "zh": "[us]醒了一整天，已经累得想睡觉了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep03",
+    "field": "strDesc",
+    "en": "[us] [is] drowsy as if [us-contractHas] pulled an all-nighter.",
+    "zh": "[us]昏昏欲睡，好像[us-subj]刚熬了个通宵。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep04",
+    "field": "strDesc",
+    "en": "[us] [is] weary from severe lack of sleep, and probably hallucinating.",
+    "zh": "[us]严重缺觉，疲惫不堪，可能已经出现了幻觉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep05",
+    "field": "strDesc",
+    "en": "[us] [is] blacking-out from lack of sleep.",
+    "zh": "[us]缺觉缺得快要昏过去了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleepComfort01",
+    "field": "strDesc",
+    "en": "[us] [is] too uncomfortable to sleep.",
+    "zh": "[us]浑身难受，睡不着觉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleepComfort02",
+    "field": "strDesc",
+    "en": "[us] [is] comfortable enough to sleep.",
+    "zh": "[us]感觉还算舒服，能睡着。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleepCycleAwake",
+    "field": "strDesc",
+    "en": "[us] [is] in [us-pos] circadian activity period.",
+    "zh": "[us]正处于[us-pos]生物钟的活动期。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleepCycleRest",
+    "field": "strDesc",
+    "en": "[us] [is] in [us-pos] circadian resting period.",
+    "zh": "[us]正处于[us-pos]生物钟的休息期。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble",
+    "field": "strDesc",
+    "en": "[us] [is] training to overcome being Feeble.",
+    "zh": "[us]正在锻炼，努力摆脱体弱的状态。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble01",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 1%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble05",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 5%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble10",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 10%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble25",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 25%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble50",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 50%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble75",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 75%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble85",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 85%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble90",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 90%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble95",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 95%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble98",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 98%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble99",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Feeble over 99%.",
+    "zh": "[us]的“克服体弱”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training to overcome being Feeble to 100%!",
+    "zh": "干得漂亮！[us]的“克服体弱”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit",
+    "field": "strDesc",
+    "en": "[us] [is] training to become Fit.",
+    "zh": "[us]正在锻炼，希望身体更健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 1%.",
+    "zh": "[us]的“增强体能”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 5%.",
+    "zh": "[us]的“增强体能”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 10%.",
+    "zh": "[us]的“增强体能”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 25%.",
+    "zh": "[us]的“增强体能”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 50%.",
+    "zh": "[us]的“增强体能”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 75%.",
+    "zh": "[us]的“增强体能”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 85%.",
+    "zh": "[us]的“增强体能”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 90%.",
+    "zh": "[us]的“增强体能”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 95%.",
+    "zh": "[us]的“增强体能”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 98%.",
+    "zh": "[us]的“增强体能”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Fit over 99%.",
+    "zh": "[us]的“增强体能”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Fit to 100%.",
+    "zh": "干得漂亮！[us]的“增强体能”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong",
+    "field": "strDesc",
+    "en": "[us] [is] training to become Strong.",
+    "zh": "[us]正在锻炼，希望变得更强壮。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 1%.",
+    "zh": "[us]的“增强力量”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 5%.",
+    "zh": "[us]的“增强力量”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 10%.",
+    "zh": "[us]的“增强力量”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 25%.",
+    "zh": "[us]的“增强力量”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 50%.",
+    "zh": "[us]的“增强力量”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 75%.",
+    "zh": "[us]的“增强力量”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 85%.",
+    "zh": "[us]的“增强力量”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 90%.",
+    "zh": "[us]的“增强力量”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 95%.",
+    "zh": "[us]的“增强力量”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 98%.",
+    "zh": "[us]的“增强力量”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Strong over 99%.",
+    "zh": "[us]的“增强力量”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Strong to 100%!",
+    "zh": "干得漂亮！[us]的“增强力量”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit",
+    "field": "strDesc",
+    "en": "[us] [is] training to overcome being Unfit.",
+    "zh": "[us]正在努力锻炼，改善体能不足的问题。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit01",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 1%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit05",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 5%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit10",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 10%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit25",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 25%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit50",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 50%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit75",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 75%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit85",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 85%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit90",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 90%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit95",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 95%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit98",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 98%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit99",
+    "field": "strDesc",
+    "en": "[us] [has] trained overcoming Unfit over 99%.",
+    "zh": "[us]的“改善体能不足”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training to overcome being Unfit to 100%!",
+    "zh": "干得漂亮！[us]的“改善体能不足”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in business admin.",
+    "zh": "[us]正在接受商业管理训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 1%.",
+    "zh": "[us]的“商业管理”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 5%.",
+    "zh": "[us]的“商业管理”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 10%.",
+    "zh": "[us]的“商业管理”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 25%.",
+    "zh": "[us]的“商业管理”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 50%.",
+    "zh": "[us]的“商业管理”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 75%.",
+    "zh": "[us]的“商业管理”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 85%.",
+    "zh": "[us]的“商业管理”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 90%.",
+    "zh": "[us]的“商业管理”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 95%.",
+    "zh": "[us]的“商业管理”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 98%.",
+    "zh": "[us]的“商业管理”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Business Admin over 99%.",
+    "zh": "[us]的“商业管理”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Business Admin to 100%!",
+    "zh": "干得漂亮！[us]的“商业管理”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in construction.",
+    "zh": "[us]正在接受建筑施工训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 1%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 5%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 10%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 25%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 50%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 75%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 85%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 90%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 95%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 98%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Construction Engineering over 99%.",
+    "zh": "[us]的“建筑施工”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Construction Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“建筑施工”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in civil engineering.",
+    "zh": "[us]正在接受土木工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 1%.",
+    "zh": "[us]的“土木工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 5%.",
+    "zh": "[us]的“土木工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 10%.",
+    "zh": "[us]的“土木工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 25%.",
+    "zh": "[us]的“土木工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 50%.",
+    "zh": "[us]的“土木工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 75%.",
+    "zh": "[us]的“土木工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 85%.",
+    "zh": "[us]的“土木工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 90%.",
+    "zh": "[us]的“土木工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 95%.",
+    "zh": "[us]的“土木工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 98%.",
+    "zh": "[us]的“土木工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Civil Engineering over 99%.",
+    "zh": "[us]的“土木工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Civil Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“土木工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in combat engineering.",
+    "zh": "[us]正在接受战地工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 1%.",
+    "zh": "[us]的“战地工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 5%.",
+    "zh": "[us]的“战地工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 10%.",
+    "zh": "[us]的“战地工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 25%.",
+    "zh": "[us]的“战地工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 50%.",
+    "zh": "[us]的“战地工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 75%.",
+    "zh": "[us]的“战地工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 85%.",
+    "zh": "[us]的“战地工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 90%.",
+    "zh": "[us]的“战地工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 95%.",
+    "zh": "[us]的“战地工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 98%.",
+    "zh": "[us]的“战地工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Combat Engineering over 99%.",
+    "zh": "[us]的“战地工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Combat Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“战地工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in electrical engineering.",
+    "zh": "[us]正在接受电气工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 1%.",
+    "zh": "[us]的“电气工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 5%.",
+    "zh": "[us]的“电气工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 10%.",
+    "zh": "[us]的“电气工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 25%.",
+    "zh": "[us]的“电气工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 50%.",
+    "zh": "[us]的“电气工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 75%.",
+    "zh": "[us]的“电气工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 85%.",
+    "zh": "[us]的“电气工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 90%.",
+    "zh": "[us]的“电气工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 95%.",
+    "zh": "[us]的“电气工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 98%.",
+    "zh": "[us]的“电气工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Elec. Engineering over 99%.",
+    "zh": "[us]的“电气工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Elec. Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“电气工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in excavation.",
+    "zh": "[us]正在接受太空采矿训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 1%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 5%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 10%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 25%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 50%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 75%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 85%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 90%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 95%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 98%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Excavation over 99%.",
+    "zh": "[us]的“太空采矿”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Excavation to 100%!",
+    "zh": "干得漂亮！[us]的“太空采矿”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in mechanical engineering.",
+    "zh": "[us]正在接受机械工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 1%.",
+    "zh": "[us]的“机械工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 5%.",
+    "zh": "[us]的“机械工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 10%.",
+    "zh": "[us]的“机械工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 25%.",
+    "zh": "[us]的“机械工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 50%.",
+    "zh": "[us]的“机械工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 75%.",
+    "zh": "[us]的“机械工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 85%.",
+    "zh": "[us]的“机械工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 90%.",
+    "zh": "[us]的“机械工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 95%.",
+    "zh": "[us]的“机械工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 98%.",
+    "zh": "[us]的“机械工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Mech. Engineering over 99%.",
+    "zh": "[us]的“机械工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Mech. Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“机械工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in robotics engineering.",
+    "zh": "[us]正在接受机器人工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 1%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 5%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 10%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 25%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 50%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 75%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 85%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 90%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 95%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 98%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Robotics Engineering over 99%.",
+    "zh": "[us]的“机器人工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Robotics Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“机器人工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in software engineering.",
+    "zh": "[us]正在接受软件工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 1%.",
+    "zh": "[us]的“软件工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 5%.",
+    "zh": "[us]的“软件工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 10%.",
+    "zh": "[us]的“软件工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 25%.",
+    "zh": "[us]的“软件工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 50%.",
+    "zh": "[us]的“软件工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 75%.",
+    "zh": "[us]的“软件工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 85%.",
+    "zh": "[us]的“软件工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 90%.",
+    "zh": "[us]的“软件工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 95%.",
+    "zh": "[us]的“软件工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 98%.",
+    "zh": "[us]的“软件工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Software Engineering over 99%.",
+    "zh": "[us]的“软件工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Software Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“软件工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in spaceship engineering.",
+    "zh": "[us]正在接受飞船工程训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 1%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 5%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 10%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 25%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 50%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 75%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 85%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 90%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 95%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 98%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Spaceship Engineering over 99%.",
+    "zh": "[us]的“飞船工程”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Spaceship Engineering to 100%!",
+    "zh": "干得漂亮！[us]的“飞船工程”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in hacking.",
+    "zh": "[us]正在接受黑客技术训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 1%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 5%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 10%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 25%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 50%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 75%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 85%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 90%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 95%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 98%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Hacking over 99%.",
+    "zh": "[us]的“黑客技术”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Hacking to 100%!",
+    "zh": "干得漂亮！[us]的“黑客技术”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in EVA Suit Ops.",
+    "zh": "[us]正在接受舱外服操作训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit01",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 1%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit05",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 5%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit10",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 10%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit25",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 25%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit50",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 50%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit75",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 75%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit85",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 85%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit90",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 90%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit95",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 95%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit98",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 98%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit99",
+    "field": "strDesc",
+    "en": "[us] [has] trained EVA Suit Ops over 99%.",
+    "zh": "[us]的“舱外服操作”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training EVA Suit Ops to 100%!",
+    "zh": "干得漂亮！[us]的“舱外服操作”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in Armed Melee Combat.",
+    "zh": "[us]正在接受持械格斗训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 1%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 5%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 10%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 25%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 50%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 75%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 85%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 90%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 95%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 98%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Armed Melee Combat over 99%.",
+    "zh": "[us]的“持械格斗”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Armed Melee Combat to 100%!",
+    "zh": "干得漂亮！[us]的“持械格斗”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed",
+    "field": "strDesc",
+    "en": "[us] [is] training to become skilled in Unarmed Melee Combat.",
+    "zh": "[us]正在接受徒手格斗训练，努力掌握这门技能。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed01",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 1%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 1%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed05",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 5%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 5%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed10",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 10%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 10%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed25",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 25%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 25%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed50",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 50%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 50%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed75",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 75%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 75%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed85",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 85%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 85%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed90",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 90%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 90%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed95",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 95%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 95%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed98",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 98%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 98%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed99",
+    "field": "strDesc",
+    "en": "[us] [has] trained Unarmed Melee Combat over 99%.",
+    "zh": "[us]的“徒手格斗”训练进度已超过 99%。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed100",
+    "field": "strDesc",
+    "en": "Well done! [us] [has] completed training Unarmed Melee Combat to 100%!",
+    "zh": "干得漂亮！[us]的“徒手格斗”训练进度已达 100%！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird01",
+    "field": "strDesc",
+    "en": "[us] [feels] there is a rational explanation for everything.",
+    "zh": "[us]相信一切都有合理的解释。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird02",
+    "field": "strDesc",
+    "en": "[us] [makes] allowances for certain superstitions.",
+    "zh": "[us]对某些迷信说法也信上几分。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird03",
+    "field": "strDesc",
+    "en": "[us] [is] paranoid of unseen forces constantly.",
+    "zh": "[us]总是疑心有看不见的力量在作祟。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird04",
+    "field": "strDesc",
+    "en": "[us] [has] split from the whole program.",
+    "zh": "[us]已彻底脱离现实。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlood02",
+    "field": "strDesc",
+    "en": "[us] [has] minor bleeding from this wound.",
+    "zh": "[us]的这处伤口有少量出血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlood03",
+    "field": "strDesc",
+    "en": "[us] [has] moderate bleeding from this wound.",
+    "zh": "[us]的这处伤口有中度出血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlood04",
+    "field": "strDesc",
+    "en": "[us] [has] severe bleeding from this wound.",
+    "zh": "[us]的这处伤口正在大量出血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt02",
+    "field": "strDesc",
+    "en": "[us] [has] minor bruising.",
+    "zh": "[us]有轻微瘀伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt02a",
+    "field": "strDesc",
+    "en": "[us] [has] minor bruising.",
+    "zh": "[us]有轻微瘀伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt02b",
+    "field": "strDesc",
+    "en": "[us] [has] minor bruising.",
+    "zh": "[us]有轻微瘀伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt03",
+    "field": "strDesc",
+    "en": "[us] [has] severe bruising.",
+    "zh": "[us]有严重瘀伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt03a",
+    "field": "strDesc",
+    "en": "[us] [has] severe bruising.",
+    "zh": "[us]有严重瘀伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt03b",
+    "field": "strDesc",
+    "en": "[us] [has] severe bruising.",
+    "zh": "[us]有严重瘀伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt04",
+    "field": "strDesc",
+    "en": "[us] is broken.",
+    "zh": "[us]骨折了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut02",
+    "field": "strDesc",
+    "en": "[us] [has] minor cuts.",
+    "zh": "[us]有轻微割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut02a",
+    "field": "strDesc",
+    "en": "[us] [has] minor cuts.",
+    "zh": "[us]有轻微割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut02b",
+    "field": "strDesc",
+    "en": "[us] [has] minor cuts.",
+    "zh": "[us]有轻微割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut03",
+    "field": "strDesc",
+    "en": "[us] [has] moderate cuts.",
+    "zh": "[us]有中度割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut03a",
+    "field": "strDesc",
+    "en": "[us] [has] moderate cuts.",
+    "zh": "[us]有中度割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut03b",
+    "field": "strDesc",
+    "en": "[us] [has] moderate cuts.",
+    "zh": "[us]有中度割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut04",
+    "field": "strDesc",
+    "en": "[us] [has] severe cuts.",
+    "zh": "[us]有严重割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut04a",
+    "field": "strDesc",
+    "en": "[us] [has] severe cuts.",
+    "zh": "[us]有严重割伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundInfect02",
+    "field": "strDesc",
+    "en": "[us] is starting to itch.",
+    "zh": "[us]开始发痒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundInfect03",
+    "field": "strDesc",
+    "en": "[us] is starting to burn and swell.",
+    "zh": "[us]开始肿胀，还有灼痛感。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundInfect04",
+    "field": "strDesc",
+    "en": "[us] is starting to really hurt, smells awful, and is swelling.",
+    "zh": "[us]开始剧烈疼痛，散发出恶臭，还在不断肿胀。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundPain02",
+    "field": "strDesc",
+    "en": "[us] is causing minor pain.",
+    "zh": "[us]引起了轻微疼痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundPain03",
+    "field": "strDesc",
+    "en": "[us] is causing moderate pain.",
+    "zh": "[us]引起了中度疼痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundPain04",
+    "field": "strDesc",
+    "en": "[us] is causing severe pain.",
+    "zh": "[us]引起了剧烈疼痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison05Soon",
+    "field": "strDesc",
+    "en": "[us] [is] about to die of poisoning.",
+    "zh": "[us]即将中毒身亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood04Soon",
+    "field": "strDesc",
+    "en": "[us] [is] about to die of blood loss.",
+    "zh": "[us]即将因失血过多而死亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngCivil",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in designing, building, and maintaining natural and artificial infrastructure.",
+    "zh": "[us]擅长设计、建造和维护天然及人工基础设施。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngCombat",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in construction, demolition, and weapon maintenance under combat conditions.",
+    "zh": "[us]擅长在战场上施工、爆破和检修武器。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngConstruction",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in basic kinds of construction and demolition.",
+    "zh": "[us]掌握基本的建造和拆除技术。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngElectronic",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in designing, building, and maintaining electronic devices.",
+    "zh": "[us]擅长设计、制造和维护电子设备。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngExcavation",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in mining, moving, and processing of celestial bodies.",
+    "zh": "[us]擅长开采小行星等天体上的矿藏，也懂得如何搬运和加工这些天体。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngMechanical",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in designing, building, and maintaining mechanical devices.",
+    "zh": "[us]擅长设计、制造和维护机械设备。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngRobotics",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in designing, building, and maintaining robotic devices.",
+    "zh": "[us]擅长设计、制造和维护机器人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngSoftware",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in designing, building, and maintaining software.",
+    "zh": "[us]擅长设计、开发和维护软件。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngSpaceship",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in designing, building, and maintaining spacecraft.",
+    "zh": "[us]擅长设计、建造和维护飞船。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillHacking",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in gaining unauthorized access to electronic systems.",
+    "zh": "[us]擅长绕过权限限制，进入电子系统。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillMeleeArmed",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in armed melee combat techniques.",
+    "zh": "[us]擅长使用武器进行近身格斗。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillMeleeUnarmed",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in unarmed melee combat techniques.",
+    "zh": "[us]擅长徒手格斗。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillOpsEnvSuit",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in operating and maintaining an environmental suit.",
+    "zh": "[us]能熟练使用和维护舱外宇航服。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillOpsSpaceship",
+    "field": "strDesc",
+    "en": "[us] [is] skilled in piloting spacecraft.",
+    "zh": "[us]擅长驾驶飞船。"
+  }
+]

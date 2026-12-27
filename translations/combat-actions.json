@@ -1,0 +1,2347 @@
+[
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlock",
+    "field": "strTitle",
+    "en": "Block Attacks",
+    "zh": "格挡攻击"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlock",
+    "field": "strTooltip",
+    "en": "Reduces damage from the next incoming attack for a brief moment. Less tiring than dodging.",
+    "zh": "短时间内减少下一次来袭攻击造成的伤害。比闪避更省力。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlock",
+    "field": "strDesc",
+    "en": "[us] [prepares] to block incoming attacks.",
+    "zh": "[us]准备格挡来袭的攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlockCont",
+    "field": "strTitle",
+    "en": "Blocking",
+    "zh": "格挡中"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlockCont",
+    "field": "strDesc",
+    "en": "[us] [is] attempting to block incoming attacks.",
+    "zh": "[us]正试图格挡来袭的攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlockEnd",
+    "field": "strTitle",
+    "en": "EndBlocking",
+    "zh": "停止格挡"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatBlockEnd",
+    "field": "strDesc",
+    "en": "[us] [stops] attempting to block incoming attacks.",
+    "zh": "[us]不再尝试格挡来袭的攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodge",
+    "field": "strTitle",
+    "en": "Dodge Attacks",
+    "zh": "闪避攻击"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodge",
+    "field": "strTooltip",
+    "en": "Reduces accuracy of next incoming attack for a brief moment. More tiring than blocking.",
+    "zh": "短时间内降低下一次来袭攻击的命中率。比格挡更耗体力。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodge",
+    "field": "strDesc",
+    "en": "[us] [tries] dodging incoming attacks.",
+    "zh": "[us]试图躲开来袭的攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodgeCont",
+    "field": "strTitle",
+    "en": "Dodging",
+    "zh": "闪避中"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodgeCont",
+    "field": "strDesc",
+    "en": "[us] [is] attempting to dodge incoming attacks.",
+    "zh": "[us]正试图躲开来袭的攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodgeEnd",
+    "field": "strTitle",
+    "en": "End Dodging",
+    "zh": "停止闪避"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatDodgeEnd",
+    "field": "strDesc",
+    "en": "[us] [stops] attempting to dodge incoming attacks.",
+    "zh": "[us]不再尝试躲开来袭的攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTrip",
+    "field": "strTitle",
+    "en": "Leg Trip",
+    "zh": "绊倒"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTrip",
+    "field": "strTooltip",
+    "en": "Attempt to trip target. Attacker must be standing and unarmed melee trained.\nOn hit, target becomes prone and stunned for a moment.",
+    "zh": "试图伸腿绊倒目标。攻击者必须站立，且受过徒手格斗训练。\n命中后，目标会俯卧在地并短暂眩晕。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTrip",
+    "field": "strDesc",
+    "en": "[us] [attempts] to trip [them].",
+    "zh": "[us]试图绊倒[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTripFail",
+    "field": "strTitle",
+    "en": "Leg Trip Miss",
+    "zh": "绊倒失败"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTripFail",
+    "field": "strTooltip",
+    "en": "Fail to interrupt and knock down the target.",
+    "zh": "未能打断目标的动作并将其击倒。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTripFail",
+    "field": "strDesc",
+    "en": "[us] [fails] to pull down [them].",
+    "zh": "[us]没能拉倒[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTripSuccess",
+    "field": "strTitle",
+    "en": "Leg Trip Hit",
+    "zh": "绊倒成功"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTripSuccess",
+    "field": "strTooltip",
+    "en": "Successfully interrupt and knock down the target.",
+    "zh": "成功打断目标的动作并将其击倒。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatLegTripSuccess",
+    "field": "strDesc",
+    "en": "[us] successfully [trips] [them].",
+    "zh": "[us]成功绊倒了[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTShipKnockDown",
+    "field": "strTitle",
+    "en": "Crew Knock Down",
+    "zh": "船员摔倒"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTShipKnockDown",
+    "field": "strTooltip",
+    "en": "Target is knocked off their feet.",
+    "zh": "目标失去平衡，摔倒在地。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTShipKnockDown",
+    "field": "strDesc",
+    "en": "[us] [is] knocked off their feet by sudden ship movements.",
+    "zh": "飞船猛地一晃，[us]摔倒在地。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTShipKnockDownDone",
+    "field": "strTitle",
+    "en": "Crew Knock Down Done",
+    "zh": "船员摔倒结束"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTShipKnockDownDone",
+    "field": "strTooltip",
+    "en": "Target is finished being knocked off their feet.",
+    "zh": "目标已摔倒在地。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTShipKnockDownDone",
+    "field": "strDesc",
+    "en": "[us] [is] finished being knocked off their feet by sudden ship movements.",
+    "zh": "飞船突然晃动，[us]已经摔倒在地。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDown",
+    "field": "strTitle",
+    "en": "Pull Down",
+    "zh": "拉倒"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDown",
+    "field": "strTooltip",
+    "en": "Attempt to pull prone a standing target. Attacker must be prone.\nIf successful, target becomes prone and stunned for a moment. Not always available.",
+    "zh": "试图将站立的目标拉倒。攻击者必须处于俯卧状态。\n成功后，目标会俯卧在地并短暂眩晕。此动作并非随时可用。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDown",
+    "field": "strDesc",
+    "en": "[us] [attempts] to pull down [them].",
+    "zh": "[us]试图拉倒[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDownFail",
+    "field": "strTitle",
+    "en": "Pull Down Miss",
+    "zh": "拉倒失败"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDownFail",
+    "field": "strTooltip",
+    "en": "Fail to interrupt and knock down the target.",
+    "zh": "未能打断目标的动作并将其击倒。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDownFail",
+    "field": "strDesc",
+    "en": "[us] [fails] to pull down [them].",
+    "zh": "[us]没能拉倒[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDownSuccess",
+    "field": "strTitle",
+    "en": "Pull Down Hit",
+    "zh": "拉倒成功"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDownSuccess",
+    "field": "strTooltip",
+    "en": "Successfully interrupt and knock down the target.",
+    "zh": "成功打断目标的动作并将其击倒。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatPullDownSuccess",
+    "field": "strDesc",
+    "en": "[us] successfully [pulls] off-balance [them].",
+    "zh": "[us]一拉，[them]便失去平衡摔倒了。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDown",
+    "field": "strTitle",
+    "en": "Tackle",
+    "zh": "扑倒"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDown",
+    "field": "strTooltip",
+    "en": "Attempt to tackle target. Attacker becomes prone.\nIf successful, target becomes prone and stunned for a moment.",
+    "zh": "试图扑倒目标。攻击者也会俯卧在地。\n成功后，目标会俯卧在地并短暂眩晕。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDown",
+    "field": "strDesc",
+    "en": "[us] [attempts] to tackle [them].",
+    "zh": "[us]试图扑倒[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDownFail",
+    "field": "strTitle",
+    "en": "Tackle Miss",
+    "zh": "扑倒失败"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDownFail",
+    "field": "strTooltip",
+    "en": "Fail to interrupt and knock down the target, and fall prone yourself instead.",
+    "zh": "没能打断目标的动作或将其击倒，自己反倒扑倒在地。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDownFail",
+    "field": "strDesc",
+    "en": "[us] [fails] to tackle [them].",
+    "zh": "[us]没能扑倒[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDownSuccess",
+    "field": "strTitle",
+    "en": "Tackle Hit",
+    "zh": "扑倒成功"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDownSuccess",
+    "field": "strTooltip",
+    "en": "Successfully interrupt and knock down the target.",
+    "zh": "成功打断目标的动作并将其击倒。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTCombatTakeDownSuccess",
+    "field": "strDesc",
+    "en": "[us] successfully [tackles] [them].",
+    "zh": "[us]成功扑倒了[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTStandUp",
+    "field": "strTitle",
+    "en": "Stand Up",
+    "zh": "站起来"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTStandUp",
+    "field": "strTooltip",
+    "en": "Stand up and end the prone condition.",
+    "zh": "从地上站起来，解除俯卧状态。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTStandUp",
+    "field": "strDesc",
+    "en": "[us] [stands] up from prone.",
+    "zh": "[us]从地上站了起来。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTStandUpTarget",
+    "field": "strTitle",
+    "en": "Stand Up",
+    "zh": "站起来"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTStandUpTarget",
+    "field": "strTooltip",
+    "en": "Stand up and end the prone condition.",
+    "zh": "从地上站起来，解除俯卧状态。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTStandUpTarget",
+    "field": "strDesc",
+    "en": "[us] [stands] up from prone.",
+    "zh": "[us]从地上站了起来。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMelee",
+    "field": "strTitle",
+    "en": "Melee Unarmed: Strong",
+    "zh": "徒手重击"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMelee",
+    "field": "strTooltip",
+    "en": "Attempt to strike slowly and powerfully in unarmed melee.",
+    "zh": "尝试徒手重击。出手较慢，但力道十足。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMelee",
+    "field": "strDesc",
+    "en": "[us] powerfully [strikes] at [them].",
+    "zh": "[us]朝[them]猛击过去。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeTired",
+    "field": "strTitle",
+    "en": "Tired Melee Unarmed: Strong",
+    "zh": "徒手重击（疲劳）"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeTired",
+    "field": "strTooltip",
+    "en": "Attempt to strike slowly and powerfully in unarmed melee, while slowed and weakened by fatigue.",
+    "zh": "尝试徒手重击。出手较慢，力道强劲。疲劳会进一步拖慢动作并削弱力道。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeTired",
+    "field": "strDesc",
+    "en": "[us] wearily [strikes] at [them].",
+    "zh": "[us]有气无力地朝[them]打去。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeapon",
+    "field": "strTitle",
+    "en": "Melee Strike: ",
+    "zh": "近战打击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeapon",
+    "field": "strTooltip",
+    "en": "Attempt to strike with a held item in melee for standard hits.",
+    "zh": "尝试用手中的物品近身攻击目标，造成普通伤害。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeapon",
+    "field": "strDesc",
+    "en": "[us] [attempts] to powerfully strike at [them].",
+    "zh": "[us]试图猛击[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponTired",
+    "field": "strTitle",
+    "en": "Tired Melee Strike: ",
+    "zh": "近战打击（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponTired",
+    "field": "strTooltip",
+    "en": "Attempt to strike with a held item in melee for standard hits, while slowed and weakened by fatigue.",
+    "zh": "尝试用手中的物品近身攻击目标，造成普通伤害。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to strike at [them].",
+    "zh": "[us]强打精神，试图击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponShaft",
+    "field": "strTitle",
+    "en": "Swing: ",
+    "zh": "挥击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponShaft",
+    "field": "strTooltip",
+    "en": "Attempt to strike in melee with a long object for hefty hits.",
+    "zh": "尝试挥动长条形物品，近身重击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponShaft",
+    "field": "strDesc",
+    "en": "[us] [swings] at [them].",
+    "zh": "[us]朝[them]挥打过去。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponShaftTired",
+    "field": "strTitle",
+    "en": "Tired Swing: ",
+    "zh": "挥击（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponShaftTired",
+    "field": "strTooltip",
+    "en": "Attempt to strike in melee with a long object for hefty hits, while slowed and weakened by fatigue.",
+    "zh": "尝试挥动长条形物品，近身重击目标。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponShaftTired",
+    "field": "strDesc",
+    "en": "[us] wearily [swings] at [them].",
+    "zh": "[us]有气无力地朝[them]挥打过去。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharp",
+    "field": "strTitle",
+    "en": "Slash: ",
+    "zh": "挥砍： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharp",
+    "field": "strTooltip",
+    "en": "Attempt to cause cutting and bleeding wounds with a sharp edge.",
+    "zh": "尝试用利刃割伤目标，使其流血。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharp",
+    "field": "strDesc",
+    "en": "[us] [attempts] to cut [them].",
+    "zh": "[us]试图割伤[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpTired",
+    "field": "strTitle",
+    "en": "Tired Slash: ",
+    "zh": "挥砍（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpTired",
+    "field": "strTooltip",
+    "en": "Attempt to cause cutting and bleeding wounds with a sharp edge, while slowed and weakened by fatigue.",
+    "zh": "尝试用利刃割伤目标，使其流血。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to cut [them].",
+    "zh": "[us]强打精神，试图割伤[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponChop",
+    "field": "strTitle",
+    "en": "Chop: ",
+    "zh": "劈砍： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponChop",
+    "field": "strTooltip",
+    "en": "Attempt to cause cutting, bleeding, and blunt wounds with a heavy sharp edge.",
+    "zh": "尝试用厚重的利刃劈砍目标，造成割伤、出血和钝伤。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponChop",
+    "field": "strDesc",
+    "en": "[us] [attempts] to chop [them].",
+    "zh": "[us]试图劈砍[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponChopTired",
+    "field": "strTitle",
+    "en": "Tired Chop: ",
+    "zh": "劈砍（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponChopTired",
+    "field": "strTooltip",
+    "en": "Attempt to cause cutting, bleeding, and blunt wounds with a heavy sharp edge, while slowed and weakened by fatigue.",
+    "zh": "尝试用厚重的利刃劈砍目标，造成割伤、出血和钝伤。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponChopTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to chop [them].",
+    "zh": "[us]强打精神，试图劈砍[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponGrind",
+    "field": "strTitle",
+    "en": "Grind: ",
+    "zh": "磨切： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponGrind",
+    "field": "strTooltip",
+    "en": "Attempt to cause rough cutting and bleeding wounds with a grinding edge.",
+    "zh": "尝试用磨刃切割目标，造成不规则的割伤并引起出血。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponGrind",
+    "field": "strDesc",
+    "en": "[us] [attempts] to grind [them].",
+    "zh": "[us]试图用磨刃切伤[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponGrindTired",
+    "field": "strTitle",
+    "en": "Tired Grind: ",
+    "zh": "磨切（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponGrindTired",
+    "field": "strTooltip",
+    "en": "Attempt to cause rough cutting and bleeding wounds with a grinding edge, while slowed and weakened by fatigue.",
+    "zh": "尝试用磨刃切割目标，造成不规则的割伤并引起出血。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponGrindTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to grind [them].",
+    "zh": "[us]强打精神，试图用磨刃切伤[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponLaser",
+    "field": "strTitle",
+    "en": "Burn: ",
+    "zh": "灼烧： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponLaser",
+    "field": "strTooltip",
+    "en": "Attempt to cause deep wounds with a welding laser.",
+    "zh": "尝试用焊接激光灼伤目标，造成深层创伤。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponLaser",
+    "field": "strDesc",
+    "en": "[us] [attempts] to torch [them].",
+    "zh": "[us]试图灼烧[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponLaserTired",
+    "field": "strTitle",
+    "en": "Tired Burn: ",
+    "zh": "灼烧（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponLaserTired",
+    "field": "strTooltip",
+    "en": "Attempt to cause deep wounds with a welding laser, while slowed and weakened by fatigue.",
+    "zh": "尝试用焊接激光灼伤目标，造成深层创伤。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponLaserTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to torch [them].",
+    "zh": "[us]强打精神，试图灼烧[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpStab",
+    "field": "strTitle",
+    "en": "Stab: ",
+    "zh": "刺击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpStab",
+    "field": "strTooltip",
+    "en": "Attempt to quickly stab with a pointed object, increasing speed, reach, and penetration but reducing damage.",
+    "zh": "尝试用尖锐物品快速刺击。出手更快，攻击距离更远，穿透力更强，但伤害较低。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpStab",
+    "field": "strDesc",
+    "en": "[us] [attempts] to stab [them].",
+    "zh": "[us]试图刺向[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpStabTired",
+    "field": "strTitle",
+    "en": "Tired Stab: ",
+    "zh": "刺击（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpStabTired",
+    "field": "strTooltip",
+    "en": "Attempt to quickly stab with a pointed object, increasing speed, reach, and penetration but reducing damage, while slowed and weakened by fatigue.",
+    "zh": "尝试用尖锐物品快速刺击。出手更快，攻击距离更远，穿透力更强，但伤害较低。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSharpStabTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to stab [them].",
+    "zh": "[us]强打精神，试图刺向[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSoft",
+    "field": "strTitle",
+    "en": "Slap: ",
+    "zh": "拍击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSoft",
+    "field": "strTooltip",
+    "en": "Attempt to strike in melee with a soft, awkward, or small improvised weapon.",
+    "zh": "尝试用柔软、不趁手或小巧的物品充当临时武器，近身拍击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSoft",
+    "field": "strDesc",
+    "en": "[us] [attempts] to slap at [them] with a weapon not meant for combat.",
+    "zh": "[us]试图拿手边的物品当武器拍打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSoftTired",
+    "field": "strTitle",
+    "en": "Tired Slap: ",
+    "zh": "拍击（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSoftTired",
+    "field": "strTooltip",
+    "en": "Attempt to strike in melee with a soft, awkward, or small improvised weapon, while slowed and weakened by fatigue.",
+    "zh": "尝试用柔软、不趁手或小巧的物品充当临时武器，近身拍击目标。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponSoftTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to slap at [them] with a weapon not meant for combat.",
+    "zh": "[us]强打精神，试图拿手边的物品当武器拍打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleePistolWhip",
+    "field": "strTitle",
+    "en": "Pistol Whip: ",
+    "zh": "枪柄击打： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleePistolWhip",
+    "field": "strTooltip",
+    "en": "Attempt to use a pistol as a melee weapon.",
+    "zh": "尝试把手枪当作近战武器，用枪柄击打目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleePistolWhip",
+    "field": "strDesc",
+    "en": "[us] [attempts] to pistol whip [them].",
+    "zh": "[us]试图用手枪的枪柄击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleePistolWhipTired",
+    "field": "strTitle",
+    "en": "Tired Pistol Whip: ",
+    "zh": "枪柄击打（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleePistolWhipTired",
+    "field": "strTooltip",
+    "en": "Attempt to use a pistol as a melee weapon, while slowed and weakened by fatigue.",
+    "zh": "尝试把手枪当作近战武器，用枪柄击打目标。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleePistolWhipTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to pistol whip [them].",
+    "zh": "[us]强打精神，试图用手枪的枪柄击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeQuick",
+    "field": "strTitle",
+    "en": "Melee Unarmed: Quick",
+    "zh": "徒手快击"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeQuick",
+    "field": "strTooltip",
+    "en": "Attempt to quickly strike with an unarmed melee attack.",
+    "zh": "尝试徒手快速攻击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeQuick",
+    "field": "strDesc",
+    "en": "[us] [attempts] to quickly strike at [them].",
+    "zh": "[us]试图快速击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeQuickTired",
+    "field": "strTitle",
+    "en": "Tired Melee Unarmed: Quick",
+    "zh": "徒手快击（疲劳）"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeQuickTired",
+    "field": "strTooltip",
+    "en": "Attempt to quickly strike with an unarmed melee attack, while slowed and weakened by fatigue.",
+    "zh": "尝试徒手快速攻击目标。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeQuickTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to quickly strike at [them].",
+    "zh": "[us]强打精神，试图快速击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponQuick",
+    "field": "strTitle",
+    "en": "Melee Quick: ",
+    "zh": "近战快击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponQuick",
+    "field": "strTooltip",
+    "en": "Attempt to quickly strike in melee.",
+    "zh": "尝试快速发动近战攻击。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponQuick",
+    "field": "strDesc",
+    "en": "[us] [attempts] to quickly strike at [them].",
+    "zh": "[us]试图快速击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponQuickTired",
+    "field": "strTitle",
+    "en": "Tired Melee Quick: ",
+    "zh": "近战快击（疲劳）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponQuickTired",
+    "field": "strTooltip",
+    "en": "Attempt to quickly strike in melee, while slowed and weakened by fatigue.",
+    "zh": "尝试快速发动近战攻击。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeWeaponQuickTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attempts] to quickly strike at [them].",
+    "zh": "[us]强打精神，试图快速击打[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlow",
+    "field": "strTitle",
+    "en": "Attack (Helpless)",
+    "zh": "攻击（对方无力还手）"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlow",
+    "field": "strTooltip",
+    "en": "Powerfully strike a vulnerable or subdued target in melee.",
+    "zh": "近身重击毫无防备或已被制服的目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlow",
+    "field": "strDesc",
+    "en": "[us] [attacks] [them] while [them-contractIs] helpless.",
+    "zh": "[us]向[them]发起攻击，此时[them-subj]已无力还手。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowTired",
+    "field": "strTitle",
+    "en": "Tired Attack (Helpless)",
+    "zh": "攻击（疲劳，对方无力还手）"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowTired",
+    "field": "strTooltip",
+    "en": "Powerfully strike a vulnerable or subdued target in melee, while slowed and weakened by fatigue.",
+    "zh": "近身重击毫无防备或已被制服的目标。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attacks] [them] while [them-contractIs] helpless.",
+    "zh": "[us]吃力地向[them]发起攻击，此时[them-subj]已无力还手。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowWeapon",
+    "field": "strTitle",
+    "en": "Melee Attack (Helpless): ",
+    "zh": "近战（对方无力还手）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowWeapon",
+    "field": "strTooltip",
+    "en": "Powerfully strike a vulnerable or subdued target in melee.",
+    "zh": "近身重击毫无防备或已被制服的目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowWeapon",
+    "field": "strDesc",
+    "en": "[us] [attacks] [them] while [them-contractIs] helpless.",
+    "zh": "[us]向[them]发起攻击，此时[them-subj]已无力还手。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowWeaponTired",
+    "field": "strTitle",
+    "en": "Tired Melee (Helpless): ",
+    "zh": "近战（疲劳，对方无力还手）： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowWeaponTired",
+    "field": "strTooltip",
+    "en": "Powerfully strike a vulnerable or subdued target in melee, while slowed and weakened by fatigue.",
+    "zh": "近身重击毫无防备或已被制服的目标。疲劳使动作变慢、力道减弱。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTMeleeFinalBlowWeaponTired",
+    "field": "strDesc",
+    "en": "[us] wearily [attacks] [them] while [them-contractIs] helpless.",
+    "zh": "[us]吃力地向[them]发起攻击，此时[them-subj]已无力还手。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRandomWound",
+    "field": "strTitle",
+    "en": "Random Wound",
+    "zh": "随机受伤"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRandomWound",
+    "field": "strTooltip",
+    "en": "Inflict random wound on self.",
+    "zh": "使自己随机受一处伤。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRandomWound",
+    "field": "strDesc",
+    "en": "[us] received a random wound.",
+    "zh": "[us]随机受了一处伤。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged",
+    "field": "strTitle",
+    "en": "Shoot: ",
+    "zh": "射击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged",
+    "field": "strTooltip",
+    "en": "Attempts to shoot target with a loaded ranged weapon.",
+    "zh": "尝试用已装弹的远程武器射击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged",
+    "field": "strDesc",
+    "en": "[us] [attempts] to shoot [them].",
+    "zh": "[us]试图向[them]开枪。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedHG",
+    "field": "strTitle",
+    "en": "Shoot: HG ",
+    "zh": "射击：HG "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedHG",
+    "field": "strTooltip",
+    "en": "Attempts to shoot target with a loaded ranged weapon.",
+    "zh": "尝试用已装弹的远程武器射击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedHG",
+    "field": "strDesc",
+    "en": "[us] [attempts] to shoot [them].",
+    "zh": "[us]试图向[them]开枪。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedRifle",
+    "field": "strTitle",
+    "en": "Shoot: ",
+    "zh": "射击： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedRifle",
+    "field": "strTooltip",
+    "en": "Attempts to shoot target with a loaded ranged weapon.",
+    "zh": "尝试用已装弹的远程武器射击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedRifle",
+    "field": "strDesc",
+    "en": "[us] [attempts] to shoot [them].",
+    "zh": "[us]试图向[them]开枪。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedRifleHG",
+    "field": "strTitle",
+    "en": "Shoot: HG ",
+    "zh": "射击：HG "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedRifleHG",
+    "field": "strTooltip",
+    "en": "Attempts to shoot target with a loaded ranged weapon.",
+    "zh": "尝试用已装弹的远程武器射击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedRifleHG",
+    "field": "strDesc",
+    "en": "[us] [attempts] to shoot [them].",
+    "zh": "[us]试图向[them]开枪。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedCasing",
+    "field": "strTitle",
+    "en": "Drop Casing",
+    "zh": "抛出弹壳"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedCasing",
+    "field": "strDesc",
+    "en": "[us] [drops] a casing.",
+    "zh": "[us]抛出一枚弹壳。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged3RB",
+    "field": "strTitle",
+    "en": "Shoot (Burst): ",
+    "zh": "点射： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged3RB",
+    "field": "strTooltip",
+    "en": "Attempts to shoot a target with a loaded ranged weapon using a multi-round burst.",
+    "zh": "尝试用已装弹的远程武器对目标进行多发点射。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged3RB",
+    "field": "strDesc",
+    "en": "[us] [attempts] to shoot [them].",
+    "zh": "[us]试图向[them]开枪。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged3RBHG",
+    "field": "strTitle",
+    "en": "Shoot (Burst): HG ",
+    "zh": "点射：HG "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged3RBHG",
+    "field": "strTooltip",
+    "en": "Attempts to shoot a target with a loaded ranged weapon using a multi-round burst.",
+    "zh": "尝试用已装弹的远程武器对目标进行多发点射。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRanged3RBHG",
+    "field": "strDesc",
+    "en": "[us] [attempts] to shoot [them].",
+    "zh": "[us]试图向[them]开枪。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedSpread",
+    "field": "strTitle",
+    "en": "Blast: ",
+    "zh": "散射： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedSpread",
+    "field": "strTooltip",
+    "en": "Attempts to shoot target with a loaded ranged spread weapon.",
+    "zh": "尝试用已装弹的远程散射武器射击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedSpread",
+    "field": "strDesc",
+    "en": "[us] [attempts] to blast [them].",
+    "zh": "[us]试图朝[them]散射。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedSpreadHG",
+    "field": "strTitle",
+    "en": "Blast: HG ",
+    "zh": "散射：HG "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedSpreadHG",
+    "field": "strTooltip",
+    "en": "Attempts to shoot target with an HG loaded ranged spread weapon.",
+    "zh": "尝试用装有 HG 弹药的远程散射武器射击目标。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTRangedSpreadHG",
+    "field": "strDesc",
+    "en": "[us] [attempts] to blast [them].",
+    "zh": "[us]试图朝[them]散射。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderCrimesOKLGPlayer",
+    "field": "strTitle",
+    "en": "Surrender for Crimes",
+    "zh": "投案自首"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderCrimesOKLGPlayer",
+    "field": "strTooltip",
+    "en": "Surrenders to authorities to pay the sentence for your crimes.",
+    "zh": "向当局自首，接受对所犯罪行的处罚。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderCrimesOKLGPlayer",
+    "field": "strDesc",
+    "en": "[us] [surrenders] to [them] and [us-prepares] to pay for [us-pos] crimes",
+    "zh": "[us]向[them]自首，准备为[us-pos]罪行付出代价"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderCrimesOKLGPlayerAllowPA",
+    "field": "strTitle",
+    "en": "Surrender for Crimes",
+    "zh": "投案自首"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderCrimesOKLGPlayerAllowPA",
+    "field": "strTooltip",
+    "en": "Surrenders to authorities to pay the sentence for your crimes.",
+    "zh": "向当局自首，接受对所犯罪行的处罚。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderCrimesOKLGPlayerAllowPA",
+    "field": "strDesc",
+    "en": "[them] [surrenders] to [us] and [them-prepares] to pay for [them-pos] crimes",
+    "zh": "[them]向[us]自首，准备为[them-pos]罪行付出代价"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemand",
+    "field": "strTitle",
+    "en": "Try To Arrest",
+    "zh": "尝试逮捕"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemand",
+    "field": "strTooltip",
+    "en": "Attempts to force target to surrender. If target surrenders, they will stop fighting.",
+    "zh": "试图迫使目标投降。目标一旦投降就会停止战斗。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemand",
+    "field": "strDesc",
+    "en": "[us] [tries] to arrest [them].",
+    "zh": "[us]试图逮捕[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemandAllowAI",
+    "field": "strTitle",
+    "en": "Agree to Surrender",
+    "zh": "同意投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemandAllowAI",
+    "field": "strDesc",
+    "en": "[us] [surrenders] to [them], and will do as [them-subj] [says].",
+    "zh": "[us]向[them]投降，并答应照[them-subj]说的做。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemandAllowAIScared",
+    "field": "strTitle",
+    "en": "Agree to Surrender",
+    "zh": "同意投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTBountyArrestDemandAllowAIScared",
+    "field": "strDesc",
+    "en": "[us] [surrenders] to [them], and will do as [them-subj] [says]",
+    "zh": "[us]向[them]投降，并答应照[them-subj]说的做"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemand",
+    "field": "strTitle",
+    "en": "Demand Surrender",
+    "zh": "要求投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemand",
+    "field": "strTooltip",
+    "en": "Attempts to force target to surrender. If target surrenders, they will stop fighting.",
+    "zh": "试图迫使目标投降。目标一旦投降就会停止战斗。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemand",
+    "field": "strDesc",
+    "en": "[us] [demands] surrender from [them].",
+    "zh": "[us]要求[them]投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandAllowAI",
+    "field": "strTitle",
+    "en": "Agree to Surrender",
+    "zh": "同意投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandAllowAI",
+    "field": "strDesc",
+    "en": "[us] [surrenders] to [them], and will do as [them-subj] [says].",
+    "zh": "[us]向[them]投降，并答应照[them-subj]说的做。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandAllowAIScared",
+    "field": "strTitle",
+    "en": "Agree to Surrender",
+    "zh": "同意投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandAllowAIScared",
+    "field": "strDesc",
+    "en": "[us] [surrenders] to [them], and will do as [them-subj] [says]",
+    "zh": "[us]向[them]投降，并答应照[them-subj]说的做"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandAllowPlayer",
+    "field": "strTitle",
+    "en": "Agree to Surrender",
+    "zh": "同意投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandAllowPlayer",
+    "field": "strDesc",
+    "en": "[us] [surrenders] to [them].",
+    "zh": "[us]向[them]投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandDenyAI",
+    "field": "strTitle",
+    "en": "Refuse to Surrender",
+    "zh": "拒绝投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderDemandDenyAI",
+    "field": "strDesc",
+    "en": "[us] [refuses] to surrender to [them].",
+    "zh": "[us]拒绝向[them]投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOffer",
+    "field": "strTitle",
+    "en": "Offer Surrender",
+    "zh": "主动投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOffer",
+    "field": "strTooltip",
+    "en": "Offers to surrender to target. If target accepts, fight ends.",
+    "zh": "主动向目标投降。若对方接受，战斗就会结束。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOffer",
+    "field": "strDesc",
+    "en": "[us] [offers] surrender to [them].",
+    "zh": "[us]向[them]提出投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOfferAllowAI",
+    "field": "strTitle",
+    "en": "Accept Their Surrender",
+    "zh": "接受对方投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOfferAllowAI",
+    "field": "strDesc",
+    "en": "[us] [accepts] surrender from [them].",
+    "zh": "[us]接受了[them]的投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOfferAllowPlayer",
+    "field": "strTitle",
+    "en": "Accept Their Surrender",
+    "zh": "接受对方投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOfferAllowPlayer",
+    "field": "strDesc",
+    "en": "[us] [accepts] surrender from [them].",
+    "zh": "[us]接受了[them]的投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOfferDenyAI",
+    "field": "strTitle",
+    "en": "Refuse Their Surrender",
+    "zh": "拒绝对方投降"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTSurrenderOfferDenyAI",
+    "field": "strDesc",
+    "en": "[us] [refuses] [them-pos] surrender.",
+    "zh": "[us]拒绝接受[them-pos]投降。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "Flee",
+    "field": "strTitle",
+    "en": "Flee",
+    "zh": "逃跑"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "Flee",
+    "field": "strTooltip",
+    "en": "Move to a random place nearby.",
+    "zh": "移动到附近的随机位置。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "Flee",
+    "field": "strDesc",
+    "en": "[us] [attempts] to flee [them].",
+    "zh": "[us]试图逃离[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "CombatWait",
+    "field": "strTitle",
+    "en": "Wait",
+    "zh": "等待"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "CombatWait",
+    "field": "strTooltip",
+    "en": "Wait a moment, non-threateningly.",
+    "zh": "稍等片刻，不表现出敌意。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "CombatWait",
+    "field": "strDesc",
+    "en": "[us] [waits] and [watches] [them].",
+    "zh": "[us]一边等待，一边观察[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatRobotFight",
+    "field": "strTitle",
+    "en": "Us wants to attack them",
+    "zh": "打算攻击对方"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatRobotFight",
+    "field": "strDesc",
+    "en": "[us] [chooses] a move to fight [them].",
+    "zh": "[us]正在选择对付[them]的招式。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatFight",
+    "field": "strTitle",
+    "en": "Us wants to attack them",
+    "zh": "打算攻击对方"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatFight",
+    "field": "strDesc",
+    "en": "[us] [chooses] a move to fight [them].",
+    "zh": "[us]正在选择对付[them]的招式。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatFlee",
+    "field": "strTitle",
+    "en": "Us wants to flee them",
+    "zh": "打算逃离对方"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatFlee",
+    "field": "strDesc",
+    "en": "[us] [chooses] a move to retreat from [them].",
+    "zh": "[us]正在选择如何撤退，远离[them]。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatPassive",
+    "field": "strTitle",
+    "en": "Us wants to consider non-fighting options",
+    "zh": "考虑避免战斗"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatPassive",
+    "field": "strDesc",
+    "en": "[us] [chooses] to passively address [them].",
+    "zh": "[us]决定不与[them]动武。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatPosition",
+    "field": "strTitle",
+    "en": "Us wants to maintain position from them",
+    "zh": "打算与对方保持距离"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatPosition",
+    "field": "strDesc",
+    "en": "[us] [chooses] a move to hold position from [them].",
+    "zh": "[us]正在选择如何与[them]保持距离。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatTrigger",
+    "field": "strTitle",
+    "en": "PledgeCombat Trigger Interaction",
+    "zh": "触发 PledgeCombat 交互"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "PLGCombatTrigger",
+    "field": "strDesc",
+    "en": "Is [us] triggering PledgeCombat on [them]?",
+    "zh": "[us]是否正在对[them]触发 PledgeCombat？"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTWitnessCancel",
+    "field": "strTitle",
+    "en": "Witness Cancel",
+    "zh": "目击后中止行动"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTWitnessCancel",
+    "field": "strDesc",
+    "en": "[them] witnessed [us] do something to [3rd], and stopped.",
+    "zh": "[them]目睹了[us]对[3rd]的举动，停了下来。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "SOCBegMercy",
+    "field": "strTitle",
+    "en": "Beg for Mercy",
+    "zh": "求饶"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "SOCBegMercy",
+    "field": "strDesc",
+    "en": "[us] [begs] [them] to show mercy.",
+    "zh": "[us]请求[them]手下留情。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTJoinFightCommand",
+    "field": "strTitle",
+    "en": "Order to join fight: ",
+    "zh": "命令参战： "
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTJoinFightCommand",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to fight [3rd].",
+    "zh": "[us]命令[them]与[3rd]战斗。"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTJoinFightCommandAllow",
+    "field": "strTitle",
+    "en": "Agree to fight",
+    "zh": "同意参战"
+  },
+  {
+    "file": "interactions/interactions_combat.json",
+    "id": "ACTJoinFightCommandAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to join the fight.",
+    "zh": "[us]同意加入战斗。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMine",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMine",
+    "field": "strDesc",
+    "en": "[us] [prepares] to mine [them].",
+    "zh": "[us]准备开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineBig",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineBig",
+    "field": "strDesc",
+    "en": "[us] [prepares] to mine [them].",
+    "zh": "[us]准备开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill01",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill01",
+    "field": "strDesc",
+    "en": "[us] [prepares] to mine [them].",
+    "zh": "[us]准备开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02",
+    "field": "strDesc",
+    "en": "[us] [prepares] to mine [them] ergonomically.",
+    "zh": "[us]准备以更省力的姿势开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineBig--DNU",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineBig--DNU",
+    "field": "strDesc",
+    "en": "[us] is going to mine [them].",
+    "zh": "[us]即将开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDenyMiningTired",
+    "field": "strTitle",
+    "en": "Deny: Too Tired",
+    "zh": "太累了，无法执行"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDenyMiningTired",
+    "field": "strDesc",
+    "en": "[us] [is] too fatigued to do that.",
+    "zh": "[us]太累了，没法这么做。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDenyUnmineable",
+    "field": "strTitle",
+    "en": "Deny: Not Mineable",
+    "zh": "无法开采"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDenyUnmineable",
+    "field": "strDesc",
+    "en": "[us] [stops] mining. Target cannot be mined.",
+    "zh": "[us]停止了采矿。目标无法开采。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllow",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllow",
+    "field": "strDesc",
+    "en": "[us] [mines] [them].",
+    "zh": "[us]正在开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowStrong",
+    "field": "strTitle",
+    "en": "Mine (Strong)",
+    "zh": "用力采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowStrong",
+    "field": "strDesc",
+    "en": "[us] powerfully [mines] [them].",
+    "zh": "[us]正用力开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02Allow",
+    "field": "strTitle",
+    "en": "Mine",
+    "zh": "采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02Allow",
+    "field": "strDesc",
+    "en": "[us] [mines] [them].",
+    "zh": "[us]正在开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowStrong",
+    "field": "strTitle",
+    "en": "Mine (Strong)",
+    "zh": "用力采矿"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowStrong",
+    "field": "strDesc",
+    "en": "[us] powerfully [mines] [them].",
+    "zh": "[us]正用力开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDeposit",
+    "field": "strTitle",
+    "en": "Mine Deposit",
+    "zh": "开采矿床"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDeposit",
+    "field": "strDesc",
+    "en": "[us] [prepares] to mine [them].",
+    "zh": "[us]准备开采[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDepositDrill01",
+    "field": "strTitle",
+    "en": "Mine Deposit",
+    "zh": "开采矿床"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDepositDrill01",
+    "field": "strDesc",
+    "en": "[us] [prepares] to lucratively mine [them].",
+    "zh": "[us]准备开采[them]，争取多些收益。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDepositDrill02",
+    "field": "strTitle",
+    "en": "Mine Deposit",
+    "zh": "开采矿床"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDepositDrill02",
+    "field": "strDesc",
+    "en": "[us] [prepares] to lucratively mine [them] ergonomically.",
+    "zh": "[us]准备以更省力的姿势开采[them]，争取多些收益。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardS",
+    "field": "strTitle",
+    "en": "Mine: Extract",
+    "zh": "采矿：提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardS",
+    "field": "strDesc",
+    "en": "[us] [extracts] from [them].",
+    "zh": "[us]从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardC",
+    "field": "strTitle",
+    "en": "Mine: Extract",
+    "zh": "采矿：提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardC",
+    "field": "strDesc",
+    "en": "[us] [extracts] from [them].",
+    "zh": "[us]从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardM",
+    "field": "strTitle",
+    "en": "Mine: Extract",
+    "zh": "采矿：提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardM",
+    "field": "strDesc",
+    "en": "[us] [extracts] from [them].",
+    "zh": "[us]从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardSSkill",
+    "field": "strTitle",
+    "en": "Mine: Extract Skillfully",
+    "zh": "采矿：熟练提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardSSkill",
+    "field": "strDesc",
+    "en": "[us] skillfully [extracts] from [them].",
+    "zh": "[us]熟练地从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardCSkill",
+    "field": "strTitle",
+    "en": "Mine: Extract Skillfully",
+    "zh": "采矿：熟练提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardCSkill",
+    "field": "strDesc",
+    "en": "[us] skillfully [extracts] from [them].",
+    "zh": "[us]熟练地从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardMSkill",
+    "field": "strTitle",
+    "en": "Mine: Extract Skillfully",
+    "zh": "采矿：熟练提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineAllowDepositRewardMSkill",
+    "field": "strDesc",
+    "en": "[us] skillfully [extracts] from [them].",
+    "zh": "[us]熟练地从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardS",
+    "field": "strTitle",
+    "en": "Mine: Extract",
+    "zh": "采矿：提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardS",
+    "field": "strDesc",
+    "en": "[us] [extracts] from [them].",
+    "zh": "[us]从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardC",
+    "field": "strTitle",
+    "en": "Mine: Extract",
+    "zh": "采矿：提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardC",
+    "field": "strDesc",
+    "en": "[us] [extracts] from [them].",
+    "zh": "[us]从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardM",
+    "field": "strTitle",
+    "en": "Mine: Extract",
+    "zh": "采矿：提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardM",
+    "field": "strDesc",
+    "en": "[us] [extracts] from [them].",
+    "zh": "[us]从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardSSkill",
+    "field": "strTitle",
+    "en": "Mine: Extract Skillfully",
+    "zh": "采矿：熟练提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardSSkill",
+    "field": "strDesc",
+    "en": "[us] skillfully [extracts] from [them].",
+    "zh": "[us]熟练地从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardCSkill",
+    "field": "strTitle",
+    "en": "Mine: Extract Skillfully",
+    "zh": "采矿：熟练提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardCSkill",
+    "field": "strDesc",
+    "en": "[us] skillfully [extracts] from [them].",
+    "zh": "[us]熟练地从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardMSkill",
+    "field": "strTitle",
+    "en": "Mine: Extract Skillfully",
+    "zh": "采矿：熟练提取矿物"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDrill02AllowDepositRewardMSkill",
+    "field": "strDesc",
+    "en": "[us] skillfully [extracts] from [them].",
+    "zh": "[us]熟练地从[them]中提取矿物。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDenyNoMining",
+    "field": "strTitle",
+    "en": "Mining Fail: No Tool for Mining",
+    "zh": "采矿失败：缺少采矿工具"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTMineDenyNoMining",
+    "field": "strDesc",
+    "en": "[them] cannot mine [us] without a mining tool.",
+    "zh": "[them]没有采矿工具，无法开采[us]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosive",
+    "field": "strTitle",
+    "en": "Arm Explosive",
+    "zh": "启动炸药"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosive",
+    "field": "strTooltip",
+    "en": "Arms an explosive with a ~25 second fuse (give or take a few seconds).",
+    "zh": "启动炸药，引信延时约 25 秒（可能前后相差几秒）。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosive",
+    "field": "strDesc",
+    "en": "[us] [is] going to arm [them] with a ~25 second fuse.",
+    "zh": "[us]准备启动[them]，引信延时约 25 秒。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosiveAllow",
+    "field": "strTitle",
+    "en": "Trigger Fuse",
+    "zh": "启动引信"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosiveAllow",
+    "field": "strDesc",
+    "en": "[them] [triggers] the fuse on [us]. <color=#990000>WARNING: Get clear!</color>",
+    "zh": "[them]启动了[us]的引信。<color=#990000>警告：立即撤离！</color>"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive01",
+    "field": "strTitle",
+    "en": "Disarm Explosive",
+    "zh": "解除炸药引信"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive01",
+    "field": "strTooltip",
+    "en": "Disarms an activated explosive (Instant).",
+    "zh": "立即解除已启动炸药的引信。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive01",
+    "field": "strDesc",
+    "en": "[us] [is] going to disarm [them].",
+    "zh": "[us]准备解除[them]的引信。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive01Allow",
+    "field": "strTitle",
+    "en": "Disarm",
+    "zh": "解除引信"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive01Allow",
+    "field": "strDesc",
+    "en": "[them] [disarms] the fuse on [us].",
+    "zh": "[them]解除了[us]的引信。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive01",
+    "field": "strTitle",
+    "en": "Detonate Explosive",
+    "zh": "引爆炸药"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive01",
+    "field": "strTooltip",
+    "en": "Detonates an explosive within 25 tiles and line of site.",
+    "zh": "引爆视线范围内、距离不超过 25 格的炸药。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive01",
+    "field": "strDesc",
+    "en": "[us] [is] going to detonate [them].",
+    "zh": "[us]准备引爆[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive01Allow",
+    "field": "strTitle",
+    "en": "Detonate",
+    "zh": "引爆"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive01Allow",
+    "field": "strDesc",
+    "en": "[them] [triggers] the detonation on [us].",
+    "zh": "[them]引爆了[us]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosive02",
+    "field": "strTitle",
+    "en": "Arm Explosive",
+    "zh": "启动炸药"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosive02",
+    "field": "strTooltip",
+    "en": "Arms an explosive with a ~25 second fuse (give or take a few seconds).",
+    "zh": "启动炸药，引信延时约 25 秒（可能前后相差几秒）。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosive02",
+    "field": "strDesc",
+    "en": "[us] [is] going to arm [them] with a ~25 second fuse.",
+    "zh": "[us]准备启动[them]，引信延时约 25 秒。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosiveAllow02",
+    "field": "strTitle",
+    "en": "Trigger Fuse",
+    "zh": "启动引信"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTArmExplosiveAllow02",
+    "field": "strDesc",
+    "en": "[them] [triggers] the fuse on [us]. <color=#990000>WARNING: Get clear!</color>",
+    "zh": "[them]启动了[us]的引信。<color=#990000>警告：立即撤离！</color>"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive02",
+    "field": "strTitle",
+    "en": "Disarm Explosive",
+    "zh": "解除炸药引信"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive02",
+    "field": "strTooltip",
+    "en": "Disarms an activated explosive (Instant).",
+    "zh": "立即解除已启动炸药的引信。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive02",
+    "field": "strDesc",
+    "en": "[us] [is] going to disarm [them].",
+    "zh": "[us]准备解除[them]的引信。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive02Allow",
+    "field": "strTitle",
+    "en": "Disarm",
+    "zh": "解除引信"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDisarmExplosive02Allow",
+    "field": "strDesc",
+    "en": "[them] [disarms] the fuse on [us].",
+    "zh": "[them]解除了[us]的引信。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive02",
+    "field": "strTitle",
+    "en": "Detonate Small Explosion",
+    "zh": "引发小型爆炸"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive02",
+    "field": "strTooltip",
+    "en": "Detonates an explosive within 25 tiles and line of site.",
+    "zh": "引爆视线范围内、距离不超过 25 格的炸药。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive02",
+    "field": "strDesc",
+    "en": "[us] [is] going to detonate [them].",
+    "zh": "[us]准备引爆[them]。"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive02Allow",
+    "field": "strTitle",
+    "en": "Detonate",
+    "zh": "引爆"
+  },
+  {
+    "file": "interactions/interactions_mining.json",
+    "id": "ACTDetonateExplosive02Allow",
+    "field": "strDesc",
+    "en": "[them] [triggers] the detonation on [us].",
+    "zh": "[them]引爆了[us]。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSDestroyDrillMining01",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSDamageDrillMining01",
+    "field": "strDesc",
+    "en": "[us] is damaged.",
+    "zh": "[us]受损了。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSDestroyDrillMining02",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSDamageDrillMining02",
+    "field": "strDesc",
+    "en": "[us] is damaged.",
+    "zh": "[us]受损了。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock011x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock011x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock021x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock021x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock031x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock031x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock041x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock041x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock051x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock051x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock061x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallRock061x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallIce011x1Dmg",
+    "field": "strDesc",
+    "en": "[us] is cracked.",
+    "zh": "[us]出现了裂缝。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSWallIce011x1Destroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSMineralDestroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSIceDestroy",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSFloorRockSDamage",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSFloorRockCDamage",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSFloorRockMDamage",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSExplosionDestroy",
+    "field": "strDesc",
+    "en": "[us] dissipates.",
+    "zh": "[us]消散了。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSExplosionSmall",
+    "field": "strDesc",
+    "en": "[us] explodes",
+    "zh": "[us]爆炸了"
+  },
+  {
+    "file": "interactions/interactions_modeswitch_mining.json",
+    "id": "MSExplosionBig",
+    "field": "strDesc",
+    "en": "[us] explodes",
+    "zh": "[us]爆炸了"
+  }
+]

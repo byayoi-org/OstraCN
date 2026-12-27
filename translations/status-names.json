@@ -1,0 +1,5595 @@
+[
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall01",
+    "field": "strNameFriendly",
+    "en": "Ablative Core Liner: New",
+    "zh": "烧蚀式堆芯内衬：全新"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall02",
+    "field": "strNameFriendly",
+    "en": "Ablative Core Liner: Normal",
+    "zh": "烧蚀式堆芯内衬：正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall03",
+    "field": "strNameFriendly",
+    "en": "Ablative Core Liner: Replace",
+    "zh": "烧蚀式堆芯内衬：需更换"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall04",
+    "field": "strNameFriendly",
+    "en": "Ablative Core Liner: Danger",
+    "zh": "烧蚀式堆芯内衬：危险"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall05",
+    "field": "strNameFriendly",
+    "en": "Ablative Core Liner: Depleted",
+    "zh": "烧蚀式堆芯内衬：耗尽"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement01",
+    "field": "strNameFriendly",
+    "en": "Achievement: Triumphant",
+    "zh": "成就感：志得意满"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement02",
+    "field": "strNameFriendly",
+    "en": "Achievement: Accomplished",
+    "zh": "成就感：颇有建树"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement03",
+    "field": "strNameFriendly",
+    "en": "Achievement: Adequate",
+    "zh": "成就感：尚可"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement04",
+    "field": "strNameFriendly",
+    "en": "Achievement: Unsuccessful",
+    "zh": "成就感：屡遭挫折"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAchievement05",
+    "field": "strNameFriendly",
+    "en": "Achievement: Useless",
+    "zh": "成就感：一事无成"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging01",
+    "field": "strNameFriendly",
+    "en": "Youthful",
+    "zh": "年少"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging02",
+    "field": "strNameFriendly",
+    "en": "Young Adult",
+    "zh": "青年"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging03",
+    "field": "strNameFriendly",
+    "en": "Middle Aged",
+    "zh": "中年"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging04",
+    "field": "strNameFriendly",
+    "en": "Old Aged",
+    "zh": "老年"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAging05",
+    "field": "strNameFriendly",
+    "en": "Very Old",
+    "zh": "高龄"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism01",
+    "field": "strNameFriendly",
+    "en": "Altruism: Selfless",
+    "zh": "利他心：无私奉献"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism02",
+    "field": "strNameFriendly",
+    "en": "Altruism: Helpful",
+    "zh": "利他心：乐于助人"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism03",
+    "field": "strNameFriendly",
+    "en": "Altruism: Aloof",
+    "zh": "利他心：冷淡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism04",
+    "field": "strNameFriendly",
+    "en": "Altruism: Selfish",
+    "zh": "利他心：自私"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAltruism05",
+    "field": "strNameFriendly",
+    "en": "Altruism: Greedy",
+    "zh": "利他心：贪婪"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose01",
+    "field": "strNameFriendly",
+    "en": "Anti-HypoV Dose: 1",
+    "zh": "抗低血容量药：1 剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose02",
+    "field": "strNameFriendly",
+    "en": "Anti-HypoV Doses: 2",
+    "zh": "抗低血容量药：2 剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose03",
+    "field": "strNameFriendly",
+    "en": "Anti-HypoV Doses: 3",
+    "zh": "抗低血容量药：3 剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose04",
+    "field": "strNameFriendly",
+    "en": "Anti-HypoV Doses: 4",
+    "zh": "抗低血容量药：4 剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose05",
+    "field": "strNameFriendly",
+    "en": "Anti-HypoV Doses: 5",
+    "zh": "抗低血容量药：5 剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAntiHypoVDose06",
+    "field": "strNameFriendly",
+    "en": "Anti-HypoV Doses: 6",
+    "zh": "抗低血容量药：6 剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAtrophy01",
+    "field": "strNameFriendly",
+    "en": "No Atrophy",
+    "zh": "无肌肉萎缩"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAtrophy02",
+    "field": "strNameFriendly",
+    "en": "Minor Atrophy",
+    "zh": "轻度肌肉萎缩"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAtrophy03",
+    "field": "strNameFriendly",
+    "en": "Severe Atrophy",
+    "zh": "严重肌肉萎缩"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy01",
+    "field": "strNameFriendly",
+    "en": "Autonomy: Liberated",
+    "zh": "自主性：无拘无束"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy02",
+    "field": "strNameFriendly",
+    "en": "Autonomy: Independent",
+    "zh": "自主性：独立自主"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy03",
+    "field": "strNameFriendly",
+    "en": "Autonomy: Unsupervised",
+    "zh": "自主性：无人监管"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy04",
+    "field": "strNameFriendly",
+    "en": "Autonomy: Micromanaged",
+    "zh": "自主性：处处受限"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcAutonomy05",
+    "field": "strNameFriendly",
+    "en": "Autonomy: Oppressed",
+    "zh": "自主性：备受压迫"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink01",
+    "field": "strNameFriendly",
+    "en": "Blood Teetotaler",
+    "zh": "从未饮血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink02",
+    "field": "strNameFriendly",
+    "en": "Blood Drinker",
+    "zh": "饮血者"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink03",
+    "field": "strNameFriendly",
+    "en": "Hematic Dabbler",
+    "zh": "偶尔饮血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBloodDrink04",
+    "field": "strNameFriendly",
+    "en": "Sanguine Sommelier",
+    "zh": "品血行家"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCOPoisoningFatal",
+    "field": "strNameFriendly",
+    "en": "Asphyxiated by Hypercapnia",
+    "zh": "高碳酸血症窒息身亡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcH2SO4Poisoning01",
+    "field": "strNameFriendly",
+    "en": "Stinging Throat and Eyes",
+    "zh": "眼部与咽喉刺痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcH2SO4Poisoning02",
+    "field": "strNameFriendly",
+    "en": "Burning Throat and Eyes",
+    "zh": "眼部与咽喉灼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcH2SO4Poisoning03",
+    "field": "strNameFriendly",
+    "en": "Lethal Sulfuric Acid Inhalation",
+    "zh": "吸入致命剂量的硫酸"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcNH3Poisoning03",
+    "field": "strNameFriendly",
+    "en": "Lethal Ammonia Inhalation",
+    "zh": "吸入致命剂量的氨气"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSmokePoisoning03",
+    "field": "strNameFriendly",
+    "en": "Lethal Smoke Inhalation",
+    "zh": "吸入致命剂量的烟雾"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact01",
+    "field": "strNameFriendly",
+    "en": "Contact: Limelight",
+    "zh": "社交：众人焦点"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact02",
+    "field": "strNameFriendly",
+    "en": "Contact: Noticed",
+    "zh": "社交：受到关注"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact03",
+    "field": "strNameFriendly",
+    "en": "Contact: Getting by",
+    "zh": "社交：尚可"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact04",
+    "field": "strNameFriendly",
+    "en": "Contact: Unnoticed",
+    "zh": "社交：无人注意"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcContact05",
+    "field": "strNameFriendly",
+    "en": "Contact: Neglected",
+    "zh": "社交：备受冷落"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate01",
+    "field": "strNameFriendly",
+    "en": "Bowels Normal",
+    "zh": "排便正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate02",
+    "field": "strNameFriendly",
+    "en": "Bowels Moving",
+    "zh": "有便意"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate03",
+    "field": "strNameFriendly",
+    "en": "Holding Bowels",
+    "zh": "忍着便意"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate04",
+    "field": "strNameFriendly",
+    "en": "Straining Bowels",
+    "zh": "极力忍便"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcDefecate05",
+    "field": "strNameFriendly",
+    "en": "Fecal Impaction",
+    "zh": "粪便嵌塞"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem01",
+    "field": "strNameFriendly",
+    "en": "Respect: Celebrated",
+    "zh": "受尊重感：备受推崇"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem02",
+    "field": "strNameFriendly",
+    "en": "Respect: Liked",
+    "zh": "受尊重感：受人喜爱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem03",
+    "field": "strNameFriendly",
+    "en": "Respect: Unremarkable",
+    "zh": "受尊重感：平平无奇"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem04",
+    "field": "strNameFriendly",
+    "en": "Respect: Disrespected",
+    "zh": "受尊重感：不受尊重"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEsteem05",
+    "field": "strNameFriendly",
+    "en": "Respect: Humiliated",
+    "zh": "受尊重感：遭到羞辱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily01",
+    "field": "strNameFriendly",
+    "en": "Family: Cherished",
+    "zh": "家庭：备受珍爱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily02",
+    "field": "strNameFriendly",
+    "en": "Family: Supported",
+    "zh": "家庭：有人支持"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily03",
+    "field": "strNameFriendly",
+    "en": "Family: Nostalgic",
+    "zh": "家庭：思乡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily04",
+    "field": "strNameFriendly",
+    "en": "Family: Distanced",
+    "zh": "家庭：疏远"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFamily05",
+    "field": "strNameFriendly",
+    "en": "Family: Outcast",
+    "zh": "家庭：遭到排斥"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem01",
+    "field": "strNameFriendly",
+    "en": "Fire Chem: Empty",
+    "zh": "灭火剂：已空"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem02",
+    "field": "strNameFriendly",
+    "en": "Fire Chem: Low",
+    "zh": "灭火剂：不足"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem03",
+    "field": "strNameFriendly",
+    "en": "Fire Chem: Medium",
+    "zh": "灭火剂：中等"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem04",
+    "field": "strNameFriendly",
+    "en": "Fire Chem: Full",
+    "zh": "灭火剂：已满"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressure01",
+    "field": "strNameFriendly",
+    "en": "Void Atmo",
+    "zh": "真空环境"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressure02",
+    "field": "strNameFriendly",
+    "en": "Thin Atmo",
+    "zh": "空气稀薄"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressure03",
+    "field": "strNameFriendly",
+    "en": "Norm Atmo",
+    "zh": "大气正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureEmpty",
+    "field": "strNameFriendly",
+    "en": "Void Pressure",
+    "zh": "真空"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureNearEmpty",
+    "field": "strNameFriendly",
+    "en": "Waning Pressure",
+    "zh": "气压下降"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureHalf",
+    "field": "strNameFriendly",
+    "en": "Half Pressure",
+    "zh": "半压"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureNominal",
+    "field": "strNameFriendly",
+    "en": "Nominal Pressure",
+    "zh": "额定气压"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureFull",
+    "field": "strNameFriendly",
+    "en": "Full Pressure",
+    "zh": "满压"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureOverCap",
+    "field": "strNameFriendly",
+    "en": "Overpressure",
+    "zh": "超压"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCH4",
+    "field": "strNameFriendly",
+    "en": "Norm CH4",
+    "zh": "甲烷分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCO",
+    "field": "strNameFriendly",
+    "en": "Norm CO",
+    "zh": "一氧化碳分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCO2",
+    "field": "strNameFriendly",
+    "en": "Norm CO2",
+    "zh": "二氧化碳分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpH2SO4",
+    "field": "strNameFriendly",
+    "en": "Norm H2SO4",
+    "zh": "硫酸分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpN2",
+    "field": "strNameFriendly",
+    "en": "Norm N2",
+    "zh": "氮气分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpNH3",
+    "field": "strNameFriendly",
+    "en": "Norm NH3",
+    "zh": "氨气分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpO2",
+    "field": "strNameFriendly",
+    "en": "Norm O2",
+    "zh": "氧气分压正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpSmoke",
+    "field": "strNameFriendly",
+    "en": "Norm Smoke",
+    "zh": "烟雾含量正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasTemp01",
+    "field": "strNameFriendly",
+    "en": "Cold Temp",
+    "zh": "低温"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasTemp02",
+    "field": "strNameFriendly",
+    "en": "Mild Temp",
+    "zh": "温度适中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasTemp03",
+    "field": "strNameFriendly",
+    "en": "Hot Temp",
+    "zh": "高温"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav01",
+    "field": "strNameFriendly",
+    "en": "Microgravity",
+    "zh": "微重力"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav02",
+    "field": "strNameFriendly",
+    "en": "Normal Gravity",
+    "zh": "正常重力"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "G-LOC2",
+    "field": "strNameFriendly",
+    "en": "G-LOC",
+    "zh": "过载昏厥"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav04",
+    "field": "strNameFriendly",
+    "en": "Supergravic",
+    "zh": "高重力"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGrav05",
+    "field": "strNameFriendly",
+    "en": "Hypergravic",
+    "zh": "致命过载"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection01",
+    "field": "strNameFriendly",
+    "en": "Healthy",
+    "zh": "健康"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection02",
+    "field": "strNameFriendly",
+    "en": "Infection",
+    "zh": "感染"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection03",
+    "field": "strNameFriendly",
+    "en": "Sepsis",
+    "zh": "脓毒症"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcInfection04",
+    "field": "strNameFriendly",
+    "en": "Septic Shock",
+    "zh": "感染性休克"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy01",
+    "field": "strNameFriendly",
+    "en": "Intimacy: Loved",
+    "zh": "亲密感：深受爱护"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy02",
+    "field": "strNameFriendly",
+    "en": "Intimacy: Connection",
+    "zh": "亲密感：心意相通"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy03",
+    "field": "strNameFriendly",
+    "en": "Intimacy: Neutral",
+    "zh": "亲密感：平淡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy04",
+    "field": "strNameFriendly",
+    "en": "Intimacy: Yearning",
+    "zh": "亲密感：渴望亲近"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcIntimacy05",
+    "field": "strNameFriendly",
+    "en": "Intimacy: Desperate",
+    "zh": "亲密感：极度渴求"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning01",
+    "field": "strNameFriendly",
+    "en": "Meaning: Zealous",
+    "zh": "意义感：热忱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning02",
+    "field": "strNameFriendly",
+    "en": "Meaning: Purposeful",
+    "zh": "意义感：目标明确"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning03",
+    "field": "strNameFriendly",
+    "en": "Meaning: Incidental",
+    "zh": "意义感：随遇而安"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning04",
+    "field": "strNameFriendly",
+    "en": "Meaning: Aimless",
+    "zh": "意义感：漫无目的"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMeaning05",
+    "field": "strNameFriendly",
+    "en": "Meaning: Ennui",
+    "zh": "意义感：百无聊赖"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga01",
+    "field": "strNameFriendly",
+    "en": "Merga: Unnoticed",
+    "zh": "梅尔加：尚未察觉"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga02",
+    "field": "strNameFriendly",
+    "en": "Merga: Stirrings",
+    "zh": "梅尔加：有所动静"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga03",
+    "field": "strNameFriendly",
+    "en": "Merga: Suspected",
+    "zh": "梅尔加：起疑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga04",
+    "field": "strNameFriendly",
+    "en": "Merga: Noticed",
+    "zh": "梅尔加：受到注意"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga05",
+    "field": "strNameFriendly",
+    "en": "Merga: Pursued",
+    "zh": "梅尔加：遭到追踪"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcMerga06",
+    "field": "strNameFriendly",
+    "en": "Merga: Hunted",
+    "zh": "梅尔加：遭到猎杀"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting00",
+    "field": "strNameFriendly",
+    "en": "Piloting: Bad",
+    "zh": "驾驶：糟糕"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting01",
+    "field": "strNameFriendly",
+    "en": "Piloting: Below Average",
+    "zh": "驾驶：低于平均"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting02",
+    "field": "strNameFriendly",
+    "en": "Piloting: Average",
+    "zh": "驾驶：一般"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting03",
+    "field": "strNameFriendly",
+    "en": "Piloting: Good",
+    "zh": "驾驶：良好"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPiloting04",
+    "field": "strNameFriendly",
+    "en": "Piloting: Ace",
+    "zh": "驾驶：王牌"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited00",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 0",
+    "zh": "太阳系旅行者：0"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited01",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 1",
+    "zh": "太阳系旅行者：1"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited02",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 2",
+    "zh": "太阳系旅行者：2"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited03",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 3",
+    "zh": "太阳系旅行者：3"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited04",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 4",
+    "zh": "太阳系旅行者：4"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited05",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 5",
+    "zh": "太阳系旅行者：5"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited06",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 6",
+    "zh": "太阳系旅行者：6"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited07",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 7",
+    "zh": "太阳系旅行者：7"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited08",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 8",
+    "zh": "太阳系旅行者：8"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited09",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 9",
+    "zh": "太阳系旅行者：9"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited10",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 10",
+    "zh": "太阳系旅行者：10"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited11",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 11",
+    "zh": "太阳系旅行者：11"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited12",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 12",
+    "zh": "太阳系旅行者：12"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited13",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 13",
+    "zh": "太阳系旅行者：13"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited14",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 14",
+    "zh": "太阳系旅行者：14"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited15",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 15",
+    "zh": "太阳系旅行者：15"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited16",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 16",
+    "zh": "太阳系旅行者：16"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited17",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 17",
+    "zh": "太阳系旅行者：17"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited18",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 18",
+    "zh": "太阳系旅行者：18"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited19",
+    "field": "strNameFriendly",
+    "en": "System-Traveller: 19",
+    "zh": "太阳系旅行者：19"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison01",
+    "field": "strNameFriendly",
+    "en": "No Poison",
+    "zh": "未中毒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison02",
+    "field": "strNameFriendly",
+    "en": "Minor Poisoning",
+    "zh": "轻度中毒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison03",
+    "field": "strNameFriendly",
+    "en": "Moderate Poisoning",
+    "zh": "中度中毒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison04",
+    "field": "strNameFriendly",
+    "en": "Severe Poisoning",
+    "zh": "重度中毒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison05",
+    "field": "strNameFriendly",
+    "en": "Poisoned to Death",
+    "zh": "中毒身亡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation01",
+    "field": "strNameFriendly",
+    "en": "No People",
+    "zh": "无人"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation02",
+    "field": "strNameFriendly",
+    "en": "Solitary",
+    "zh": "独处"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation03",
+    "field": "strNameFriendly",
+    "en": "Couple",
+    "zh": "两人"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation04",
+    "field": "strNameFriendly",
+    "en": "Intimate",
+    "zh": "亲密"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation05",
+    "field": "strNameFriendly",
+    "en": "Crowded",
+    "zh": "拥挤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy01",
+    "field": "strNameFriendly",
+    "en": "Privacy: Solitude",
+    "zh": "隐私：独处"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy02",
+    "field": "strNameFriendly",
+    "en": "Privacy: Peaceful",
+    "zh": "隐私：清静"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy03",
+    "field": "strNameFriendly",
+    "en": "Privacy: Uncrowded",
+    "zh": "隐私：宽松"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy04",
+    "field": "strNameFriendly",
+    "en": "Privacy: Pestered",
+    "zh": "隐私：受到打扰"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPrivacy05",
+    "field": "strNameFriendly",
+    "en": "Privacy: Badgered",
+    "zh": "隐私：不堪其扰"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad01",
+    "field": "strNameFriendly",
+    "en": "Normal Radiation",
+    "zh": "辐射正常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad02",
+    "field": "strNameFriendly",
+    "en": "Elevated Radiation",
+    "zh": "辐射升高"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad03",
+    "field": "strNameFriendly",
+    "en": "Dangerous Radiation",
+    "zh": "危险辐射"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad04",
+    "field": "strNameFriendly",
+    "en": "Life-Threatening Radiation",
+    "zh": "危及生命的辐射"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad05",
+    "field": "strNameFriendly",
+    "en": "Lethal Radiation",
+    "zh": "致命辐射"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRad06",
+    "field": "strNameFriendly",
+    "en": "Catastrophic Radiation",
+    "zh": "灾难性辐射"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore00",
+    "field": "strNameFriendly",
+    "en": "Current Level: 0",
+    "zh": "当前关卡：0"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore00",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 0",
+    "zh": "最高纪录：第 0 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore01",
+    "field": "strNameFriendly",
+    "en": "Current Level: 1",
+    "zh": "当前关卡：1"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore01",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 1",
+    "zh": "最高纪录：第 1 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore02",
+    "field": "strNameFriendly",
+    "en": "Current Level: 2",
+    "zh": "当前关卡：2"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore02",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 2",
+    "zh": "最高纪录：第 2 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore03",
+    "field": "strNameFriendly",
+    "en": "Current Level: 3",
+    "zh": "当前关卡：3"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore03",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 3",
+    "zh": "最高纪录：第 3 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore04",
+    "field": "strNameFriendly",
+    "en": "Current Level: 4",
+    "zh": "当前关卡：4"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore04",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 4",
+    "zh": "最高纪录：第 4 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore05",
+    "field": "strNameFriendly",
+    "en": "Current Level: 5",
+    "zh": "当前关卡：5"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore05",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 5",
+    "zh": "最高纪录：第 5 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore06",
+    "field": "strNameFriendly",
+    "en": "Current Level: 6",
+    "zh": "当前关卡：6"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore06",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 6",
+    "zh": "最高纪录：第 6 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore07",
+    "field": "strNameFriendly",
+    "en": "Current Level: 7",
+    "zh": "当前关卡：7"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore07",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 7",
+    "zh": "最高纪录：第 7 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore08",
+    "field": "strNameFriendly",
+    "en": "Current Level: 8",
+    "zh": "当前关卡：8"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore08",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 8",
+    "zh": "最高纪录：第 8 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore09",
+    "field": "strNameFriendly",
+    "en": "Current Level: 9",
+    "zh": "当前关卡：9"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore09",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 9",
+    "zh": "最高纪录：第 9 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore10",
+    "field": "strNameFriendly",
+    "en": "Current Level: 10",
+    "zh": "当前关卡：10"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore10",
+    "field": "strNameFriendly",
+    "en": "High Score: Level 10",
+    "zh": "最高纪录：第 10 关"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity01",
+    "field": "strNameFriendly",
+    "en": "Security: Calm",
+    "zh": "安全感：心平气和"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity02",
+    "field": "strNameFriendly",
+    "en": "Security: Composed",
+    "zh": "安全感：沉着"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity03",
+    "field": "strNameFriendly",
+    "en": "Security: Unafraid",
+    "zh": "安全感：无惧"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity04",
+    "field": "strNameFriendly",
+    "en": "Security: Anxious",
+    "zh": "安全感：焦虑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSecurity05",
+    "field": "strNameFriendly",
+    "en": "Security: Terrified",
+    "zh": "安全感：惊恐"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect01",
+    "field": "strNameFriendly",
+    "en": "Self Worth: Dignified",
+    "zh": "自尊：自重"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect02",
+    "field": "strNameFriendly",
+    "en": "Self Worth: Confident",
+    "zh": "自尊：自信"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect03",
+    "field": "strNameFriendly",
+    "en": "Self Worth: Competent",
+    "zh": "自尊：自觉称职"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect04",
+    "field": "strNameFriendly",
+    "en": "Self Worth: Self-critical",
+    "zh": "自尊：自我苛责"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSelfRespect05",
+    "field": "strNameFriendly",
+    "en": "Self Worth: Worthless",
+    "zh": "自尊：自觉毫无价值"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleepComfort01",
+    "field": "strNameFriendly",
+    "en": "Can't Sleep",
+    "zh": "难以入睡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 0%",
+    "zh": "训练：克服体弱 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble01",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 1%",
+    "zh": "训练：克服体弱 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble05",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 5%",
+    "zh": "训练：克服体弱 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble10",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 10%",
+    "zh": "训练：克服体弱 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble25",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 25%",
+    "zh": "训练：克服体弱 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble50",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 50%",
+    "zh": "训练：克服体弱 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble75",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 75%",
+    "zh": "训练：克服体弱 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble85",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 85%",
+    "zh": "训练：克服体弱 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble90",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 90%",
+    "zh": "训练：克服体弱 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble95",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 95%",
+    "zh": "训练：克服体弱 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble98",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 98%",
+    "zh": "训练：克服体弱 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble99",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 99%",
+    "zh": "训练：克服体弱 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFeeble100",
+    "field": "strNameFriendly",
+    "en": "Training: Feeble 100%",
+    "zh": "训练：克服体弱 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 0%",
+    "zh": "训练：增强体能 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit01",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 1%",
+    "zh": "训练：增强体能 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit05",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 5%",
+    "zh": "训练：增强体能 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit10",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 10%",
+    "zh": "训练：增强体能 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit25",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 25%",
+    "zh": "训练：增强体能 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit50",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 50%",
+    "zh": "训练：增强体能 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit75",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 75%",
+    "zh": "训练：增强体能 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit85",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 85%",
+    "zh": "训练：增强体能 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit90",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 90%",
+    "zh": "训练：增强体能 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit95",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 95%",
+    "zh": "训练：增强体能 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit98",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 98%",
+    "zh": "训练：增强体能 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit99",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 99%",
+    "zh": "训练：增强体能 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingFit100",
+    "field": "strNameFriendly",
+    "en": "Training: Fit 100%",
+    "zh": "训练：增强体能 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 0%",
+    "zh": "训练：增强力量 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong01",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 1%",
+    "zh": "训练：增强力量 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong05",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 5%",
+    "zh": "训练：增强力量 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong10",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 10%",
+    "zh": "训练：增强力量 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong25",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 25%",
+    "zh": "训练：增强力量 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong50",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 50%",
+    "zh": "训练：增强力量 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong75",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 75%",
+    "zh": "训练：增强力量 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong85",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 85%",
+    "zh": "训练：增强力量 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong90",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 90%",
+    "zh": "训练：增强力量 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong95",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 95%",
+    "zh": "训练：增强力量 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong98",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 98%",
+    "zh": "训练：增强力量 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong99",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 99%",
+    "zh": "训练：增强力量 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingStrong100",
+    "field": "strNameFriendly",
+    "en": "Training: Strong 100%",
+    "zh": "训练：增强力量 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 0%",
+    "zh": "训练：改善体弱 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit01",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 1%",
+    "zh": "训练：改善体弱 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit05",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 5%",
+    "zh": "训练：改善体弱 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit10",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 10%",
+    "zh": "训练：改善体弱 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit25",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 25%",
+    "zh": "训练：改善体弱 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit50",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 50%",
+    "zh": "训练：改善体弱 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit75",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 75%",
+    "zh": "训练：改善体弱 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit85",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 85%",
+    "zh": "训练：改善体弱 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit90",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 90%",
+    "zh": "训练：改善体弱 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit95",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 95%",
+    "zh": "训练：改善体弱 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit98",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 98%",
+    "zh": "训练：改善体弱 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit99",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 99%",
+    "zh": "训练：改善体弱 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingUnfit100",
+    "field": "strNameFriendly",
+    "en": "Training: Unfit 100%",
+    "zh": "训练：改善体弱 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 0%",
+    "zh": "训练：工商管理 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin01",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 1%",
+    "zh": "训练：工商管理 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin05",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 5%",
+    "zh": "训练：工商管理 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin10",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 10%",
+    "zh": "训练：工商管理 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin25",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 25%",
+    "zh": "训练：工商管理 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin50",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 50%",
+    "zh": "训练：工商管理 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin75",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 75%",
+    "zh": "训练：工商管理 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin85",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 85%",
+    "zh": "训练：工商管理 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin90",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 90%",
+    "zh": "训练：工商管理 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin95",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 95%",
+    "zh": "训练：工商管理 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin98",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 98%",
+    "zh": "训练：工商管理 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin99",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 99%",
+    "zh": "训练：工商管理 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingAdmin100",
+    "field": "strNameFriendly",
+    "en": "Training: Admin 100%",
+    "zh": "训练：工商管理 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 0%",
+    "zh": "训练：建筑施工 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction01",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 1%",
+    "zh": "训练：建筑施工 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction05",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 5%",
+    "zh": "训练：建筑施工 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction10",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 10%",
+    "zh": "训练：建筑施工 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction25",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 25%",
+    "zh": "训练：建筑施工 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction50",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 50%",
+    "zh": "训练：建筑施工 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction75",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 75%",
+    "zh": "训练：建筑施工 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction85",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 85%",
+    "zh": "训练：建筑施工 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction90",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 90%",
+    "zh": "训练：建筑施工 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction95",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 95%",
+    "zh": "训练：建筑施工 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction98",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 98%",
+    "zh": "训练：建筑施工 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction99",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 99%",
+    "zh": "训练：建筑施工 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngConstruction100",
+    "field": "strNameFriendly",
+    "en": "Training: Construction 100%",
+    "zh": "训练：建筑施工 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 0%",
+    "zh": "训练：土木工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil01",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 1%",
+    "zh": "训练：土木工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil05",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 5%",
+    "zh": "训练：土木工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil10",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 10%",
+    "zh": "训练：土木工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil25",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 25%",
+    "zh": "训练：土木工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil50",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 50%",
+    "zh": "训练：土木工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil75",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 75%",
+    "zh": "训练：土木工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil85",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 85%",
+    "zh": "训练：土木工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil90",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 90%",
+    "zh": "训练：土木工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil95",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 95%",
+    "zh": "训练：土木工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil98",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 98%",
+    "zh": "训练：土木工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil99",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 99%",
+    "zh": "训练：土木工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCivil100",
+    "field": "strNameFriendly",
+    "en": "Training: Civil Engineering 100%",
+    "zh": "训练：土木工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 0%",
+    "zh": "训练：战地工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat01",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 1%",
+    "zh": "训练：战地工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat05",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 5%",
+    "zh": "训练：战地工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat10",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 10%",
+    "zh": "训练：战地工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat25",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 25%",
+    "zh": "训练：战地工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat50",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 50%",
+    "zh": "训练：战地工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat75",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 75%",
+    "zh": "训练：战地工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat85",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 85%",
+    "zh": "训练：战地工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat90",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 90%",
+    "zh": "训练：战地工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat95",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 95%",
+    "zh": "训练：战地工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat98",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 98%",
+    "zh": "训练：战地工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat99",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 99%",
+    "zh": "训练：战地工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngCombat100",
+    "field": "strNameFriendly",
+    "en": "Training: Combat Engineering 100%",
+    "zh": "训练：战地工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 0%",
+    "zh": "训练：电气工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic01",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 1%",
+    "zh": "训练：电气工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic05",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 5%",
+    "zh": "训练：电气工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic10",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 10%",
+    "zh": "训练：电气工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic25",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 25%",
+    "zh": "训练：电气工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic50",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 50%",
+    "zh": "训练：电气工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic75",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 75%",
+    "zh": "训练：电气工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic85",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 85%",
+    "zh": "训练：电气工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic90",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 90%",
+    "zh": "训练：电气工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic95",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 95%",
+    "zh": "训练：电气工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic98",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 98%",
+    "zh": "训练：电气工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic99",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 99%",
+    "zh": "训练：电气工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngElectronic100",
+    "field": "strNameFriendly",
+    "en": "Training: Elec. Engineering 100%",
+    "zh": "训练：电气工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 0%",
+    "zh": "训练：太空采矿 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation01",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 1%",
+    "zh": "训练：太空采矿 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation05",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 5%",
+    "zh": "训练：太空采矿 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation10",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 10%",
+    "zh": "训练：太空采矿 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation25",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 25%",
+    "zh": "训练：太空采矿 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation50",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 50%",
+    "zh": "训练：太空采矿 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation75",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 75%",
+    "zh": "训练：太空采矿 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation85",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 85%",
+    "zh": "训练：太空采矿 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation90",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 90%",
+    "zh": "训练：太空采矿 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation95",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 95%",
+    "zh": "训练：太空采矿 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation98",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 98%",
+    "zh": "训练：太空采矿 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation99",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 99%",
+    "zh": "训练：太空采矿 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngExcavation100",
+    "field": "strNameFriendly",
+    "en": "Training: Excavation 100%",
+    "zh": "训练：太空采矿 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 0%",
+    "zh": "训练：机械工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical01",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 1%",
+    "zh": "训练：机械工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical05",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 5%",
+    "zh": "训练：机械工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical10",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 10%",
+    "zh": "训练：机械工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical25",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 25%",
+    "zh": "训练：机械工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical50",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 50%",
+    "zh": "训练：机械工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical75",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 75%",
+    "zh": "训练：机械工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical85",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 85%",
+    "zh": "训练：机械工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical90",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 90%",
+    "zh": "训练：机械工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical95",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 95%",
+    "zh": "训练：机械工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical98",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 98%",
+    "zh": "训练：机械工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical99",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 99%",
+    "zh": "训练：机械工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngMechanical100",
+    "field": "strNameFriendly",
+    "en": "Training: Mech. Engineering 100%",
+    "zh": "训练：机械工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 0%",
+    "zh": "训练：机器人工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics01",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 1%",
+    "zh": "训练：机器人工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics05",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 5%",
+    "zh": "训练：机器人工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics10",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 10%",
+    "zh": "训练：机器人工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics25",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 25%",
+    "zh": "训练：机器人工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics50",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 50%",
+    "zh": "训练：机器人工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics75",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 75%",
+    "zh": "训练：机器人工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics85",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 85%",
+    "zh": "训练：机器人工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics90",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 90%",
+    "zh": "训练：机器人工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics95",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 95%",
+    "zh": "训练：机器人工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics98",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 98%",
+    "zh": "训练：机器人工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics99",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 99%",
+    "zh": "训练：机器人工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngRobotics100",
+    "field": "strNameFriendly",
+    "en": "Training: Robotics Engineering 100%",
+    "zh": "训练：机器人工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 0%",
+    "zh": "训练：软件工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware01",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 1%",
+    "zh": "训练：软件工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware05",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 5%",
+    "zh": "训练：软件工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware10",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 10%",
+    "zh": "训练：软件工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware25",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 25%",
+    "zh": "训练：软件工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware50",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 50%",
+    "zh": "训练：软件工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware75",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 75%",
+    "zh": "训练：软件工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware85",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 85%",
+    "zh": "训练：软件工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware90",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 90%",
+    "zh": "训练：软件工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware95",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 95%",
+    "zh": "训练：软件工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware98",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 98%",
+    "zh": "训练：软件工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware99",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 99%",
+    "zh": "训练：软件工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSoftware100",
+    "field": "strNameFriendly",
+    "en": "Training: Software Engineering 100%",
+    "zh": "训练：软件工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 0%",
+    "zh": "训练：飞船工程 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship01",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 1%",
+    "zh": "训练：飞船工程 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship05",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 5%",
+    "zh": "训练：飞船工程 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship10",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 10%",
+    "zh": "训练：飞船工程 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship25",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 25%",
+    "zh": "训练：飞船工程 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship50",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 50%",
+    "zh": "训练：飞船工程 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship75",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 75%",
+    "zh": "训练：飞船工程 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship85",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 85%",
+    "zh": "训练：飞船工程 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship90",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 90%",
+    "zh": "训练：飞船工程 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship95",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 95%",
+    "zh": "训练：飞船工程 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship98",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 98%",
+    "zh": "训练：飞船工程 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship99",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 99%",
+    "zh": "训练：飞船工程 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingEngSpaceship100",
+    "field": "strNameFriendly",
+    "en": "Training: Spaceship Engineering 100%",
+    "zh": "训练：飞船工程 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 0%",
+    "zh": "训练：黑客技术 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking01",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 1%",
+    "zh": "训练：黑客技术 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking05",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 5%",
+    "zh": "训练：黑客技术 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking10",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 10%",
+    "zh": "训练：黑客技术 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking25",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 25%",
+    "zh": "训练：黑客技术 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking50",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 50%",
+    "zh": "训练：黑客技术 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking75",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 75%",
+    "zh": "训练：黑客技术 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking85",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 85%",
+    "zh": "训练：黑客技术 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking90",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 90%",
+    "zh": "训练：黑客技术 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking95",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 95%",
+    "zh": "训练：黑客技术 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking98",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 98%",
+    "zh": "训练：黑客技术 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking99",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 99%",
+    "zh": "训练：黑客技术 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingHacking100",
+    "field": "strNameFriendly",
+    "en": "Training: Hacking 100%",
+    "zh": "训练：黑客技术 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 0%",
+    "zh": "训练：舱外服操作 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit01",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 1%",
+    "zh": "训练：舱外服操作 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit05",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 5%",
+    "zh": "训练：舱外服操作 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit10",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 10%",
+    "zh": "训练：舱外服操作 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit25",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 25%",
+    "zh": "训练：舱外服操作 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit50",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 50%",
+    "zh": "训练：舱外服操作 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit75",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 75%",
+    "zh": "训练：舱外服操作 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit85",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 85%",
+    "zh": "训练：舱外服操作 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit90",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 90%",
+    "zh": "训练：舱外服操作 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit95",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 95%",
+    "zh": "训练：舱外服操作 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit98",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 98%",
+    "zh": "训练：舱外服操作 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit99",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 99%",
+    "zh": "训练：舱外服操作 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingOpsEnvSuit100",
+    "field": "strNameFriendly",
+    "en": "Training: EVA Suit Ops 100%",
+    "zh": "训练：舱外服操作 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 0%",
+    "zh": "训练：持械格斗 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed01",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 1%",
+    "zh": "训练：持械格斗 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed05",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 5%",
+    "zh": "训练：持械格斗 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed10",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 10%",
+    "zh": "训练：持械格斗 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed25",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 25%",
+    "zh": "训练：持械格斗 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed50",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 50%",
+    "zh": "训练：持械格斗 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed75",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 75%",
+    "zh": "训练：持械格斗 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed85",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 85%",
+    "zh": "训练：持械格斗 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed90",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 90%",
+    "zh": "训练：持械格斗 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed95",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 95%",
+    "zh": "训练：持械格斗 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed98",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 98%",
+    "zh": "训练：持械格斗 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed99",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 99%",
+    "zh": "训练：持械格斗 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeArmed100",
+    "field": "strNameFriendly",
+    "en": "Training: Armed Melee Combat 100%",
+    "zh": "训练：持械格斗 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 0%",
+    "zh": "训练：徒手格斗 0%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed01",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 1%",
+    "zh": "训练：徒手格斗 1%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed05",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 5%",
+    "zh": "训练：徒手格斗 5%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed10",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 10%",
+    "zh": "训练：徒手格斗 10%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed25",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 25%",
+    "zh": "训练：徒手格斗 25%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed50",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 50%",
+    "zh": "训练：徒手格斗 50%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed75",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 75%",
+    "zh": "训练：徒手格斗 75%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed85",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 85%",
+    "zh": "训练：徒手格斗 85%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed90",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 90%",
+    "zh": "训练：徒手格斗 90%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed95",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 95%",
+    "zh": "训练：徒手格斗 95%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed98",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 98%",
+    "zh": "训练：徒手格斗 98%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed99",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 99%",
+    "zh": "训练：徒手格斗 99%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcTrainingMeleeUnarmed100",
+    "field": "strNameFriendly",
+    "en": "Training: Unarmed Melee Combat 100%",
+    "zh": "训练：徒手格斗 100%"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird01",
+    "field": "strNameFriendly",
+    "en": "Weird: Rational",
+    "zh": "怪异程度：理性"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird02",
+    "field": "strNameFriendly",
+    "en": "Weird: Superstitious",
+    "zh": "怪异程度：迷信"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird03",
+    "field": "strNameFriendly",
+    "en": "Weird: Paranoid",
+    "zh": "怪异程度：偏执"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWeird04",
+    "field": "strNameFriendly",
+    "en": "Weird: Unhinged",
+    "zh": "怪异程度：失控"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlood02",
+    "field": "strNameFriendly",
+    "en": "Bleeding: Minor",
+    "zh": "出血：轻度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlood03",
+    "field": "strNameFriendly",
+    "en": "Bleeding: Moderate",
+    "zh": "出血：中度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlood04",
+    "field": "strNameFriendly",
+    "en": "Bleeding: Severe",
+    "zh": "出血：重度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt02",
+    "field": "strNameFriendly",
+    "en": "Bruise: Minor",
+    "zh": "瘀伤：轻度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt03",
+    "field": "strNameFriendly",
+    "en": "Bruise: Severe",
+    "zh": "瘀伤：重度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundBlunt04",
+    "field": "strNameFriendly",
+    "en": "Broken",
+    "zh": "破损"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut02",
+    "field": "strNameFriendly",
+    "en": "Cut: Minor",
+    "zh": "割伤：轻度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut03",
+    "field": "strNameFriendly",
+    "en": "Cut: Moderate",
+    "zh": "割伤：中度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundCut04",
+    "field": "strNameFriendly",
+    "en": "Cut: Severe",
+    "zh": "割伤：重度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundInfect02",
+    "field": "strNameFriendly",
+    "en": "Infection: Minor",
+    "zh": "感染：轻度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundInfect03",
+    "field": "strNameFriendly",
+    "en": "Infection: Moderate",
+    "zh": "感染：中度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundInfect04",
+    "field": "strNameFriendly",
+    "en": "Infection: Severe",
+    "zh": "感染：重度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPoison05Soon",
+    "field": "strNameFriendly",
+    "en": "Dying of Poisoning",
+    "zh": "中毒濒死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood04Soon",
+    "field": "strNameFriendly",
+    "en": "Dying of Blood Loss",
+    "zh": "失血濒死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSignalable",
+    "field": "strNameFriendly",
+    "en": "Signalable",
+    "zh": "可接收信号"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasFreePorts",
+    "field": "strNameFriendly",
+    "en": "Free Ports",
+    "zh": "有空闲接口"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasUnlimitedPorts",
+    "field": "strNameFriendly",
+    "en": "Unlimited Ports",
+    "zh": "接口无限"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsElectricalBox",
+    "field": "strNameFriendly",
+    "en": "PowerBox",
+    "zh": "配电箱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsConnected",
+    "field": "strNameFriendly",
+    "en": "Connected",
+    "zh": "已连接"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSignalledOn",
+    "field": "strNameFriendly",
+    "en": "Signalled On",
+    "zh": "收到开启信号"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPristine",
+    "field": "strNameFriendly",
+    "en": "Pristine",
+    "zh": "全新"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSolidState",
+    "field": "strNameFriendly",
+    "en": "Solid State",
+    "zh": "固态"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCREArrest",
+    "field": "strNameFriendly",
+    "en": "CCRE Arrest Warrant",
+    "zh": "CCRE 逮捕令"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCREThreat",
+    "field": "strNameFriendly",
+    "en": "CCRE Public Enemy",
+    "zh": "CCRE 公敌"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGArrest",
+    "field": "strNameFriendly",
+    "en": "OKLG Arrest Warrant",
+    "zh": "OKLG 逮捕令"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGThreat",
+    "field": "strNameFriendly",
+    "en": "OKLG Public Enemy",
+    "zh": "OKLG 公敌"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusArrest",
+    "field": "strNameFriendly",
+    "en": "Venus Arrest Warrant",
+    "zh": "金星逮捕令"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusThreat",
+    "field": "strNameFriendly",
+    "en": "Venus Public Enemy",
+    "zh": "金星公敌"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCREStolenShip",
+    "field": "strNameFriendly",
+    "en": "CCRE Arrest Warrant for Stolen Ship",
+    "zh": "CCRE 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCRENoUndock",
+    "field": "strNameFriendly",
+    "en": "CCRE Arrest Warrant for Failure to Undock",
+    "zh": "CCRE 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGStolenShip",
+    "field": "strNameFriendly",
+    "en": "OKLG Arrest Warrant for Stolen Ship",
+    "zh": "OKLG 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGNoUndock",
+    "field": "strNameFriendly",
+    "en": "OKLG Arrest Warrant for Failure to Undock",
+    "zh": "OKLG 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusNoUndock",
+    "field": "strNameFriendly",
+    "en": "Venus Arrest Warrant for Failure to Undock",
+    "zh": "金星逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusStolenShip",
+    "field": "strNameFriendly",
+    "en": "Venus Arrest Warrant for Stolen Ship",
+    "zh": "金星逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AberrantWoundHealing",
+    "field": "strNameFriendly",
+    "en": "Aberrant wound healing",
+    "zh": "伤口愈合异常"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AllergyNasal",
+    "field": "strNameFriendly",
+    "en": "Nasal Allergies",
+    "zh": "过敏性鼻炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiGravStim",
+    "field": "strNameFriendly",
+    "en": "Used Gravusine",
+    "zh": "已使用 Gravusine"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiGravStim2",
+    "field": "strNameFriendly",
+    "en": "Used Gravusine Fading",
+    "zh": "Gravusine 药效减退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiHypoVStim",
+    "field": "strNameFriendly",
+    "en": "Used AntiHypo-V",
+    "zh": "已使用 AntiHypo-V"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiRadStim",
+    "field": "strNameFriendly",
+    "en": "Used AntiRad",
+    "zh": "已使用抗辐射药"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiRadStim2",
+    "field": "strNameFriendly",
+    "en": "AntiRad Due",
+    "zh": "抗辐射药效即将消退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Bleeding",
+    "field": "strNameFriendly",
+    "en": "Bleeding",
+    "zh": "出血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "BleedingInternal",
+    "field": "strNameFriendly",
+    "en": "Bleeding Internally",
+    "zh": "内出血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Blisters",
+    "field": "strNameFriendly",
+    "en": "Blisters",
+    "zh": "水疱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "BurnsSevere",
+    "field": "strNameFriendly",
+    "en": "Severe Burns",
+    "zh": "严重烧伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Caffeine2",
+    "field": "strNameFriendly",
+    "en": "Caffeine High",
+    "zh": "咖啡因兴奋"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Caffeine3",
+    "field": "strNameFriendly",
+    "en": "Caffeine Crash",
+    "zh": "咖啡因效应消退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CardiacArrest1",
+    "field": "strNameFriendly",
+    "en": "Cardiac Arrest",
+    "zh": "心脏骤停"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CardiacArrest2",
+    "field": "strNameFriendly",
+    "en": "Died of Cardiac Arrest",
+    "zh": "心脏骤停身亡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChestPain",
+    "field": "strNameFriendly",
+    "en": "Chest Pain",
+    "zh": "胸痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Cholera1",
+    "field": "strNameFriendly",
+    "en": "Cholera",
+    "zh": "霍乱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ComponentFailure",
+    "field": "strNameFriendly",
+    "en": "Component Failure",
+    "zh": "部件故障"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CompromisedArmor",
+    "field": "strNameFriendly",
+    "en": "Compromised Armor",
+    "zh": "装甲受损"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Concussion",
+    "field": "strNameFriendly",
+    "en": "Concussion",
+    "zh": "脑震荡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Coughing",
+    "field": "strNameFriendly",
+    "en": "Coughing",
+    "zh": "咳嗽"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CoughingBlood",
+    "field": "strNameFriendly",
+    "en": "Coughing Blood",
+    "zh": "咳血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CoughingSevere",
+    "field": "strNameFriendly",
+    "en": "Severe Coughing",
+    "zh": "剧烈咳嗽"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrippledArm",
+    "field": "strNameFriendly",
+    "en": "Work Slowed (Crippled Arm)",
+    "zh": "工作减慢（手臂伤残）"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrippledLeg",
+    "field": "strNameFriendly",
+    "en": "Slowed (Crippled Leg)",
+    "zh": "行动减慢（腿部伤残）"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CRS2",
+    "field": "strNameFriendly",
+    "en": "CRS Prodromal Phase",
+    "zh": "皮肤辐射综合征前驱期"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CRS4",
+    "field": "strNameFriendly",
+    "en": "CRS Illness Phase",
+    "zh": "皮肤辐射综合征发病期"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Diarrhea",
+    "field": "strNameFriendly",
+    "en": "Diarrhea",
+    "zh": "腹泻"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Dizzy",
+    "field": "strNameFriendly",
+    "en": "Dizzy",
+    "zh": "头晕"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Drunk",
+    "field": "strNameFriendly",
+    "en": "Drunk",
+    "zh": "醉酒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DrunkPassedOut",
+    "field": "strNameFriendly",
+    "en": "Passed Out Drunk",
+    "zh": "醉倒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Dyspnea",
+    "field": "strNameFriendly",
+    "en": "Short of breath",
+    "zh": "呼吸急促"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Ebullism",
+    "field": "strNameFriendly",
+    "en": "Ebullism",
+    "zh": "体液沸腾"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Feverish",
+    "field": "strNameFriendly",
+    "en": "Feverish",
+    "zh": "发热"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ForceRestock",
+    "field": "strNameFriendly",
+    "en": "Restock Forced",
+    "zh": "强制补货"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "FracturedBone",
+    "field": "strNameFriendly",
+    "en": "Fractured Bone",
+    "zh": "骨折"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "FracturedRib",
+    "field": "strNameFriendly",
+    "en": "Fractured rib",
+    "zh": "肋骨骨折"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Gasping",
+    "field": "strNameFriendly",
+    "en": "Gasping",
+    "zh": "喘息"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Gastroenteritis1",
+    "field": "strNameFriendly",
+    "en": "Gastroenteritis",
+    "zh": "胃肠炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "G-LOC1",
+    "field": "strNameFriendly",
+    "en": "G-LOC Warning",
+    "zh": "过载昏厥警告"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "G-LOCCramps",
+    "field": "strNameFriendly",
+    "en": "Cramps & Tingling",
+    "zh": "痉挛与刺痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Greeted",
+    "field": "strNameFriendly",
+    "en": "Greeted by a Friend",
+    "zh": "朋友打过招呼"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "GreetedByCrew",
+    "field": "strNameFriendly",
+    "en": "Greeted by a Crewmate",
+    "zh": "船员打过招呼"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "GreetedByEnemy",
+    "field": "strNameFriendly",
+    "en": "Greeted by an Enemy",
+    "zh": "敌人打过招呼"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "GreetLoverCooldown",
+    "field": "strNameFriendly",
+    "en": "Kissed a lover recently",
+    "zh": "刚吻过恋人"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HackedRebooting",
+    "field": "strNameFriendly",
+    "en": "Rebooting",
+    "zh": "重启中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Headache",
+    "field": "strNameFriendly",
+    "en": "Headache",
+    "zh": "头痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HeadacheMild",
+    "field": "strNameFriendly",
+    "en": "Mild Headache",
+    "zh": "轻微头痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Hepatitis1",
+    "field": "strNameFriendly",
+    "en": "Acute hepatitis",
+    "zh": "急性肝炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HungOver",
+    "field": "strNameFriendly",
+    "en": "Hung Over",
+    "zh": "宿醉"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Immunostimulant",
+    "field": "strNameFriendly",
+    "en": "Immunostimulant",
+    "zh": "免疫刺激剂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IrritatedEyes",
+    "field": "strNameFriendly",
+    "en": "Irritated Eyes",
+    "zh": "眼部刺激"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Itching",
+    "field": "strNameFriendly",
+    "en": "Itching",
+    "zh": "瘙痒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Jaundice2",
+    "field": "strNameFriendly",
+    "en": "Jaundice",
+    "zh": "黄疸"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Jolted",
+    "field": "strNameFriendly",
+    "en": "Jolted",
+    "zh": "遭受电击"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Kissed",
+    "field": "strNameFriendly",
+    "en": "Kissed",
+    "zh": "被亲吻"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NanoFirstAid",
+    "field": "strNameFriendly",
+    "en": "Used Nanorobotic First Aid",
+    "zh": "已使用纳米机器人急救"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NanoFirstAid2",
+    "field": "strNameFriendly",
+    "en": "Nanorobotic First Aid Wearing Off",
+    "zh": "纳米机器人急救效果减退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Nausea",
+    "field": "strNameFriendly",
+    "en": "Nausea",
+    "zh": "恶心"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "OssifexStim",
+    "field": "strNameFriendly",
+    "en": "Used Ossifex",
+    "zh": "已使用 Ossifex"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "OssifexStim2",
+    "field": "strNameFriendly",
+    "en": "Ossifex Itch",
+    "zh": "Ossifex 引起的瘙痒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainAbdominal",
+    "field": "strNameFriendly",
+    "en": "Abdominal Pains",
+    "zh": "腹痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainAbdominalSevere",
+    "field": "strNameFriendly",
+    "en": "Severe Abdominal Pains",
+    "zh": "剧烈腹痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerMinor1",
+    "field": "strNameFriendly",
+    "en": "Used Pain Reliever (OTC)",
+    "zh": "已服用非处方止痛药"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerMinor2",
+    "field": "strNameFriendly",
+    "en": "Pain Reliever (OTC) Wearing Off",
+    "zh": "非处方止痛药药效减退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerPresc1",
+    "field": "strNameFriendly",
+    "en": "Used Pain Reliever (Prescription)",
+    "zh": "已服用处方止痛药"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerPresc2",
+    "field": "strNameFriendly",
+    "en": "Pain Reliever (Prescription) Wearing Off",
+    "zh": "处方止痛药药效减退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonia1",
+    "field": "strNameFriendly",
+    "en": "Pneumonia",
+    "zh": "肺炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonitis2",
+    "field": "strNameFriendly",
+    "en": "Chemical Pneumonitis",
+    "zh": "化学性肺炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonitis3",
+    "field": "strNameFriendly",
+    "en": "Chemical Pneumonitis (Severe)",
+    "zh": "重度化学性肺炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Prone",
+    "field": "strNameFriendly",
+    "en": "Prone",
+    "zh": "俯卧"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PulmonaryHemorrhage",
+    "field": "strNameFriendly",
+    "en": "Pulmonary Hemorrhage",
+    "zh": "肺出血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Recovering",
+    "field": "strNameFriendly",
+    "en": "Recovering",
+    "zh": "恢复中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Roused",
+    "field": "strNameFriendly",
+    "en": "Roused",
+    "zh": "被唤醒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sedated",
+    "field": "strNameFriendly",
+    "en": "Sedated",
+    "zh": "镇静中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Shivering",
+    "field": "strNameFriendly",
+    "en": "Shivering",
+    "zh": "发抖"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sitting",
+    "field": "strNameFriendly",
+    "en": "Sitting",
+    "zh": "坐着"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SittingSecure",
+    "field": "strNameFriendly",
+    "en": "Sitting Securely",
+    "zh": "坐稳"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sleeping",
+    "field": "strNameFriendly",
+    "en": "Sleeping",
+    "zh": "睡眠中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SleepingMedical",
+    "field": "strNameFriendly",
+    "en": "Recuperating",
+    "zh": "休养中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StrainedBack",
+    "field": "strNameFriendly",
+    "en": "Strained Back",
+    "zh": "背部拉伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Stunned",
+    "field": "strNameFriendly",
+    "en": "Stunned",
+    "zh": "眩晕"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sweating",
+    "field": "strNameFriendly",
+    "en": "Sweating",
+    "zh": "出汗"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SweatingHeavy",
+    "field": "strNameFriendly",
+    "en": "Sweating Heavily",
+    "zh": "大量出汗"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TeethBrushed",
+    "field": "strNameFriendly",
+    "en": "Fresh Teeth",
+    "zh": "牙齿清爽"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Tipsy",
+    "field": "strNameFriendly",
+    "en": "Tipsy",
+    "zh": "微醺"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraumaBrainSevere",
+    "field": "strNameFriendly",
+    "en": "Severe Brain Trauma",
+    "zh": "严重脑外伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Unconscious",
+    "field": "strNameFriendly",
+    "en": "Unconscious",
+    "zh": "失去意识"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Vomiting",
+    "field": "strNameFriendly",
+    "en": "Vomiting",
+    "zh": "呕吐"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Vulnerable",
+    "field": "strNameFriendly",
+    "en": "Vulnerable",
+    "zh": "易受伤害"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Weakness",
+    "field": "strNameFriendly",
+    "en": "Weakness",
+    "zh": "虚弱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed",
+    "field": "strNameFriendly",
+    "en": "Napped",
+    "zh": "小睡过"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed2",
+    "field": "strNameFriendly",
+    "en": "Refreshed",
+    "zh": "恢复精神"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed3",
+    "field": "strNameFriendly",
+    "en": "Energized",
+    "zh": "精力充沛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed4",
+    "field": "strNameFriendly",
+    "en": "Enlivened",
+    "zh": "精神焕发"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DebugMemoryLoss",
+    "field": "strNameFriendly",
+    "en": "Brain Damage",
+    "zh": "脑损伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DangerSense",
+    "field": "strNameFriendly",
+    "en": "Senses Danger",
+    "zh": "察觉危险"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAsthma2",
+    "field": "strNameFriendly",
+    "en": "Asthma Episode",
+    "zh": "哮喘发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAsthma3",
+    "field": "strNameFriendly",
+    "en": "Severe Asthma Episode",
+    "zh": "哮喘严重发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicEmphysema2",
+    "field": "strNameFriendly",
+    "en": "Emphysema Episode",
+    "zh": "肺气肿发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicEmphysema3",
+    "field": "strNameFriendly",
+    "en": "Severe Emphysema Episode",
+    "zh": "肺气肿严重发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicSilicosis2",
+    "field": "strNameFriendly",
+    "en": "Silicosis Complications Episode",
+    "zh": "矽肺并发症发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicSilicosis3",
+    "field": "strNameFriendly",
+    "en": "Severe Silicosis Complications Episode",
+    "zh": "矽肺并发症严重发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicCPOD2",
+    "field": "strNameFriendly",
+    "en": "COPD Episode",
+    "zh": "慢阻肺发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicCPOD3",
+    "field": "strNameFriendly",
+    "en": "Severe COPD Episode",
+    "zh": "慢阻肺严重发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTuberculosis2",
+    "field": "strNameFriendly",
+    "en": "Tuberculosis Episode",
+    "zh": "肺结核发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTuberculosis3",
+    "field": "strNameFriendly",
+    "en": "Severe Tuberculosis Episode",
+    "zh": "肺结核严重发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAllergicSensitivity2",
+    "field": "strNameFriendly",
+    "en": "Allergic Sensitivity Episode",
+    "zh": "过敏发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAllergicSensitivity3",
+    "field": "strNameFriendly",
+    "en": "Severe Allergic Episode",
+    "zh": "严重过敏反应"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicHerniatedDisc2",
+    "field": "strNameFriendly",
+    "en": "Herniated Disc Episode",
+    "zh": "椎间盘突出发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicHerniatedDisc3",
+    "field": "strNameFriendly",
+    "en": "Severe Herniated Disc Episode",
+    "zh": "椎间盘突出严重发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicMangledHand2",
+    "field": "strNameFriendly",
+    "en": "Mangled Hand Phantom Pain",
+    "zh": "手部重伤幻痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTornACL2",
+    "field": "strNameFriendly",
+    "en": "Torn ACL Pain",
+    "zh": "前交叉韧带撕裂疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTornMCL2",
+    "field": "strNameFriendly",
+    "en": "Torn MCL Pain",
+    "zh": "内侧副韧带撕裂疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTornMeniscus2",
+    "field": "strNameFriendly",
+    "en": "Torn Meniscus Pain",
+    "zh": "半月板撕裂疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicPatellerTendonitis2",
+    "field": "strNameFriendly",
+    "en": "Pateller Tendonitis Pain",
+    "zh": "髌腱炎疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicCarpalTunnelSyndrome2",
+    "field": "strNameFriendly",
+    "en": "Carpal Tunnel Syndrome Pain",
+    "zh": "腕管综合征疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTendonitis2",
+    "field": "strNameFriendly",
+    "en": "Tendonitis Pain",
+    "zh": "肌腱炎疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicArthritis2",
+    "field": "strNameFriendly",
+    "en": "Arthritis Pain",
+    "zh": "关节炎疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicArthritis3",
+    "field": "strNameFriendly",
+    "en": "Severe Arthritis Pain",
+    "zh": "关节炎剧痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarKnife2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Knife Injury",
+    "zh": "旧伤疼痛：刀伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarGunshot2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Gunshot Injury",
+    "zh": "旧伤疼痛：枪伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCrossbow2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Crossbow Injury",
+    "zh": "旧伤疼痛：弩箭伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarSnooker2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Snooker Injury",
+    "zh": "旧伤疼痛：台球事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarFightClub2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Brawling Injury",
+    "zh": "旧伤疼痛：斗殴"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarDart2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Dart Injury",
+    "zh": "旧伤疼痛：飞镖伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarAppendectomy2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Appendectomy",
+    "zh": "旧伤疼痛：阑尾切除术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarHeartSurgery2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Heart Surgery",
+    "zh": "旧伤疼痛：心脏手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBrainSurgery2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Brain Surgery",
+    "zh": "旧伤疼痛：脑部手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCyberneticsSurgery2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Cybernetic Surgery",
+    "zh": "旧伤疼痛：义体手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarSkinGraftSurgery2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Skin Graft Surgery",
+    "zh": "旧伤疼痛：植皮手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCuffs2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Handcuffs",
+    "zh": "旧伤疼痛：手铐勒伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBurns2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Severe Burn",
+    "zh": "旧伤疼痛：严重烧伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarHuntCat2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Hunt Cat Injury",
+    "zh": "旧伤疼痛：猎猫受伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarHardTransfer2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Hard Transfer",
+    "zh": "旧伤疼痛：防护不足的真空转移"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarSports2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Sports Accident",
+    "zh": "旧伤疼痛：运动事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBreakout2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Breakout Injury",
+    "zh": "旧伤疼痛：突围受伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarRacing2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Racing Accident",
+    "zh": "旧伤疼痛：竞速事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCargo2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Cargo Accident",
+    "zh": "旧伤疼痛：货运事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarAirlock2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Airlock \"Accident\"",
+    "zh": "旧伤疼痛：气闸舱事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarMining2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Mining Accident",
+    "zh": "旧伤疼痛：采矿事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarIndustrial2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Industrial Accident",
+    "zh": "旧伤疼痛：工业事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCooking2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Cooking Accident",
+    "zh": "旧伤疼痛：烹饪事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarActivism2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: LEO Brutality",
+    "zh": "旧伤疼痛：执法人员施暴"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBotchedCosmetic2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: Botched Enhancement",
+    "zh": "旧伤疼痛：改造手术失败"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBrandThief2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: \"Thief\" Brand",
+    "zh": "旧伤疼痛：“小偷”烙印"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBrandPiracy2",
+    "field": "strNameFriendly",
+    "en": "Scar Pain: \"Piracy\" Brand",
+    "zh": "旧伤疼痛：“海盗”烙印"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Death",
+    "field": "strNameFriendly",
+    "en": "Sudden Death",
+    "zh": "猝死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DeathHandprintSoon",
+    "field": "strNameFriendly",
+    "en": "Dying of Death Handprint",
+    "zh": "因死亡手印濒死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DeathSoon",
+    "field": "strNameFriendly",
+    "en": "Dying",
+    "zh": "濒死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PulmonaryHemorrhageSoon",
+    "field": "strNameFriendly",
+    "en": "Dying of Pulmonary Hemorrhage",
+    "zh": "肺出血濒死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraumaBrainSevereSoon",
+    "field": "strNameFriendly",
+    "en": "Dying of Trauma Brain Severe",
+    "zh": "严重脑外伤濒死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasHadMeatyMeal",
+    "field": "strNameFriendly",
+    "en": "Recently Consumed Odd Meat",
+    "zh": "刚吃过来路不明的肉"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasHadTastyMeal",
+    "field": "strNameFriendly",
+    "en": "Recently Enjoyed Good Food",
+    "zh": "刚享用过美食"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAgliophobic",
+    "field": "strNameFriendly",
+    "en": "Agliophobic",
+    "zh": "怕疼"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAmbitious",
+    "field": "strNameFriendly",
+    "en": "Ambitious",
+    "zh": "雄心勃勃"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAmbitiousTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Ambitious",
+    "zh": "心怀壮志"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAntiGMO",
+    "field": "strNameFriendly",
+    "en": "Anti-GMO",
+    "zh": "反对转基因"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsApathetic",
+    "field": "strNameFriendly",
+    "en": "Apathetic",
+    "zh": "不拘小节"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsApatheticTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Apathetic",
+    "zh": "感到麻木"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsArrogant",
+    "field": "strNameFriendly",
+    "en": "Arrogant",
+    "zh": "傲慢"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBarefoot",
+    "field": "strNameFriendly",
+    "en": "Barefoot",
+    "zh": "赤脚"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBeautiful",
+    "field": "strNameFriendly",
+    "en": "Beautiful",
+    "zh": "容貌出众"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBlinded",
+    "field": "strNameFriendly",
+    "en": "Blinded",
+    "zh": "失明"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBrave",
+    "field": "strNameFriendly",
+    "en": "Brave",
+    "zh": "勇敢"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBraveTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Brave",
+    "zh": "勇气十足"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCharismatic",
+    "field": "strNameFriendly",
+    "en": "Charismatic",
+    "zh": "魅力非凡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsChaste",
+    "field": "strNameFriendly",
+    "en": "Chaste",
+    "zh": "禁欲"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsChasteTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Chaste",
+    "zh": "清心寡欲"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsClumsy",
+    "field": "strNameFriendly",
+    "en": "Clumsy",
+    "zh": "笨拙"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsClumsyTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Clumsy",
+    "zh": "感觉笨手笨脚"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCombatBlocking",
+    "field": "strNameFriendly",
+    "en": "Blocking",
+    "zh": "格挡中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCombatDodging",
+    "field": "strNameFriendly",
+    "en": "Dodging",
+    "zh": "闪避中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComedian",
+    "field": "strNameFriendly",
+    "en": "Comedian",
+    "zh": "幽默风趣"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComedianTemp",
+    "field": "strNameFriendly",
+    "en": "Feels like a Comedian",
+    "zh": "兴致勃勃想逗乐"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComplacent",
+    "field": "strNameFriendly",
+    "en": "Complacent",
+    "zh": "安于现状"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComplacentTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Complacent",
+    "zh": "感到自满"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCoordinated",
+    "field": "strNameFriendly",
+    "en": "Coordinated",
+    "zh": "动作协调"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCoordinatedTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Coordinated",
+    "zh": "感觉身手灵活"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCraven",
+    "field": "strNameFriendly",
+    "en": "Craven",
+    "zh": "胆小"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCravenTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Craven",
+    "zh": "感到怯懦"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCruel",
+    "field": "strNameFriendly",
+    "en": "Cruel",
+    "zh": "残忍"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCultist",
+    "field": "strNameFriendly",
+    "en": "Cultist",
+    "zh": "邪教徒"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCumbersome",
+    "field": "strNameFriendly",
+    "en": "Cumbersome",
+    "zh": "笨重"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDiligent",
+    "field": "strNameFriendly",
+    "en": "Diligent",
+    "zh": "工作细致"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDamagedElectrical",
+    "field": "strNameFriendly",
+    "en": "Damaged: Electrical",
+    "zh": "损坏：电气系统"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDamagedSoftware",
+    "field": "strNameFriendly",
+    "en": "Damaged: Software",
+    "zh": "损坏：软件"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDecoyDistracted",
+    "field": "strNameFriendly",
+    "en": "Distracted by a Decoy",
+    "zh": "被诱饵吸引"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsEmergencyOverride",
+    "field": "strNameFriendly",
+    "en": "Emergency Override",
+    "zh": "紧急强制控制"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingCardio",
+    "field": "strNameFriendly",
+    "en": "Exercising Cardio",
+    "zh": "有氧训练中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingCardioHot",
+    "field": "strNameFriendly",
+    "en": "Exercising Cardio Hard",
+    "zh": "高强度有氧训练中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingStrength",
+    "field": "strNameFriendly",
+    "en": "Exercising Strength",
+    "zh": "力量训练中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingStrengthHot",
+    "field": "strNameFriendly",
+    "en": "Exercising Strength Hard",
+    "zh": "高强度力量训练中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFactoryReset",
+    "field": "strNameFriendly",
+    "en": "Factory Reset",
+    "zh": "恢复出厂设置"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFeeble",
+    "field": "strNameFriendly",
+    "en": "Feeble",
+    "zh": "体弱无力"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFinicky",
+    "field": "strNameFriendly",
+    "en": "Finicky",
+    "zh": "挑剔"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFinickyTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Finicky",
+    "zh": "变得挑剔"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFit",
+    "field": "strNameFriendly",
+    "en": "Fit",
+    "zh": "体格健壮"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFollower",
+    "field": "strNameFriendly",
+    "en": "Follower",
+    "zh": "习惯听命"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFoodie",
+    "field": "strNameFriendly",
+    "en": "Foodie",
+    "zh": "美食家"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsForgiving",
+    "field": "strNameFriendly",
+    "en": "Forgiving",
+    "zh": "宽容"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsForgivingTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Forgiving",
+    "zh": "愿意原谅"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFragile",
+    "field": "strNameFriendly",
+    "en": "Fragile",
+    "zh": "脆弱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGenius",
+    "field": "strNameFriendly",
+    "en": "Genius",
+    "zh": "天才"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGeniusTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Genius",
+    "zh": "感觉才思敏捷"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGlutton",
+    "field": "strNameFriendly",
+    "en": "Glutton",
+    "zh": "贪食"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGregarious",
+    "field": "strNameFriendly",
+    "en": "Gregarious",
+    "zh": "合群"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGregariousTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Gregarious",
+    "zh": "想与人来往"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHealerFast",
+    "field": "strNameFriendly",
+    "en": "Fast Healer",
+    "zh": "愈合迅速"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHealerSlow",
+    "field": "strNameFriendly",
+    "en": "Slow Healer",
+    "zh": "愈合缓慢"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHonest",
+    "field": "strNameFriendly",
+    "en": "Honest",
+    "zh": "诚实"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHonestTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Honest",
+    "zh": "想说实话"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHumble",
+    "field": "strNameFriendly",
+    "en": "Humble",
+    "zh": "谦逊"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHumorless",
+    "field": "strNameFriendly",
+    "en": "Humorless",
+    "zh": "不苟言笑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHumorlessTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Humorless",
+    "zh": "无心说笑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHypovolemic2",
+    "field": "strNameFriendly",
+    "en": "Micro-g Hypovolemic",
+    "zh": "微重力性低血容量"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImmunoSuppressed",
+    "field": "strNameFriendly",
+    "en": "Immunosuppressed",
+    "zh": "免疫力低下"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImpatient",
+    "field": "strNameFriendly",
+    "en": "Impatient",
+    "zh": "急躁"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImpatientTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Impatient",
+    "zh": "感到不耐烦"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImproperFootwear",
+    "field": "strNameFriendly",
+    "en": "Improper Footwear",
+    "zh": "鞋子不合适"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsInsomniac",
+    "field": "strNameFriendly",
+    "en": "Insomniac",
+    "zh": "失眠"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsInsomniacTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Insomnia",
+    "zh": "难以入睡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsIronStomach",
+    "field": "strNameFriendly",
+    "en": "Iron Stomach",
+    "zh": "铁胃"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsKind",
+    "field": "strNameFriendly",
+    "en": "Kind",
+    "zh": "善良"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLeader",
+    "field": "strNameFriendly",
+    "en": "Leader",
+    "zh": "领导者"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLiar",
+    "field": "strNameFriendly",
+    "en": "Liar",
+    "zh": "惯于说谎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLiarTemp",
+    "field": "strNameFriendly",
+    "en": "Feels like a Liar",
+    "zh": "想说谎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLoyal",
+    "field": "strNameFriendly",
+    "en": "Loyal",
+    "zh": "忠诚"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLustful",
+    "field": "strNameFriendly",
+    "en": "Lustful",
+    "zh": "性观念开放"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLustfulTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Lustful",
+    "zh": "欲望强烈"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsMasochist",
+    "field": "strNameFriendly",
+    "en": "Masochist",
+    "zh": "受虐倾向"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsMetabFast",
+    "field": "strNameFriendly",
+    "en": "Fast Metabolism",
+    "zh": "新陈代谢快"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsMetabSlow",
+    "field": "strNameFriendly",
+    "en": "Slow Metabolism",
+    "zh": "新陈代谢慢"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOblivious",
+    "field": "strNameFriendly",
+    "en": "Oblivious",
+    "zh": "迟钝"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObliviousTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Oblivious",
+    "zh": "心不在焉"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObservant",
+    "field": "strNameFriendly",
+    "en": "Observant",
+    "zh": "观察敏锐"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObservantTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Observant",
+    "zh": "感觉格外敏锐"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObtuse",
+    "field": "strNameFriendly",
+    "en": "Obtuse",
+    "zh": "愚钝"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObtuseTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Obtuse",
+    "zh": "思维迟缓"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOccupied",
+    "field": "strNameFriendly",
+    "en": "Occupied",
+    "zh": "已占用"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOptimist",
+    "field": "strNameFriendly",
+    "en": "Optimist",
+    "zh": "乐观"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOptimistTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Optimistic",
+    "zh": "心态乐观"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPatient",
+    "field": "strNameFriendly",
+    "en": "Patient",
+    "zh": "有耐心"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPatientTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Patient",
+    "zh": "耐心十足"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPessimist",
+    "field": "strNameFriendly",
+    "en": "Pessimist",
+    "zh": "悲观"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPessimistTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Pessimistic",
+    "zh": "心态悲观"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPoorHearing",
+    "field": "strNameFriendly",
+    "en": "Poor Hearing",
+    "zh": "听力不佳"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPushover",
+    "field": "strNameFriendly",
+    "en": "Pushover",
+    "zh": "容易受欺负"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsQuitter",
+    "field": "strNameFriendly",
+    "en": "Quitter",
+    "zh": "轻言放弃"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDecorCooldown",
+    "field": "strNameFriendly",
+    "en": "Witnessed Beauty Recently",
+    "zh": "刚欣赏过美景"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsRepulsive",
+    "field": "strNameFriendly",
+    "en": "Repulsive",
+    "zh": "令人反感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSelfish",
+    "field": "strNameFriendly",
+    "en": "Selfish",
+    "zh": "自私"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSelfless",
+    "field": "strNameFriendly",
+    "en": "Selfless",
+    "zh": "无私"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSharpHearing",
+    "field": "strNameFriendly",
+    "en": "Sharp Hearing",
+    "zh": "听觉敏锐"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsShy",
+    "field": "strNameFriendly",
+    "en": "Shy",
+    "zh": "害羞"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsShyTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Shy",
+    "zh": "感到害羞"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSleeperHeavy",
+    "field": "strNameFriendly",
+    "en": "Heavy Sleeper",
+    "zh": "睡眠沉"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSleeperLight",
+    "field": "strNameFriendly",
+    "en": "Light Sleeper",
+    "zh": "睡眠浅"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSlovenly",
+    "field": "strNameFriendly",
+    "en": "Slovenly",
+    "zh": "邋遢"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSlowModeOn",
+    "field": "strNameFriendly",
+    "en": "Slow mode On",
+    "zh": "低速模式开启"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsStrong",
+    "field": "strNameFriendly",
+    "en": "Strong",
+    "zh": "强壮"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsStubborn",
+    "field": "strNameFriendly",
+    "en": "Stubborn",
+    "zh": "固执"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingAdmin",
+    "field": "strNameFriendly",
+    "en": "Studying Business Administration",
+    "zh": "正在学习工商管理"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngConstruction",
+    "field": "strNameFriendly",
+    "en": "Studying Construction Engineering",
+    "zh": "正在学习建筑施工"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngCivil",
+    "field": "strNameFriendly",
+    "en": "Studying Civil Engineering",
+    "zh": "正在学习土木工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngCombat",
+    "field": "strNameFriendly",
+    "en": "Studying Combat Engineering",
+    "zh": "正在学习战地工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngElectronic",
+    "field": "strNameFriendly",
+    "en": "Studying Electrical Engineering",
+    "zh": "正在学习电气工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngExcavation",
+    "field": "strNameFriendly",
+    "en": "Studying Excavation",
+    "zh": "正在学习太空采矿"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngMechanical",
+    "field": "strNameFriendly",
+    "en": "Studying Mechanical Engineering",
+    "zh": "正在学习机械工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngRobotics",
+    "field": "strNameFriendly",
+    "en": "Studying Robotics Engineering",
+    "zh": "正在学习机器人工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngSoftware",
+    "field": "strNameFriendly",
+    "en": "Studying Software Engineering",
+    "zh": "正在学习软件工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngSpaceship",
+    "field": "strNameFriendly",
+    "en": "Studying Spaceship Engineering",
+    "zh": "正在学习飞船工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingHacking",
+    "field": "strNameFriendly",
+    "en": "Studying Hacking",
+    "zh": "正在学习黑客技术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSubdued",
+    "field": "strNameFriendly",
+    "en": "Subdued",
+    "zh": "已被制服"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSuspicious",
+    "field": "strNameFriendly",
+    "en": "Suspicious",
+    "zh": "多疑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSuspiciousTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Suspicious",
+    "zh": "心生怀疑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTempDrafted",
+    "field": "strNameFriendly",
+    "en": "Temporarily Drafted",
+    "zh": "临时征召"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTempDraftedLong",
+    "field": "strNameFriendly",
+    "en": "Temporarily Drafted Long",
+    "zh": "延长临时征召"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTemperate",
+    "field": "strNameFriendly",
+    "en": "Temperate",
+    "zh": "节制"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTidy",
+    "field": "strNameFriendly",
+    "en": "Tidy",
+    "zh": "整洁"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTileBurning",
+    "field": "strNameFriendly",
+    "en": "Burning Tile",
+    "zh": "地块起火"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTough",
+    "field": "strNameFriendly",
+    "en": "Tough",
+    "zh": "坚韧"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsToughArtificial",
+    "field": "strNameFriendly",
+    "en": "Tough: Artificial",
+    "zh": "坚韧：人造体"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTreacherous",
+    "field": "strNameFriendly",
+    "en": "Treacherous",
+    "zh": "背信弃义"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTrusting",
+    "field": "strNameFriendly",
+    "en": "Trusting",
+    "zh": "轻信他人"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTrustingTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Trusting",
+    "zh": "愿意信任他人"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTurboOn",
+    "field": "strNameFriendly",
+    "en": "Turbo On",
+    "zh": "高速模式开启"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsUgly",
+    "field": "strNameFriendly",
+    "en": "Ugly",
+    "zh": "相貌丑陋"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsUnfit",
+    "field": "strNameFriendly",
+    "en": "Unfit",
+    "zh": "体能不佳"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsVengeful",
+    "field": "strNameFriendly",
+    "en": "Vengeful",
+    "zh": "记仇"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsVengefulTemp",
+    "field": "strNameFriendly",
+    "en": "Feels Vengeful",
+    "zh": "想要报复"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsVisualImpaired",
+    "field": "strNameFriendly",
+    "en": "Visually Impaired",
+    "zh": "视力受损"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWieldedL",
+    "field": "strNameFriendly",
+    "en": "Wielded in Left Hand",
+    "zh": "左手持握"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWieldedR",
+    "field": "strNameFriendly",
+    "en": "Wielded in Right Hand",
+    "zh": "右手持握"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWristSlotted",
+    "field": "strNameFriendly",
+    "en": "Slotted on Left Wrist",
+    "zh": "装在左腕"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeMicroG",
+    "field": "strNameFriendly",
+    "en": "Grew up in Micro-G",
+    "zh": "在微重力下长大"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeLackCircadian",
+    "field": "strNameFriendly",
+    "en": "Non-Circadian",
+    "zh": "作息无昼夜节律"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeLackSunlight",
+    "field": "strNameFriendly",
+    "en": "Adapted to Low Sunlight",
+    "zh": "适应微弱日照"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeRadExposure",
+    "field": "strNameFriendly",
+    "en": "Developmental Radiation Exposure",
+    "zh": "发育期受过辐射"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingCompressionPants",
+    "field": "strNameFriendly",
+    "en": "Benefitting from Compression Pants",
+    "zh": "压力裤生效中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingPressureSuit",
+    "field": "strNameFriendly",
+    "en": "Wearing Pressure Suit",
+    "zh": "穿着压力服"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingEVASuit",
+    "field": "strNameFriendly",
+    "en": "Wearing EVA Suit",
+    "zh": "穿着舱外宇航服"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingSpaceSuitUnskilled",
+    "field": "strNameFriendly",
+    "en": "Work Slowed: Unskilled in EVA Suit Ops",
+    "zh": "工作减慢：不熟悉舱外作业"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pain02WorkRatePenalty",
+    "field": "strNameFriendly",
+    "en": "Work Slowed: Minor Pain",
+    "zh": "工作减慢：轻微疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pain03WorkRatePenalty",
+    "field": "strNameFriendly",
+    "en": "Work Slowed: Pain",
+    "zh": "工作减慢：疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWeakStomach",
+    "field": "strNameFriendly",
+    "en": "Weak Stomach",
+    "zh": "肠胃脆弱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatAchievement",
+    "field": "strNameFriendly",
+    "en": "Achievement",
+    "zh": "成就感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatAltruism",
+    "field": "strNameFriendly",
+    "en": "Altruism",
+    "zh": "利他心"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatAutonomy",
+    "field": "strNameFriendly",
+    "en": "Autonomy",
+    "zh": "自主性"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatContact",
+    "field": "strNameFriendly",
+    "en": "Contact",
+    "zh": "社交"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatDismantleProgress",
+    "field": "strNameFriendly",
+    "en": "Dismantle Progress",
+    "zh": "拆解进度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatEsteem",
+    "field": "strNameFriendly",
+    "en": "Respect",
+    "zh": "受尊重感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatFamily",
+    "field": "strNameFriendly",
+    "en": "Family",
+    "zh": "家庭归属"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatIntimacy",
+    "field": "strNameFriendly",
+    "en": "Intimacy",
+    "zh": "亲密感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatMeaning",
+    "field": "strNameFriendly",
+    "en": "Meaning",
+    "zh": "意义感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatPrivacy",
+    "field": "strNameFriendly",
+    "en": "Privacy",
+    "zh": "隐私"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatSecurity",
+    "field": "strNameFriendly",
+    "en": "Security",
+    "zh": "安全感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatSelfRespect",
+    "field": "strNameFriendly",
+    "en": "Self Worth",
+    "zh": "自尊"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSmoker",
+    "field": "strNameFriendly",
+    "en": "Smoker",
+    "zh": "吸烟者"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHeavySmoker",
+    "field": "strNameFriendly",
+    "en": "Heavy Smoker",
+    "zh": "烟瘾重"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Nicotine2",
+    "field": "strNameFriendly",
+    "en": "Nicotine Buzz",
+    "zh": "尼古丁兴奋"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Nicotine5",
+    "field": "strNameFriendly",
+    "en": "Nicotine Itch",
+    "zh": "烟瘾初现"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Nicotine6",
+    "field": "strNameFriendly",
+    "en": "Nicotine Craving",
+    "zh": "烟瘾发作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Cannabis3",
+    "field": "strNameFriendly",
+    "en": "Groovy",
+    "zh": "飘飘然"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisIndica3",
+    "field": "strNameFriendly",
+    "en": "Stoned",
+    "zh": "神志恍惚"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisComedown",
+    "field": "strNameFriendly",
+    "en": "Cannabis Comedown",
+    "zh": "大麻效应消退"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatCCREScrip100",
+    "field": "strNameFriendly",
+    "en": ">100 CCRE Scrip",
+    "zh": ">100 CCRE 代金券"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatCCREScrip1000",
+    "field": "strNameFriendly",
+    "en": ">1000 CCRE Scrip",
+    "zh": ">1000 CCRE 代金券"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatGalileanConfederacyScrip100",
+    "field": "strNameFriendly",
+    "en": ">100 GF Scrip",
+    "zh": ">100 GF 代金券"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatGalileanConfederacyScrip1000",
+    "field": "strNameFriendly",
+    "en": ">1000 GF Scrip",
+    "zh": ">1000 GF 代金券"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsInARelationship",
+    "field": "strNameFriendly",
+    "en": "Looped",
+    "zh": "恋爱中"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAccusingIllegalSalvage",
+    "field": "strNameFriendly",
+    "en": "AccusingIllegalSalvage",
+    "zh": "指控非法拆解回收"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAccusingStolenShip",
+    "field": "strNameFriendly",
+    "en": "AccusingStolenShip",
+    "zh": "指控驾驶被盗飞船"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAccusingTransponder",
+    "field": "strNameFriendly",
+    "en": "AccusingTransponder",
+    "zh": "指控未使用有效应答器"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOgisoPosted",
+    "field": "strNameFriendly",
+    "en": "OgisoPosted",
+    "zh": "已张贴奥吉索登记局规章"
+  }
+]

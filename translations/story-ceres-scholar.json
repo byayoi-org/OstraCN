@@ -1,0 +1,870 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_Ask_Prove_BCER",
+    "field": "strTitle",
+    "en": "Ask How You Prove Yourself",
+    "zh": "询问怎样证明自己的忠诚"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_Ask_Prove_BCER",
+    "field": "strDesc",
+    "en": "You approach Pan Tao at his usual smoking spot and ask him how someone like you can prove your loyalty to the Titan cause.  \r\n\r\n\"Few options,\" Tao says. \"First is territory. The whole belt is in a kind of King of the Hill situation. If you trade for a Titan beacon, you can take it out to unclaimed space near some profitable asteroids. Deploy it and we have eyes on those rocks. Keeps our supply lines open.\"\r\n\r\n\"Xinhua likes to throw out their own beacons, so you could always blow those up. That's kinda fun, and the brass gets a big kick out of it.\"\r\n\r\n\"If you're feeling froggy, you could always jump. By that I mean: sieze or destroy a Xinhua allied vessel. Demand their surrender or, ya know. Boom.\"\r\n\r\n\"Lastly, you can hit the mines. Plenty of good rocks left. Get some ore and sell it to one of our faction kiosks here. That gets you good scrip, plus attaboys from the right folks. \r\n\r\n\"Besides that, you could try and run special missions for Mr. Wayne. He doesn't give them to everybody, so if he trusts you to handle it, it's probably a good bet. Check the planter up near 'The Mouth' for messages.\"",
+    "zh": "你到潘涛平时抽烟的地方找他，问像你这样的人，怎么才能证明自己对土卫六的忠心。  \n\n“有几条路。”潘涛说，“头一条是抢地盘。整个小行星带都在玩抢山头的游戏。你要是能换到一座土卫六信标，就带到那些有油水的小行星附近，找块无主空域。信标一放，咱们就能盯住那几块石头，补给线也能保持畅通。”\n\n“新华的人也爱到处撒信标，你大可以把他们的炸了。还挺好玩的，上头那帮人看了也高兴得很。”\n\n“要是觉得自己翅膀硬了，尽管飞一把。我是说，夺下或者摧毁一艘新华盟友的船。叫他们投降，要不就，你懂的。轰。”\n\n“最后还可以去采矿。好石头还多着呢。弄点矿石，卖给咱们阵营设在这儿的交易终端。既能赚上一笔可观的代币，又能在说得上话的人跟前讨个好。” \n\n“除此之外，还可以试试看给韦恩先生跑几趟特殊任务。他可不是什么人都用的。他要是信得过你，肯把事交给你办，那这条路多半有戏。去‘巨口’附近的花槽里看看有没有留言。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_Ask_Prove_BCER",
+    "field": "strTooltip",
+    "en": "[them-firstname] may have advice for how to prove your loyalty to Titan.",
+    "zh": "怎样才能向土卫六证明忠心？[them-firstname]也许能给你出出主意。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE",
+    "field": "strTitle",
+    "en": "Ask about Benjamin Choong",
+    "zh": "打听本杰明·钟"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE",
+    "field": "strDesc",
+    "en": "Pan Tao is physically slight for a dock worker. You find him leaning against a wall, lit cigarette in a hand beating a staccato pattern against the rock face.\r\n\r\n\"Pan Tao,\" you say, not quite a question.\r\n\r\n\"Shoot,\" he says, not quite paying attention.\r\n\r\n\"How do you know Benjamin Choong?\"\r\n\r\nPan squints in your direction, taking a drag from the cig. \"Drinking buddy of mine. Why, what's he done?\"\r\n\r\n\"Nothing for quite some time,\" you say. \"He's missing. Some buddy you are.\"\r\n\r\n\"Hey pal,\" he says, \"fuck you. I don't know you. Why don't you make like Ben Choong and get lost.\" He goes back to watching the cargo drones scooting up and down the bore. \r\n\r\nYou snap your fingers in his face. \"Cut the shit. Whoever turned his place over didn't catch the handwritten sheet of paper with your name on it. Was it you, dumbass?\"\r\n\r\nThat gets his attention. \"You're serious,\" he says. You are. He groans. \"That fucking moron ... I don't get paid enough to deal with this shit.\" He shakes his head. \"There's a bar in downtown Calico. Angel Wings. Go there. You'll find the guy you want to talk to. Now leave me alone,\" he says tiredly, \"this was supposed to be my break.\"",
+    "zh": "以码头工人的标准来看，潘涛的身板实在单薄。你找到他时，他正倚着墙，夹着点燃的烟卷的那只手在岩壁上一下一下敲着，节奏短促分明。\n\n“潘涛？”你说，语气里没多少疑问。\n\n“说吧。”他应道，心思显然还在别处。\n\n“你怎么认识本杰明·钟的？”\n\n潘涛眯眼朝你这边看了看，抽了口烟。“我的酒友。怎么，他又干什么了？”\n\n“好一阵子什么都没干了。”你说，“他失踪了。你这朋友当得可真够意思。”\n\n“嘿，朋友，”他说，“去你妈的。我又不认识你。要不你也学学本·钟，从我眼前消失得了。”他又转头去看货运无人机在竖井里上上下下地飞。 \n\n你在他眼前打了个响指。“少来这套。把他家翻了个底朝天的人，偏偏漏掉了一张手写的纸条。上头可有你的名字。是你干的吗，蠢货？”\n\n这回他留神听了。“你是认真的。”他说。你当然是认真的。他呻吟了一声。“那个该死的白痴……就给我这么点钱，还得替他收拾这种烂摊子。”他摇摇头。“卡利科市中心有家酒吧。天使之翼。到那儿去。你要找的人就在那儿。现在别烦我了，”他疲惫地说，“本来这会儿我该歇歇的。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE",
+    "field": "strTooltip",
+    "en": "'Pan Tao' ... that was one of the names on the note in Choong's apartment.",
+    "zh": "“潘涛”……钟的公寓里那张纸条上就有这个名字。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply",
+    "field": "strTitle",
+    "en": "Establish_Contact_CCRE_Reply_Success",
+    "zh": "成功联系谷神星资源开采联盟的接头人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply",
+    "field": "strDesc",
+    "en": "[us] gives [them] a startled look and says to follow them to somewhere more private and await further contact.",
+    "zh": "[us]惊愕地看了[them]一眼，叫对方跟自己去个僻静些的地方，等人再来联络。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Shim",
+    "field": "strTitle",
+    "en": "Follow to Clandestine Meetup",
+    "zh": "跟去秘密会面"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Shim",
+    "field": "strDesc",
+    "en": "You arrive at Angel Wings in seventeen minutes. There's one man at the bar.\r\n\r\nIt's a big hat he's wearing, a white Stetson homage, to go with the blue flannel shirt and jeans. He pumps your hand and the shirt cuff brushes your fingers - perfectly smooth. There's no way it's real flannel. \"John Wayne, at your service, sir.\" He holds up two fingers. Two shot glasses full to the brim slide down the bar, not spilling a drop.\r\n\r\nHe's tall and gaunt, almost cadaverous. Brown skin, which could either be a tan job or some melanin in his family tree. He downs his shot and waits for you expectantly. It burns your throat. He nods slowly. \"If you can hold your liquor we'll have no trouble.\" He's already holding up a hand for two more.\r\n\r\n\"Now listen to me,\" he says, his hand held up, before you can get a word in edgewise. \"We're going to do shots here until we can't see straight. Then we'll go down the street to Palmers. A few more there. Then upspin to The Red Door. Two there, and then I'm gonna get in a fight. You watch my back. Xinhua sailors are loaded with scrip, we take it, it's ours. We hit the Aphrodite. I'm on a hot streak, I won five grand this week. We go big, yeah? Follow my lead. After that, I know a guy, Muhammad or Mustafa or something. He knows guys, girls, whatever you like. We put all that together,\" he says, taking his delivered shot, \"and our night is set.\"\r\n\r\nYou leave your glass where it is for now. \"Did you kill Benjamin Choong?\"\r\n\r\nHe grimaces. \"I dunno, maybe. What's he look like?\"\r\n\r\n\"If you don't know, you're wasting my time.\"\r\n\r\n\"Alright, alright,\" he says, waving a hand. \"Settle down. Cool customer, you. No, I di'nt kill him. He went missing on Ceres. All kinds'a people do.\" He pulls up his shirt to show the ivory white revolver at his hip. \"I'm carrying. You should be too.\"\r\n\r\n\"You're not even trying to hide what you are. Why?\" You look him up and down, the ridiculous caricature of a man. \"You stick out like a sore thumb.\"\r\n\r\nHe considers you at length. It's a surprisingly canny gaze from someone consuming that much liquor. \"Well, son,\" he says slowly, \"this is a war. You best know that by now. And war has rules.\" He sees your expression. \"Oh, sure, folks break 'em. But they're there. Least for a little while. And hell, I'm alive, ain't I?\" He grins. \"'<i>He clasps the crag with crooked hands, close to the sun in lonely lands, ring'd with the azure world, he stands</i>.'\"\r\n\r\n\"What was that?\"\r\n\r\nHis face darkens. \"That's poetry, fucknuts. Now,\" he steadies his gaze on you. \"In the words of the late great Mr. Seeger - Pete, not Bob mind you, I hate that <i>Night Moves</i> shit - which side are you on?\"",
+    "zh": "十七分钟后，你到了天使之翼。吧台前只有一个男人。\n\n他戴着顶大得夸张的帽子，仿的是白色斯泰森牛仔帽，身上配了件蓝色法兰绒衬衣和一条牛仔裤。他攥住你的手使劲上下摇，衬衫袖口擦过你的手指，滑得很。绝不可能是真法兰绒。“约翰·韦恩，听候差遣，先生。”他竖起两根手指。两杯斟得满满的烈酒顺着吧台滑过来，一滴也没洒。\n\n他个子很高，瘦削得几乎像具干尸。皮肤棕褐，兴许是特意做的美黑，也可能是祖上给他留了点黑色素。他一口干了自己的酒，满怀期待地等着你。酒烧得你喉咙发烫。他慢慢点头。“只要你有点酒量，咱们就好办。”话音未落，他已举手又要了两杯。\n\n“听我说啊。”还没等你插上半句话，他就抬起手来说道，“咱俩先在这儿一杯接一杯地干，喝到看东西重影。然后顺着街走，去帕尔默酒吧。再来几杯。接着朝自转方向去红门。那儿喝两杯，然后我得找人打一架。你替我看着背后。新华那些船员兜里全是代币，抢过来就是咱们的。再去阿芙洛狄忒。我最近手气正旺，这星期赢了五千。玩把大的，成吧？跟着我押。完事我还认识个家伙，叫穆罕默德还是穆斯塔法来着。他认得好些小伙儿、姑娘，你喜欢什么样的都有。把这些排到一块儿，”他端起送来的酒，“咱们今晚就有着落了。”\n\n你暂时没碰面前那杯酒。“本杰明·钟是你杀的吗？”\n\n他咧了咧嘴。“不知道，没准儿。他长什么样？”\n\n“你要是不知道，那就是在浪费我的时间。”\n\n“行了，行了。”他摆摆手。“别急嘛。你这人还真沉得住气。没，我没杀他。他在谷神星失踪了。什么人都可能在这儿失踪。”他掀起衬衫，露出腰间那把象牙白的左轮手枪。“我带着家伙。你最好也带一把。”\n\n“你连自己的身份都懒得掩饰。为什么？”你上下打量着眼前这个漫画似的荒唐人物。“你也太扎眼了。”\n\n他端详了你好一会儿。喝下这么多酒，目光却还敏锐得出奇。“听着，孩子，”他慢慢说道，“这儿在打仗。到这会儿你最好已经明白了。打仗也有规矩。”他看见你的表情。“嗨，当然有人坏规矩。可规矩还在那儿。至少眼下还在。再说了，见鬼，我这不活得好好的吗？”他咧嘴一笑。“<i>弯爪紧扣峭壁巅，独立荒陬近太阳，四围苍碧自昂然</i>。”\n\n“这又是什么？”\n\n他脸一沉。“这是诗，蠢蛋。现在，”他定定地看着你，“借用已故的伟人西格先生的一句话——听清楚，是皮特，不是鲍勃，我最烦那首狗屁<i>《夜色撩人》</i>——你站哪一边？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Enter",
+    "field": "strTitle",
+    "en": "Approach Choong's Home",
+    "zh": "走近钟的住处"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Enter",
+    "field": "strDesc",
+    "en": "Isambard's instructions take you to Benjamin Choong's apartment without much difficulty. The residence is a small econo flat nestled among dozens of others in a relatively high rent area of the station. The line of identical doors gives you no reason to pause but Choong's, near the end, is the only one flashing with a green indicator. Clearly, it is unlocked. You step inside.\n\nThe place has been ransacked. What no doubt began as a tidy living and work space now shows signs of intense struggle. Every bin and rack in the flat gapes open like a yawning mouth. The floor is covered with the guts of terminals: power sources and leads and motherboards. No drives in near sight. Whoever came here knew what they were looking for.\n\nChoong is nowhere to be found.\n\nPerhaps something here will give you insight into what happened. Where do you look first?",
+    "zh": "照着伊桑巴德给的路线，你没费多少事就找到了本杰明·钟的公寓。这一带在站里算是租金比较高的地段。几十套小户型经济公寓挤在一起，他家就是其中一套。一长排一模一样的门，本没什么值得驻足的。可快到尽头时，你发现只有钟家门上的指示灯闪着绿光。显然，门没锁。你走了进去。\n\n屋里被翻了个底朝天。这处起居兼工作的地方原先想必十分整洁，如今却到处是激烈搏斗的痕迹。柜子和储物架一个个门户大开，像打着哈欠的嘴。地上满是从终端机里掏出的五脏六腑，电源、导线、主板，唯独一块存储盘都没看见。来的人很清楚自己要找什么。\n\n哪儿都没见到钟。\n\n也许这里还有什么东西能让你弄清楚出了什么事。先从哪儿找起？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Enter",
+    "field": "strTooltip",
+    "en": "The door panel reads Benjamin Choong",
+    "zh": "门牌上写着“本杰明·钟”。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Corner_Bed",
+    "field": "strTitle",
+    "en": "Search corner Bed",
+    "zh": "搜查角落里的床"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Corner_Bed",
+    "field": "strDesc",
+    "en": "The bed is high quality, expensive, but unmade. You wonder if Choong was in it when he was spirited away in a hurry. Would have been a rude awakening.",
+    "zh": "这张床品质上乘，价钱不菲，铺盖却没收拾。钟被人匆忙掳走时，会不会还躺在上面？要真是这样，他这觉醒得可够呛。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Workbench",
+    "field": "strTitle",
+    "en": "Search workbench",
+    "zh": "搜查工作台"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Workbench",
+    "field": "strDesc",
+    "en": "Of the spaces you can see, the workbench is the most ruined. Stripped terminals, shattered labware, and tangles of electronics cover the surface. In the center of the table, a clear lack of debris. Even the light layer of dust that coats the rest of the apartment does not reach this space.\n\nOn the workbench you find a matchbook. It is from a bar here on Port Mojave. Inside, a note written in faint ink. A contact number, and initials below it: PT.",
+    "zh": "目之所及，工作台遭的殃最重。拆空的终端、摔碎的实验器皿、缠成一团的电子元件，铺满了整个台面。唯独正中间，空出一块地方格外显眼。连公寓里别处都积着的那层薄灰，这里也没有。\n\n你在工作台上找到一小本火柴，出自莫哈韦港本地的一家酒吧。内页有行淡淡的墨迹，写着一个联络号码，下面是姓名首字母缩写，PT。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette",
+    "field": "strTitle",
+    "en": "Search kitchenette",
+    "zh": "搜查小厨房"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette",
+    "field": "strDesc",
+    "en": "You see a half-open fridge, a small dining table with a single chair, and various kitchen items clearly thrown to the ground during the haphazard search. ",
+    "zh": "你看见一台门半开着的冰箱，一张只配了一把椅子的小餐桌，还有各式各样的厨具，显然是翻找的人胡乱扔在地上的。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette_Fridge",
+    "field": "strTitle",
+    "en": "Search the fridge",
+    "zh": "搜查冰箱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette_Fridge",
+    "field": "strDesc",
+    "en": "It remains relatively untouched. Expensive high-nutrient foodstuffs are aligned in neat rows. You see about a dozen water bottles, all full, along with a batch of refrigerated supplements, some of which you do not recognise. Choong clearly knew how to take care of himself. Why do you find yourself thinking of him in the past tense?",
+    "zh": "冰箱里基本没人动过。昂贵的高营养食品排得整整齐齐。你看到十来瓶水，瓶瓶都是满的，旁边还有一批冷藏的营养补充剂，有些你都认不出来。钟生前显然很懂得照顾自己。等等，你怎么已经用上“生前”这个词了？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette_Table",
+    "field": "strTitle",
+    "en": "Search the table",
+    "zh": "搜查餐桌"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette_Table",
+    "field": "strDesc",
+    "en": "You find an empty coffee cup, a handheld terminal smashed beyond repair and stripped of its drive, and a paperback book. Not cheap, those. Something called <i>The Day of the Triffids</i> by John Wyndham.",
+    "zh": "你找到一个空咖啡杯，一台砸得没法修、存储盘也被拆走的手持终端，还有一本平装书。纸书可不便宜。书名好像叫<i>《三尖树时代》</i>，作者是约翰·温德姆。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette_Ground",
+    "field": "strTitle",
+    "en": "Search the ground",
+    "zh": "搜查地面"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Kitchenette_Ground",
+    "field": "strDesc",
+    "en": "Broken dishware, shattered glass, and assorted papers litter the ground here. You rummage through the papers but they present in a language so erudite as to be illegible to you. Mentions of rare mineral compounds stand out, alongside observations of their combustion.\r\n\r\nJust as you are about to give up here you glimpse a splash of vibrant colour in the wastebasket. You take a closer look. A bouquet of flowers?\r\n\r\nYou retrieve the arrangement. You lean down to smell them but find no odour. They feel fragile, cold, crosshatched. Paper, then. An impressive feat, creating all these by hand. Inside, there is a note:\r\n\r\n<i>Thank you for meeting with me. No need to look me up next time you are on The Ring. I will find you.\r\n\r\n- Francisco Ortega</i>",
+    "zh": "地上散落着摔烂的餐具、玻璃碎片和各式纸张。你在纸堆里翻了翻，可上头的文字深奥得几乎一个字也看不懂。只辨出几处提到稀有矿物化合物的地方，还有旁边记录的燃烧现象。\n\n正要放弃时，废纸篓里一抹鲜亮的颜色吸引了你的目光。你凑近一看。一束花？\n\n你把花束捡了出来。低头去闻，却什么味道也没有。摸起来脆生生的，冰凉，表面有交错的细纹。原来是纸。全靠手工做出这么多花，手艺真了得。里面夹着一张字条。\n\n<i>谢谢你来见我。下次到圈站，不用来找我。我会找到你的。\n\n——弗朗西斯科·奥尔特加</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Racks",
+    "field": "strTitle",
+    "en": "Search racks and bins",
+    "zh": "搜查架子和储物箱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Racks",
+    "field": "strDesc",
+    "en": "About a dozen containers of various sizes line the walls. Some are embedded in the floor. Where to start? ",
+    "zh": "十来个大小不一的储物箱沿墙排开，还有几个嵌在地板里。从哪儿开始？ "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_North",
+    "field": "strTitle",
+    "en": "Search north wall set",
+    "zh": "搜查北墙那一排"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_North",
+    "field": "strDesc",
+    "en": "Nothing here but a collection of research tomes. You are impressed by the range of disciplines covered: mathematics, engineering, art, chemistry, and the histories of ancient Earth civilisations.",
+    "zh": "这里除了成套的大部头学术著作，什么也没有。涉猎的学科之广倒让你刮目相看。数学、工程、艺术、化学，还有地球各个古代文明的历史。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_East",
+    "field": "strTitle",
+    "en": "Search east wall set",
+    "zh": "搜查东墙那一排"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_East",
+    "field": "strDesc",
+    "en": "This set, near the workbench, is full of tools and small parts. Some remain neatly organised. Others are knocked to the ground. ",
+    "zh": "这一排靠近工作台，装满了工具和小零件。有些依旧归置得井井有条，有些被碰落在地。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_Floor",
+    "field": "strTitle",
+    "en": "Search floor set",
+    "zh": "搜查地板里的储物箱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_Floor",
+    "field": "strDesc",
+    "en": "These appear meant for large item storage. Rolls of textiles, stacks of thin metal sheeting, measured glassware, some larger tools and ... something behind the soldering iron there? A seam?",
+    "zh": "这些箱子似乎是用来放大件物品的。成卷的布料、成摞的金属薄板、带刻度的玻璃器皿、几件大号工具，还有……那把烙铁后面是不是有什么东西？一条缝？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_Floor_Seam",
+    "field": "strTitle",
+    "en": "Explore seam",
+    "zh": "查看缝隙"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Racks_Floor_Seam",
+    "field": "strDesc",
+    "en": "You move the tools aside and press the seam softly. It releases a spring and pops open a tiny hatch, not much larger than the palm of your hand. Inside you find a tiny black notebook. It is a graphed ledger penned in a neat hand. Names, dates, and a final column, unlabeled at the top, but with entries behind each name.\r\n\r\n<i>John Wayne (GalCon)\r\nFrancisco Ortega (Xinhua)\r\nHan Xiaoli (GalCon Double)\r\nLawrence Masterson (GalCon)\r\nPan Tao (GalCon)</i>\r\n\r\nFlipping to the very back page of the notebook, you find two additional lines.\r\n\r\n<i>cw GalGon: Q: Where is true West? A: Follow the evening redness.\r\ncw Xinhua: Q: Have you ever grown nightshades? A: Only in borrowed soil.</i>",
+    "zh": "你把工具挪到旁边，轻轻按了按那条缝。弹簧一松，一扇小小的暗门弹开了，比手掌大不了多少。里面藏着一本小小的黑皮笔记本。那是一本用方格纸写成的账册，字迹工整。上面记着姓名和日期。最后一栏没有标题，每个人名后面却都填了内容。\n\n<i>约翰·韦恩（伽利略邦联）\n弗朗西斯科·奥尔特加（新华）\n韩晓丽（伽利略邦联双面间谍）\n劳伦斯·马斯特森（伽利略邦联）\n潘涛（伽利略邦联）</i>\n\n翻到笔记本最后一页，你又发现了两行字。\n\n<i>伽利略邦联暗语　问：真正的西方在哪里？答：循着晚霞的红光走。\n新华暗语　问：你种过茄科植物吗？答：只在借来的土里种过。</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_Ask_Prove_BCRS",
+    "field": "strTitle",
+    "en": "Ask how you prove yourself",
+    "zh": "询问怎样证明自己的忠诚"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_Ask_Prove_BCRS",
+    "field": "strDesc",
+    "en": "You approach Francisco Ortega. He's looking jumpy as usual. Careful as you can, you ask how someone like you can prove your loyalty to the Xinhua cause.  \r\n\r\n\"You have a few options,\"  Ortega starts.\r\n\r\n\"First is territory. The whole belt is in open conflict. Might makes right. If you trade for a Xinhua beacon, you can take it out to unclaimed space near some profitable asteroids. Deploy it and we have eyes on those rocks. Keeps our supply lines open.\"\r\n\r\n\"Titan's deploying their own beacons, you could neutralize them - so long as you feel safe in enemy territory.\"\r\n\r\n\"The cause can always use able pilots. If you're feeling brave, you can sieze or destroy a Titan allied vessel. Demand their surrender, or take them out by force.\"\r\n\r\n\"Lastly, mining. The belt is rich. If you find some ore, you can sell it to one of our faction kiosks here. That gets you scrip for more weapons and beacons, and it helps fill our coffers.\"\r\n\r\n\"Besides that, you could try and run special ... errands for our mutual friend. Check the coffee machine. It's a dead drop, so we don't have to keep meeting like this.\" ",
+    "zh": "你走近弗朗西斯科·奥尔特加。他还是那副一惊一乍的样子。你尽量小心地措辞，问像你这样的人，怎么才能证明自己对新华的忠心。  \n\n“有几条路可走。”奥尔特加开口道。\n\n“头一条是争夺地盘。整个小行星带都在公开交战，谁拳头硬谁就有理。你要是能换到一座新华信标，就把它带到有开采价值的小行星附近，找块无主空域。部署好信标，我们就能监视那几块石头，确保补给线畅通。”\n\n“土卫六也在部署自己的信标。你可以去清除它们，前提是你有把握在敌方地盘上全身而退。”\n\n“我们的事业什么时候都需要有本事的飞行员。胆子够大的话，你可以夺下或者摧毁一艘土卫六盟友的船。要求他们投降，或者用武力解决。”\n\n“最后是采矿。小行星带矿藏丰富。找到矿石就可以卖给我们阵营设在这里的交易终端。你能拿到代币，换取更多武器和信标，我们的金库也能充实一些。”\n\n“除此之外，还可以试着帮咱们共同的朋友跑几趟特殊的……差事。去看看咖啡机。那是个秘密传递消息的地方，省得我们老像这样见面。” "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_Ask_Prove_BCRS",
+    "field": "strTooltip",
+    "en": "[them-firstname] may have advice for how to prove your loyalty to Xinhua.",
+    "zh": "怎样才能向新华证明忠心？[them-firstname]也许能给你出出主意。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS",
+    "field": "strTitle",
+    "en": "Ask about Benjamin Choong",
+    "zh": "打听本杰明·钟"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS",
+    "field": "strDesc",
+    "en": "The man is two bites into a mushroom burger. \"Francisco Ortega?\" you ask.\r\n\r\n\"Yes?\" he says, digging in a bag for a sauce capsule.\r\n\r\n\"I'm looking for Benjamin Choong.\"\r\n\r\nOrtega chokes, coughing up crumbs and a single mushy chunk. He whirls about. \"Who the hell are you? What outfit are you from?\" he hisses. You fold your arms and give him nothing. He scans the crowd anxiously. \"I'll get ahold of someone with clearance. The Fountain, half an hour. Be there.\"\r\n\r\nHe shoulders past you, eager to pretend you've never met.",
+    "zh": "那人才咬了两口蘑菇汉堡。“弗朗西斯科·奥尔特加？”你问。\n\n“有事？”他应着，伸手进袋子里摸一颗酱料胶囊。\n\n“我在找本杰明·钟。”\n\n奥尔特加呛住了，咳出一堆碎屑和一小团嚼烂的糊状物。他猛地转过身来。“你他妈是谁？哪个组织的？”他压低嗓子从牙缝里挤出这两句。你抱起胳膊，什么也没告诉他。他不安地扫视人群。“我会联系个权限够的人。喷泉，半小时后。一定要到。”\n\n他用肩膀挤开你，巴不得装作你们从没见过面。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS",
+    "field": "strTooltip",
+    "en": "[them-firstname]'s social profile matches a name on Choong's hidden document. Maybe [them-subj] [knows] something.",
+    "zh": "[them-firstname]的社交资料和钟藏起来的文件上的一个名字对得上。也许[them-subj]知道点什么。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_Shim",
+    "field": "strTitle",
+    "en": "Go to the meeting place",
+    "zh": "前往碰面地点"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_Shim",
+    "field": "strDesc",
+    "en": "Exposed water pipes from the recycling plant run over your head, humming and sloshing. You laugh, inaudible to anyone but you, such is the power of the noise. This is the 'Fountain', a very large section of the ring, and the closest thing to a public space on the station. Benches and standing rocks suggest a landscape garden, along with a few odd planters. The benches are full of couples enjoying discreet conversation. Up the curve of the ring, jogging toward you, there's a squad of Coalition marines on first shift PT.\r\n\r\nYour roving gaze lands on someone staring at you. Red cheongsam, Afro-Asian. Their hand falls gracefully, palm out. An invitation.\r\n\r\nYou fall into step beside them. Sandalwood scent, you think, and self-consciously you try to remember the last time you'd had such a luxury for yourself. They have enough makeup on that maybe they don't have any at all. Maybe they just have a lucky complexion.\r\n\r\n\"Did you kill-?\" you say, your voice lost to the water overhead. Louder: \"Did you kill Ben Choong?\"\r\n\r\nThey don't look at you as they reply. \"I sincerely hope not,\" they say. Their accent is, of all things, American, complete with vocal fry. \"I'm answering for my employer, right. I was in bed forty minutes ago.\" \r\n\r\n\"You hope not?\"\r\n\r\n\"Lower your voice,\" they say steadily. \"Even here. If you get out of hand, I have to get my security involved, or risk my cover.\" A smile plays at the corner of their mouth. \"Understood?\"\r\n\r\nWith a glance over your shoulder, you get the sense that someone of far greater mass than you is keeping a respectful but fixed distance. \r\n\r\n\"Understood, sure,\" you reply, trying to match their tone. \"And you understand this: you tell me what's going on or I'm going to act like an unstable space captain who just did 3 AU for nothing.\"\r\n\r\nThey stop to admire a particularly interesting rock on a solid white display plinth. You stare at their profile until they nod, acquiescing. Then you look at the rock too.\r\n\r\n\"We're clear, Captain. And believe me, I would love to tell you what I know. But first, I have to know where you stand. So?\"",
+    "zh": "回收厂引出的水管就裸露在你头顶上，嗡嗡振动，水声哗哗。你笑出了声，可这儿吵得厉害，除了自己，谁也听不见你的笑声。这里就是“喷泉”，在圈站占了好大一段，也是站里最像公共场所的地方。几张长椅，几块竖起的景石，再点缀几个零落的花槽，倒有了点园林的意思。长椅上坐满了成双成对、低声私语的人。顺着圆环向上弯去的方向看，一队联盟陆战队员正在做早班体能训练，朝你慢跑过来。\n\n你游移的目光停在一个正盯着你看的人身上。红旗袍，亚非混血。那人的手优雅地垂下，掌心向外。这是在邀你同行。\n\n你跟上去，和对方并肩而行。檀香，你想。你有点不自在，努力回忆上次舍得给自己用这种奢侈品是什么时候。对方脸上的妆精致得让你怀疑压根儿就没化妆。兴许人家天生就有这么好的皮肤。\n\n“是不是你杀了——？”你的声音被头顶的水声吞没了。你提高音量。“本·钟是你杀的吗？”\n\n对方答话时看也不看你。“我真心希望没有。”那人说。万万没想到，开口竟是一腔美国口音，连句尾那点气泡音都不缺。“我可是替雇主答的，明白吧。我四十分钟前还在床上呢。” \n\n“你希望没有？”\n\n“小声点，”对方平静地说，“在这儿也一样。你要是闹起来，我就得叫安保出面，不然有暴露身份的风险。”那人嘴角漾起一丝笑意。“听懂了吗？”\n\n你回头瞥了一眼，隐约觉得后头跟着一个块头比你大得多的人。距离保持得很有礼貌，也很恒定。 \n\n“懂了，当然。”你尽量用同样平静的口吻回答，“你也给我听好了。要么告诉我出了什么事，要么我就给你看看，一个白跑了 3 AU 的飞船船长发起疯来是什么样。”\n\n对方在一座纯白的展台前停下，欣赏起上面一块格外有趣的石头。你一直盯着那张侧脸，直到对方点头让了步。然后你也看向那块石头。\n\n“我们彼此都明白了，船长。相信我，我很乐意把知道的事告诉你。不过，得先弄清楚你的立场。那么？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_Shim",
+    "field": "strTooltip",
+    "en": "It's a short walk away. You'll be back before you know it.",
+    "zh": "走几步就到。用不了多久就能回来。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty",
+    "field": "strTitle",
+    "en": "Express loyalty to GalCon and Titan",
+    "zh": "表明效忠伽利略邦联和土卫六"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty",
+    "field": "strDesc",
+    "en": "\"Well hell yeah. Another soldier for the good guys.\" \r\n\r\n\"Now let's see here,\" Wayne continues. \"I can't really tell if you paint houses. Hard to gather sometimes. But if wetwork ain't your bailiwick we could always use a cracker. But I wouldn't recommend that myself. Xinhua runners don't fuck around. Two steps in and suddenly you'll find yourself with a whole lotta not-so-pretty pictures on a data card you'd swear you wiped ages ago. Happened to a buddy of mine a couple years back and he's still suckin' air down Prokofiev way. I should send him a package ...\"",
+    "zh": "“嘿，这可太他妈好了。正义的一方又添了个兵。” \n\n“来，让我瞧瞧，”韦恩接着说，“看不大出来你接不接给人‘粉刷墙壁’的活儿。有时候确实看不出来。要是见血的脏活儿不是你的专长，我们也总用得上黑客。不过我个人不建议你干这行。新华那些网络高手可他妈不是吃素的。你这边刚走两步，转头就在一张老早以前明明清空过的数据卡里，发现了一大堆不怎么体面的照片。我有个哥们儿前两年就栽在这事上，到现在还在普罗科菲耶夫那边喘气呢。我该给他寄个包裹……”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Xinhua_Loyalty",
+    "field": "strTitle",
+    "en": "Express loyalty to Xinhua",
+    "zh": "表明效忠新华"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_Xinhua_Loyalty",
+    "field": "strDesc",
+    "en": "\"Hate to hear it, hombre,\" Wayne says. \"I guess this is sayonara.\"  \r\n\r\nHe tips his cap and holds up two more fingers. \"Shot for the road?\"\r\n\r\nHe drains the little cup like he's done it a million times before. You eye your own drink with naked suspicion, given the circumstances. \r\n\r\n\"More for me then, I guess,\" he says, and drinks your glass down. He unfolds himself off the stool and saunters out of the bar. \r\n\r\nJohn Wayne, huh? At least the name won't be hard to remember.\r\n\r\nEspecially since he left you with the tab.",
+    "zh": "“听你这么说可真叫人遗憾，老兄。”韦恩说，“看来咱们就此撒由那拉了。”  \n\n他欠了欠帽檐，又竖起两根手指。“走前来一杯？”\n\n他一口喝干小酒杯里的酒，动作熟练得像是做过一百万回。眼下这情形，你盯着自己那杯，毫不掩饰眼里的怀疑。 \n\n“那看来我又能多喝一杯了。”他说着，把你那杯也灌了下去。他从高凳上站起来，舒展开长手长脚，慢悠悠地晃出了酒吧。 \n\n约翰·韦恩，嗯？至少这个名字不难记。\n\n尤其是他还把账单留给了你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_No_Loyalty",
+    "field": "strTitle",
+    "en": "Express ambivalence to the proxy war",
+    "zh": "表示对代理人战争不愿选边"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_No_Loyalty",
+    "field": "strDesc",
+    "en": "\"Playing the field, I see,\" Wayne says. He winks. \"I like someone who keeps their options open. More money in that. Although you might get dead.\"\r\n\r\nWayne holds up another two fingers without asking if you're drinking. \r\n\r\n\"Well,\" he says. \"I ain't gonna help you no more because you don't know who you work for and I sure as shit don't neither.\"\r\n\r\nThe shots arrive and he downs both before walking out without so much as an adios. \r\n\r\nJohn Wayne, huh? An odd presence, to say the least.\r\n\r\nHe left you with the tab.",
+    "zh": "“两头下注啊，懂了。”韦恩冲你眨眨眼。“我喜欢给自己多留几条路的人。那样来钱多。虽说没准儿也会把命搭上。”\n\n韦恩没问你喝不喝，直接又竖起了两根手指。 \n\n“这么着吧，”他说，“我没法再帮你了。你自己都不知道替谁卖命，我他妈就更不知道了。”\n\n酒一送上来，他连干两杯，连声再见都不说就走了。 \n\n约翰·韦恩，嗯？说他是个怪人都算客气了。\n\n他把账单留给了你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_Xinhua_Loyalty",
+    "field": "strTitle",
+    "en": "Express loyalty to Xinhua",
+    "zh": "表明效忠新华"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_Xinhua_Loyalty",
+    "field": "strDesc",
+    "en": "\"That's reassuring, at least,\" they say. \"In spite of your ... aggressive overtures. But loyalty must be proved, you see. So. A test.\"\r\n\r\n\"Let's hear it,\" you reply.\r\n\r\n\"There's a coffee kiosk on the main floor of BCRS. Not much to it. Check beneath the discarded pouches, though, and you might find what you're looking for.\"\r\n\r\n\"And what's that?\"\r\n\r\nThey bend down to inspect the rock more closely. You wonder, briefly, if a stone could hold the answer to all your questions.\r\n\r\n\"You know, back on Earth,\" they begin. \"Before the ablation cascade took the whole world from us. Some would say our nation thinks not in decades but in centuries.\"\r\n\r\nThey turn and look up at you from below. \r\n\r\n\"Such patience might serve you well now, Captain,\" they say before standing, dusting off their hands, and walking back up the pathway the way they came.",
+    "zh": "“至少这点叫人安心。”对方说道，“虽说你打招呼的方式有点……咄咄逼人。不过你得明白，忠诚是要证明的。那么，来个考验吧。”\n\n“说来听听。”你答道。\n\n“BCRS 主层有台咖啡售卖机。没什么起眼的。不过，翻翻那些扔掉的饮料袋底下，兴许就能找到你要的东西。”\n\n“什么东西？”\n\n那人弯下腰，凑近了端详那块石头。有那么一瞬间，你竟琢磨起一块石头里能不能藏着你所有问题的答案。\n\n“你知道吗，当年在地球上，”对方开口道，“在那场连锁烧蚀从我们手里夺走整个世界之前，有人说，我们这个国家谋划未来，一想就是几百年，哪会只想几十年。”\n\n对方转过脸，从下往上望着你。 \n\n“眼下，这样的耐心或许也能帮上你的忙，船长。”说完，那人站起身，掸掸双手，沿着小路原路向上走去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_No_Loyalty",
+    "field": "strTitle",
+    "en": "Express ambivalence to the proxy war",
+    "zh": "表示对代理人战争不愿选边"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_No_Loyalty",
+    "field": "strDesc",
+    "en": "\"Lukewarm,\" they say. \"Never a good sign. You'll end up spat from God's mouth with an attitude like that.\"\r\n\r\n\"Never been a fan of blind loyalty,\" you reply. \r\n\r\n\"It's time you saw, then,\" they say.\r\n\r\nAnd with that, they continue their walk up the path.",
+    "zh": "“不冷不热。”对方说，“这从来都不是好兆头。你这种态度，早晚要叫上帝从嘴里吐出来。”\n\n“我一向不喜欢盲目效忠。”你回答。 \n\n“那也该睁眼看看了。”那人说。\n\n说罢，对方便沿着小路继续往上走去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_GalCon_Loyalty",
+    "field": "strTitle",
+    "en": "Express loyalty to GalCon and Titan",
+    "zh": "表明效忠伽利略邦联和土卫六"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_BCRS_Encounter_GalCon_Loyalty",
+    "field": "strDesc",
+    "en": "\"Ah,\" they say. \"A shame. I had such high hopes for you.\"\r\n\r\n\"What is that supposed to mean?\" you ask.\r\n\r\n\"The tides are turning, Captain. You'll find it wise not to be swept up in the undertow,\" they say.\r\n\r\nAnd with that, they continue their walk up the path.",
+    "zh": "“啊，”那人说，“可惜了。我本来对你寄予厚望。”\n\n“这话什么意思？”你问。\n\n“潮水正在转向，船长。你会发现，明智的人懂得避开回卷的暗流。”那人说。\n\n说罢，对方便沿着小路继续往上走去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfo",
+    "field": "strTitle",
+    "en": "Get your bearings",
+    "zh": "辨认周围的环境"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfo",
+    "field": "strDesc",
+    "en": "As you try to work out where you've been deposited, you hear a raspy voice at your shoulder: \"Got a light?\"\r\n\r\nA funny little woman waves an unlit Viceroy at you. She has thick white eyebrows, thick black framed glasses, and an accent you cannot place. She doesn't look like the hawkers you narrowly escaped.\r\n\r\n\"Are you going to try to sell me something?\" you ask.\r\n\r\nShe gestures with the cigarette. \"Probably not.\"\r\n\r\nOnce the cigarette is lit, she takes a satisfied drag, exhaling a long stream through her nostrils. \"You're just off the <i>[us-shipname]</i>, correct?\"\r\n\r\n\"How did you know that?\"\r\n\r\n\"Relax,\" she says airily. \"It's all anyone talks about on the Ring. Every miner here is a fat walking bag of money, and everyone else wants some. Retail surveillance is building your personality profile as we speak. Face, name, how long you'd glance at her tits,\" she indicates an erotic advertisement you've not yet seen, \"how many steps you've taken, where you stopped, where you've come from, where you're going.\"\r\n\r\nShe gives you a moment to chew on that, then indicates herself. \"Eleni Konstantinidis. I'm a trader, like you, of a sort. Us ship captains look out for one another. Let me buy you a coffee.\"",
+    "zh": "你正想弄清楚自己被丢到了哪儿，肩边忽然传来一个沙哑的声音：“借个火？”\n\n一个模样挺有意思的小个子女人朝你晃了晃手里没点着的总督牌香烟。她有一对浓密的白眉，架着副厚重的黑框眼镜，口音听不出来路。看上去倒不像刚才你险些没能甩掉的那帮小贩。\n\n“你不会也想卖我点什么吧？”你问。\n\n她拿烟比画了一下。“大概不会。”\n\n烟一点着，她便心满意足地吸了一口，从鼻孔里吐出两道长长的烟。“你刚从<i>[us-shipname]</i>上下来，对吧？”\n\n“你怎么知道的？”\n\n“放轻松。”她满不在乎地说，“圈站人人谈的就这么点事。这里每个矿工都是个会走路的鼓囊囊的钱袋子，其他人都想分一杯羹。咱俩说话这会儿，商家的监控系统已经开始给你建个人档案了。长相，姓名，你会盯着她的奶子看多久，”她指指一幅你还没留意到的情色广告，“走了几步，在哪儿停过，从哪儿来，往哪儿去。”\n\n她留了点时间让你消化这番话，随后指了指自己。“埃莱妮·康斯坦丁尼迪斯。我是个商人，算起来跟你差不多。咱们当船长的，总得互相照应。我请你喝杯咖啡。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAccept",
+    "field": "strTitle",
+    "en": "Accept",
+    "zh": "接受"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAccept",
+    "field": "strDesc",
+    "en": "Despite her stated lack of interest in selling you anything, or perhaps because of it, you're wary. You follow her unerring footsteps just off the concourse to an equally crowded but less rancidly desperate intersection, and into a dimly lit coffee house there.\r\n\r\nLow lighting, better acoustics, and the return of your personal space are all immediate and ongoing reliefs. The clientele resemble Eleni in demeanour if not in look: serious men and women sit one-on-one in private booths, engaged in fierce but inaudible debate. The real deals are made here.\r\n\r\nEleni banters briefly in Greek with the host, who seats you at her favourite booth.\r\n\r\n\"Let's start with the basics of life in Ceres space,\" she says, \"and this will go much quicker if I don't have to guess what you don't know. Like the war. You know about the war?\"\r\n\r\n\"I don't know,\" you say. \"Do I?\"\r\n\r\n\"Exactly,\" says Eleni. \"So ask me about the war. Thank you, Niko.\" The host puts a fresh pot and two china cups between you. You take a sip, and have to stop yourself from spilling in surprise, without contest, the best coffee you've ever tasted.",
+    "zh": "尽管她明说了无意卖你东西，又或者正因如此，你始终存着几分戒心。她熟门熟路地领着你离开大厅，来到不远处一个同样拥挤、却没那么弥漫着绝望酸臭味的交叉口，走进一家灯光昏暗的咖啡馆。\n\n灯光柔和了，声音听着也舒服多了，最要紧的是，身边总算又有了点自己的空间。你从进门起就觉得浑身舒坦，这份舒坦还一直延续了下来。这里的顾客长得未必像埃莱妮，神态却都和她有几分相似。神情严肃的男男女女两两对坐在隐蔽的卡座里，争得面红耳赤，外头却听不见半个字。真正的买卖都是在这儿谈成的。\n\n埃莱妮用希腊语跟招呼客人的老板说笑了几句。老板把你们领到她最喜欢的卡座。\n\n“先说点在谷神星一带讨生活的基本常识吧。”她说，“要是不用我来猜你有哪些事不知道，咱们就能快上不少。比如这场仗。打仗的事你知道吧？”\n\n“不知道啊。”你说，“我知道吗？”\n\n“就是嘛。”埃莱妮说，“所以，来问我这场仗的事。谢谢你，尼科。”老板在你们之间放下一壶刚煮好的咖啡和两只瓷杯。你抿了一口，惊得差点泼出来。这绝对是你这辈子喝过最好喝的咖啡，没有之一。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskWar",
+    "field": "strTitle",
+    "en": "Ask her about the war",
+    "zh": "问她这场战争是怎么回事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskWar",
+    "field": "strDesc",
+    "en": "Eleni fiddles with her necklace, shifting the pearls along the string with one hand. It's a chintzy fake, in your estimation. Perhaps it has sentimental value.\r\n\r\n\"It's like this. Mars and Titan - Xinhua and the United States. They got all the money. They want, they need, metal. There's metal out there, all over, oodles of it, sitting in the asteroids. In the Belt, Jupiter, doesn't matter. But they got problems. It's an ocean of soup, and they've both got tiny little plastic spoons.\" She holds up a complimentary tiny plastic spoon wrapped in packaging, and tosses it aside. \r\n\r\n\"Ever tried cracking an asteroid, gathering up all the dust and rock, sifting through it all for the shit that isn't worthless? And then, you've got a fuckload of kamacite and your dick in your hands, but you <i>want</i> a steel coil you can sell. Have you got a blast furnace and water enough to swim in?\" She doesn't wait for you to answer. \"Fuck that noise. It's expensive, time-consuming, and dangerous. They'd much rather us do it for them.\"\r\n\r\n\"I'm familiar with mining,\" you say.\r\n\r\n\"Then you'll be familiar with how mining ships go missing around here,\" she says flatly, \"and by 'go missing', I mean they were last seen entering the torpedo envelope of an unaligned ship before suffering complete existence failure. They're not fucking around, my young friend. There's a killing to be made here.\" She leans forward, peering over her glasses as they ever so slightly slip down her nose. \"Be sure the killing's not made of you.\"\r\n\r\n\"Nice.\"\r\n\r\n\"Thank you.\" She sips her coffee.",
+    "zh": "埃莱妮摆弄着项链，单手把珍珠沿着细线拨来拨去。依你看，是串廉价的假货。也许有什么纪念意义吧。\n\n“事情是这样。火星和土卫六，也就是新华和美国。钱全在他们手里。他们想要金属，非要不可。外头到处都是金属，多了去了，全在小行星里。小行星带也好，木星那边也好，都一样。可他们有个难处。眼前的汤足足有一片海那么多，两家手里却都只攥着一把小塑料勺。”她举起一把还没拆包装的免费小塑料勺，又随手扔到一边。 \n\n“你试过把一颗小行星敲开，把碎石粉尘全收拢起来，再从那堆破烂里一点点筛出值钱的东西吗？忙活到头，你他妈一手攥着一大堆铁纹石，另一手攥着自己的老二，可你<i>想要</i>的是一卷能拿去卖的钢材。你有高炉吗？有多到能在里面游泳的水吗？”她没等你回答。“去他妈的。烧钱，费时，还危险。他们巴不得咱们替他们干。”\n\n“采矿我懂。”你说。\n\n“那你也该懂，这一带的采矿船都是怎么失踪的。”她面无表情地说，“所谓‘失踪’，就是最后一次有人看见它们，是在它们驶入一艘无阵营船只的鱼雷射程时。随后，它们就发生了彻底的存在性故障。这帮人可他妈不是闹着玩的，年轻的朋友。在这儿，有人能狠狠宰上一笔。”她往前倾了倾身子，眼镜顺着鼻梁往下滑了一丁点。她从镜框上方望着你。“小心别让人把你给宰了。”\n\n“说得漂亮。”\n\n“谢谢。”她抿了口咖啡。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskWar2",
+    "field": "strTitle",
+    "en": "Ask her who's doing the killing",
+    "zh": "问她是谁在下杀手"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskWar2",
+    "field": "strDesc",
+    "en": "Eleni dips her finger in the saucer. She draws on the placemat: Ring station, and its parent body Ceres, which both look unhelpfully like messy brown coffee circles. She draws another one, big, with a bunch of dots. \r\n\r\n\"That's us, Ring Station and Ceres, and that's them, King Jupiter and his moons. As sure as they're here in secret, blasting us to pieces whenever we're nodding off behind the wheel, our brave boys and girls are over there doing the same to the Galileans.\"\r\n\r\n\"The station can't stop the Galileans operating here?\"\r\n\r\n\"The station is trying,\" she says. \"Everyone living in Calico City is sick of the corporate yoke, and they're the Coalition's main source of miners. There's a sliver of overlap in the Venn diagram between those pissed off folks and all the happy-go-lucky sods on the concourse outside, in that Bosch painting,\" she says. You nod like you've seen the painting before, or for that matter, any painting before. Aren't paintings supposed to be beautiful?\r\n\r\n\"If they push too hard, the people will push back. And the Coalition will find themselves with another revolution, right here on their front doorstep.\"",
+    "zh": "埃莱妮用手指在杯碟里蘸了蘸，在餐垫上画出圈站和它环绕的天体谷神星。可惜这两样东西看上去都只是歪歪扭扭的两圈褐色咖啡渍。她又画了个大的，旁边点了一堆小点。 \n\n“这是咱们，圈站和谷神星。那是他们，木星大王和他手下那群卫星。他们偷偷摸到这边来，趁咱们掌舵打盹儿的时候把咱们炸成碎片。咱们英勇的小伙子和姑娘们呢，放心，准也在那边照样招呼伽利略人。”\n\n“站里就没法阻止伽利略人在这儿活动吗？”\n\n“站里在想办法。”她说，“卡利科城里人人都受够了公司的压榨，而联盟的矿工主要就来自那里。要是画张维恩图，一边是这群满腹怨气的人，另一边是外头大厅里那帮活在博斯画作里、快活得没心没肺的家伙，两个圈还真有那么一点儿重叠。”你点点头，装作看过那幅画的样子。说起来，简直像你这辈子看过什么画似的。画不都该是美的吗？\n\n“他们逼得太狠，人们就会反抗。到时候联盟一开自家大门，就会发现门口又闹起了一场革命。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskWar3",
+    "field": "strTitle",
+    "en": "Ask why the Galileans care so much",
+    "zh": "问伽利略人为什么这么上心"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskWar3",
+    "field": "strDesc",
+    "en": "\"Bigger picture,\" you ask, \"why's the competition so fierce? Why blow up each other's ships?\"\r\n\r\n\"It's the economy, stupid.\" You frown. She smiles indulgently, as if to a favoured child. \"Look it up sometime, I'm not calling you stupid. All wars are fought for money, or things that turn into money, like power or control or slaves. Ceres and Jupiter are selling all this stuff to Mars and Titan, and whoever secures the Belt can starve their opponent.\r\n\r\n\"Xinhua controls the Coalition, by complicated financial wizardry. Every corp with a stake, if you dig enough, is partly or wholly owned by someone else, and they're owned by someone else again, et cetera, et cetera, until eventually you get to Xinhua.\"\r\n\r\n\"And Titan?\"\r\n\r\n\"Jupiter,\" she says, \"or, the Galilean Confederacy, they're calling it these days. They've got more moons than brain cells. Overthrew the Troy-Jupiter Group, declared for themselves, and now Titan's the only thing propping them up. Your guess is as good as mine whether they make it five years, or five more weeks.\"\r\n\r\n\"So I've got it clear,\" you say slowly, \"you're saying that Xinhua and the US are in a cold war to control the Belt, but the prize in controlling the Belt, is that it would help win a war over the Belt?\"\r\n\r\nShe mulls over the sentence, then raises her hand to the host for a refill. \"That's pretty much it,\" she says.",
+    "zh": "“往大了看，”你问，“他们为什么争得这么凶？何必把对方的船炸掉？”\n\n“笨蛋，问题在经济。”你皱起眉头。她宠溺地笑了笑，仿佛对着个偏爱的孩子。“有空去查查这句话，我可没骂你笨。打仗都是为了钱，或者为了能换成钱的东西，像权力、控制权、奴隶。谷神星和木星把这些货全卖给火星和土卫六。谁攥住了小行星带，谁就能把对手活活饿死。\n\n“新华靠一套复杂得像变戏法一样的金融手段控制联盟。只要肯往深里挖，就会发现每家有份儿的公司都被别人部分或全资持有，而那些东家背后又有别的东家。一层一层往上查，最后就到了新华。”\n\n“那土卫六呢？”\n\n“木星。”她说，“或者按他们如今的叫法，伽利略邦联。他们的卫星比脑细胞还多。推翻了特洛伊木星集团，宣布独立，现在全靠土卫六撑着。还能撑五年，还是只能再撑五个星期？这事儿你我都只能瞎猜。”\n\n“让我捋捋，”你慢慢说道，“你的意思是，新华和美国为了争夺小行星带的控制权在打冷战。可控制小行星带的好处，就是有助于打赢这场争夺小行星带的仗？”\n\n她细细品了一遍这句话，抬手招呼老板来续杯。“差不多就这意思。”她说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoRefuse",
+    "field": "strTitle",
+    "en": "Refuse",
+    "zh": "拒绝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoRefuse",
+    "field": "strDesc",
+    "en": "\"Suit yourself,\" she says. Without missing a beat she veers into the nearest brothel.\r\n\r\nTime-to-shop, indeed.",
+    "zh": "“随你的便。”她说完，脚步都没顿一下，拐进了最近的一家妓院。\n\n可真是“购物时间”。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall",
+    "field": "strTitle",
+    "en": "A Message Squared",
+    "zh": "关于留言的留言"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall",
+    "field": "strDesc",
+    "en": "In your inbox, you find a message regarding another message: ZaraFone, an odd little outfit that provides a professional, comfortable environment for interplanetary communication, has a video waiting for you, sender withheld. And of course you may not watch it on your device, no; you must go there physically and sit in a booth and commune. How else can they profit?\r\n\r\nWhen you get a few minutes to yourself, you pass by ZaraFone. A clerk shows you to your booth, activates an incense vaporiser, and leaves a hot pouch of green tea slowly spinning in the air by your shoulder. They close the door behind them.\r\n\r\nThe lights dim. Your pleather chair has a chunky keyboard in one arm, with which you instruct the room to play the message.",
+    "zh": "收件箱里有条留言，讲的是另一条留言。ZaraFone 这家古怪的小公司，专门给星际通信提供专业舒适的环境。他们那儿有段视频等你去看，发件人保密。当然，你休想用自己的设备看。不行，得亲自登门，往隔间里一坐，才好与对方心灵相通。不然人家怎么赚钱？\n\n难得有了几分钟独处的工夫，你顺道去了趟 ZaraFone。店员把你领进隔间，打开熏香雾化器，留下一袋热绿茶在你肩头的半空里缓缓打转，出去时随手带上了门。\n\n灯光暗下来。你坐的那张人造皮椅有一侧扶手嵌着一块厚重的键盘。你用它吩咐房间播放留言。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall2",
+    "field": "strTitle",
+    "en": "Isambard Returns",
+    "zh": "伊桑巴德再度现身"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall2",
+    "field": "strDesc",
+    "en": "Isamard snaps into existence on the screen. She's in a recording booth of her own, but whether that's next door or on another planet is impossible to know.\r\n\r\n\"Hello, young [us-custom-characterGenderCond|man|lady|... person]. It is me: Isambard Cruz! We met not long ago. Did not talk much, but sometimes, is how strong bonds are forged.\" She has storage bricks piled nearby, all set to travel mode. Her cat is in a pet carrier atop the pile. \"And you showed polite interest in Jomari. That counts a lot.\"\r\n\r\nShe sniffs. \"I watched the tape you found. Perhaps I am a hypocrite. Don't care. Not important. The tape, it worries me. Abacho and friends are in danger. With the law and ... with others. Avoid them. Or,\" she shrugs with a quirk of her mouth, \"go see them. Is your funeral.\"\r\n\r\nNot the best timing. Would it have killed her to call when you were both on station? ... Did <i>she</i> think it would?",
+    "zh": "伊桑巴德一下子出现在屏幕上。她也坐在一间录影隔间里。那间隔间是在隔壁，还是在另一颗行星上，根本无从判断。\n\n“你好啊，[us-custom-characterGenderCond|小伙子|姑娘|……年轻人]。是我，伊桑巴德·克鲁兹！咱们不久前见过。话没说几句，不过有时候，深厚的交情就是这么来的。”她身旁堆着一摞储物箱，全都调到了旅行模式。最上面搁着宠物提笼，她的猫就在里面。“再说，你对乔玛丽很有礼貌，还关心她。这可很要紧。”\n\n她吸了吸鼻子。“你找到的带子，我看了。也许我这人说一套做一套。无所谓。不重要。那盘带子，我很担心。阿巴乔和朋友们有危险。警察那边，还有……别的人。离他们远点。要不然，”她一耸肩，嘴角一歪，“就去见他们。反正办丧事的是你家。”\n\n这提醒来得可真不是时候。你们俩都还在站里时，给你打个电话会要她的命吗？……难道<i>她</i>觉得还真会？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall3",
+    "field": "strTitle",
+    "en": "Cruz' Cruise",
+    "zh": "克鲁兹的远行"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall3",
+    "field": "strDesc",
+    "en": "Isambard continues after a moment, developing a cryptic little grin. \"I have a clue for you, if you avoid funeral. I recognise a man in the video. The student in the classroom, put camera up his nose. He work for me many years ago. He was older - he is older now too - but is him, I am certain. Benjamin Choong,\" she says, enunciating clearly, and repeats it for emphasis. \"With two o's.\r\n\r\n\"He lives on Ring Station at Ceres, in the old hub. He won't return my message ... I have address. Take your ship, fly to Ceres, go to his apartment. Maybe he tell you why his private video was on mysterious VHS. And you do wellness check. Leave reply for me with ZaraFone, please.\"\r\n\r\nShe reaches without looking and rubs her cat - Jomari? - Jomari's head through the carrier bars. \"I would go, but I fear the danger will come for me too. Instead I go where no one will look. Therefore I need itinerant ship detective - and here you are! Too perfect arrangement not to ask.\"\r\n\r\nShe smiles ruefully. \"Having watched this message, you are plus two hundred thousand US dollars. Use it to get to Ceres - any remainder, you keep. If you take the money but don't go, you are bad person, and will meet a sticky end. All right. Good luck. Good bye now.\" She hits a button, and the video ends. Not one for ceremony.",
+    "zh": "伊桑巴德顿了顿，嘴角慢慢浮起一丝神秘的笑，又接着说了下去。“要是没办成丧事，我有条线索给你。录像里有个男人，我认得。教室里的学生，把镜头戳进自己鼻孔的那个。很多年前他给我干过活。那时候他岁数大些——他现在也比录像里老了——可那就是他，我敢肯定。本杰明·钟。”她一字一顿地念得很清楚，又特意重复了一遍。“本杰明·钟。Choong，两个 o。\n\n“他住在谷神星的圈站，老枢纽那儿。他不回我消息……我有地址。开上你的船，飞到谷神星去，去他公寓里。也许他能告诉你，他的私人录像怎么会上了那盘神秘的 VHS。你也看看他平不平安。请在 ZaraFone 给我留个回信。”\n\n她看也没看，伸手隔着提笼的栏杆揉了揉猫的脑袋。乔玛丽？对，乔玛丽。“我倒想自己去，可我怕危险也会找上我。我要去个没人会找的地方。所以呢，我需要一位开着飞船四处跑的侦探——巧了，这不就有你吗！这么合适，不问一声太可惜。”\n\n她苦笑了一下。“看完这条留言，你账上就多了二十万美元。拿去当到谷神星的路费。剩下的，归你。拿了钱不去，那你就是坏人，不得好死。好。祝你好运。再见了。”她按了个键，视频结束。还真不爱讲客套。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall4",
+    "field": "strTitle",
+    "en": "A New Ceres",
+    "zh": "谷神星，新一程"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "CruzCall4",
+    "field": "strDesc",
+    "en": "You check your account. As promised it's healthier by two hundred grand. And all it cost was the threat of a curse from an old Filipina.\r\n\r\nAs leads go, it's slim. As incentives go, it's weak. But it's all you've got. If you want to find out who made that tape, it looks like you've got to get your ass to Ceres.",
+    "zh": "你查了查账户。果然，余额如约多了二十万。代价不过是挨了一位菲律宾老太太的半句诅咒。\n\n论线索，未免单薄了点。论诱惑，也没多大劲。可你手里只有这些。想弄清楚是谁做了那盘带子，看来得动身滚去谷神星了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_ContinueLooking",
+    "field": "strTitle",
+    "en": "Continue Looking",
+    "zh": "继续搜查"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_ContinueLooking",
+    "field": "strDesc",
+    "en": "You return to a central location in the apartment and look around, wondering where to search next.",
+    "zh": "你回到公寓中央，环顾四周，琢磨接下来该搜哪里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_ContinueLooking",
+    "field": "strTooltip",
+    "en": "The door panel reads Benjamin Choong",
+    "zh": "门牌上写着“本杰明·钟”。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Enter1",
+    "field": "strTitle",
+    "en": "Have another look",
+    "zh": "再去看看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Enter1",
+    "field": "strDesc",
+    "en": "You return to Choong's apartment, wondering if there's something you might have missed. You look around, wondering where to check first.",
+    "zh": "你又回到钟的公寓，总觉得自己可能漏了什么。你环顾四周，想了想该先检查哪里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "Plot_Scholar_Flat_Enter1",
+    "field": "strTooltip",
+    "en": "The door panel reads Benjamin Choong",
+    "zh": "门牌上写着“本杰明·钟”。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalico",
+    "field": "strTitle",
+    "en": "Enter Calico",
+    "zh": "进入卡利科城"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalico",
+    "field": "strDesc",
+    "en": "You spend some time watching the city at work, from a vantage point at the terminal overlook. You grip a yellow and black striped safety railing for security - it's the only such safety device you can see. The Ceresians seem very comfortable floating themselves from building to building, sailing through unmarked volumes that they somehow know are for public transit, without ever once colliding. A helpful plaque advises that visitors and non-residents use software assistance to travel these arteries.\r\n\r\nBefore too long, as you follow the luminous floating arrows overlaid in your PDA's viewfinder, you have your first collision. There are two types of traveling Ceresians: single, harried looking salarymen, and gaggles of youths bantering in American drawls. It's the latter that you hit, though you could've sworn you were following your arrow correctly. Somehow a limb gets hooked and then you smack through the middle of them like a bowling ball.\r\n\r\nTheir voices turn from loud and happy to shrill and angry. A tall boy in a polo shirt emblazoned with a scowling Vegeta disentangles himself from his friends. He floats toward you, stopping gracefully with a blast from his wrist jets. \"Hey, Offworld,\" he says, and it's clearly meant as a disparaging form of address. \"You made a mistake just now. You mind apologising to my friends here?\"\r\n\r\nHis right hand crosses to his left hip. A twitch of his fingers pulls his shirt back just enough to reveal the distinctive wooden grip of a Colt 1911 poking out the waistband of his jeans.",
+    "zh": "你在航站楼的观景台上占了个视野很好的位置，花了点时间看这座城如何运转。你牢牢抓住一根黄黑相间的安全栏杆，给自己壮壮胆。举目望去，也就这么一件安全设施。谷神星人倒是自在得很，在一栋栋楼之间飘来荡去。有些空域连个标志都没有，他们偏就知道那是公共通道，从中穿行而过，连一次也没撞上过。一旁的告示牌贴心地建议游客和外来人员在这些交通干道上通行时使用导航软件。\n\n你跟着 PDA 取景框里叠加显示的浮空光箭头走了没多远，就第一次撞上了人。谷神星路上来往的人分两类，一类是行色匆匆、独来独往的上班族，另一类是三五成群、拖着美国南方长腔互相打趣的年轻人。你撞上的是后一类，尽管你敢发誓，你一直好好地跟着箭头在走。也不知道谁的胳膊腿儿勾住了谁，紧接着你就像颗保龄球似的，从他们中间一路撞了过去。\n\n响亮的欢声笑语一下子变成了尖厉的怒骂。一个高个子男孩从纠缠成一团的朋友中挣脱出来，身上的翻领衫印着怒目而视的贝吉塔。他朝你飘来，腕上的喷口一开，便潇洒地刹住了。“喂，外星佬。”他说，显然是在骂人。“你刚犯了个错。给我这几个朋友道个歉，不介意吧？”\n\n他的右手伸向左胯。指头轻轻一挑，掀起一点衣摆，刚够你看清牛仔裤腰里露出的那截木头枪柄。一看就知道，是把柯尔特 1911。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoApologise",
+    "field": "strTitle",
+    "en": "Apologise",
+    "zh": "道歉"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoApologise",
+    "field": "strDesc",
+    "en": "\"It was totally my fault,\" you say. \"I don't know how to get around yet. I hope nobody was hurt.\"\r\n\r\n\"Mm,\" he says, considering. \"That dog ain't gonna hunt.\" His friends, now reformed as a group of eager spectators, giggle and snicker.\r\n\r\n\"Someone oughta teach you how to apologise properly, Offworld,\" he says, gripping the pistol butt in hand. \"Someone like me.\"\r\n\r\n\"Sure, if you're good at apologising, you can give me some pointers,\" you say. The laughter from his friends stops. Uh-oh. It turns out their brains are developed enough to detect irony.\r\n\r\nHe draws the gun. His followers sigh happily. His hand is down for now, but his eyes - his eyes are pinpricks of rage. What the hell is this kid's problem?\r\n\r\n\"Beg, Offworld,\" he says. \"Beg for your life.\"",
+    "zh": "“全是我的错。”你说，“我还没弄明白这儿的路该怎么走。希望没人受伤。”\n\n“嗯。”他想了想，说，“这套可不好使。”他的朋友们这会儿又聚到了一起，一个个等着看好戏，窃笑声此起彼伏。\n\n“得有人教教你该怎么给人赔不是，外星佬。”他说，手握住了枪柄。“比如我。”\n\n“好啊，你要是擅长赔不是，就指点我几招呗。”你说。他朋友们的笑声戛然而止。哎呀，糟了。原来这帮人的大脑已经发育到能听懂反话了。\n\n他拔出了枪。跟班们满足地叹了口气。他的手暂且还垂着，可那双眼睛——两点针尖似的瞳仁里全是怒火。这小子他妈的有什么毛病？\n\n“求我，外星佬。”他说，“求我饶你一命。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoBeg",
+    "field": "strTitle",
+    "en": "Beg",
+    "zh": "求饶"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoBeg",
+    "field": "strDesc",
+    "en": "\"Please don't kill me,\" you say fervently. \"I really, really, really don't want to die, and not like this, not over some accident.\"\r\n\r\n\"<i>Not like this?</i>\" he repeats, incensed. \"It would be an honour to die by my hand. I've sent four souls to Hell. Wish you to join them?\"\r\n\r\nChrist, now he's talking like a Shakespeare villain. \"No, no sir,\" you say smartly. Outside the tunnel vision you've fixed on this psychopathic teen brandishing a museum piece, you can sense the flow of street traffic ignoring the street drama with uncanny propriety. \"I wish not to dishonour you by wasting your bullet on worthless offworld trash like myself.\"\r\n\r\nHe cocks his head. \"That wasn't half bad, in truth.\" One of his lackeys nods sincerely. \"Okay. I'll spare your miserable life. But maybe I'll put one arm out of commission, so you don't forget.\" He takes aim, his gun hand drifting lazily down to target your shoulder.",
+    "zh": "“求求你别杀我。”你无比诚恳地说，“我真的、真的、真的不想死，更不想这么死，死在这么一场意外上。”\n\n“<i>不想这么死？</i>”他怒气冲冲地重复道，“死在我手里是你的荣幸。我已送四个亡魂下了地狱。汝可愿与之为伴？”\n\n老天爷，这下连说话都像莎士比亚戏里的恶棍了。“不，不愿意，先生。”你利落地答道。你满眼只看得见这个挥舞着博物馆藏品的小疯子，可你还是能觉察到，街上来来往往的行人全都对这场街头闹剧视而不见，守礼得近乎诡异。“为我这种一文不值的外星垃圾浪费一颗子弹，岂不有辱阁下的尊严。”\n\n他偏了偏头。“说真的，这句倒还不赖。”他的一个跟班诚心诚意地点了点头。“好吧。就饶你这条贱命。不过，兴许还得废你一条胳膊，好叫你长长记性。”他举枪瞄准了你，握枪的手懒洋洋地往下移，瞄上了你的肩膀。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoAuntLiz",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoAuntLiz",
+    "field": "strDesc",
+    "en": "\"CHADWICK O'NEILL,\" bellows a woman's voice from above. The tall youth - Chadwick - cringes at once, and the gun is no longer pointed at you. You release a breath you didn't know you'd held.\r\n\r\nA short older woman - though she couldn't be much past forty - swoops down like an angel. She plants herself in front of Chadwick, who can't meet her look. His friends begin drifting away in ones and twos. \"What would your mother say if she saw you mistreating this clumsy foreigner? What about your father, Heaven rest his soul?\"\r\n\r\n\"It wasn't like that, Aunt Liz,\" Chadwick says to the ground. \"I was only -\"\r\n\r\nAunt Liz smacks him backhand across the face. It's not for show. She's wearing rings. Blood spirals away toward the city lights. She hits him again exactly as hard. When he raises his head, he already has a bruise. His murderous exterior is shattered, and a frightened child peers through it.\r\n\r\n\"Go to your room,\" she says. Quietly said, but somehow the entire street will have heard it. Chadwick backs up as fast as he can, flipping and shooting off on his gas jets without any of his former grace.\r\n\r\nAunt Liz - presumably Liz, to you - drifts over to her second priority. \"Thank you,\" you say. \"I don't know what I did, but -\"\r\n\r\n\"Silence, Offworld,\" she says. There's no venom to it, but it's much more cutting than when her nephew said it. \"I am speaking. If you do not have one, buy a gun and carry it openly. Without it you will invite random violence, or unwanted sexual attention.\"\r\n\r\n\"Are you serious?\" you say.\r\n\r\n\"Yes,\" she says. \"It would be best for you to handle your business here, and depart from Calico as soon as you are able.\"\r\n\r\nShe turns on one heel jet and leaves.",
+    "zh": "“查德威克·奥尼尔！”头顶一声女人的怒吼。那个高个子年轻人，也就是查德威克，立刻缩了缩脖子，枪口也从你身上挪开了。你吐出一口气，这才知道自己刚才一直憋着。\n\n一个上了点年纪的矮个子女人像天使一样俯冲下来。说上了年纪，其实也就四十出头。她往查德威克面前一站，他连眼睛都不敢抬。他的朋友开始三三两两地飘走了。“要是叫你妈看见你这么欺负一个笨手笨脚的外乡人，她会怎么说？还有你爸，愿他在天之灵安息，他又会怎么说？”\n\n“不是这样的，莉兹姨妈。”查德威克低着头说，“我只是——”\n\n莉兹姨妈反手就给了他一耳光。她可没做样子。她手上还戴着戒指。血珠打着旋儿飘向远处的万家灯火。她又给了他一耳光，力道丝毫不减。他抬起头来时，脸上已经青了一块。那副杀气腾腾的面具碎了，露出里面那个吓坏了的孩子。\n\n“回你房间去。”她说。声音很轻，可不知怎么的，整条街的人肯定全听见了。查德威克拼命往后退，翻了个身，开足喷气装置就蹿了出去，半点儿也看不出刚才的潇洒。\n\n莉兹姨妈——你大概叫她莉兹就行——这才飘过来处理第二桩事，也就是你。“谢谢。”你说，“我也不知道我干了什么，不过——”\n\n“闭嘴，外星佬。”她的语气里不带一丝恶意，可这声称呼从她嘴里说出来，比从她外甥嘴里说出来刺人多了。“我在说话。没有枪就去买一把，带在身上，露在外头。不带枪，随便什么人都能对你动粗，或是来性骚扰你。”\n\n“你说真的？”你问。\n\n“是的。”她说，“我劝你办完这儿的事，能多快离开卡利科就多快离开。”\n\n她脚后跟的喷口一点，转身走了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskCalico",
+    "field": "strTitle",
+    "en": "Ask about Ceres and Calico City",
+    "zh": "打听谷神星和卡利科城的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskCalico",
+    "field": "strDesc",
+    "en": "\"Calico City is kind of a crazy place, right?\" you say.\r\n\r\n\"What do you expect? An American colony abandoned by its creditors long ago; then along comes Xinhua.\" She shrugs. \"Isolated, xenophobic, kept in arrested development by a foreign superpower, desperately clutching to their myths of a glorious past - all things considered, and taking the long view, they're quite a normal people. They've been taught to worship a way of life that never was ...\" \r\n\r\nShe lingers on the thought, then plows on a little more brusquely. \"Fucked up is normal, on this world stage of ours.\" She leans forward and whispers a secret to you. \"The hot springs are divine. Cryovolcanic mineral water is very good for the skin.\"\r\n\r\n\"I'll have to check those out,\" you say.\r\n\r\n\"Mm, well, make sure you're armed at all times. They like their cowboy movies. If you offend someone -\" she cocks a finger-pistol at you. \"Pew! Pew, pew!\" \r\n\r\nPerhaps some people never get the hang of onomatopoeia.",
+    "zh": "“卡利科城这地方，是不是有点疯？”你问。\n\n“不然你还指望怎么样？一块美国殖民地，债主早就撇下它不管了，接着又来了个新华。”她耸耸肩。“与世隔绝，排斥外人，给一个外国超级大国压得多少年都长不大，死抱着昔日辉煌的神话不放。把这些都算上，再把眼光放长远些，他们这群人其实挺正常的。有人教他们去崇拜一种从来就不存在的生活方式……” \n\n她就着这个念头出了会儿神，再开口时，语气生硬了些。“咱们这天下，操蛋才是常态。”她倾身凑过来，悄声告诉你一个秘密。“那儿的温泉简直是神仙享受。冰火山里出来的矿泉水，特别养皮肤。”\n\n“我得去试试。”你说。\n\n“嗯，那可得时时刻刻带着枪。他们就爱看那些西部牛仔片。万一得罪了谁——”她冲你比了把手枪，拇指向后一扳。“咻！咻，咻！” \n\n也许有些人这辈子都学不会怎么配音效。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskGalCon",
+    "field": "strTitle",
+    "en": "Ask about the Galilean Confederacy",
+    "zh": "打听伽利略邦联的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSInfoAskGalCon",
+    "field": "strDesc",
+    "en": "\"What's the story with the Galilean Confederacy?\"\r\n\r\n\"Oof, where to begin,\" she says. \"You know about Troy-Jupiter, all that?\"\r\n\r\n\"Kind of,\" you say.\r\n\r\n\"You might've seen them in the headlines a few years back. The Troy-Jupiter Group. Local oligarchs of Jupiter; most of it, anyway, twenty moons' worth. A cautionary tale,\" she wags a finger, \"on how much one may starve the serfdom before they do something about it.\"\r\n\r\n\"Food was that scarce?\" you say doubtfully.\r\n\r\n\"Of course it wasn't,\" she says. She smiles. \"Not really, anyway. A few shipments went missing that really ought to have made it there. Regardless, who do you think was first on half rations?\"\r\n\r\n\"The executives and their families, as a way of gracefully admitting fault,\" you say. Eleni snorts. \"Probably law enforcement too, to show solidarity.\"\r\n\r\n\"The latter actually happened,\" she says, \"and that's how we got the Galilean Confederacy, and why Troy-Jupiter is no more.\"",
+    "zh": "“伽利略邦联是怎么回事？”\n\n“嗬，这从哪儿说起呢。”她说，“特洛伊木星那些事，你知道吧？”\n\n“知道点儿。”你说。\n\n“几年前你兴许在头条上见过他们。特洛伊木星集团。木星本地的寡头，起码管着木星的大半地盘，足足二十颗卫星。这个故事可是个教训，”她晃了晃手指，“讲的是你能让农奴们饿到什么份上，他们才会起来反抗。”\n\n“吃的有那么缺吗？”你将信将疑。\n\n“当然没有。”她笑了。“至少实际上没那么缺。有几批照理说怎么也该运到的粮食，半路上失了踪。总之，你猜谁的口粮头一个给砍了一半？”\n\n“公司高管和他们的家属，好体体面面地认个错。”你说。埃莱妮嗤笑了一声。“执法部门多半也跟着减了，好表示和大家同甘共苦。”\n\n“后面这件事倒是真的。”她说，“于是就有了伽利略邦联，特洛伊木星也就没了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoHoldYourGround",
+    "field": "strTitle",
+    "en": "Hold your ground",
+    "zh": "寸步不让"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoHoldYourGround",
+    "field": "strDesc",
+    "en": "\"I'm not apologising for anything,\" you say. \"You ran into me. I saw the whole thing - I was there.\"\r\n\r\nHe draws the piece. \"I have to burn this shirt,\" he says thoughtfully. \"Because it got Offworld sweat on it, or it got Offworld blood on it.\" He levels it at you. \"The choice is yours. Beg, Offworld.\"",
+    "zh": "“我没什么好道歉的。”你说，“是你们撞上了我。事情的经过我可看得一清二楚，当时我就在场呢。”\n\n他拔出枪。“这件衣服得烧了。”他若有所思地说，“要么是因为上面沾了外星佬的汗，要么是因为上面沾了外星佬的血。”他把枪口对准你。“你自己挑。求我吧，外星佬。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoCarrying",
+    "field": "strTitle",
+    "en": "Show you're carrying, too",
+    "zh": "亮出你身上带的家伙"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoCarrying",
+    "field": "strDesc",
+    "en": "You let your hand drift to your armament, too.\r\n\r\n\"If I made a mistake, it won't be me who pays for it,\" you say evenly. \"Your friends look like adults.\" A harmless untruth. \"If they're injured, they can speak for themselves.\"\r\n\r\nYou lock eyes. It's not hard to get the measure of him. He needs to save face, and if you back down, he can't. He breaks his gaze first. He grins boyishly at his crew, who look none the worse for wear.\r\n\r\n\"I think we're good here,\" he says. Suddenly he's friendly, even charming. \"Welcome to Calico, friend. We hope you enjoy your visit.\"\r\n\r\nThey retreat in good order. Nobody on the street has batted an eyelid.\r\n\r\nWhat the hell is wrong with this place?",
+    "zh": "你的手也慢慢移向自己的武器。\n\n“就算我犯了错，付代价的也不会是我。”你平静地说，“你的朋友看起来都成年了。”一句无伤大雅的假话。“要是受了伤，他们自己会开口。”\n\n你们直视着彼此的眼睛。这小子不难看透。他得给自己找个台阶下，可你要是示了弱，他反倒下不来了。他先移开目光，转头朝那群看起来毫发无损的同伴咧嘴一笑，孩子气十足。\n\n“我看咱们没事了。”他说。一下子又变得和和气气，甚至有几分讨人喜欢。“欢迎来到卡利科，朋友。祝你玩得开心。”\n\n他们井然有序地撤退了。街上的人连眼皮都没抬一下。\n\n这地方他妈的到底有什么毛病？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoBegIronically",
+    "field": "strTitle",
+    "en": "Beg more ironically still",
+    "zh": "求饶时再多挖苦他几句"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCERCalicoBegIronically",
+    "field": "strDesc",
+    "en": "\"Sure, I can do this,\" you say. \"Do you guys lick boots here? Where do you stand on boots?\"\r\n\r\nA vein pulses in his forehead. \"Okay, not that. How about this: I'll make it up to you. Call your mother. I'll take her out to dinner. Treat her right, pay for everything, eat her box, call her in the morning.\" <i>Damn</i>, whispers one of the posse, in reverence or disgust.\r\n\r\nYou spread your hands. \"Well? Where's my bullet, guy? I've got somewhere to be.\"\r\n\r\nTears forming at the corner of his eyes, he lowers the gun. He drifts away, shoulders hunched. One of the girls swoops after him, concerned.\r\n\r\nDollars to donuts, that thing was a replica. Or unloaded. You look at his retreating back, annoyed as you are mystified.\r\n\r\nOne of his friends passes you, reproachful look on his face. \"Not cool,\" he says. \"Chad's going through a tough time right now.\"\r\n\r\nYou nod, nonplussed. To reply would be a waste of effort.",
+    "zh": "“行，这个我会。”你说，“你们这儿兴舔靴子吗？对舔靴子是个什么态度？”\n\n他额头上一根青筋突突直跳。“行，这个不兴。那这么着吧，我补偿你。给你妈打个电话，我请她出去吃顿晚饭。好好伺候她，钱我全出，给她舔个逼，第二天早上再打个电话问声好。”跟班里有人低声嘟囔了一句“<i>我操</i>”，也不知道是佩服还是恶心。\n\n你摊开两手。“怎么着？说好赏我那颗子弹呢，哥们儿？我还赶时间呢。”\n\n他眼角噙着泪，把枪放下了。他耸着肩膀飘走了。一个姑娘满脸担忧地飞身追了上去。\n\n你敢拿一大把钞票赌个甜甜圈，那玩意儿是把仿真枪。要么就是没装子弹。你望着他远去的背影，既恼火又莫名其妙。\n\n他的一个朋友从你身边经过，满脸责备。“你这就不地道了。”他说，“查德最近日子很不好过。”\n\n你茫然地点了点头。说什么都是白费口舌。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty_More",
+    "field": "strTitle",
+    "en": "Ask What In God's Name He Is Talking About",
+    "zh": "问他到底在说什么鬼话"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty_More",
+    "field": "strDesc",
+    "en": "\"Moles, fucknuts! Xinhua rats. Place is lousy with 'em. Sometimes we scare 'em up hackin' and other times, well. Measures more drastic, if you get my meaning.\r\n\r\n\"Now here's how you suss 'em out,\" Wayne leans in so close you can smell the Bismertnaya on his breath. \"They train em up good back on Mars. Computer shit, like I said, but fightin' too. Hand to hand, real close quarters. They like to get in and out unseen, so keep an eye out for the sneaky ones. They're cruel little bastards, but they aren't dumb. Most of 'em are a hell of a lot smarter than me, and that's sayin' something.\r\n\r\n\"Anyway,\" he says. \"You meet someone like that, more than likely that's our mole. Drop your half of the Xinhua code phrase and if they know the rest, well. That would mean somethin', wouldn't it?\"",
+    "zh": "“内鬼啊，蠢蛋！新华的耗子。这地方都他妈闹鼠灾了。有时候我们靠黑客手段把他们揪出来，有时候嘛，嗯。得下点儿猛药，懂我意思吧。\n\n“听好了，这么认人，”韦恩凑得近极了，你闻得出他嘴里那股‘不朽’伏特加的味儿。“这帮家伙在火星上练得可扎实了。我说过，电脑那摊子破事他们在行，打架也在行。徒手肉搏，贴着身子打的那种。他们办事喜欢来无影去无踪，所以，留神那些走路没声儿的。一个个小王八蛋心狠手辣，脑子可不笨。大半都他妈比我聪明得多。能比我聪明，那可就了不得了。\n\n“总之，”他说，“你要是碰上这样的人，十有八九就是咱们要找的内鬼。把新华的接头暗语说上半句，要是人家能对出下半句，嘿。那这里头可就有点儿意思了，对吧？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty_Codes",
+    "field": "strTitle",
+    "en": "Ask About Code Phrase",
+    "zh": "问接头暗语"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Establish_Contact_CCRE_Reply_Encounter_GalGon_Loyalty_Codes",
+    "field": "strDesc",
+    "en": "\"Lemme ask you: Where is true west?\"\r\n\r\n\"Depends where you're standing,\" you respond.\r\n\r\n\"Nope. Where is true west?\" he asks again.\r\n\r\nYou hesitate to answer.\r\n\r\n\"Personally, I'd say to follow the evening redness. But that's just me,\" Wayne says, and gives you a wink.\r\n\r\n\"So, the dead drop,\" Wayne continues. \"You know the embassy on this station? There's a ship and home kiosks next door with a planter in the corner. Ficus or some shit. If you really want to show loyalty to God's Great GalCon, rummage around in there, sneaky beaky like. Had to move that thing like ten times last month and honestly I'm gettin' a little tired of it.\"\r\n\r\nWayne leans back, tips his cap and holds up two more fingers. \"Shot for the road?\"\r\n\r\nHe drains the little cup like he's done it a million times before. You eye your own drink with obvious suspicion, given the circumstances. \r\n\r\n\"More for me then, I guess,\" he says, and drinks your glass down before sauntering out of the bar without paying.",
+    "zh": "“我来问问你，真正的西方在哪里？”\n\n“那得看你站在哪儿。”你回答。\n\n“不对。真正的西方在哪里？”他又问了一遍。\n\n你一时拿不准该怎么回答。\n\n“换了我，我会说，循着晚霞的红光走。当然啦，这只是我个人的想法。”韦恩说着冲你眨了眨眼。\n\n“再说说那个秘密联络点，”韦恩接着说，“站里的大使馆你知道吧？隔壁有船用和家居用品自助终端，角落里有个花盆。种了棵榕树还是什么破玩意儿。你要是真想向上帝眷顾的伟大伽利略邦联表表忠心，就去那里面翻翻，悄悄的，别叫人看见。上个月光那玩意儿就挪了得有十回，说实话我都有点儿烦了。”\n\n韦恩往后一靠，欠了欠帽檐，又竖起两根手指。“走前来一杯？”\n\n他一口喝干小酒杯里的酒，动作熟练得像是做过一百万回。眼下这情形，你盯着自己那杯，毫不掩饰眼里的怀疑。 \n\n“那看来我又能多喝一杯了。”他说着，把你那杯也灌了下去，账都没结就慢悠悠地晃出了酒吧。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft",
+    "field": "strTitle",
+    "en": "Discuss Tradecraft",
+    "zh": "谈谈干情报的门道"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft",
+    "field": "strDesc",
+    "en": "Pan Tao rolls his eyes at your approach, then lights a new cigarette using his first. \"How'd that go?\" he asks without looking at you.\r\n\r\n\"About as well as you'd expect,\" you reply.\r\n\r\nPan Tao frowns and nods. \"Yeah,\" he says. \"Wayne loves his little 'aw-shucks' hayseed act. Don't let it fool you. Guy probably has eyes on us right now.\"  \r\n\r\nLess attitude than before, at least. Helpful, even.",
+    "zh": "潘涛见你走近，翻了个白眼，接着用嘴里那根烟续上了一根新的。“谈得怎么样？”他问，看都懒得看你。\n\n“跟你想的差不多。”你回答。\n\n潘涛皱着眉，点了点头。“嗯，”他说，“韦恩就爱装出一副‘哎呀，瞧我这乡下土包子’的傻样。别上他的当。没准儿他这会儿正派人盯着咱们呢。”  \n\n起码比刚才少了点儿臭脾气。甚至还挺有帮助。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft_Mole",
+    "field": "strTitle",
+    "en": "Ask About The Mole",
+    "zh": "打听内鬼的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft_Mole",
+    "field": "strDesc",
+    "en": "\"If there even is one,\" Pan says. \"Rumors, hearsay. Every drunk on this rock has a story. I've damn near lost track.\"\r\n\r\n\"Tell me one,\" you say.\r\n\r\n\"Well. Couple days ago an atmo system near residential hit the fritz, right? Not so abnormal at first. The station is a shithole. But then, all the way across the rock, another one went down. Then another. You see where this is going.\"\r\n\r\n\"Not a coincidence,\" you reply.\r\n\r\n\"Could be! That's the rub. Look, if there's really a Xinhua rat this deep in our network, they'd be smart. Very smart. A skilled enough hacker to do that and more. They'd know how to talk, too. Good with oligarchs, good with the military brass. A real 'friend to all' type. Otherwise, how would they get access to intel?\"\r\n\r\nUseful. \"Any other advice?\" you ask.\r\n\r\n\"Shit,\" he says. \"We didn't even have this conversation.\"",
+    "zh": "“前提是确实有这么个人。”潘涛说，“全是流言，都是听来的。这块破石头上，是个酒鬼就能说出个故事来。多得我都快记不清了。”\n\n“说一个听听。”你说。\n\n“行吧。前两天，住宅区附近有套大气调节系统出了毛病，知道吧？乍一看也不算稀奇。站里就是个烂摊子。可紧接着，远在这块石头另一头，又坏了一套。然后又是一套。懂我什么意思了吧。”\n\n“不是巧合。”你答道。\n\n“说不定就是呢！麻烦就麻烦在这儿。听着，真要有只新华的耗子钻进咱们的网里这么深，那肯定是个聪明人。绝顶聪明。黑客技术好到能干出这种事，还有更厉害的。嘴皮子也得溜。跟寡头们吃得开，跟军方的大佬也说得上话。见谁都是朋友的那种。要不然，上哪儿弄情报去？”\n\n有用。“还有什么指点？”你问。\n\n“操，”他说，“咱俩压根儿就没聊过天。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft_Wetwork",
+    "field": "strTitle",
+    "en": "Get Wetwork Advice",
+    "zh": "请教杀人这门行当"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft_Wetwork",
+    "field": "strDesc",
+    "en": "\"A fellow painter, I see,\" Pan says. \"I'll tell you what I tell everyone: start with the exit plan. Things always go down faster than you think. Once the deed is done, I mean.\"",
+    "zh": "“哦，原来也是个粉刷匠。”潘涛说，“我跟谁都这么说，先想好怎么脱身。事情总比你想的来得快。我是说，等你把活儿干完以后。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft_Blackhat",
+    "field": "strTitle",
+    "en": "Get Blackhat Advice",
+    "zh": "请教黑客这门行当"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "PLOT_Ceres_The_Scholar_Discuss_Tradecraft_Blackhat",
+    "field": "strDesc",
+    "en": "\"Not my area,\" Pan says. \"I'm more of a hands-on kinda guy.\"",
+    "zh": "“那我不在行。”潘涛说，“我比较喜欢亲自动手。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm",
+    "field": "strTitle",
+    "en": "Something is bothering you",
+    "zh": "总觉得有点不对劲"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm",
+    "field": "strDesc",
+    "en": "\"Sorry, can we run this back?\" you say. Something is bothering you. Something niggling at the edge of memory and time.\r\n\r\n\"Mm? To what, or where, my friend?\" She smiles.\r\n\r\n\"It was something you said before,\" you say. She's playing with her necklace again. The glassy pearls sliding along the string, clinking softly as they rub against their mates.\r\n\r\nWhat was it she said? Something about Calico City. \"I'm sorry,\" you say, blinking. \"It's not coming to me, whatever it is.\"\r\n\r\n\"That's perfectly alright.\"",
+    "zh": "“抱歉，咱们能倒回去再说说吗？”你说。总觉得有点不对劲。有个什么东西，正隔着岁月，在你记忆的边缘轻轻挠着。\n\n“嗯？倒回到哪件事，还是哪个地方，我的朋友？”她微微一笑。\n\n“是你先前说的一句话。”你说。她又在摆弄那条项链了。玻璃似的珍珠沿着细线滑动，彼此轻轻碰擦，叮当作响。\n\n她说什么来着？跟卡利科城有关。“不好意思，”你眨着眼说，“不管是什么，我想不起来了。”\n\n“完全没关系。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm1",
+    "field": "strTitle",
+    "en": "Have we met before?",
+    "zh": "我们以前见过吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm1",
+    "field": "strDesc",
+    "en": "\"Have we met before?\" you ask her suddenly. You don't think you have - it's a sensation, an impression, rather than a recollection. Perhaps you've met her sister. \"Have you ever been to K-Leg?\"\r\n\r\n\"Oh, certainly not,\" she says. \"I've been there once or twice, but I would remember if we had crossed paths.\"\r\n\r\n\"That makes sense,\" you say. \"Yeah. Forget I asked.\"",
+    "zh": "“我们以前见过吗？”你突然问她。你觉得应该没有。说是记忆，不如说是种感觉，一点模糊的印象。兴许你见过她的姐妹。“你去过 K-Leg 吗？”\n\n“哦，咱们肯定没见过。”她说，“那儿我倒是去过一两次，可要是咱俩打过照面，我会记得。”\n\n“也是。”你说，“嗯，就当我没问。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSLeave",
+    "field": "strTitle",
+    "en": "Go your separate ways",
+    "zh": "就此道别"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSLeave",
+    "field": "strDesc",
+    "en": "Your encounter with Eleni ends there, on that note, with only the customary sorting of payment and debt to plow through - a neutral and empty space, in contrast to the strangeness of the whole sit-down. She insists on paying. You let her, and promise to get the next one, which is never going to happen.\r\n\r\nYou amble back to the concourse to bid your final goodbyes. The desperation of the shoppers and the sellers seems muted now, and no more greeters try to inveigle you into their stores, such is the change in your aura.\r\n\r\n\"Be seeing you,\" Eleni says. She makes a curious circle gesture with one hand - a goodbye? - and is gone.\r\n\r\nWhat an odd duck.",
+    "zh": "你和埃莱妮的这场邂逅，到这句话就算结束了。接下来只剩结账时照例要推让的那一番，谁请客，谁欠谁一顿。方才坐着聊了那么久，处处透着古怪，唯独这几句客套话平淡空洞，没什么可琢磨的。她执意付账。你随了她的意，答应下回你请。反正也不会有下回了。\n\n你们慢慢踱回大厅，准备作最后的告别。买卖双方那股子走投无路的劲儿，此刻似乎淡了些。也再没哪个迎宾的想哄你进店了。你身上的气场竟有这么大的变化。\n\n“回头见。”埃莱妮说。她用一只手比了个怪模怪样的圆圈，是在道别吗？一转眼，人就不见了。\n\n真是个怪人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm3",
+    "field": "strTitle",
+    "en": "Really try to remember",
+    "zh": "拼命回想"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm3",
+    "field": "strDesc",
+    "en": "\"Scratch that,\" you say, \"don't forget I asked. I want to nail this down, whatever it is.\"\r\n\r\n\"Mm?\" she says, smiling politely, meaninglessly.\r\n\r\nThat's it. That's what it is.\r\n\r\n\"You said,\" you say slowly. It's as if you're on the cusp of waking. The words are there, but struggling to be said. \"You said the Calicoans ...\"\r\n\r\n\"Yes,\" she says unhappily.\r\n\r\n\"You said they were taught to worship a way of life that never was ...\"\r\n\r\n\"I did,\" she says. \"I did say that.\" She scowls. But it's just an expression. There's no feeling behind it.\r\n\r\n\"A man on K-Leg said something very similar to me before I left,\" you say.\r\n\r\nShe waves a hand questioningly.",
+    "zh": "“刚才那句我收回，”你说，“别当我没问过。我非得把这事弄清楚，不管它到底是什么。”\n\n“嗯？”她笑得很有礼貌，那笑容里什么也没有。\n\n就是这个。就是这个。\n\n“你说过，”你慢慢开口，仿佛正要从梦里醒来。话就在嘴边，偏偏说不出来。“你说卡利科人……”\n\n“是的。”她不大高兴地说。\n\n“你说，有人教他们去崇拜一种从来就不存在的生活方式……”\n\n“没错。”她说，“我确实说过。”她皱起了眉头。可那只是个表情，底下没有半点情绪。\n\n“我离开 K-Leg 之前，那儿有个男人跟我说过一句很像的话。”你说。\n\n她疑惑地一摆手，示意你说下去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm4",
+    "field": "strTitle",
+    "en": "Make an outrageous accusation",
+    "zh": "说出那个荒唐透顶的猜想"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm4",
+    "field": "strDesc",
+    "en": "\"I'm going to ask again,\" you say. \"Tell me the truth. Do I know you?\"\r\n\r\nEleni stops fidgeting with her necklace, and places her hands in her lap. \"Well, now. That's one question I can't help you with.\"\r\n\r\nHer eyes, behind her thick glasses, are magnified like a bug's. The overblown pupils reach the hard edges of the frame as they dart around, scanning the room. They recentre, and she fixes you with a strangely steely gaze.\r\n\r\nInside that steel, a trace of gold.\r\n\r\nThe name comes unbidden to your lips, and once arrived, refuses to leave. It doesn't make sense, and yet out it comes. \"... Smiley?\"\r\n\r\nThe question hangs between you like a smart munition searching for a target.\r\n\r\nShe smiles at you. No more maternal beneficence. It recalls Smiley's fixed, dopey trademark - but with a new element, a wildcard that turns the wide silly expression predatory.\r\n\r\n\"It's me. In the flesh,\" she - they? He? - says, and sighs. \"The flesh and like a kilo of silicone prosthetics, anyway. Shit. [us-firstname], how've you been?\"\r\n\r\n\"How have I been?\" you say hollowly. \"Fuck you. Whoever you are, go fuck yourself. What is going on?\"\r\n\r\n\"I'm trying to help you,\" she says - you settle on she for now, with nothing else to go on. \"You wandered away from K-LEG and wound up at Ceres, from the frying pan into the fire, truly. And I suppose I have a soft spot for a fellow AV Clubber.\"\r\n\r\n\"I want nothing more to do with you.\" You stand up. Heads turn your way. You're not bothering to lower your voice.\r\n\r\n\"Sit down,\" she says levelly. One of her hands, under the table, seems to be tracking your every movement. \r\n\r\nYou ease back into your chair. You've seen people in similar situations, in crowded rooms on K-LEG. You try desperately to remember how they ended.\r\n\r\n\"Thank you,\" she says conversationally, as if you had passed her a sauce packet. She runs a tongue along her teeth, then reaches into her mouth. She spits into her hand, and tosses a large set of dentures onto the table. The long white teeth drip, saliva strung between the points.\r\n\r\n\"That,\" she says, again running a tongue around her mouth, \"was driving me crazy.\"",
+    "zh": "“我再问一遍，”你说，“跟我说实话。我认识你吗？”\n\n埃莱妮终于放过了她的项链，把双手放回膝上。“哎呀，这个问题我可帮不了你了。”\n\n厚厚的眼镜片把她的双眼放得像虫眼一样大。两颗大得出奇的瞳仁飞快转动，扫视全屋，几乎碰到了硬邦邦的镜框。瞳仁转回正中，她定定地望着你，目光异样地冷硬，像钢铁一般。\n\n那钢铁深处，透出一丝金色。\n\n一个名字不请自来，到了嘴边就不肯走了。明明说不通，可你还是喊了出来。“……笑脸？”\n\n问题悬在你们之间，像一枚正在搜索目标的智能弹药。\n\n她冲你一笑。那份慈母般的宽厚荡然无存。你想起笑脸那副招牌式的傻笑，永远挂在脸上。不过眼前这张咧嘴傻笑的脸上又多了点东西，一点叫人捉摸不透的东西，让这笑容里透出一股捕食者的凶相。\n\n“是我。如假包换的本人。”她——TA？他？——说着，叹了口气。“好吧，本人外加差不多一公斤的硅胶假体。妈的。[us-firstname]，最近过得怎么样？”\n\n“我过得怎么样？”你的声音空空的。“去你妈的。管你是谁，给我滚一边儿去。这到底是怎么回事？”\n\n“我在想办法帮你。”她说。没别的线索，姑且先叫她吧。“你从 K-LEG 溜达出来，一头扎进谷神星，真是刚出油锅又进火坑。再说，毕竟都是影音社的社友，我想我总归是有点偏心。”\n\n“我再也不想跟你扯上半点关系。”你站起身来。好些人转头看向你。你已经懒得压低声音了。\n\n“坐下。”她语调平稳。她有一只手藏在桌子底下，似乎正随着你的一举一动调整方向。 \n\n你慢慢坐回椅子上。在 K-LEG 那些挤满了人的屋子里，你见过别人落到类似的境地。你拼了命地想回忆起那些人最后都怎么样了。\n\n“谢谢。”她随口说道，仿佛你刚给她递了包酱料。她用舌头沿着牙齿舔了一圈，又把手伸进嘴里。她往手里一吐，随即把一大副假牙丢到桌上。口水顺着白森森的长牙往下滴，齿尖之间还牵着丝。\n\n“这玩意儿，”她又用舌头在嘴里扫了一圈，“都快把我逼疯了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p2.json",
+    "id": "ENCFirstDockBCRSHmm2",
+    "field": "strDesc",
+    "en": "\"What happens now?\" you ask.\r\n\r\n\"We're just talking,\" she says. It's surreal: Smiley and Eleni, the thesis and the antithesis, swim together, pooling into something new. \"Talking normally, calmly. Let's not put Niko out. I had to learn Greek for this bit, I don't want to burn it.\"\r\n\r\n\"So you're not Greek.\"\r\n\r\n\"I am not.\"\r\n\r\n\"Then what?\"\r\n\r\n\"An Episcopalian.\" She shrugs. \"What's it to you?\"\r\n\r\n\"You got all your 'friends' on K-Leg killed, or shipped off to Prokofiev,\" you hiss. \"I barely got out. That's what it is to me.\"\r\n\r\n\"That,\" she says, appearing a little hurt, \"was not my fault. That was quite a setback for <i>me</i>, actually. I'm picking up the pieces.\"\r\n\r\n\"You think you're a victim in all this?\"\r\n\r\n\"I didn't say that,\" she says, smiling hungrily. \"It's that old adage - you know, 'nobody thinks of themselves as a villain'. Right? When an adult says it to a child, they're implying: 'therefore, because it's relative, there's no such thing as a villain!' An early pitfall in your conception of other people, and people shoot right on through to adulthood without revisiting it.\"\r\n\r\nYou stare across at the table. \"What the fuck are you talking about?\"\r\n\r\n\"I'm trying to say, a single counterexample torpedoes the whole thing.\" She points to herself. \"And that's me. I'm the counterexample.\"\r\n\r\nYou don't want to repeat yourself, so you think of the next most pertinent question. \"Can I go now?\"\r\n\r\nSmiley, Eleni, whoever she is, edges out of the booth first. \"Way ahead of you. It's on my tab.\" You can see the pistol now. At least you weren't falling for a bluff - that's nice to know. She stows it under her coat.\r\n\r\n\"I really was trying to help,\" she says. \"Be seeing you.\"\r\n\r\nShe slips out of the cafe. The host looks up at her departure, frowning.\r\n\r\nYou finish your coffee, trying to shake a sudden attack of depersonalisation. The videotape ... not for the first time since K-Leg, you wish you'd never found it.",
+    "zh": "“现在怎么办？”你问。\n\n“咱们聊聊天而已。”她说。这情景恍如梦境。笑脸和埃莱妮，两个截然相反的人，正一点点交融，汇成一个全新的存在。“正常地聊，心平气和地聊。别给尼科添麻烦。为了演这一出，我可是专门学了希腊语的，舍不得就这么把身份给废了。”\n\n“所以你不是希腊人。”\n\n“不是。”\n\n“那你是什么人？”\n\n“圣公会教徒。”她耸耸肩。“关你什么事？”\n\n“你在 K-Leg 的那些‘朋友’全给你害了，要么送了命，要么给送去了普罗科菲耶夫。”你从牙缝里挤出这几句话。“我差一点就没逃出来。你说关我什么事？”\n\n“那件事，”她说，看起来有点受伤，“可不是我的错。说真的，对<i>我</i>来说也是个不小的打击。我这还在收拾残局呢。”\n\n“闹了半天，你觉得自己是受害者？”\n\n“我可没这么说。”她笑了，笑里带着股饥渴劲儿。“有句老话你知道吧，‘谁也不觉得自己是坏人’。对吧？大人把这话讲给小孩听的时候，话里还藏着一句，‘所以嘛，好坏都是相对的，世上压根儿就没有坏人！’人在刚开始学着看懂别人的时候，很容易栽进这个坑里。然后就一路长大，直到成年也没回头再琢磨过。”\n\n你隔着桌子盯住她。“你他妈到底在说什么？”\n\n“我是想说，只要有一个反例，这整套说法就站不住脚了。”她指指自己。“那就是我。我就是那个反例。”\n\n你不想把刚才的话再问一遍，便想了个眼下第二要紧的问题。“我现在能走了吗？”\n\n笑脸，埃莱妮，管她是谁，倒先挪出了卡座。“我早就想走了。记我账上。”这下你总算看见那把手枪了。至少知道了人家没拿空架子唬住你，也算件好事。她把枪收进外套底下。\n\n“我真是想帮你的。”她说，“回头见。”\n\n她悄然溜出了咖啡馆。老板抬头看着她离去，皱起了眉。\n\n你喝完剩下的咖啡，竭力摆脱那股突如其来的、仿佛自己已不再是自己的感觉。那盘录像带……自从离开 K-Leg，你已经不止一次地希望自己当初压根儿就没找到它。"
+  }
+]

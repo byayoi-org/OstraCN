@@ -1,0 +1,786 @@
+[
+  {
+    "file": "careers/careers.json",
+    "id": "HomeworldOKLG",
+    "field": "strNameFriendly",
+    "en": "Early Life: OKLG",
+    "zh": "早年生活：OKLG"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Shipbreaker",
+    "field": "strNameFriendly",
+    "en": "Shipbreaker",
+    "zh": "拆船人"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Prisoner",
+    "field": "strNameFriendly",
+    "en": "Prisoner",
+    "zh": "囚犯"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Bartender",
+    "field": "strNameFriendly",
+    "en": "Bartender",
+    "zh": "酒保"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Criminal",
+    "field": "strNameFriendly",
+    "en": "Criminal",
+    "zh": "罪犯"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "LEOfficer",
+    "field": "strNameFriendly",
+    "en": "Law Enforcement Officer",
+    "zh": "执法人员"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Manager",
+    "field": "strNameFriendly",
+    "en": "Manager",
+    "zh": "经理"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "ORG",
+    "field": "strNameFriendly",
+    "en": "Organization",
+    "zh": "组织"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Pirate",
+    "field": "strNameFriendly",
+    "en": "Pirate",
+    "zh": "海盗"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Influencer",
+    "field": "strNameFriendly",
+    "en": "Influencer",
+    "zh": "网红"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Scientist",
+    "field": "strNameFriendly",
+    "en": "Scientist",
+    "zh": "科学家"
+  },
+  {
+    "file": "careers/careers.json",
+    "id": "Technician",
+    "field": "strNameFriendly",
+    "en": "Technician",
+    "zh": "技术员"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncContactAdult",
+    "field": "strDesc",
+    "en": "You make a new contact.",
+    "zh": "你新结识了一位联系人。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncContactCriminal",
+    "field": "strDesc",
+    "en": "You make a new contact.",
+    "zh": "你新结识了一位联系人。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncContactPirate",
+    "field": "strDesc",
+    "en": "You make a new contact.",
+    "zh": "你新结识了一位联系人。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncFramedCaught",
+    "field": "strDesc",
+    "en": "You are framed for a crime you didn't commit, and sentenced to prison.",
+    "zh": "你被人栽赃，替一桩根本没犯过的罪坐了牢。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncFriendAdult",
+    "field": "strDesc",
+    "en": "You make a new friend.",
+    "zh": "你交了个新朋友。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncInjury",
+    "field": "strDesc",
+    "en": "You injure yourself during day-to-day activity.",
+    "zh": "日常生活中，你不小心受了伤。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncManslaughter",
+    "field": "strDesc",
+    "en": "Your action or inaction causes the accidental death of another.",
+    "zh": "你做了不该做的事，或是该出手时没出手，结果害人意外丧命。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealJoinFail",
+    "field": "strDesc",
+    "en": "The plan is a good one and you're happy to be on board. You play lookout for a few weeks and make money in the process.\n\nYou clocked the ringleader as a straight shooter so you're shocked when AyoSec comes knocking at your dorm door one night. According to them, you've been orchestrating a theft and smuggling ring.\n\nIt's your word against theirs in the brief trial, and they've already dimed out the rest of the crew. You're sentenced to time in the Azikiwe Brig. Time to harden up.\n\n",
+    "zh": "这买卖听着靠谱，你欣然入伙。放了几个星期的哨，钱也赚了不少。\n\n你还当领头的是个实在人，哪想到一天夜里，来敲宿舍门的竟是阿尤提米瓦安保。照他们的说法，组织团伙偷窃、走私的主谋就是你。\n\n庭审很快就结束了。你说你没干，领头的却一口咬定是你干的，连其他同伙都一并供了出来。你被判去阿齐基韦监狱服刑。往后可得硬气点了。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealIntro",
+    "field": "strDesc",
+    "en": "You are approached by a coworker who has developed a less-than-legal method for making cash on the side. Apparently they have been tagging high value salvage as junk in the system for the last six weeks. After the false tag they leave the part onboard the derelict and sell the location to the highest bidder.\n\nThis scheme always involves the complicity of the breaker doing the final sweep, and today that happens to be you. The piece in question is a busted reactor, and you know it will fetch a pretty penny on the black market.\n\nIt's a big take, if you can pull it off. But there are risks...",
+    "zh": "一个工友找上你，说有条赚外快的门路，就是不大合法。过去六个星期，这人一直在系统里把值钱的零件标成废料。标签一改，东西就留在废船上，谁出价最高，就把藏货的地点卖给谁。\n\n要瞒天过海，少不了最后清场的拆船人打掩护。今天刚好轮到你。这回要藏的是台坏了的反应堆。你知道，这玩意儿放到黑市上能卖个好价钱。\n\n干成了，能捞一大笔。可万一出了岔子……"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealGatherIntel",
+    "field": "strDesc",
+    "en": "You decline the offer but keep an eye on the involved parties. It's a good scheme. Runs like clockwork. After a couple weeks you know all the names, locations, and timings.\n\nYou bring this intel to an AyoSec officer. They are shocked by the level of detail. It's not a career case, but it's close enough.\n\nNow you have a friend on the force plus some valuable information to boot.\n\n",
+    "zh": "你谢绝了邀请，却暗中留意起这帮人的动静。这套把戏还真有一手，环环相扣，分秒不差。几个星期下来，人名、地点、时间，你摸了个一清二楚。\n\n你把情报交给一名阿尤提米瓦安保警员。资料这么详尽，连警员都看傻了眼。这案子离让人一战成名也就差那么一点。\n\n如今你在警队里有了朋友，手头还多了些值钱的情报。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealBackstab",
+    "field": "strDesc",
+    "en": "It's a good scheme. But it would be better if it were yours.\n\nSo you play nice for a couple weeks as a lookout all while spreading some vicious rumors about the ringleader to the rest of the crew: that they're working for AyoSec, that they're skimming off the top, that they are going to flip to management at any moment.\n\nIt isn't long before everyone involved wants this person out of the way. You play the rational actor during the meeting when everyone decides to beat the shit out of them on the labor barge during the next shift change.\n\nWhen that dirty work is done, everyone decides you should run the con from here on out. You humbly accept.\n\n",
+    "zh": "这买卖不错。要是归你管，那就更好了。\n\n于是你老老实实放了几个星期的哨，背地里却没少跟同伙说带头那人的坏话。一会儿说那人替阿尤提米瓦安保办事，一会儿说那人私吞油水，没准哪天还会把大伙儿卖给管理层。\n\n没过多久，所有人都巴不得把那家伙踢出局。开会时，大伙儿决定下回换班就在劳工驳船上把人揍个半死。你倒是从头到尾都摆出一副有话好好说的架势。\n\n等这桩脏活一了，大伙儿一致推举你接手这门买卖。你谦虚地答应了。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealReportThem",
+    "field": "strDesc",
+    "en": "Disturbed by this brazen act of theft, you go straight to the highest level manager you can find. The manager calls in their attached AyoSec detail and together the three of you hash out the various culprits in the scheme.\n\nBefore you leave the office the manager hands you something as a gift. It's a limited edition Ayotimiwa hoodie. What a treat.\n\n",
+    "zh": "有人竟敢这么明目张胆地偷东西，你实在看不下去，径直找上了你能见到的最高一级经理。经理叫来随行的阿尤提米瓦安保人员，你们三个一起理清了这桩买卖里都有谁掺了一脚。\n\n临出办公室，经理送了你一件礼物。阿尤提米瓦限量版连帽衫。可真够意思啊。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealViolence",
+    "field": "strDesc",
+    "en": "Something about this whole scheme doesn't sit right with you. In fact, you don't like the way this person is looking at you. Do they think they are better than you? Tougher?\n\nYou ask them as much and then don't listen to their answer. A scuffle ensues. One thing leads to another and somebody (not you!) gets brained with a crowbar.\n\nIf they wanted to avoid said fate, you think to yourself as you flee the scene, then they shouldn't have implied you were some kind of weakling. You sure showed them who the weakling is.\n\n",
+    "zh": "这桩买卖总让你觉得哪儿不对。说真的，光是这人看你的眼神就让你不爽。怎么，觉得自己比你强？比你能打？\n\n你当面问了出来，压根没等对方回答。两人扭打起来，打着打着，有人（反正不是你！）挨了一撬棍，脑袋开了瓢。\n\n你一边逃离现场一边想，要是不想落得这个下场，就不该拐弯抹角说你是个软蛋。这下总该知道谁是软蛋了吧。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealJoinSuccess",
+    "field": "strDesc",
+    "en": "The plan is a good one, but hell if you're going to be the one left holding the bag. You keep a digital record of the false tags as insurance to guarantee you get your cut.\n\nSure enough, the ringleader tries to squeeze you when it's time to pay up. You use the evidence to blackmail them for a larger share.\n\nAnd more importantly, you get out clean.\n\n",
+    "zh": "这买卖确实有赚头，可你才不肯替人背黑锅。你偷偷备份了他们篡改标签的电子记录，免得到时候分不到钱。\n\n果然，到了分钱的时候，领头的就想克扣你那份。你亮出手里的证据，反过来敲了那家伙一笔，拿到的比说好的还多。\n\n更要紧的是，你还全身而退了。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipHulkSalvage",
+    "field": "strDesc",
+    "en": "Ship: You discover a spaceship hulk that could still be made spaceworthy. It'll take some elbow grease, and you'll have to source some replacement parts. Plus, technically, it'd be stealing from the junkyard. Stealing junk, but still stealing. The yard owners won't like it when they find out...",
+    "zh": "飞船：你发现了一艘废船，船体还有救。费点力气，再找几个替换零件，就能让它重新上天。还有，较真起来，这算偷废船场的东西。偷的是破烂，那也算偷。等场主们发现了，准没你好果子吃……"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipbreakerSaveMoney",
+    "field": "strDesc",
+    "en": "Shipbreaking is a nearly impossible grind, but you know with enough discipline you can leave each month with a little extra cash socked away. So you cut back on your drinking, swap a few kiosk meals for Trenchers chow, even take an extra shift here and there.\n\nIt's not much, but by the end of the year, you've got something that's beginning to resemble a nest egg.\n\n",
+    "zh": "拆船这苦差事，光是熬下去就够呛。不过你知道，只要管得住自己，每个月总能攒下一点钱。于是你少喝了些酒，偶尔拿 Trenchers 口粮对付一顿，省得去终端买饭，时不时还多上一班。\n\n每次省下的都不多，可到了年底，手里这点钱也勉强称得上是一笔积蓄了。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageContainerPodIntro",
+    "field": "strDesc",
+    "en": "You found an affordable ship! It's a standard shipping container.\n\nWith a nav station bolted on.\n\nAnd that's pretty much all there is to say about it.\n\nDue to a lack of environmental life support and other crucial systems onboard, Ogiso's Register has given this vessel an OSR of \"very low,\" indicating that it is legal for sale but poses a significant risk of death to crew.",
+    "zh": "你找到了一艘买得起的船！那是个标准集装箱。\n\n上面用螺栓固定了个导航台。\n\n差不多就这些了。\n\n由于船上缺少环境控制与生命保障系统等关键设施，奥吉索船籍登记处给这艘船的 OSR 评级为“极低”，表示该船可合法出售，但船员有很大的丧命风险。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodIntro",
+    "field": "strDesc",
+    "en": "You happen across an ad for a Ryokka Tu-77a salvage pod. It's little more than a tin can with maneuvering jets and life support, but it'll get you around the K-Leg boneyard well enough. More importantly, it could be a means to avoid long lines at the day labour berth, and avoiding the 'salvage tax' levied by yard transports.\n\nOgiso's Register has given this vessel an OSR of \"moderate,\" indicating that it is legal for sale but does not possess ship systems beyond basic travel and life support. ",
+    "zh": "你偶然看到一则出售凉花 Tu-77a 回收舱的广告。这玩意儿也就是个装了机动喷口和维生系统的铁皮罐头，不过用它在 K-Leg 废船场跑跑倒是绰绰有余。更要紧的是，有了它，你就有望告别零工泊位前的长队，还能省下废船场运输船收的那笔“回收税”。\n\n奥吉索船籍登记处给这艘船的 OSR 评级为“中”，表示该船可合法出售，船上仅配备了基本的航行和维生系统。 "
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipMakeshiftSalvagePodIntro",
+    "field": "strDesc",
+    "en": "Using a cheap, mortgaged derelict as a frame, you're able to scrape together enough spare parts to retrofit your own salvage pod, a comical replica of its factory-line kin. It takes years of hard work, and agonising choices over what can be spared toward your project and what must be sold to survive. But finally it's finished - as finished as it's ever going to be.\n\nDue to the external hull features on this craft, Ogiso's Register has given this vessel an OSR of \"low,\" indicating that it is legal for sale but poses some risk of death to crew.  ",
+    "zh": "你贷款买下了一艘便宜的废船，用它当骨架，东拼西凑，总算攒够了零件，改装出一艘自己的回收舱。跟流水线上出来的正品摆在一起，活像个笑话。为了它，你苦干了好几年，不知多少回忍痛做取舍，哪些零件能留下来造船，哪些非得卖了换饭吃。如今终于完工了，反正也就只能做到这份上了。\n\n由于这艘船的船体外部构造，奥吉索船籍登记处给它的 OSR 评级为“低”，表示该船可合法出售，但船员有一定的丧命风险。  "
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodEnduranceIntro",
+    "field": "strDesc",
+    "en": "You happen across an ad for a heavily used Ryokka Tu-76a endurance salvage pod. There's not much there but maneuvering jets and life support, but it can fly. The endurance model of the TU was built for longer range salvage operations, and so it is equipped with a bed and wash facilities. The one for purchase is in very rough shape, however. It would require some serious elbow grease to bring it back to form.\n\nOgiso's Register has given this vessel an OSR of \"moderate,\" indicating that it is legal for sale but does not possess ship systems beyond basic travel and life support.",
+    "zh": "你偶然看到一则广告，有人要卖一艘用了不少年头的凉花 Tu-76a 长航程回收舱。除了机动喷口和维生系统，舱里没什么东西，不过能飞。TU 的长航程款专为远距离回收作业设计，所以还配了床和洗漱设施。眼下这艘却破得厉害，想把它收拾得像个样子，得狠下一番功夫。\n\n奥吉索船籍登记处给这艘船的 OSR 评级为“中”，表示该船可合法出售，船上仅配备了基本的航行和维生系统。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodSmallIntro",
+    "field": "strDesc",
+    "en": "You happen across an ad for a Ryokka Tu-70a compact salvage pod. These models are simple, mostly just life support and thrusters, but they work just fine for local travel in the Boneyard. The particular TU model available has a smaller floor plan, making it more fuel efficient and lightweight than other Ryokka models.\n\nOgiso's Register has given this vessel an OSR of \"moderate,\" indicating that it is legal for sale but does not possess ship systems beyond basic travel and life support. ",
+    "zh": "你偶然看到一则出售凉花 Tu-70a 紧凑型回收舱的广告。这类舱结构简单，基本就只有维生系统和推进器，在废船场一带跑跑倒是完全够用。待售的这款 TU 舱内面积较小，比凉花的其他型号更轻，也更省燃料。\n\n奥吉索船籍登记处给这艘船的 OSR 评级为“中”，表示该船可合法出售，船上仅配备了基本的航行和维生系统。 "
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodTestIntro",
+    "field": "strDesc",
+    "en": "You happen across an ad for a \"classic\" Testudo Lilliput test pod. It's a relic from 2038, and not a valuable one. It would look more at home in a museum than in flight. Last time it was in operation might have been as a ferry between Earth and Luna. But it has life support, maneuvering jets, and a Nav Station, so it will do the job. It even comes standard with two jump seats in case you want to start a little crew.\n\nOgiso's Register has given this vessel an OSR of \"moderate,\" indicating that it is legal for sale but does not possess ship systems beyond basic travel and life support. ",
+    "zh": "你偶然看到一则广告，有人要卖一艘“经典款”特斯图多“利立浦特”试验舱。那是 2038 年留下的老古董，偏偏还不值钱。比起上天，它大概更适合进博物馆。它上一次出勤，没准儿还是往返地月之间的渡船。不过它有维生系统、机动喷口和导航台，干活够用了。要是你想拉上几个朋友组成小班底，舱里甚至还标配两张折叠座椅。\n\n奥吉索船籍登记处给这艘船的 OSR 评级为“中”，表示该船可合法出售，船上仅配备了基本的航行和维生系统。 "
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipShuttleSmallIntro",
+    "field": "strDesc",
+    "en": "You happen across a seller trying to offload a Testudo Dream. It's a small shuttlecraft used to ferry passengers in local space. It's not pretty, but it has life support, thrusters, and even a few jump seats if you have friends you don't like so well. Might be just what you need to escape the daily grind as a ship breaker!\n\nOgiso's Register has given this vessel an OSR of \"moderate,\" indicating that it is legal for sale but does not possess ship systems beyond basic travel and life support. ",
+    "zh": "你偶然碰见个急着出手特斯图多“梦境”的卖家。这是艘接送乘客往返附近空域的小型穿梭艇。样子是丑了点，可维生系统和推进器都有。要是有几个交情不怎么样的朋友，还有几张折叠座椅可以招待他们。说不定你正缺这么一艘船，好告别日复一日的拆船苦工！\n\n奥吉索船籍登记处给这艘船的 OSR 评级为“中”，表示该船可合法出售，船上仅配备了基本的航行和维生系统。 "
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageUtilityPodIntro",
+    "field": "strDesc",
+    "en": "You manage to find a lead on someone selling a Testudo Melody. It's a small ship with life support, power and thrusters, but many of the vital components are exposed to hard vacuum, making it difficult to maintain without a pressure suit. That said, any ship could be a means to avoid day gigs on OKLG.\n\nOgiso's Register has given this vessel an OSR of \"moderate,\" indicating that it is legal for sale but does not possess ship systems beyond basic travel and life support. ",
+    "zh": "你总算打听到有人在卖特斯图多“旋律”。这艘小船配有维生系统、电源和推进器，可不少关键部件都直接暴露在高度真空中，不穿加压服很难维修。话又说回来，只要有船，什么船都好，就有机会摆脱在 OKLG 打零工的日子。\n\n奥吉索船籍登记处给这艘船的 OSR 评级为“中”，表示该船可合法出售，船上仅配备了基本的航行和维生系统。 "
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageContainerPodTake",
+    "field": "strDesc",
+    "en": "This \"ship\" is probably more of a coffin. But it's <i>your</i> coffin, damnit. Free and clear.\n\nBesides, there's something kinda poetic about picking over the bones of long-dead vessels in a portable grave.",
+    "zh": "这艘“船”叫棺材恐怕更合适。可他妈的，这棺材是<i>你自己的</i>。一分钱债都不欠。\n\n再说了，驾着一座会走的坟墓，在早已死透的飞船残骸间挑拣骨头，倒也有几分诗意。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodTake",
+    "field": "strDesc",
+    "en": "You're now the proud owner of a Tu-77a, and you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "如今你也能挺起胸膛说，自己有艘 Tu-77a 了。有了它，你就能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageSledTake",
+    "field": "strDesc",
+    "en": "Well it ain't much, but at least now you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "这玩意儿是简陋了点，不过至少你现在能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodEnduranceTake",
+    "field": "strDesc",
+    "en": "You're now the proud owner of a Tu-76a, and you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "如今你也能挺起胸膛说，自己有艘 Tu-76a 了。有了它，你就能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodSmallTake",
+    "field": "strDesc",
+    "en": "You're now the proud owner of a Tu-70a, and you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "如今你也能挺起胸膛说，自己有艘 Tu-70a 了。有了它，你就能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodTestTake",
+    "field": "strDesc",
+    "en": "You're now the proud owner of a Testudo Lilliput, and you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "如今你也能挺起胸膛说，自己有艘特斯图多“利立浦特”了。有了它，你就能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipShuttleSmallTake",
+    "field": "strDesc",
+    "en": "You're now the proud owner of a Testudo Dream, and you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "如今你也能挺起胸膛说，自己有艘特斯图多“梦境”了。有了它，你就能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageUtilityPodTake",
+    "field": "strDesc",
+    "en": "You're now the proud owner of a Testudo Melody, and you can now reach some of the outer derelicts beyond the watchful eye of the yard masters.\n\nNow that you're on your own terms, your next move is up to you. Maybe score a valuable part or two for resale, or reuse? Pull down a platinum tier payout on a gig? Or maybe even discover a ship discarded before its time?\n\nWhatever the case, it beats sweating in a suit all day for someone else's profit. Time to get out there and find your future.",
+    "zh": "如今你也能挺起胸膛说，自己有艘特斯图多“旋律”了。有了它，你就能躲开废船场监工的眼线，去外围那些废船上逛逛了。\n\n从今往后你自己说了算。下一步干点什么好呢？淘一两件值钱的零件转手卖掉，或是留着自己用？接个能拿白金级酬金的活儿？搞不好还能发现一艘没到报废年限就给扔了的好船？\n\n怎么着都比整天闷在宇航服里流汗、给别人挣钱强。该出去闯出自己的前程了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodCont",
+    "field": "strDesc",
+    "en": "You decide the time isn't right. Yet.",
+    "zh": "你拿定了主意。时机还不成熟。再等等。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckIntro",
+    "field": "strDesc",
+    "en": "You're drinking at the local watering hole after your shift, when you see the unicorn. They're the scion of an Ayotimiwa executive, sneaking out to rub shoulders and bump uglies with the common folk. You wince as they try to pay for their round in yuan - it's dollars for the likes of us, friend.\n\nIf you're careful, and lucky, they could be an opportunity.",
+    "zh": "下了班，你照例去附近的酒吧喝两杯，没想到今天竟撞见个稀客。阿尤提米瓦一位高管家的宝贝，偷偷溜出来跟咱们平头百姓套套近乎，顺便找个人滚滚床单。眼看这位掏出人民币要付这一轮的酒钱，你都替人脸红。朋友，咱们这号人花的可是美元。\n\n你要是下手够稳，运气又好，说不定能趁机捞上一笔。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckIntroMan",
+    "field": "strDesc",
+    "en": "You're drinking at the local watering hole after your shift, when you see the unicorn. They're the scion of an Ayotimiwa executive, sneaking out to rub shoulders and bump uglies with the common folk. You wince as they try to pay for their round in yuan - it's dollars for the likes of us, friend.\n\nIf you're careful, and lucky, they could be an opportunity.",
+    "zh": "下了班，你照例去附近的酒吧喝两杯，没想到今天竟撞见个稀客。阿尤提米瓦一位高管家的宝贝，偷偷溜出来跟咱们平头百姓套套近乎，顺便找个人滚滚床单。眼看这位掏出人民币要付这一轮的酒钱，你都替人脸红。朋友，咱们这号人花的可是美元。\n\n你要是下手够稳，运气又好，说不定能趁机捞上一笔。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckIntroWoman",
+    "field": "strDesc",
+    "en": "You're drinking at the local watering hole after your shift, when you see the unicorn. They're the scion of an Ayotimiwa executive, sneaking out to rub shoulders and bump uglies with the common folk. You wince as they try to pay for their round in yuan - it's dollars for the likes of us, friend.\n\nIf you're careful, and lucky, they could be an opportunity.",
+    "zh": "下了班，你照例去附近的酒吧喝两杯，没想到今天竟撞见个稀客。阿尤提米瓦一位高管家的宝贝，偷偷溜出来跟咱们平头百姓套套近乎，顺便找个人滚滚床单。眼看这位掏出人民币要付这一轮的酒钱，你都替人脸红。朋友，咱们这号人花的可是美元。\n\n你要是下手够稳，运气又好，说不定能趁机捞上一笔。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckIntroNB",
+    "field": "strDesc",
+    "en": "You're drinking at the local watering hole after your shift, when you see the unicorn. They're the scion of an Ayotimiwa executive, sneaking out to rub shoulders and bump uglies with the common folk. You wince as they try to pay for their round in yuan - it's dollars for the likes of us, friend.\n\nIf you're careful, and lucky, they could be an opportunity.",
+    "zh": "下了班，你照例去附近的酒吧喝两杯，没想到今天竟撞见个稀客。阿尤提米瓦一位高管家的宝贝，偷偷溜出来跟咱们平头百姓套套近乎，顺便找个人滚滚床单。眼看这位掏出人民币要付这一轮的酒钱，你都替人脸红。朋友，咱们这号人花的可是美元。\n\n你要是下手够稳，运气又好，说不定能趁机捞上一笔。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckIntroNone",
+    "field": "strDesc",
+    "en": "You're drinking at the local watering hole after your shift, when you see the unicorn. They're the scion of an Ayotimiwa executive, sneaking out to rub shoulders and bump uglies with the common folk. You wince as they try to pay for their round in yuan - it's dollars for the likes of us, friend.\n\nIf you're careful, and lucky, they could be an opportunity.",
+    "zh": "下了班，你照例去附近的酒吧喝两杯，没想到今天竟撞见个稀客。阿尤提米瓦一位高管家的宝贝，偷偷溜出来跟咱们平头百姓套套近乎，顺便找个人滚滚床单。眼看这位掏出人民币要付这一轮的酒钱，你都替人脸红。朋友，咱们这号人花的可是美元。\n\n你要是下手够稳，运气又好，说不定能趁机捞上一笔。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckInciteRiot",
+    "field": "strDesc",
+    "en": "Okay, so maybe you've been drinking tonight. Maybe your feelings aren't so much fleece the rich as eat the rich. K-Leg bars are volatile at the best of times, and it takes only a bit of theatricality from you to set the dogs on them and their fancy silk clothes.\n\nIt turns ugly, however, when one of their hangers-on reveals herself to be the security detail, and trigger-happy to boot. The subsonic rounds are deafening in the confines of the bar. Suddenly everything is in chaos, people are bleeding on the floor, and AyoSec is on their way. Time you were on yours.\n\nAh, well. Blacklisted from another bar. It's not such a bad outcome, is it? It's important to keep these things in perspective.",
+    "zh": "好吧，今晚你兴许喝多了几杯。光从有钱人身上刮点油水，哪儿够解气？你恨不得把人活吞了。K-Leg 的酒吧平日里就一点即着。你添油加醋地嚷了几句，大伙儿就朝那位穿着一身丝绸的贵人扑了过去。\n\n谁知有个女跟班竟是贴身保镖，二话不说就开了枪。这下可闹大了。酒吧里巴掌大一块地方，就算打的是亚音速弹，枪声也震得人耳朵生疼。转眼间，满屋子乱成一团，有人倒在地上直淌血。阿尤提米瓦安保的人正往这儿赶，你也该赶紧开溜了。\n\n唉，又上了一家酒吧的黑名单。跟躺在地上的那几位一比，你这下场还算不错，对吧？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckPickpocket",
+    "field": "strDesc",
+    "en": "They're a mark if ever there was one. They might as well have a target embroidered on the back of their bamboo silk tunic.\n\nYou wait until after the fourth round. When they stagger back from the head, you make your move, brush into them on their way out. They don't notice a thing.",
+    "zh": "要说肥羊，这位可真是送上门来的。那件竹丝长衫背上就差绣个靶心了。\n\n你耐心等到第四轮酒下肚。那人从厕所里摇摇晃晃地出来，你迎上去，擦肩时轻轻一蹭。钱包到手了，人家还浑然不觉。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckMug",
+    "field": "strDesc",
+    "en": "Fuck it. Sometimes the path to riches is a straight line.\n\nPity you don't notice the security detail until it's too late, which happens to be when she's drawing on you. You grab the gun, you struggle - there's a shot -\n\nAnd a dead body on your conscience. But you had to have known this was a possibility, right? Eggs, omelettes.",
+    "zh": "妈的，想发财，有时候直接上手抢就行。\n\n你发现那位贴身保镖时已经晚了，枪口正对着你。你一把攥住枪，两人扭打起来。砰的一声——\n\n这条人命，你往后都得背着了。可你动手前就知道会有这风险，对吧？想摊煎蛋，哪有不打破鸡蛋的。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckSeduce",
+    "field": "strDesc",
+    "en": "You catch their eye across the crowded bar. A held gaze, a quirk of the brow - that's all it takes. You're that good. It's a crying shame you scrap spaceships for a living.\n\nSure, it's a quintessential hustle, and to their credit they're savvy enough to realise it, but it's not like it's slave labour. That's an Inner System thing. Six months, then a year: time flies by in comparative luxury.\n\nIn the end, they're forced to break it off for an arranged loop (slang for marriage) to another Ayotimiwa family. But you'll always have Paris - the only cafe on the asteroid.",
+    "zh": "隔着酒吧里熙熙攘攘的人群，你和对方对上了眼。你没移开目光，只轻轻挑了挑眉。成了。就凭这本事，靠拆船糊口真是屈才。\n\n你图的无非是钱，对方倒也精明，早就看穿了你的心思。可这差事还挺美，总比给人当奴工强。那是内太阳系才有的事。转眼就是半年，一晃又满了一年。手头宽裕了，日子过得就是快。\n\n到头来，对方还是被迫跟你分了手。家里安排了婚事，得跟阿尤提米瓦另一个家族的人“结环”。这是太空人的行话，意思就是结婚。好在你们永远还有巴黎——这颗小行星上唯一的咖啡馆。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckSeduceMan",
+    "field": "strDesc",
+    "en": "You catch his eye across the crowded bar. A held gaze, a quirk of the brow - that's all it takes. You're that good. It's a crying shame you scrap spaceships for a living.\n\nSure, it's a quintessential hustle, and to his credit he's savvy enough to realise it, but it's not like it's slave labour. That's an Inner System thing. Six months, then a year: time flies by in comparative luxury.\n\nIn the end, he's forced to break it off. Maybe some arranged loop (slang for marriage) to another Ayotimiwa family. But you'll always have Paris - the only cafe on the asteroid.",
+    "zh": "隔着酒吧里熙熙攘攘的人群，你和他对上了眼。你没移开目光，只轻轻挑了挑眉。成了。就凭这本事，靠拆船糊口真是屈才。\n\n你图的无非是钱，他倒也精明，早就看穿了你的心思。可这差事还挺美，总比给人当奴工强。那是内太阳系才有的事。转眼就是半年，一晃又满了一年。手头宽裕了，日子过得就是快。\n\n到头来，他还是被迫跟你分了手。多半是家里安排了婚事，得跟阿尤提米瓦另一个家族的人“结环”。这是太空人的行话，意思就是结婚。好在你们永远还有巴黎——这颗小行星上唯一的咖啡馆。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckSeduceWoman",
+    "field": "strDesc",
+    "en": "You catch her eye across the crowded bar. A held gaze, a quirk of the brow - that's all it takes. You're that good. It's a crying shame you scrap spaceships for a living.\n\nSure, it's a quintessential hustle, and to her credit she's savvy enough to realise it, but it's not like it's slave labour. That's an Inner System thing. Six months, then a year: time flies by in comparative luxury.\n\nIn the end, she's forced to break it off. Maybe some arranged loop (slang for marriage) to another Ayotimiwa family. But you'll always have Paris - the only cafe on the asteroid.",
+    "zh": "隔着酒吧里熙熙攘攘的人群，你和她对上了眼。你没移开目光，只轻轻挑了挑眉。成了。就凭这本事，靠拆船糊口真是屈才。\n\n你图的无非是钱，她倒也精明，早就看穿了你的心思。可这差事还挺美，总比给人当奴工强。那是内太阳系才有的事。转眼就是半年，一晃又满了一年。手头宽裕了，日子过得就是快。\n\n到头来，她还是被迫跟你分了手。多半是家里安排了婚事，得跟阿尤提米瓦另一个家族的人“结环”。这是太空人的行话，意思就是结婚。好在你们永远还有巴黎——这颗小行星上唯一的咖啡馆。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckSeduceNB",
+    "field": "strDesc",
+    "en": "You catch their eye across the crowded bar. A held gaze, a quirk of the brow - that's all it takes. You're that good. It's a crying shame you scrap spaceships for a living.\n\nSure, it's a quintessential hustle, and to their credit they're savvy enough to realise it, but it's not like it's slave labour. That's an Inner System thing. Six months, then a year: time flies by in comparative luxury.\n\nIn the end, they're forced to break it off. Maybe some arranged loop (slang for marriage) to another Ayotimiwa family. But you'll always have Paris - the only cafe on the asteroid.",
+    "zh": "隔着酒吧里熙熙攘攘的人群，你和对方对上了眼。你没移开目光，只轻轻挑了挑眉。成了。就凭这本事，靠拆船糊口真是屈才。\n\n你图的无非是钱，对方倒也精明，早就看穿了你的心思。可这差事还挺美，总比给人当奴工强。那是内太阳系才有的事。转眼就是半年，一晃又满了一年。手头宽裕了，日子过得就是快。\n\n到头来，对方还是被迫跟你分了手。多半是家里安排了婚事，得跟阿尤提米瓦另一个家族的人“结环”。这是太空人的行话，意思就是结婚。好在你们永远还有巴黎——这颗小行星上唯一的咖啡馆。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckCorpSecrets",
+    "field": "strDesc",
+    "en": "There's one commodity that's more valuable than all else, even in a monotown like K-Leg: information. And you'd bet they're full of it.\n\nSure enough, after ingratiating yourself and making sure their waterskin is continually topped up, the secrets pour out of him. Shocking stuff. Dark. You didn't know Ayotimiwa's CFO's nephew was into that kind of thing. You didn't even know it *could* be a sex thing.\n\nWhen the shift changes, you're singing in the maintenance access tube together, swearing eternal friendship. But when you sober up, you realise you don't know how to contact them.",
+    "zh": "在 K-Leg 这种全城都靠一家公司吃饭的地方，最值钱的东西照样是情报。你敢打赌，眼前这位肚子里准藏着不少。\n\n你先把人哄开心，再一个劲儿地往酒囊里添酒。果然，酒往里灌，秘密就往外冒。听得你目瞪口呆，心里直发毛。谁能想到阿尤提米瓦首席财务官的外甥好这口？你压根没想过那玩意儿居然也能当成床上的花样。\n\n到换班时，你俩已经在检修通道里勾肩搭背地唱起了歌，发誓要做一辈子的朋友。酒醒了你才发现，你俩连个联系方式都没留。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckHackPhone",
+    "field": "strDesc",
+    "en": "The password is 'rosebud'. You choke on the drink you're nursing. Well, at least it wasn't 'password'.\n\nYou remotely clone the contents and upload it to the station's dark web for sale, even as you sit there strapped to your stool. Perhaps fifteen minutes later, the scion takes a phone call which leaves them looking as nervous as it's possible to look while thoroughly sauced. Their retinue organises a speedy retreat.\n\nYou grin into the nozzle of your waterskin. It shouldn't be this easy.",
+    "zh": "密码居然是“rosebud”（玫瑰花蕾）。你正小口抿着酒，差点没呛死。行吧，好歹没用“password”（密码）。\n\n你连吧凳上的固定带都没解开，就远程复制了对方手机里的全部内容，挂到空间站的暗网上叫卖。约莫一刻钟后，那位豪门子弟接了个电话。都醉成那样了，居然还能吓得脸色大变。随从们赶紧簇拥着人撤了。\n\n你低头咬住酒囊的吸嘴，忍不住偷笑。这钱也太好赚了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckHackPhoneFail",
+    "field": "strDesc",
+    "en": "The password offers you no resistance, but as soon as you're in, you find that your movements feel slow. Everything is taking just a little too long. Every door leads to another door. Nothing is where it should be.\n\nRisking a glance away from your work, you scan the bar, expecting to catch some whitehat grinning back at you. But nobody looks even remotely interested. Where are the hired goons? AyoSec wouldn't let a chump like this go without...\n\nYour PDA is starting to radiate heat. Shit. Shitshitshitshit.\n\nPatrons look on as you claw your way into the PDA's battery compartment, and pull the cell. You knock drinks over, and speedwalk towards the exit, your ears burning with embarrassment.\n\nIn the doorway, you pause for one more look. The fact that the scion isn't looking your way tells you all you need to know.\n\nTime to go home and check your bank account. Or what's left of it.",
+    "zh": "密码这关轻松就过了。可你刚一进去，就觉得哪儿不对。每一步操作都慢了那么半拍。推开一扇门，后头又是一扇门。偏偏你要找的东西，全都挪了窝。\n\n你冒险抬头扫了一眼酒吧，以为能逮着哪个白帽黑客正冲你坏笑。可压根没人留意你。保镖呢？这种肥羊出门，阿尤提米瓦安保总不至于连个……\n\n手里的 PDA 开始发烫了。操。操操操操。\n\n一屋子人眼睁睁看着你手忙脚乱地抠开 PDA 的电池盖，一把拔掉电池。你撞翻了几杯酒，快步往外走，窘得连耳根都在发烫。\n\n走到门口，你忍不住又回头看了一眼。那位豪门子弟连一眼都没往你这边看。你全明白了。\n\n该回家查查银行余额了。看看还剩多少吧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterIntro",
+    "field": "strDesc",
+    "en": "Midway through scrapping yet another hulk, the cockpit of your allotted salvage pod lights up with red tell-tales. Suddenly you're under thrust, as one of the engines sends you spiraling away from the hulk's orbit into the black. It's unresponsive, and nobody has the fuel to come save you; you're expendable.\n\nIf you want to live, it's up to you.",
+    "zh": "又一艘废船拆到一半，你那艘回收舱的驾驶台上突然亮起一片红灯。一台引擎猛地一下点着了，推着回收舱打着旋儿偏离废船的轨道，冲进漆黑的太空。你怎么操作，引擎都没反应。没人有多余的燃料来救你。反正少个拆船工也没什么大不了的。\n\n想活命，就看你自己的了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterHackEngine",
+    "field": "strDesc",
+    "en": "These old engines are full of software vulnerabilities, you've known this ever since an exploratory dive, but never had you considered trying to exploit them under 3Gs of thrust.\n\nSuddenly a connection request appears on your Portal. \"Tech support here,\" drawls the cowboy hacker under whom you've been studying. \"What seems to be the problem?\"\n\nTogether you smash the stack on the engine and trigger a reboot. Crisis averted, you start the burn back to the hulk. The unauthorised leave and fuel expenses are docked from your pay, of course.",
+    "zh": "自打头一回钻进系统里瞧了瞧，你就知道这些老引擎的软件里到处是漏洞。可你哪想得到，真要用上这些漏洞，居然还得顶着 3G 的过载。\n\n忽然，你的“传送门”PDA 上冒出一条连接请求。“这里是技术支持，”带你入门的那位黑客牛仔拖着长腔问道，“您碰上什么麻烦啦？”\n\n你俩联手把引擎系统的堆栈搞崩了，触发重启。危机解除，你点火飞回废船。当然，擅离职守要扣工钱，多烧的燃料也得你自掏腰包。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterNavigate",
+    "field": "strDesc",
+    "en": "It takes some truly inventive flying. With judicious timed burns of the RCS you slowly nudge your orbit nearer to that of an oncoming ore hauler. In the last stage of the interception you bail out of the doomed pod, firing every bit of reactant left in suit's maneuvering thrusters, desperately hoping not to become a proverbial bug on the windshield.\n\nThey hook you on their way past, and slowly reel in the tether. It's magnetised to your boot. The whole experience is moderately humiliating, but at least you hit it off with one of the friendlier spacers on the ore hauler who insists it's the funniest thing they've seen all year.",
+    "zh": "你这回可真把飞船开出了花。你掐准时机，一次次点燃姿控推进器，让自己的轨道慢慢靠近一艘迎面驶来的运矿船。临到交会，你跳出那艘没救的回收舱，一口气耗尽了宇航服机动推进器里剩下的推进剂，拼命祈祷自己别像只虫子一样糊在人家的挡风玻璃上。\n\n运矿船擦身而过时，一根系索靠磁力吸住了你的靴子。船上的人慢慢收紧系索，把你拉了回去。整件事多少有点丢脸。好在船上有个挺和气的太空人跟你很投缘，一口咬定这是这一年里见过的最好笑的事。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterEngMechanical",
+    "field": "strDesc",
+    "en": "This isn't your field of expertise, but the principles of motion are more or less the same anywhere you go. The problem is that one engine is misfiring wildly and counteracting your attempts to correct it. Therefore the solution is to nullify that engine.\n\nLasering through the engine mount on the hardpoint strangely never came up in the owner's manual, but you suspect if it had, it would be under 'Don'ts'. With good reason: as you break through, the engine shears off, taking a part of the pod's frame with it.\n\nYou limp back into port, but the Harbourmaster is none too happy to hear there's another cloud of debris for his crews to track. They fine you for their trouble.",
+    "zh": "虽说这不是你的专长，运动定律到哪儿都差不多。眼下的麻烦在于，有台引擎发了疯似的乱点火，你怎么修正都被它抵消了。那就让那台引擎使不上劲。\n\n奇怪，用户手册里居然没教人怎么用激光切断挂点上的引擎支架。不过你猜，即便写了，八成也列在“严禁操作”那一栏里。倒是很有道理。刚一切穿，引擎就崩飞了，连带着扯走了一块舱体骨架。\n\n你勉强把船开回了港。港务长听说手下又多了一团碎片云要追踪，脸色好看不到哪儿去。给人添了麻烦，你挨了笔罚款。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterEngSpaceship",
+    "field": "strDesc",
+    "en": "Oh, this. It's a known issue on the Testudo Alpha series. You've just got to reroute power through the axial breakers to trigger an interrupt request from the thrust control module, at the same time as you hit the manufacturer's security keys and - yep. Simple. Lucky this happened to you - someone else might've been in serious trouble.\n\nYour manager is impressed you escaped without damaging the rig. In a rare display of generosity they offer you a bonus on your weekly pay.",
+    "zh": "哦，这个啊。特斯图多 Alpha 系列的老毛病了。只要改走轴向断路器供电，让推力控制模块发出中断请求，同时按下厂商设置的安全键，然后——瞧，搞定。简单。幸亏是你遇上了，换个人可就麻烦大了。\n\n设备毫发无损，你还全身而退，经理对你刮目相看，难得大方一回，答应这周给你多发一笔奖金。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterRiskAbandonShipSuccess",
+    "field": "strDesc",
+    "en": "You've seen this accident enough times to know the surest method of survival. Abandon ship!\n\nYou quickly strap into the emergency EVA suit and hit the eject early enough that the suit can get you to the nearest salvage crew mate. They pull you in just in time.\n\nYour crew chief is a climber with their eyes on management, so after the accident they make a big show of your resourcefulness and talk about how important human assets are to the Ayotimiwa family. There are cameras and Ayo brass at one of these dog-and-pony shows, and your crew chief presents you with a package sheathed in corporate wrapping paper. Inside you find the EVA suit you wore during the escape, the one that saved your life.\n\nIt's a grim reminder of the precarity of the shipbreaking life, but it's also worth more than you make in a month, so you'll take it.",
+    "zh": "这种事故你见多了，知道怎么做最有把握活下来。弃船！\n\n你飞快地穿好应急舱外服，趁回收舱还没飞远就按下了弹射键。靠着舱外服上的推进器，你勉强够得着离你最近的队友。眼看就要错过，队友一把将你拽进了舱。\n\n工头一心想往管理层爬，出了这桩事故，逢人就夸你临危不乱，顺带吹嘘阿尤提米瓦这个大家庭有多重视人才。有一回，公司高层也来了。当着一排摄像机的面，工头郑重其事地递给你一个包裹，连包装纸上都印着公司标志。拆开一看，正是你逃出来时穿的那套舱外服。救过你命的那套。\n\n看见它就想起，干拆船这行，哪天都可能把命搭进去。不过这东西比你一个月的工资还值钱。那就收下吧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterRiskAbandonShipFail",
+    "field": "strDesc",
+    "en": "As the pod careens deeper into the black you glance over at the emergency locker, the one where Ayotimiwa stores the vacuum rated EVA suit. It's a terrifying calculation, but at the end of the day you know more about EVA ops than you do piloting, so it looks like your best option. Abandon ship!\n\nYou don the suit as quickly as you're able but lose some precious seconds resealing the helmet. In the meantime the sputtering engine has overloaded the intake regulator, which has caught fire. In a matter of moments the entire pod is engulfed and you're still monkeying with the pressure seal on your neck.\n\nYou manage to reseal the helmet, open the airlock, and eject the pod before the entire cabin becomes a blazing inferno. Using carefully timed RCS microbursts you coast to a nearby salvage pod piloted by a crewmate who pulls you into safety. It's only after the adrenaline fades you that you notice the burns on your face and neck.\n\nThese injuries garner no sympathy from Ayotimiwa, however. They fine you for mishandling, burning, and subsequently abandoning their salvage pod. In a rare act of grace, they allow you to keep your shipbreaking job.\n\n",
+    "zh": "回收舱打着旋儿，一头扎进黑暗。你瞥了眼应急柜。阿尤提米瓦在里面备了套能在真空中使用的舱外服。光是想想就叫人心惊肉跳，可比起驾驶飞船，你到底更擅长舱外作业。豁出去了，弃船！\n\n你飞快地套上舱外服，却因为头盔没封严，耽误了宝贵的几秒钟。就这几秒，断断续续点火的引擎把进气调节器弄得过载起火。眼看火势蔓延开来，你还在跟脖子上的密封圈较劲。\n\n赶在整个座舱变成火海之前，你终于封好头盔，打开气闸门，弹射出舱。你掐准时机，轻点几下姿控推进器，朝附近一艘回收舱飘去。开船的队友伸手把你拉了进去。等那股紧张劲过去，你才发现脸和脖子都烧伤了。\n\n阿尤提米瓦可不管你伤得怎么样。操作不当、烧毁公司财产、擅自弃船，罚款。公司倒也难得开了回恩，准你继续留下来拆船。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindIntro",
+    "field": "strDesc",
+    "en": "When all's said and done, shipbreaking and scavenging and hustling is a grind. What was once dangerous eventually becomes monotonous. This just so happens to be a phase of your life from which, looking back, you can't remember any interesting events at all. The only thing noteworthy about this particular period of back-breaking 100-hour weeks is what you started doing to cope.\n\nHow do you deal with the boredom?",
+    "zh": "说到底，拆船、捡破烂、到处找活儿干，日子久了都一样乏味。当初再惊险的事，干多了也能打起哈欠。后来你回想这段日子，愣是想不起一件趣事。每周累死累活干上 100 个小时，唯一还值得一提的，就是你给自己找的那点消遣。\n\n你是怎么打发时间的？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindHacking",
+    "field": "strDesc",
+    "en": "The nice thing about living in space is that all systems are networked. The nice thing about networked systems is that they're made to be broken. Quite literally, judging by some seditious commentary you found hidden in the man pages, once upon a netdive.\n\nSlowly you extend your awareness into the station around you. Security cameras in the alley behind your dormitory? They work for you now. The cleaner robot has been monitoring who disposes of their trash thoughtfully, a satellite element in Ayotimiwa's social ranking system, so you touch up your record. The AI in charge of ambient music programming schedules your favourite songs more often. Sometimes when you lurk these networks you get the strange sense that you're being followed. Other times, you're certain of it.\n\nThis is ... a fun distraction, but limiting, and maybe a little sad. This isn't a challenge, it's a waste of your talent. Occasionally you look into a career change. All the network security job postings require academic transcripts, five years experience, glowing recommendations - a valid ID, of course - and the less reputable postings are ... *very* less reputable. Suicide by two bullets to the back of the head less reputable. Forgetting your suit before a spacewalk less reputable.\n\nBack to the grind.",
+    "zh": "住在太空里有个好处，所有系统都联网。联网的系统也有个好处，生来就是给人攻破的。说不定还真是按这个思路设计的。你有一回潜入网络，在帮助手册里翻出了几句暗藏的反动言论，读着就是这个意思。\n\n渐渐地，你的耳目遍布周围的空间站。宿舍后巷的监控摄像头？现在听你的了。清洁机器人一直在记录谁丢垃圾时比较讲公德，替阿尤提米瓦的社会评分系统打下手。你顺便给自己的记录润了润色。负责编排背景音乐的 AI 开始更频繁地播放你喜欢的歌。有时，你潜伏在这些网络里，总觉得背后像是跟了什么人。有时，你确信身后有人。\n\n这消遣嘛……好玩是好玩，可花样有限，想想还有点可悲。毫无挑战，白白浪费你的天分。你偶尔也盘算着转个行。网络安全的岗位一律要求提供成绩单、五年工作经验、赞不绝口的推荐信，当然还少不了有效身份证件。至于那些不大正经的招聘启事……那可*太*不正经了。干完就会后脑勺连中两枪“自杀”的那种。出舱散步会“忘了”穿宇航服的那种。\n\n还是回去干苦力吧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindKioskJob",
+    "field": "strDesc",
+    "en": "Propelled by an intoxicating blend of pride and masochism, you find yourself taking a second gig with Ayotimiwa in entry level maintenance. Your job, officially, is to \"ensure the working condition of Ayotimiwa consumer-facing assets,\" but your new coworkers are quick to inform you that what you've actually become is the \"kiosk bitch.\"\n\nThe humble kiosk: OKLG is littered with them. The royal red Van Buren Pharma. The lime and gray Gig Nexus.The burnt orange of the Ayotimiwa refuel station.\n\nIt's not lost on you that in the early days of the colonization rush these might have been manned jobs, each providing a salary healthy enough to keep at least one spacer housed and fed. But why pay a spacer for what a screen can accomplish twice as fast? Plus, you don't have to give a kiosk their death pay bonus after the screen is inevitably smashed to bits by drunk revelers in the OE.\n\nAt first the job doesn't offer much in the way of excitement. Faulty buy button on a Pharma box at NoCo Marina (quick solder job.) Refuel kiosk in the port has a stuck slider (admin reset). Gig Nexus at Azikiwe Estates has a screen flicker (hard smack does it).\n\nBut soon enough you discover a strange aptitude for electrical maintenance. Circuit boards begin to present to you as cities in miniature: the copper traces running like tiny roadways, LED diodes flashing like traffic lights beneath capacitors looming like the apartment subscrapers on Tharsis Landing.\n\nThe gig doesn't last but your fascination does. Now everytime you pass a kiosk you can't help but press your face against the vents just to get a quick look at the little world inside.",
+    "zh": "一股令人上头的自豪感，加上几分自虐的瘾，驱使你又在阿尤提米瓦找了份初级维修工的差事。官方说法是“确保阿尤提米瓦面向消费者的资产正常运转”。新同事很快就告诉你，你干的这行其实叫“给终端机当孙子”。\n\n不起眼的自助终端，OKLG 到处都是。正红色的范布伦制药，青柠绿配灰的零工中心，还有焦橙色的阿尤提米瓦加注站。\n\n你没忘记，在殖民热潮刚兴起的时候，这些地方没准都有人值守，每个岗位的薪水都够养活至少一个太空人。可既然一块屏幕只用一半时间就能把事办妥，干吗还花钱雇人？何况屏幕早晚会被 OE 区喝高了的狂欢客砸得稀巴烂，到时也用不着给终端机发抚恤金。\n\n起初这活儿实在没什么刺激的。NoCo 码头一台售药机的购买键失灵（补个焊点）。港口的加注终端滑块卡死（用管理员权限重置）。阿齐基韦住宅区的零工中心屏幕闪烁（狠狠拍一巴掌就好）。\n\n可没过多久，你发现自己在电气维修上有种奇妙的天分。电路板在你眼里渐渐变成了一座座袖珍城市。铜箔走线宛如条条小路，LED 灯如同红绿灯般闪烁，头顶的电容器高高耸立，像塔寺津那些深入地下的公寓楼。\n\n这份零工没干多久，你的着迷劲儿却一直没过去。如今每次路过自助终端，你都忍不住把脸贴到通风口上，只为瞧一眼里头那个小小世界。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindOldMovies",
+    "field": "strDesc",
+    "en": "Your Portal pings you as you pass through an Ayotimiwa Communal Recreation Area. 'Old Movie Night!' it reads, 'Shift change plus fifteen.' You cast a dubious glance over the elongated cupboard that is the recreation area, and wrinkle your nose at the lingering tang of burned coffee. Who watches 'movies' anymore? Judging by the room, not more than three adults and a stray HuntCat.\n\nWhen shift change rolls around, you're staring at the underside of the bunk above you. You're exhausted. But ... Old Movie Night, say your thoughts skeptically. Old Movie Night. Old Movie Night. What moron would - oh dear, we seem to be getting out of bed.\n\nYour guess was close. The only other guest is the convenor and host, someone in Ayotimiwa management moonlighting in what appears to be a hobby. They wave you over from within the smoker's bell. \"Welcome.\" Their voice is muted by the bell, but warm. \"You're in time for a classic. Cop Killer, Jason Cheung's action debut. Old Hong Kong, '32.\" They turns their attention to the wallscreen. The HuntCat fires a spur into the shadows, and bounds over to wring the neck of its prize.\n\nYou sleepily observe this and many other 'classics' over the weeks. In addition to Hong Kong action cinema, you see some 40s blockbuster revival, French New Wave, mumblecore, Xinhuan Synthetism, on and on.\n\nOften the films lull you into a deep sleep and further into dreams. There, you find yourself acting as the lead, a desperate bookie with a low hat and a loaded shotgun, or else a lovelorn cab driver cruising the twisted streets of London in search of a fare that will never arrive.\n\nIt all comes to a close when you're rostered on to another shift. You and the host remain friends, though, and meet often at the Mescaform to discuss the cinema of yore. Sometimes, on the walk home, you'll recite your favorite lines to a reflection of yourself in the puddles that dot the grubby corridors of the OE.",
+    "zh": "你路过阿尤提米瓦公共娱乐区时，“传送门”PDA 叮了一声。“老电影之夜！换班后十五分钟开场。”你狐疑地打量了一眼这间活像加长版橱柜的娱乐室。煮煳的咖啡味儿还没散，你皱了皱鼻子。如今还有谁看“电影”啊？就这屋子的大小，顶多容得下三个成年人外加一只走丢的猎猫。\n\n换班时分，你正躺在床上，盯着上铺的床板。你累坏了。可是……老电影之夜？脑子里冒出这么个半信半疑的念头。老电影之夜。老电影之夜。哪个傻子才会去——哎呀，咱们这是要起床了？\n\n你猜得还挺准。屋里就一个人，既是召集人又是主持人。看样子是阿尤提米瓦管理层里的一员，业余时间在这儿鼓捣自己的爱好。那人从吸烟罩里朝你招手。“欢迎。”声音隔着罩子有些闷，听着倒是很亲切。“你来得正好，赶上了一部经典。《杀警》，杰森·张的动作片处女作。老香港，32 年拍的。”说完，主持人又望向墙上的屏幕。猎猫往阴影里射出一根尖刺，蹿过去扭断了猎物的脖子。\n\n接下来的几个星期，你睡眼惺忪地看完了这部和其他许多部“经典”。除了香港动作片，还有 40 年代复兴的大制作、法国新浪潮、呢喃核、新环综合主义，数都数不过来。\n\n电影常常哄得你沉沉睡去，一路睡进梦里。在那里，你成了片中的主角。时而是走投无路的赌档老板，帽檐压得低低的，手里的霰弹枪上了膛。时而是个失恋的出租车司机，开车穿行在伦敦蜿蜒的街道上，寻找一位永远不会出现的乘客。\n\n后来你被调去上另一个班，电影之夜就这样结束了。不过你和主持人一直是朋友，常在梅斯卡福姆酒吧碰面，聊聊往日的电影。有时走在回家的路上，你会对着 OE 区肮脏走廊里东一摊西一摊积水中的倒影，念上几句最爱的台词。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindFeverishSuitMaintenance",
+    "field": "strDesc",
+    "en": "The Bingham-12 Vacuum Mobility Suit has fifteen major seals - lubricate them. The helmet has its own secondary battery system - check the indicator, but also check the physical battery, just in case, because one time you saw that false report. Re-laminate the torso, groin, and skull with radiation absorbent using a fine brush tip. POLDARN - that's the mnemonic for a user review of the suit's internal metrics, according to Ayotimiwa ... but once you get through it, review the balance calibration, because the mnemonic doesn't cover that for some reason. Check boot soles for micro abrasions and organic detritus. Try to scrounge some more cooling gel,  the heatsink on the 12 series guzzles it down. Check internal fans for dust, because dusty fans are to blood clots what heart attacks are to your sudden asphyxiation ...\n\nAt the start of this period, you could do a full check about 8 times per free shift. Toward the end, you're up to 14. It's the kind of thing someone might've called you insane for, if it wasn't so incredibly common.\n\nIn one of your more lucid moments, it occurs to you that this routine might well save your life, but it might very well destroy it, too.",
+    "zh": "宾厄姆-12 真空机动服有十五处主要密封件，挨个上润滑剂。头盔有独立的备用电池系统，看看指示灯，保险起见再检查一下电池本身，毕竟有一回你亲眼见过指示灯误报。拿细头刷给躯干、裆部和头部重新刷上吸收辐射的涂层。POLDARN，阿尤提米瓦教你这么记宇航服内部各项读数的检查顺序……可查完还得复核平衡校准，不知怎么回事，口诀居然漏了这项。检查靴底有没有细微磨损和有机碎屑。想法子再弄点冷却凝胶来，12 系列的散热器喝这东西跟喝水似的。看看内部风扇上有没有灰，因为风扇积灰跟血栓的关系，就像心脏病发作跟你突然窒息的关系一样……\n\n起初，每轮休班你能做大约 8 次全套检查。临近这段日子的尾声，你已经能做 14 次了。要不是干这种事的人多得吓人，怕是早有人说你疯了。\n\n偶尔脑子清醒的时候，你忽然想到，这套习惯很可能会救你一命，也很可能毁了你的一生。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindUndergroundBoxing",
+    "field": "strDesc",
+    "en": "Watching Freefall Fighting Championship reruns on your Portal doesn't do it for you anymore. You need to hit someone. You need to get hit. Enough of this death by a thousand cuts, daily grind, BULLshit. It's time you did some physical laundry, and you're separating the aches from the pains. If life is going to hurt, then it's going to REALLY hurt.\n\nYou meet in Bay E4, a fact that stays strictly between you all. It's not illegal - Ayotimiwa couldn't give any less of a shit - but if enough people found out, look, it just wouldn't be the same, alright? It feels good to hide the bruises. It feels secret to look at your coworkers and know, yeah, I could take him. In a place where a human life has a dollar value, and not a very big one, you've found a new standard by which to measure yours.\n\nIt's the copycats which do you in. Buncha idiots start smacking each other around in the mall's third level plaza, in full view of everyone. Then Ayotimiwa has to introduce and enforce a blanket ban, and you're back to the 3FC channel. At least you have a backlog of fresh content ready to go.",
+    "zh": "在“传送门”PDA 上看自由落体格斗锦标赛重播已经不过瘾了。你想揍人。你也想挨揍。这没完没了、一天剐你一刀的狗屁日子，你受够了。该把这一身筋骨拆洗一遍了，酸的归酸，疼的归疼。日子要是非得让你疼，那就痛痛快快地疼一场。\n\n你们在 E4 舱碰头，地点只有自己人知道。打架又不犯法，阿尤提米瓦压根懒得管。可知道的人一多，味道就变了，懂吧？把淤青藏起来的感觉真好。看着同事，心里悄悄掂量一句，嗯，这个我打得过。在这里，一条人命能用美元标价，价钱还不怎么高。现在你有了另一把尺子来量量自己的命值多少。\n\n坏就坏在有人跟风。一群白痴跑到商场三层的广场上，当着所有人的面互殴。阿尤提米瓦只好下了全面禁令，还真管了起来。你又只好看 3FC 频道了。好歹攒下了一大堆新节目，够你看一阵。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindShippingNews",
+    "field": "strDesc",
+    "en": "\"Super heavy lifter approaching sunward high, inbound from Jade Rabbit, commencing secondary retroburn. Note the indigo markings, she's a security contractor. Wonder what she was doing on Luna?\"\n\n\"Private cargo ship, The Zenith, taxiing to burn. Isn't that Captain Forrestor's ship? Guess he's taking the Harbourmaster's threat seriously.\"\n\n\"Check out rimward high, hundred klicks - someone's ignored the ATC. There's a couple of stunted pilots playing chicken over who gets right of way. There's a traffic drone on intercept.\"\n\nK-Leg monitors ships approaching and departing in a several million kilometre volume, so there's always something happening, and there's always someone watching. The Shipping News is a chat server for the latter folk. They're quite happy to explain their jargon to a newcomer, and the complex orbital visualisations soon stop being confusing and become engrossing, even hypnotic. You learn a lot about how many ships come and go from a port, and what kind. In the end this makes you more valuable to Ayotimiwa, and you leverage that for higher pay in the breaker yard.",
+    "zh": "“朝太阳那头看，往上！有艘超重型运输船进港，从玉兔来的。开始第二次反推减速了。看见那道靛蓝色的标记没？安保承包商的船。跑月球干什么去了？”\n\n“私人货船‘天顶号’，正在滑行，准备点火。那不是福雷斯特船长的船吗？看来港务长撂的狠话还真管用。”\n\n“快看，外缘方向偏上，一百公里外！有人不听空管指挥了。俩愣头青为了抢道，正迎头对飞，看谁先躲呢。交通无人机已经过去拦了。”\n\nK-Leg 监控着方圆数百万公里内进出的飞船。这儿随时有热闹看，也随时有人在看。爱看船的这帮人，平常就聚在一个叫“航运新闻”的聊天室里。他们很乐意教新人说行话。没过多久，你看那些曾经让人眼花缭乱的轨道图，竟也看得入了迷，简直像被催眠了一样。哪个港口平常进出多少艘船、都是什么船，你也渐渐摸清了门道。有了这手本事，阿尤提米瓦更看重你了。你趁机让拆船场给你涨了工资。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageIntro",
+    "field": "strDesc",
+    "en": "She's a real beauty, the Testudo Heavy Lifter 448, and it's with a confusing mix of honour and dismay that you're contracted to take her apart.\n\nOn day four of the break you're welding through a wall compartment when something catches your eye. You snap off the torch and take a closer look. Your breath catches at the sight: a Miura intake regulator, the apex of the defunct company's technical achievements, today one of the rarest aftermarket parts in the game.\n\nIt's popular on other markets, too. Maybe Ayotimiwa don't need to know about this?",
+    "zh": "特斯图多 448 重型运输船，真是艘漂亮的大家伙。接下拆船的合同时，你心里别提多矛盾了。能亲手拆她，你深感荣幸。可偏偏要亲手拆了她，你又舍不得。\n\n拆到第四天，你正用焊炬切开一处舱壁夹层，忽然瞥见了什么。你赶忙关掉焊炬，凑近一看，倒吸了一口凉气。三浦进气调节器！那家公司早就倒闭了，这可是他们当年的巅峰之作，如今在改装市场上打着灯笼都难找。\n\n别的市场上，这东西也很抢手。要不，咱就别告诉阿尤提米瓦了？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageTellAyotimiwa",
+    "field": "strDesc",
+    "en": "Maybe you disapprove of the practice, or perhaps it just isn't worth the risk this time. You've been audited before. It's never fun trying to explain where your extra spending money comes from. Whatever your reason, you notify your supervisor, who in turn notifies their supervisor, and again, and so on. A special team is dispatched from the Ayotimiwa HQ prism, who carefully cut out the offending part, place it in a sealed container, and promptly leave it in the exhaust path of a fusion torch.\n\nYou are considered for, but ultimately not awarded, an official letter of commendation. In lieu of said honor you are gifted a t-shirt emblazoned with the Ayotimiwa logo.",
+    "zh": "也许你看不惯那种做法，也许只是觉得这回不值得冒险。你以前也被查过账，要跟人解释多出来的零花钱是哪儿来的，滋味可不好受。总之，你通知了上司，上司又通知了上司，一层层报了上去。阿尤提米瓦总部棱柱楼派来一支专门小队，小心翼翼地把惹出这番动静的零件切下来，装进密封箱，转头就把箱子搁在了聚变焊炬的尾焰正前方。\n\n公司考虑过给你发一封正式表扬信，最后还是没发。你只领到一件 T 恤，上面印着硕大的阿尤提米瓦标志。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageSmash",
+    "field": "strDesc",
+    "en": "In a way, destruction is itself an act of creation. Thousands in fact. A transformation of one thing into many, many things. Into smithereens.\n\nThis is on your mind as you take the first crack at the fabled Miura Hydra with a crowbar. Your blow dents the royal blue aluminum housing and knocks something loose in an internal assembly. Two screws and a washer roll out from beneath the machine like the first pieces of candy escaping a doomed pinata.\n\nThis is enough to unleash a manic flurry of blows you recall only as a white hot elation. Every muscle in your body dedicates itself to this singular task, a rare harmonious mind-body flow state that produces a rhythm of impacts that sends chunks of ruined metal flying across the entire cabin.\n\nWhen you finally return to your senses, you can barely recognize the Miura for what it was. A few internal components remain intact. There's blood on your hand. A long channel of it running from a cut on your arm that you can't feel.\n\nYou are so exhausted you can barely manage a thought. At last.",
+    "zh": "从某种意义上说，毁灭本身就是创造。事实上，能一下创造出成千上万件东西。把一件东西变成很多、很多件。碎得不能再碎。\n\n你抡起撬棍，朝传说中的三浦“九头蛇”砸下第一记时，心里想的就是这个。宝蓝色铝制外壳凹了下去，里面有个组件被震松了。两颗螺丝和一个垫圈从机器底下滚出来，像是从注定要被打烂的糖果罐里蹦出的头几颗糖。\n\n这一下就够了。接下来是一阵疯了似的猛砸，事后你只记得那股白热的狂喜。全身每一块肌肉都只为这一件事出力。身心难得如此合拍，一下，又一下，敲击自有节奏，砸烂的金属碎块飞得满舱都是。\n\n等你终于回过神来，眼前这堆东西已经快看不出三浦的原样了。只有几个内部零件还完好无损。你手上有血。长长一道，从胳膊上一处你毫无感觉的伤口淌下来。\n\n你累得脑海里几乎连一个念头都挤不出来了。总算清静了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageSmuggleItOffSite",
+    "field": "strDesc",
+    "en": "It's all too simple. Strip the part out, hide an RFID tag amidst the wreckage, chuck it on the garbage sled. When the sled reaches Overflow Processing (the 'junkyard of junkyards', as the locals would have it), someone sufficiently bribed will find the part, remove it, edit the log, and reroute it back into the hands of one of K-Leg's many fences. You get a finder's fee and a fortnight of prudent paranoia, which soon subsides. Such is life.",
+    "zh": "这事再简单不过了。拆下零件，在残骸里藏个 RFID 标签，往垃圾拖橇上一扔。等拖橇到了积压废料处理场（当地人管那儿叫“废品场里的废品场”），收了好处的人自然会找出零件、改掉记录，把货转给 K-Leg 的某个销赃贩子。你拿到一笔报酬，提心吊胆地过了两个星期。等风头过去，也就不把这事放在心上了。日子照过。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageTakeItForYourselfSuccess",
+    "field": "strDesc",
+    "en": "Your dream ship - you have one, don't deny it, everyone here does - your dream ship has a Miura regulator. If you're gonna dream, why not dream big? And a pair of Weber ignition lasers, a Zhuangzi reactor, all on a Titan Shipyards frame. Your letters of marque from five different planetary LEOs are framed in the crew mess. Dalisay streams her aerobics routine from your ready room. Wait, where were we? Oh yes: you've disassembled the regulator and you're taking it back to your dormitory, piece by piece, shift by shift. You're going to hide it and sit on it like a small mammal in hibernation. Or maybe a desert flower, waiting for the rain.\n\nThis isn't insane. This is perfectly normal behaviour.",
+    "zh": "你梦里那艘船，装的就是三浦调节器。别不承认，干这行的谁心里没艘船？既然是做梦，索性做大点。再装上一对韦伯点火激光器、一座庄子反应堆，船架就用土卫六造船厂的。船员餐厅的墙上挂着五张装裱好的私掠许可证，来自五颗不同行星的执法机构。达莉赛正在你的待命室里直播跳健身操……等等，刚才说到哪儿了？哦，对。你把调节器拆散了，每次下班都往宿舍捎一两个零件。等搬齐了，找个地方藏好，守着它慢慢等。像冬眠的小兽，又像沙漠里的花，等一场雨。\n\n你才没疯。这再正常不过了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageTakeItForYourselfFail",
+    "field": "strDesc",
+    "en": "Your plan is to move slow and steady, to wait for opportune moments, to stare lovingly at the Hydra only when you are alone with it. But by day seven of the break, the allure of the piece is just too much to handle.\n\nThe moment your site manager signals that they are going for a piss break you set to work, convinced you can strip the part out and hide it somewhere safe before they get back.\n\nBut while you manage to uninstall the piece, your manager returns to find you stowing it in a lesser known air duct of the 448, and there's nothing you can say to convince them that's where it belongs.\n\nYour manager calls the infraction into AyoSec, and the corp has run your trial and developed sentencing before the end of the shift. Two armed officers lead you offsite and straight to booking.\n\nThe AyoSec-run Azikiwe Brig isn't hard time at Prokofiev, but it's not ideal either. You're still going to have to get crafty if you want to get out of here with all your limbs.\n\n",
+    "zh": "你原本打算沉住气，等个好机会。实在眼馋，也得等四下没人的时候再好好端详那台三浦“九头蛇”。可拆到第七天，你实在忍不住了。\n\n现场经理刚打手势说要去撒泡尿，你立刻动了手。你有十足的把握，能赶在经理回来之前把调节器拆下来，找个稳妥的地方藏好。\n\n拆倒是拆下来了。可你正往 448 上一条鲜有人知的风管里塞调节器，经理就回来了。你说破了嘴，也没法让人相信那东西本来就该装在风管里。\n\n经理报了阿尤提米瓦安保。还没到下班时间，公司就审完了案，连刑都判好了。两名武装警员把你押出工地，直接送去登记收监。\n\n阿齐基韦监狱归阿尤提米瓦安保管，虽说比在普罗科菲耶夫服苦役强点，日子也好过不到哪儿去。想胳膊腿儿齐全地出去，还是得动点脑筋。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageBribeBoss",
+    "field": "strDesc",
+    "en": "Ayotimiwa's middle management know which way the solar wind blows (rimwards, unless something has gone terribly wrong). Uncle Ayo doesn't want to know about how its legendary black markets are run, and it definitely doesn't want whistleblowers. But, as ever, there's a right way and a wrong way to approach a bribe. And in either case rumors always find a way to get back to the fraud unit of Ayosec.\n\nAll this runs through your head as you slip your supervisor a credit chip and ask them to take an early lunch on you. You watch as her eyes glaze over. It's clearly something she's had to do many times before. \"Just don't fuck it up,\" she says brusquely, and heads back to the pod. Good advice in general, you think, as you fire up the welder. Assuming you don't, the part will net you far more than the bribe at the end of the day. A good haul, even though it will inevitably attract a little heat from the authorities.",
+    "zh": "阿尤提米瓦的中层经理都知道太阳风往哪儿吹（朝太阳系外缘吹，除非出了天大的乱子）。阿尤大叔无意打听自家那些大名鼎鼎的黑市是怎么运作的，更不想见到有人出来揭发。可送礼也得讲究个门道。送对了也好，送错了也罢，总有些风声会传到阿尤提米瓦安保的反欺诈部门去。\n\n你一边转着这些念头，一边往上司手里塞了张信用芯片，请她早点去吃午饭，算你账上。她两眼放空，一脸木然。显然，这事她已经做过无数次了。“别他妈搞砸了。”她硬邦邦地扔下这句话，转身回了回收舱。你点着焊炬，心想这话用在哪儿都挺管用。只要不搞砸，卖掉零件的进账远比这点贿金多。就算免不了被当局盯上一阵子，这一票也值了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncAnotherYear",
+    "field": "strDesc",
+    "en": "Despite your best efforts, your dream of owning your own salvage ship still eludes you. You find yourself wondering if a change of strategy is in order.\n\nHow will you spend the upcoming year?\n\n",
+    "zh": "拼了这么久，你还是没能买到一艘自己的回收船。你开始琢磨，是不是该换条路走了？\n\n接下来这一年，你打算怎么过？\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameIntro",
+    "field": "strDesc",
+    "en": "Queen of Diamonds on the river. Matches up nicely with your ladies, turns your two pair into a full house. Huang, the guy who got you into this game, is out. The ancient Nigerian shipping magnate folds. The suit, who you guess is an off-duty military contractor by her demeanour, folds. It's just you and the High Roller, and he's been trailing for a while now.\n\n\"Tell you what,\" he says, smiling faintly underneath his mirrorshades. \"Let's make this interesting.\" He tosses a command key for a starship onto the table. The other players go from quiet to deadly still. His only out was the inside straight draw for the straight flush ... and surely he wouldn't bluff with something so valuable. Right?",
+    "zh": "河牌一翻，方块 Q！正好配上你手里的两张 Q，两对变成了葫芦。领你入局的老黄早就出局了。上了年纪的尼日利亚航运大亨弃牌，穿西装的女人也弃了。看她的做派，八成是个正在休假的军事承包商。牌桌上只剩你和那位大赌客了，他手气不顺已有好一阵子。\n\n“这么着吧。”反光墨镜下，他嘴角微微一扬。“咱们来点有意思的。”他随手往牌桌上扔了把飞船指挥钥匙。刚才大伙儿只是不出声，这下连动都不动了。要赢你，他非得靠这张方块 Q 补上同花顺中间缺的那张牌。可他总不至于拿这么值钱的东西来诈唬吧？总不至于吧？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameCallBluffFail",
+    "field": "strDesc",
+    "en": "The high roller flips up suited connectors, exactly what he needed to make the straight flush. One of the best hands in the game and today it's your worst nightmare. He takes back his key fob and every chip you own. The bet leaves you penniless. Back to square one.",
+    "zh": "大赌客亮出两张底牌。同花连张，恰好凑成同花顺！谁做梦都想拿到这么一手好牌。偏偏今天，它成了你的噩梦。他收回钥匙，顺手把你的筹码一枚不剩地全赢了去。一把牌就让你输得身无分文。又得从头来过了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameCallBluffSuccess",
+    "field": "strDesc",
+    "en": "The more you think about it, the more you realise the strength of the bluff. This game is off the books, so to speak. Nobody's verified this command key. It could be a novelty belt fob for all you know. That's the double bluff.\n\nYou're confident you have his number. You push your chips into the pot and...\n\nHe has nothing. Of course. High Roller? Gotta be an act. He's a scammer. The mirrorshades were a dead giveaway - they're not even ironically cool these days.\n\nSo goes your thinking as you head to the dock, ready to endure a bit of ribbing at the hand of the harbormaster when you tell them your story.\n\nExcept it isn't just a story. The damned thing is really here. It's a deathtrap, mind you. More power than sense. But it's yours now.",
+    "zh": "你越琢磨，越觉得这手诈唬高明。咱们这牌局又见不得光，谁去验过那把指挥钥匙？说不定就是个挂在腰带上好玩的塑料挂件。牌能唬人，连押上来的东西也能唬人。\n\n你觉得自己已经把他看透了。筹码往底池里一推，开牌……\n\n他手里什么都没有。果然！什么大赌客，装的吧。这家伙就是个骗子。那副反光墨镜早把他卖了。这年头，就算故意扮土耍酷，也没人戴那玩意儿。\n\n去码头的路上，你一直这么想着。等把这事说给港务长听，少不得要挨几句笑话。\n\n可那艘该死的船还真就在那儿。动力猛得离谱，开上它跟找死差不多。不过，船现在归你了！"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameTechnicality",
+    "field": "strDesc",
+    "en": "\"We're playing for cash,\" you say, looking between the other players in bemusement. \"If you don't have the cash, you know what to do.\"\n\nHe shrugs and takes the key back. You win this pot but can't help thinking you've missed a chance to play better.",
+    "zh": "“咱们这桌只收现金吧？”你一脸不解地望了望同桌的牌友。“没钱跟注，该怎么办你自己清楚。”\n\n他耸耸肩，把钥匙收了回去。底池是你赢了，可你总忍不住想，这把牌本来可以打得更漂亮。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameFold",
+    "field": "strDesc",
+    "en": "Folding a full house is never easy. But the game continues, and you still walk away with a decent cash reward at the end of the day.",
+    "zh": "手里攥着葫芦还要弃牌，真不容易。不过牌局还在继续，到头来你还是带着一笔挺像样的现金离开了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameYoink",
+    "field": "strDesc",
+    "en": "You consider the small plastic jewel lying on the table, compare it to the tall but diminishing stack of chips that represents your buy-in for tonight's game. On some level, it's a no brainer.\n\nYou snatch the key from out the pot, kick off from your chair, and fly toward the door.\n\nThe bouncer on the other side isn't prepared for you to bowl past him, sending him careening into a wall garden feature. Cries follow you out the room and down the hall, and you hightail it to the dock.\n\nYou'll make some enemies in the underworld for this, and you can kiss your buy-in goodbye. But the ship is yours!\n\n",
+    "zh": "你看看桌上那枚宝贝似的塑料钥匙，又看看自己今晚的赌本。面前那摞筹码还挺高，可眼看着越来越矮了。这还用选吗？\n\n你一把从底池里抄起钥匙，双脚往椅子上一蹬，直飞门口。\n\n门外看场子的没料到你会硬闯，被你撞得一头栽进了墙上的花圃。你把身后的叫骂声一路甩在走廊里，直奔码头。\n\n这下，你在黑道上算是结了几个仇家，赌本也别想拿回来了。可船归你了！\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameCheat",
+    "field": "strDesc",
+    "en": "Mirrorshades. Cool idea, only about a hundred years out of fashion, and for good reason. Cyberware is too dumb not to be networked, and once you cracked it, you've been able to see through this poseur's eyes for the last twenty hands. You take a peek and find that for once the guy is actually holding a monster. \n\n You try and make a big show about the lay down but something about it doesn't sit right with the off-duty Ayosec officer playing bouncer behind you. You leave before he finishes his counter ops but he follows you outside anyway and then tunes you up for good measure. \n\n For whatever reason, he only pockets half of your ill-gotten winnings after the beatdown. Not a bad night, all things considered.",
+    "zh": "反光墨镜。挺酷，也就过时了一百年吧。过时自有过时的道理。电子植入物离了网络就不顶用了，偏偏你早就攻破了这家伙的系统。过去二十手牌，他眼里看见什么，你就能看见什么。这回你又瞄了一眼。嗬，这装腔作势的家伙居然真拿了手大牌。\n\n你弃牌时故意演了场戏，身后那位下了班来兼职看场子的阿尤提米瓦安保警员却瞧出了蹊跷。没等他查完你就溜了，可他还是追到门外，顺手把你狠狠收拾了一顿。\n\n不知为什么，揍完你，他只把你靠出千赢来的钱拿走了一半。算下来，今晚过得还不赖。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTooHot",
+    "field": "strDesc",
+    "en": "It's hot.\n\nChronic issues with the neighbourhood's HVAC have metastacised into a full breakdown. Waterboys lug skins of hot exhaust water from portable AC back and forth between the reservoir. Whole dorm families lie comatose in the access hallways, desperate for the airflow from further along the station. While emergency crews attempt to rig up a solution, you and everyone else in Sector 21 are stuck sweating it out.\n\nHow do you cope with the heat?",
+    "zh": "热。\n\n这一带的空调系统常年出毛病，这回总算彻底瘫了。运水工拎着一袋袋便携空调排出的热废水，往返于蓄水池和宿舍之间。宿舍里的人拖家带口，横七竖八地躺在通道里，只盼着站里别处能吹来一丝凉风。抢修队还在琢磨怎么应急，你和 21 区的其他人只能大汗淋漓地熬着。\n\n你怎么对付这场酷热？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncFoodShortage",
+    "field": "strDesc",
+    "en": "The Linus Torvalds, a Venusian freighter, went missing en route to K-Leg (or so the rumour goes; no-one seems to know the specifics). The Torvalds was apparently carrying some kind of plant drug (again, no specifics) to prevent our grow-ops from coming down with a microgravity-related plant sickness or growth defect.\n\nAll anybody knows for sure is that food stocks are running out, and the station is in a panic.\n\nThe commissary couldn't serve you. You're starving, and you have been for three shifts straight. Folks are eyeing each other over bean pouches, even Trenchers.\n\nHow are you going to eat?",
+    "zh": "金星货船“林纳斯·托瓦兹号”在前往 K-Leg 的途中失踪了（至少传言如此，细节似乎没人清楚）。听说船上运着某种植物用药（也没人说得清是什么药），能防止站里的作物在微重力下染病或发育不良。\n\n大伙儿唯一能确定的就是，存粮快见底了，整个空间站人心惶惶。\n\n食堂没饭给你。你饿得前胸贴后背，已经整整三个班没吃上饭了。为了一袋豆子，大伙儿看谁都像贼，连一份 Trenchers 口粮都能让人红了眼。\n\n你打算怎么填饱肚子？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestIntro",
+    "field": "strDesc",
+    "en": "Hulks of blackened metal loom all around as you ride the labor barge out to the boneyard. The barge is so overloaded today, they've got some of you clinging to a cargo web full of locked crates.\n\nCrates with emergency supplies they'll, no doubt, deduct from your pay if you dare have an accident.\n\nBut the armed guard's back is turned...",
+    "zh": "你搭着劳工驳船驶向废船场，四周尽是山一般高的焦黑残骸。今天驳船超载得厉害，你和几个工友连个落脚的地方都没有，只能攀着一张货网。网里兜满了上锁的货箱。\n\n箱子里装的都是应急物资。你要是胆敢出点什么事故，领用这些东西的钱准得从工资里扣。\n\n不过，持枪的警卫这会儿正背对着你……"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestA",
+    "field": "strDesc",
+    "en": "Three swings is all it takes, the entire front half of the crate caving under your assault. The few laborers that notice you stare agape, shocked at the display of strength.\n\nAll except one, who risks loosening their grip to clap you on the shoulder and nod in approval.\n\nInside you find a laser torch in pristine condition. It's a shame they sell the battery separately.",
+    "zh": "你抡起撬棍，才砸了三下，货箱的前半截就整个凹了进去。瞧见你动手的几个工友，几乎都惊得合不拢嘴。好家伙，哪来这么大的力气？\n\n只有一个人例外。那人本来双手紧攀着货网，这会儿竟冒险松开一只手，拍了拍你的肩，赞许地点了点头。\n\n箱子里躺着一把崭新的激光割炬。可惜电池另售。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestAFail",
+    "field": "strDesc",
+    "en": "You're confident with your first swing, a huge looping crowbar blow that sends the adjacent spacers ducking for cover. Your second swing, however, leaves you impressed with the crate's hearty construction.\n\n By the fifth failed hit you're dripping sweat and cursing the bloodline of whoever designed what appears to be the strongest crate lock in human history.\n\n You keep swinging anyway because nobody likes a quitter. The nearby spacers chuckle or drift off as the AyoSec officer floats towards you and places a sympathetic, if condescending, hand on your shoulder.\n\nUltimately, you're fined for misconduct. In one final blow to your ego, they let you off the hook for any \"damage\" done to the crate.",
+    "zh": "第一下，你信心十足，抡圆了撬棍砸下去，吓得身旁的工友纷纷低头躲闪。第二下砸完，你已经有点佩服这箱子的做工了。\n\n第五下，锁还是纹丝不动。你汗如雨下，把设计这把锁的人祖宗十八代都问候了一遍。这恐怕是人类有史以来最结实的一把货箱锁了。\n\n你接着抡。谁愿意落个半途而废的名声呢？一旁的工友有的偷笑，有的干脆飘走了。一名阿尤提米瓦安保警员飘到你身边，把手搭在你肩上。那架势，三分同情，七分瞧不起。\n\n最后，你因行为不当挨了罚。更伤自尊的是，人家连货箱那点“损失”都懒得让你赔。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestB",
+    "field": "strDesc",
+    "en": "These cases have a firmware update vulnerability you were reading about. Using a data cable to your handset, you try a script you've been working on to hack the PIN.\n\nA flash of green and a puff of air signal your success, eliciting silent fist pumps and wide smiles from the neighboring laborers.",
+    "zh": "你前阵子读到过，这些箱子的固件更新机制有个漏洞。你拿数据线连上手持设备，试着用自己一直在写的脚本破解 PIN 码。\n\n绿灯一闪，咝的一声，锁开了。旁边的工人们咧嘴大笑，无声地挥拳庆祝。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestC",
+    "field": "strDesc",
+    "en": "As one of the more skilled hull cutters, you're assigned a laser torch for the day. Firing-up your borrowed laser torch and making room between the webbing, a nearby laborer looks around, and organizes a few others to anchor you as you work. Within seconds, an orange-ringed chunk of the crate, lock and all, floats away to silent cheers from your fellow workers.\n\nYou rifle through the crate's contents as quick as you can and burn your arm on molten metal in the process. The score is yours, plus a scar to remember it by.",
+    "zh": "你切割船体的手艺数一数二，今天领到了一把激光割炬。你拨开网带，腾出地方，点着割炬。旁边一个工友四下张望了一圈，招呼几个人过来帮你稳住身子。没几秒，一整块箱板连着锁飘了出去，切口还泛着一圈橙光。工友们都在无声地欢呼。\n\n你急着翻找箱里的东西，一不留神让熔化的金属烫伤了胳膊。东西到手了，还多了道疤作纪念。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestD",
+    "field": "strDesc",
+    "en": "Some less scrupulous scrap bosses run smuggling on the side, using the labor barge as cover to ferry crates out to buyers. You're willing to bet a mis-labeled crate might put it somewhere you and your buddies could get to unseen, once the barge reaches the site.\n\n But when you get back to station the site manager fines your team for the missing cargo. To make matters worse, one of your brilliant co-conspirators forgot where they stashed the loot. You make them buy the crew a bottle of vodka and let the fuck up be the running joke of the evening as the three of you cruise the corridors of the OE.\n\n",
+    "zh": "废船场有些手脚不干净的工头还兼做走私生意，拿劳工驳船当幌子，整箱整箱地给买家送货。你决定赌一把，故意给一个箱子贴错标签。等驳船到了工地，没准这箱货就会被送到你和工友们能悄悄摸过去的地方。\n\n谁知一回到空间站，工地负责人就为那箱丢失的货罚了你们全队的钱。更妙的是，你那两个天才同伙里，有一个竟忘了把赃物藏在哪儿了。你让那人掏钱买了瓶伏特加请大伙儿喝。那晚你们仨在 OE 区的走廊里闲逛，一路上就拿这桩糗事逗乐。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestE",
+    "field": "strDesc",
+    "en": "When the shift ends you stop by your manager's office and let them know about the security leak on the labor barge. They appreciate the loyalty and tell you to contact them if you ever need anything.\n\nAs you turn to leave the office your manager tosses something to you that you barely manage to catch. It's a limited edition Ayotomiwa shoulder bag. Nice!\n\n",
+    "zh": "下班后，你顺道去了趟经理办公室，说起劳工驳船上的安保漏洞。经理很欣赏你的忠心，叫你以后有事尽管来找。\n\n你转身要走时，经理扔了个东西过来，你险些没接住。阿尤提米瓦限量版挎包。好东西！\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncUprooted",
+    "field": "strDesc",
+    "en": "Criminals move in, forcing you to leave with only what you can carry.",
+    "zh": "一伙罪犯占了这里，你被迫离开，只来得及带走随身拿得动的东西。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownIntro",
+    "field": "strDesc",
+    "en": "\"Zhou, Zhou, Zhouyi!\" a woman calls. You stop what you're doing, mouth dry. So do the dozen or so other day-workers in the cramped dormitory, a 'Silver Class Econopartment' in ASC Barracks.\n\nThat's the signal from the next pod over. They're coming.\n\nOutside the door and up the access corridor, you hear the clatter of mag boots marching in double time. A half dozen of your neighbours flee through the back door. Moments later you hear a series of sharp cracks and screams - shocker rounds, you hope.\n\nYou've got a moment to act. What do you do?",
+    "zh": "“周、周、周易！”一个女人扯着嗓子喊道。你喉头一紧，停下了手里的活儿。挤在宿舍里的十来个短工也都停了手。就这么个地方，ASC 营房还管它叫“白银级经济公寓”。\n\n这是隔壁舱传来的暗号。他们来了。\n\n门外的通道里，磁力靴踏得咔咔响，脚步声又快又急。五六个邻居从后门夺路而逃。紧接着传来一连串尖厉的爆响，夹杂着几声惨叫。但愿打的只是电击弹。\n\n你还有片刻工夫。怎么办？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownVents",
+    "field": "strDesc",
+    "en": "You saw it coming. To be fair, so did everyone else; crackdowns are almost, but not quite, a regular occurrence in this neighborhood. But unlike everyone else, you did something about it.\n\nThe bolthole you prepared, an air vent in the side hull, opens without a hitch. You slither inside just as the first AyoSecs barge into the dorm.\n\n You watch as they subdue your dorm-mates. Hardly close friends, it nevertheless hurts to watch. Later, as contraband is piled for seizure and serially unlicensed workers are rounded up for transfer to the penal labor sector, you think one of them catches your eye. Yes, you're sure they do - they're looking at you, a bemused smile spreading across their bloody face. For a moment, you think they're about to sell you out.\n\n But instead, as rough hands pull them away, they wink.\n\n",
+    "zh": "你早料到会有这一天。平心而论，大伙儿都料到了。这一带的大搜捕就差没排进日程表了。只不过，只有你提前做了准备。\n\n你给自己留了条退路。侧舱壁上的通风口一拉就开，你刚钻进去，第一批阿尤提米瓦安保人员就闯进了宿舍。\n\n你眼睁睁看着室友们被制服。虽说没多深的交情，看着还是不好受。后来，违禁品被堆在一起等着没收，屡次无证上工的人也被赶到一处，准备押去劳改区。你觉得其中有个人好像跟你对上了眼。没错，千真万确，那人正望着你，血淋淋的脸上慢慢浮现出一丝错愕的笑意。有那么一瞬间，你以为自己要被供出来了。\n\n可就在几双粗暴的手把那人拽走时，对方却朝你眨了眨眼。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownBluff",
+    "field": "strDesc",
+    "en": "You can't run a grift without preparation. You can't pull one off without a little luck. Fortunately, today you have both.\n\nThere's a rumour going around that a bureau of AyoSec inserts plainclothes police into communities like this one. If they exist, they've covered their trail so far. With nothing else to go on, you spent three long nights painstakingly copying, modelling, and printing a fake security badge. It won't pass close inspection, but if it goes according to plan, it won't have to.\n\nAs the inspector reaches your position in the lineup, you make sure she catches sight of your badge, flat against your palm. You stare straight ahead. This is a confidence game. First one to blink loses.\n\nThe inspector gives you a long look, but when she rifles through your belongings, she doesn't react to what you have hidden in there.\n\n\"Your work visa is invalid,\" she says impassively. \"I'll let you off with a warning this time.\"\n\nShe moves on down the line. Two weeks later you see an Ayotimiwa deposit into the account you set up in the forged IDs name.\n\n",
+    "zh": "想行骗，事前得有准备。想骗成，还得有点运气。幸好今天你两样都占了。\n\n有传言说，阿尤提米瓦安保有个部门专往这种社区安插便衣。假如真有这么些人，那他们至今都藏得够好。你也没别的线索，足足熬了三个晚上，费尽心思临摹、建模、打印，做出一枚假警徽。这东西经不起细看，不过只要一切按计划走，就没人会细看。\n\n督察沿着队伍查到你跟前时，你让她瞥见了平贴在你掌心的警徽。你目不斜视。这戏靠的就是底气。谁先眨眼谁就输。\n\n督察盯了你好一会儿，可等她翻检你的家当时，对你藏在里头的东西连眉头都没动一下。\n\n“你的工作签证无效。”她面无表情地说，“这次就给个警告。”\n\n她接着往下查了。两个星期后，你用假身份开的账户里多了一笔钱。汇款人是阿尤提米瓦。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownNothingToHide",
+    "field": "strDesc",
+    "en": "You're on the straight and narrow. Your work visa is legal and valid. You aren't carrying any contraband, and your rent is paid up two weeks in advance.\n\nAs the AyoSec officers customarily rifle through your closet, one of them steps towards you and offers their card.\n\n \"Reach out if you ever see anything you shouldn't,\" they say.\n\nAlways nice to make a friend. Still, you think to yourself as the officers slam the door behind them, it'd be nice to find a berth with a quieter nightlife.\n\n",
+    "zh": "你一直规规矩矩过日子。工作签证合法有效，身上没有违禁品，连房租都预付了两个星期。\n\n阿尤提米瓦安保警员照例把你的衣柜翻了个底朝天。其中一人走到你跟前，递给你一张名片。\n\n“要是撞见什么不对劲的事，记得联系我。”\n\n交个朋友总是好事。可听着警员们出门时砰地摔上门，你心想，能找个夜里清静些的铺位就好了。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownFakeAPressureAlarm",
+    "field": "strDesc",
+    "en": "On some stations, hackers are monitored with the same vigilance as states seeking nuclear capabilities back on Old Earth. Do they have the technology needed to perform a cyberattack? Do they have the motivation? The skills, the opportunity, the support network?\n\nThis is a good example of why such precautions exist.\n\nIt's the work of ten tense seconds to isolate the corridor the AyoSecs are advancing down. It's three keystrokes to trigger a vacuum alarm. You hear the thuds as the bulkheads close, trapping them inside.\n\nBy the time the sysop can untangle the mess you leave behind, the raid will be neutered, by social embarrassment if nothing else. Some of your dorm-mates take advantage of the confusion to slip away, hopefully to a less-policed area of the station, if such a thing exists in the Barracks.",
+    "zh": "有些空间站盯防黑客的严密程度，堪比当年旧地球上对那些谋求核能力的国家的监视。他们有发动网络攻击所需的技术吗？有动机吗？本事、机会、接应的人呢？\n\n为什么要防得这么严？眼下就是个好例子。\n\n紧张的十秒钟过去，你隔离了阿尤提米瓦安保人员正在通过的那段走廊。再敲三下键，真空警报响了。只听几声闷响，隔舱门合拢，把他们关在了里面。\n\n等系统管理员理顺你留下的烂摊子，这场突袭就算没因别的缘故泡汤，光是丢人也够他们收队了。几个室友趁乱溜走了，但愿能在站里找个警察少点的地方。要是营房区真有这种地方的话。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownBeAHeroFail",
+    "field": "strDesc",
+    "en": "A few months back you bought a piece - it's a rough neighbourhood, and the black market likes it that way. It's not even an old world pistol. It's a damned crossbow, printed plastic with a couple of bolts so delicate you suspect they'll snap instead of launch.\n\nStill, it's a hundred foot-pounds of muzzle energy you wouldn't have otherwise.\n\nTo your surprise, the bolt doesn't break; instead, it punctures the armor of the first guy through the door. Later, you suspect that's why they were so hard on you with the boot, as you wait in line for the magistrate to hear your case, face still colourful with the bruises.\n\nIf crime doesn't pay, and heroism actively costs you, what is left? Anodyne, value-free work, it would seem.",
+    "zh": "几个月前，你给自己买了件家伙。这一带治安差，黑市商人巴不得一直这么乱。你连把旧世界的手枪都没买到，只买了把破弩。塑料打印的，附送两支弩箭，细得让你怀疑一扣扳机，箭就得先断成两截。\n\n好歹这一箭射出去也有一百英尺磅的劲头，总比赤手空拳强。\n\n没想到，箭没断，倒是把第一个冲进来的家伙的护甲射穿了。后来，你顶着一脸淤青排队等治安法官审案，琢磨着那帮人下脚那么狠，八成就是为了这个。\n\n干坏事捞不着好处，当英雄还得倒贴。那还能干什么呢？看来只好回去干那些不痛不痒、也谈不上好坏的活儿了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownBeAHeroSuccess",
+    "field": "strDesc",
+    "en": "A few months back, you bought a piece for just this occasion: a crossbow. A printed plastic deal. Not the most powerful or flashy weapon on station but you always figured it would do the job.\n\nThe first guy through the door is wearing body armor. You hold your fire, certain your bolts won't penetrate.\n\nThe next guy in is a ranking captain wearing nothing but dress blues. Must have wanted to look nice for the raid. You put a bolt in his chest and he crumpled to the ground behind a hundred foot-pounds of muzzle energy before drifting out into the hallway behind him.\n\nFrom there the entire raid goes south: the leaderless goons can't tell which way is up. You and your roommates manage to hold your own in the scrum, and you get out before any more shooting starts.\n\nOn your way down the hallway you snatch the officer's credentials, which will fetch a high price on the black market. He obviously won't be needing them anymore.\n\n",
+    "zh": "几个月前，你买了把弩，防的就是这一天。塑料打印的，论威力、论派头，在站里都排不上号。可你一直觉得它够用。\n\n头一个冲进来的家伙穿着防弹衣。你知道弩箭穿不透，忍住没射。\n\n跟在后头的是带队的上尉，身上就一套蓝色礼服。想必是为了这次突袭特意打扮过。你一箭正中他的胸口。足足一百英尺磅的劲头，他当场瘫倒，接着就往后飘进了走廊。\n\n带头的倒了，剩下那帮打手乱了阵脚，连哪边是上都分不清。你跟室友在混战中顶住了他们，赶在下一声枪响之前逃了出去。\n\n沿着走廊往外逃时，你顺手摸走了上尉的证件。放到黑市上，准能卖个好价钱。反正他是用不着了。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncHomeworldOKLGIntro",
+    "field": "strDesc",
+    "en": "The Ayotimiwa med-tech takes a glance at your chart, then at your body, then back at your chart. Immunosuppressed, low bone density, hypovolemic-standard condition for a young spacer on K-Leg station, born and raised as you were in the weak microgravity of a 33km asteroid.\n\nDoc says the insomnia is catching up with you. It's chronic around here, something likely caused by radiation and lack of sunlight. Your eyes work well enough for now, but they're still bad and they're getting worse.\n\nEighteen years old and rapidly approaching middle age. Your muscles are feeble by Mars standards. They wouldn't stand a chance on Earth.\n\nNo shit, you say. You're no Earther. And you never will be.\n\nA heart monitor beeps and then beeps again. The bored tech scribbles a few notes and grants your work permissions: healthy enough to strip hulls in The Boneyard, despite everything.\n\nFine with you. Closer to the ships, after all. And you're going to get one.\n\n",
+    "zh": "阿尤提米瓦的医务员瞧瞧病历，又瞧瞧你，再低头瞧瞧病历。免疫功能低下，骨密度偏低，血容量不足。像你这样生在一颗直径 33 公里的小行星上、在微弱重力中长大的 K-Leg 空间站年轻太空人，基本都这德行。\n\n大夫说，失眠的苦头你开始尝到了。这里的人常年受它折磨，可能跟辐射和晒不着太阳有关。你的眼睛眼下还算够用，不过视力本来就差，还在往坏里走。\n\n十八岁，正飞快地迈向中年。按火星人的标准，你的肌肉软弱无力。放到地球上，压根儿撑不住。\n\n废话，你说。你又不是地球人。这辈子也不会是。\n\n心脏监护仪嘀了一声，又嘀了一声。百无聊赖的医务员潦草记了几笔，批了你的上工许可。毛病虽多，这身子骨去废船场拆船壳还是够用的。\n\n你挺满意。毕竟离那些船又近了一点。迟早有一艘会是你的。\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncImprisoned",
+    "field": "strDesc",
+    "en": "The Azikiwe Brig is a sprawling subcompound on the far East wing of OKLG, a warren of dormitories-turned-prison barracks nestled with alarming proximity to the station's main reactor.\n\nIn fact, the jail facilities are intertwined with almost all of the station's most dangerous industrial zones: the cacophonous scrap sorting lines, the near-freezing morgue, the foul-smelling waste processing facility and the hot-house hydroponic grow op it fertilizes.\n\nIt's here where you do your time: compelled by Ayotimiwa to labor without wage among outcasts both meek and dangerous. Your work varies between long hours spent in the above facilities plus occasional stints on the excavation teams. There you crack deeper into the regolith of 1036 Ganymed, preparing for what you can only assume is the future expansion of the Brig itself.\n\nYou share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks that leave you ten inches between your nose and the brushed aluminum above it.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it...\n\n",
+    "zh": "阿齐基韦监狱占了 OKLG 东翼尽头好大一片地方。牢房都是宿舍改的，密密麻麻，活像座迷宫。挨着它的就是空间站的主反应堆，近得叫人心里发毛。\n\n其实，站里最危险的那几处厂房几乎都和监狱连在一起。废料分拣线吵得人快聋了，停尸房冷得快结冰了，废物处理厂臭气熏天。厂里沤出来的肥，正好拿去浇灌旁边热得像蒸笼的水培农场。\n\n你就在这儿服刑。跟你一块儿干活的都是些被社会抛弃的人，有老实巴交的，也有不好惹的。阿尤提米瓦逼着你们在这几处地方一干就是一整天，一分钱工钱也不给。偶尔你还会被派到挖掘队，往 1036 号小行星伽倪墨得的风化层深处凿。要问凿这么深干什么？你琢磨着，多半是为了扩建监狱。\n\n你和将近一百号人挤在一间宿舍里。床铺叠了三层，把大伙儿码得像一捆捆柴火。躺下后，鼻尖往上十英寸就是拉丝铝板。\n\n可就算在这种鬼地方，也能碰上些机会。你听到些风声，认识些人物，打了几场架，交了几个朋友。等到刑满，简直像活过了十几辈子，浑身的伤疤都能作证。\n\n再说了，还包吃包住。换个角度想，这一趟没准还挺值……\n\n"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckExAdd",
+    "field": "strTitle",
+    "en": "Adds all attractions to us",
+    "zh": "对所有人都可能产生好感"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckExAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] attraction to all people.",
+    "zh": "[us]对什么样的人都能动心。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckExAddPartner",
+    "field": "strTitle",
+    "en": "Adds an Ayotimiwa Partner to us",
+    "zh": "结识阿尤提米瓦的伴侣"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckExAddPartner",
+    "field": "strDesc",
+    "en": "[us] [gains] an Ayotimiwa Partner: [3rd].",
+    "zh": "[us]有了位来自阿尤提米瓦的伴侣：[3rd]。"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {"id":"VENC_SVL","en":"Sol Vermelho Lounge","zh":"索尔·韦尔梅略酒廊"},
+  {"id":"VENC_GRN","en":"$TEMPLATE","zh":"$TEMPLATE"},
+  {"id":"VORB|Aux","en":"Venus Orbital: Auxiliary Docking Port","zh":"金星轨道站：辅助对接港"},
+  {"id":"OKLG","en":"K-Leg: Port Azikiwe","zh":"K-Leg：阿齐基韦港"},
+  {"id":"OKLG_BIZ","en":"K-Leg: Azikiwe Commercial","zh":"K-Leg：阿齐基韦商业区"},
+  {"id":"OKLG_MES","en":"K-Leg: Old Emporium","zh":"K-Leg：老商场"},
+  {"id":"OKLG_RES","en":"K-Leg: Azikiwe Estates Transfer Station","zh":"K-Leg：阿齐基韦住宅区换乘站"},
+  {"id":"OKLG_UNK","en":"Location: Private","zh":"地点：私人区域"},
+  {"id":"OKLG_FLOT","en":"The Flotilla","zh":"船队"},
+  {"id":"OKLG_ATC","en":"OKLG ATC1","zh":"OKLG ATC1"},
+  {"id":"OKLG_SEC","en":"OKLG SEC","zh":"OKLG安保"},
+  {"id":"OKLG_NAV0","en":"OKLG NAV0","zh":"OKLG NAV0"}
+]

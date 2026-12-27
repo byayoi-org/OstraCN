@@ -1,0 +1,40 @@
+﻿OstraCN 简体中文汉化 · 随附第三方组件
+
+由月之神社同人社团开发维护的部分为汉化内容及配套插件。
+以下加载器及其依赖来自 BepInEx 的 Windows x64 发行包。安装时无需联网。
+各组件归原作者所有，随附的许可证原文及源码地址见下文。
+第三方 DLL 保持原样。下列许可证只适用于对应的上游组件。
+
+BepInEx 5.4.23.6
+文件    BepInEx.dll、BepInEx.Preloader.dll
+许可    MIT，见上级目录中的 BepInEx-LICENSE.txt
+源码    https://github.com/BepInEx/BepInEx/tree/v5.4.23.6
+发行    https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6
+原包    BepInEx_win_x64_5.4.23.6.zip
+原包 SHA-256    6C57A714A892EFB4E9E1FEF63D608A3391F30EC984031C465404E4EE381A0755
+
+Unity Doorstop 4.6.0
+文件    winhttp.dll
+许可    GNU LGPL 2.1，见 UnityDoorstop-LICENSE.txt
+源码    https://github.com/NeighTools/UnityDoorstop/tree/v4.6.0
+源码包  https://github.com/NeighTools/UnityDoorstop/archive/refs/tags/v4.6.0.tar.gz
+
+HarmonyX 2.9.0
+文件    0Harmony.dll
+许可    MIT，见 HarmonyX-LICENSE.txt
+源码    https://github.com/BepInEx/HarmonyX/tree/v2.9.0
+
+BepInEx.Harmony 2.0.0 与 HarmonyX 兼容组件
+文件    BepInEx.Harmony.dll、0Harmony20.dll、HarmonyXInterop.dll
+许可    MIT，见 BepInEx.Harmony-LICENSE.txt
+源码    https://github.com/BepInEx/BepInEx.Harmony/tree/d4cdcb4cdeac14a0b77012165f5f5a9f5032a9fa
+
+Mono.Cecil 0.10.4
+文件    Mono.Cecil.dll、Mono.Cecil.Mdb.dll、Mono.Cecil.Pdb.dll、Mono.Cecil.Rocks.dll
+许可    MIT，见 Mono.Cecil-LICENSE.txt
+源码    https://github.com/jbevain/cecil/tree/0.10.4
+
+MonoMod 22.01.29.01
+文件    MonoMod.RuntimeDetour.dll、MonoMod.Utils.dll
+许可    MIT，见 MonoMod-LICENSE.txt
+源码    https://github.com/MonoMod/MonoMod/tree/v22.01.29.01

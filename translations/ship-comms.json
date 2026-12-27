@@ -1,0 +1,2305 @@
+[
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUnDockAI",
+    "field": "strTitle",
+    "en": "Request undocking clearance",
+    "zh": "申请离港"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUnDockAI",
+    "field": "strDesc",
+    "en": "[us-regID] ready for departure, requesting undocking clearance.",
+    "zh": "[us-regID]已准备好离港，申请脱离对接许可。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUnDock",
+    "field": "strTitle",
+    "en": "Request undocking clearance",
+    "zh": "申请离港"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUnDock",
+    "field": "strDesc",
+    "en": "[us-regID] ready for departure, requesting undocking clearance.",
+    "zh": "[us-regID]已准备好离港，申请脱离对接许可。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGoodDay",
+    "field": "strTitle",
+    "en": "Undocking clearance granted, good day",
+    "zh": "准许脱离对接，祝旅途愉快"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGoodDay",
+    "field": "strDesc",
+    "en": "Cleared for takeoff [them-shipfriendly]. Have a safe flight.",
+    "zh": "[them-shipfriendly]，准许离港。祝一路平安。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGoodDayAI",
+    "field": "strTitle",
+    "en": "Undocking clearance granted, good day",
+    "zh": "准许脱离对接，祝旅途愉快"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGoodDayAI",
+    "field": "strDesc",
+    "en": "Cleared for takeoff [them-shipfriendly]. Have a safe flight.",
+    "zh": "[them-shipfriendly]，准许离港。祝一路平安。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowStraightOut",
+    "field": "strTitle",
+    "en": "Undocking clearance granted, head out",
+    "zh": "准许脱离对接，直线驶出"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowStraightOut",
+    "field": "strDesc",
+    "en": "Cleared for takeoff [them-shipfriendly] flying straight out.",
+    "zh": "[them-shipfriendly]，准许离港，请直线驶出。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowStraightOutAI",
+    "field": "strTitle",
+    "en": "Undocking clearance granted, head out",
+    "zh": "准许脱离对接，直线驶出"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowStraightOutAI",
+    "field": "strDesc",
+    "en": "Cleared for takeoff [them-shipfriendly] flying straight out.",
+    "zh": "[them-shipfriendly]，准许离港，请直线驶出。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGranted",
+    "field": "strTitle",
+    "en": "Docking clearance granted",
+    "zh": "已获脱离对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGranted",
+    "field": "strDesc",
+    "en": "Clearance granted for [them-regID].",
+    "zh": "准许[them-regID]离港。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGrantedAI",
+    "field": "strTitle",
+    "en": "Docking clearance granted",
+    "zh": "已获脱离对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowGrantedAI",
+    "field": "strDesc",
+    "en": "Clearance granted for [them-regID].",
+    "zh": "准许[them-regID]离港。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllow",
+    "field": "strTitle",
+    "en": "Undocking clearance granted",
+    "zh": "已获脱离对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllow",
+    "field": "strDesc",
+    "en": "Cleared for takeoff for [them-regID].",
+    "zh": "准许[them-regID]离港。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowAI",
+    "field": "strTitle",
+    "en": "Undocking clearance granted",
+    "zh": "已获脱离对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowAI",
+    "field": "strDesc",
+    "en": "Cleared for takeoff for [them-regID].",
+    "zh": "准许[them-regID]离港。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockDeny",
+    "field": "strTitle",
+    "en": "Dock Deny",
+    "zh": "拒绝脱离对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockDeny",
+    "field": "strDesc",
+    "en": "[us-regID] denies [them-regID] undocking.",
+    "zh": "[us-regID]拒绝[them-regID]脱离对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockDenyUnpaidFee",
+    "field": "strTitle",
+    "en": "Undocking Denied - Fees",
+    "zh": "无法脱离对接，费用未结清"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockDenyUnpaidFee",
+    "field": "strDesc",
+    "en": "Undocking clearance denied due to unpaid fees. Please use the nearest refueling kiosk or your FUNDS UI (click your money total) to pay fees.",
+    "zh": "费用尚未结清，暂不准许脱离对接。请前往最近的燃料终端缴费，或点击资金总额，打开资金界面（FUNDS）缴费。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStart",
+    "field": "strTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStart",
+    "field": "strDesc",
+    "en": "<Configuring Docking Procedure>",
+    "zh": "<正在配置对接程序>"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStartAllow",
+    "field": "strTitle",
+    "en": "Sending Options",
+    "zh": "正在发送选项"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStartAllow",
+    "field": "strDesc",
+    "en": "<Handshake received>",
+    "zh": "<已收到握手信号>"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockToggleOwnDock[DOCKID]",
+    "field": "strTitle",
+    "en": "Active Port: [DOCKID]",
+    "zh": "当前对接口：[DOCKID]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockToggleOwnDock[DOCKID]",
+    "field": "strDesc",
+    "en": "Updating docking port.",
+    "zh": "正在更新对接口。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockToggleOwnDockForced[DOCKID]",
+    "field": "strTitle",
+    "en": "Active Port: [DOCKID]",
+    "zh": "当前对接口：[DOCKID]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockToggleOwnDockForced[DOCKID]",
+    "field": "strDesc",
+    "en": "Updating docking port.",
+    "zh": "正在更新对接口。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelectAllow",
+    "field": "strTitle",
+    "en": "Select Port",
+    "zh": "选择对接口"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelectAllow",
+    "field": "strDesc",
+    "en": "[them-regID], please choose a docking port.",
+    "zh": "[them-regID]，请选择对接口。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPProceedToDocking",
+    "field": "strTitle",
+    "en": "Init Docking",
+    "zh": "开始对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPProceedToDocking",
+    "field": "strDesc",
+    "en": "[them-shipfriendly], ready to proceed",
+    "zh": "[them-shipfriendly]，已准备就绪，可以继续"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStartForced",
+    "field": "strTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStartForced",
+    "field": "strDesc",
+    "en": "<Configuring Docking Procedure>",
+    "zh": "<正在配置对接程序>"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockingStartAllowForced",
+    "field": "strTitle",
+    "en": "Sending Options",
+    "zh": "正在发送选项"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelectForced",
+    "field": "strTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelectForced",
+    "field": "strDesc",
+    "en": "[them-shipfriendly], ready to proceed",
+    "zh": "[them-shipfriendly]，已准备就绪，可以继续"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "STATIONMultiDockingStart",
+    "field": "strTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "STATIONMultiDockingStart",
+    "field": "strDesc",
+    "en": "<Configuring Docking Procedure>",
+    "zh": "<正在配置对接程序>"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "STATIONMultiDockingStartAllow",
+    "field": "strTitle",
+    "en": "Request Dock",
+    "zh": "请求对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "STATIONMultiDockingStartAllow",
+    "field": "strDesc",
+    "en": "Roger [them-regID], please choose a docking facility.",
+    "zh": "收到，[them-regID]，请选择对接设施。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelect",
+    "field": "strTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelect",
+    "field": "strDesc",
+    "en": "[them-shipfriendly], ready to proceed",
+    "zh": "[them-shipfriendly]，已准备就绪，可以继续"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPMultiDockSelectForcedAllow",
+    "field": "strTitle",
+    "en": "Select Port",
+    "zh": "选择对接口"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDock",
+    "field": "strTitle",
+    "en": "Request docking clearance",
+    "zh": "申请对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDock",
+    "field": "strDesc",
+    "en": "[them-shipfriendly] this is [us-shipfriendly] requesting clearance for close approach and docking.",
+    "zh": "[them-shipfriendly]，这里是[us-shipfriendly]，申请靠近并对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "PASSDockWithVLA01",
+    "field": "strTitle",
+    "en": "PASS can dock with VLA01",
+    "zh": "PASS 可与 VLA01 对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "PASSDockWithVLA01",
+    "field": "strDesc",
+    "en": "PASS can dock with VLA01.",
+    "zh": "PASS 可与 VLA01 对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "PASSDockWithCOHO",
+    "field": "strTitle",
+    "en": "PASS can dock with COHO",
+    "zh": "PASS 可与 COHO 对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "PASSDockWithCOHO",
+    "field": "strDesc",
+    "en": "PASS can dock with COHO.",
+    "zh": "PASS 可与 COHO 对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAI",
+    "field": "strTitle",
+    "en": "Request docking clearance",
+    "zh": "申请对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAI",
+    "field": "strDesc",
+    "en": "[them-shipfriendly] this is [us-shipfriendly] requesting clearance for close approach and docking.",
+    "zh": "[them-shipfriendly]，这里是[us-shipfriendly]，申请靠近并对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAIWStation",
+    "field": "strTitle",
+    "en": "Request docking clearance",
+    "zh": "申请对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAIWStation",
+    "field": "strDesc",
+    "en": "[them-shipfriendly] this is [us-shipfriendly] requesting clearance for close approach and docking.",
+    "zh": "[them-shipfriendly]，这里是[us-shipfriendly]，申请靠近并对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipAllow",
+    "field": "strTitle",
+    "en": "Docking clearance granted by ship",
+    "zh": "对方飞船已批准对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipAllow",
+    "field": "strDesc",
+    "en": "Greetings Captain [them-captain]. Docking clearance granted. Verified contact onboard.",
+    "zh": "你好，[them-captain]船长。准许对接。已确认联系人在船上。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipRequestedHelpAllow",
+    "field": "strTitle",
+    "en": "Docking clearance granted by ship",
+    "zh": "对方飞船已批准对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipRequestedHelpAllow",
+    "field": "strDesc",
+    "en": "Greetings Captain [them-captain]. Docking clearance granted.",
+    "zh": "你好，[them-captain]船长。准许对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDeny",
+    "field": "strTitle",
+    "en": "Docking clearance denied by ship",
+    "zh": "对方飞船拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDeny",
+    "field": "strDesc",
+    "en": "Negative [them-shipfriendly]. You are not cleared for close approach. Change your vector.",
+    "zh": "拒绝，[them-shipfriendly]。你方未获准靠近，请改变航向。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyVLA01",
+    "field": "strTitle",
+    "en": "Docking clearance denied by ship",
+    "zh": "对方飞船拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyVLA01",
+    "field": "strDesc",
+    "en": "Negative [them-shipfriendly]. You are not cleared for close approach. Docking facilities are offline at this time. Manual override required at loading area service dock.",
+    "zh": "拒绝，[them-shipfriendly]。你方未获准靠近。对接设施目前离线，需前往装卸区的作业泊位手动接管。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyDoesNotFit",
+    "field": "strTitle",
+    "en": "Docking clearance denied. No space",
+    "zh": "对接请求遭拒，空间不足"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyDoesNotFit",
+    "field": "strDesc",
+    "en": "Negative [them-captain]. Your ship does not fit at our docking facility",
+    "zh": "拒绝，[them-captain]船长。我们的对接设施容不下你的飞船"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyDoesNotFitForced",
+    "field": "strTitle",
+    "en": "Docking blocked. No space",
+    "zh": "无法对接，空间不足"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyDoesNotFitForced",
+    "field": "strDesc",
+    "en": "Docking not possible! Ship does not fit at any docking ports",
+    "zh": "无法对接！所有对接口都容不下这艘飞船"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyFriend",
+    "field": "strTitle",
+    "en": "Docking clearance denied by friendly ship",
+    "zh": "友方飞船拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyFriend",
+    "field": "strDesc",
+    "en": "Sorry friend. As much as I'd love to see your face on the [us-shipfriendly], it's a negative. You are not cleared.",
+    "zh": "抱歉了，朋友。虽说我也挺想在[us-shipfriendly]上见到你，可这次真不行。不能让你对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyEnemy",
+    "field": "strTitle",
+    "en": "Docking clearance denied by friendly ship",
+    "zh": "敌方飞船拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithShipDenyEnemy",
+    "field": "strDesc",
+    "en": "I'll be damned if I'm going to let the [them-shipfriendly] touch my precious ship. You are not cleared, Captain [them-captain]. Change your vector immediately.",
+    "zh": "想让[them-shipfriendly]碰我这艘宝贝船？门都没有。[them-captain]船长，我不准你对接。立刻改变航向。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithStationDenyEnemy",
+    "field": "strTitle",
+    "en": "Docking clearance denied by station",
+    "zh": "空间站拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockWithStationDenyEnemy",
+    "field": "strDesc",
+    "en": "Get lost!",
+    "zh": "滚开！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllow",
+    "field": "strTitle",
+    "en": "Docking clearance granted",
+    "zh": "已获对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllow",
+    "field": "strDesc",
+    "en": "Affirmative [them-shipfriendly]. We have your speed and vector. You are cleared for close approach and dock. Confirm guidance and begin RCS maneuvers.",
+    "zh": "收到，[them-shipfriendly]。已确认你方航速和航向。准许靠近并对接。请确认引导信息，开始 RCS 机动。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowGig",
+    "field": "strTitle",
+    "en": "Docking clearance granted, Gig target",
+    "zh": "零工目标已批准对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowGig",
+    "field": "strDesc",
+    "en": "Affirmative [them-regID]. We are expecting your arrival.",
+    "zh": "准许，[them-regID]。我们正等着你来。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowFriend",
+    "field": "strTitle",
+    "en": "Docking clearance granted for Friend",
+    "zh": "准许好友对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowFriend",
+    "field": "strDesc",
+    "en": "Hey there old friend. Anything for Captain [them-captain]. Got your speed here and you're clear for approach. Don't bust my ring on the way in.",
+    "zh": "嘿，老朋友！[them-captain]船长开口，什么都好说。看见你的航速了，靠过来吧。进来的时候可别撞坏我的对接环。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowEnemy",
+    "field": "strTitle",
+    "en": "Docking clearance granted for Enemy",
+    "zh": "准许敌方对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowEnemy",
+    "field": "strDesc",
+    "en": "Can't say I'm happy to see you Captain [them-captain]. But if you insist on sullying my ship with your presence, you're clear for docking.",
+    "zh": "[them-captain]船长，见到你我可高兴不起来。既然你非得上来脏了我的船，那就准你对接吧。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowWelcome",
+    "field": "strTitle",
+    "en": "Docking clearance was granted by station",
+    "zh": "空间站已批准对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowWelcome",
+    "field": "strDesc",
+    "en": "Affirmative [them-shipfriendly]. We have your speed and vector. You are cleared for close approach and dock. Confirm guidance and begin RCS maneuver.",
+    "zh": "收到，[them-shipfriendly]。已确认你方航速和航向。准许靠近并对接。请确认引导信息，开始 RCS 机动。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowNPC",
+    "field": "strTitle",
+    "en": "Docking clearance granted",
+    "zh": "已获对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockAllowNPC",
+    "field": "strDesc",
+    "en": "Affirmative [them-shipfriendly]. We have your speed and vector. You are cleared for close approach and dock. Confirm guidance and begin RCS maneuvers.",
+    "zh": "收到，[them-shipfriendly]。已确认你方航速和航向。准许靠近并对接。请确认引导信息，开始 RCS 机动。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyNoEmptyDockingPort",
+    "field": "strTitle",
+    "en": "Dock Deny because of blocked docking port",
+    "zh": "对接请求遭拒，对接口被占用"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyNoEmptyDockingPort",
+    "field": "strDesc",
+    "en": "Negative [them-captain]. No available docking ports. Come back later or use PASS.",
+    "zh": "拒绝，[them-captain]船长。没有空闲对接口。请稍后再来，或使用 PASS 渡船服务。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyRange",
+    "field": "strTitle",
+    "en": "Dock Deny because of range",
+    "zh": "对接请求遭拒，距离过远"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyRange",
+    "field": "strDesc",
+    "en": "[them-regID] you are too far away, docking denied.",
+    "zh": "[them-regID]，你方距离过远，不准对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDeny",
+    "field": "strTitle",
+    "en": "Dock Deny",
+    "zh": "拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDeny",
+    "field": "strDesc",
+    "en": "Negative [them-shipfriendly], you are not clear for docking.",
+    "zh": "拒绝，[them-shipfriendly]，你方未获对接许可。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyFriend",
+    "field": "strTitle",
+    "en": "Dock Deny",
+    "zh": "拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyFriend",
+    "field": "strDesc",
+    "en": "Sorry friend. As much as I'd love to see your face on the [us-shipfriendly], it's a negative. You are not cleared.",
+    "zh": "抱歉了，朋友。虽说我也挺想在[us-shipfriendly]上见到你，可这次真不行。不能让你对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyEnemy",
+    "field": "strTitle",
+    "en": "Dock Deny",
+    "zh": "拒绝对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyEnemy",
+    "field": "strDesc",
+    "en": "I'll be damned if I'm going to let the [them-shipfriendly] touch my precious ship. You are not cleared, Captain [them-captain]. Change your vector immediately.",
+    "zh": "想让[them-shipfriendly]碰我这艘宝贝船？门都没有。[them-captain]船长，我不准你对接。立刻改变航向。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockWithPenalty",
+    "field": "strTitle",
+    "en": "Initiate Unauthorized Docking Procedure",
+    "zh": "启动未经授权的对接程序"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockWithPenalty",
+    "field": "strDesc",
+    "en": "Be advised [them-shipfriendly] we are initiating maneuvers for a forced dock.",
+    "zh": "[them-shipfriendly]请注意，本船正在机动，准备强行对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDock",
+    "field": "strTitle",
+    "en": "Initiate Forced Docking Procedure",
+    "zh": "启动强行对接程序"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDock",
+    "field": "strDesc",
+    "en": "Be advised [them-shipfriendly] we are initiating maneuvers for a forced dock.",
+    "zh": "[them-shipfriendly]请注意，本船正在机动，准备强行对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockDenyRange",
+    "field": "strTitle",
+    "en": "Force Dock Deny because of Range",
+    "zh": "无法强行对接，距离过远"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockDenyRange",
+    "field": "strDesc",
+    "en": "CODE 6700: Target out of range. Retry within 5km.",
+    "zh": "代码 6700：目标超出范围。请在 5km 以内重试。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockDenyNoEmptyDockingPort",
+    "field": "strTitle",
+    "en": "Force Dock Deny because of blocked docking port",
+    "zh": "无法强行对接，对接口被占用"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockDenyNoEmptyDockingPort",
+    "field": "strDesc",
+    "en": "CODE 7300: Target has no empty docking port.",
+    "zh": "代码 7300：目标没有空闲对接口。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyPortDoesNotFit",
+    "field": "strTitle",
+    "en": "Deny ship active port doesn't fit",
+    "zh": "无法对接，当前对接口不匹配"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDockDenyPortDoesNotFit",
+    "field": "strDesc",
+    "en": "CODE 7400: Ship's active port does not fit at target port",
+    "zh": "代码 7400：本船当前对接口与目标对接口不匹配"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockAllow",
+    "field": "strTitle",
+    "en": "Force Dock Allowed",
+    "zh": "可强行对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockAllow",
+    "field": "strDesc",
+    "en": "Captain [them-captain] change your vector, you are unauthorized. I repeat you are not cleared for close approach or dock.",
+    "zh": "[them-captain]船长，请改变航向，你方未经授权。重复一遍，你方未获准靠近或对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockAllowLEO",
+    "field": "strTitle",
+    "en": "Force Dock Allowed LEO",
+    "zh": "可强行对接执法船（LEO）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockAllowLEO",
+    "field": "strDesc",
+    "en": "You are unauthorized, Captain [them-captain]. This is a law enforcement vessel. Avoid close approach or prepare to face the consequences.",
+    "zh": "[them-captain]船长，你方未经授权。这里是执法船。切勿靠近，否则后果自负。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockNoPilot",
+    "field": "strTitle",
+    "en": "Initiate Uncontrolled Docking Procedure",
+    "zh": "启动与无人操控飞船的对接程序"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockNoPilot",
+    "field": "strDesc",
+    "en": "Setting docking guidance to uncontrolled vessel.",
+    "zh": "正在将对接引导目标设为无人操控的飞船。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceDockAllowNoPilot",
+    "field": "strTitle",
+    "en": "Force Dock Allowed",
+    "zh": "可强行对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceUnDockNoPilot",
+    "field": "strTitle",
+    "en": "Undock",
+    "zh": "脱离对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceUnDockNoPilot",
+    "field": "strDesc",
+    "en": "[us-shipfriendly] announcing undocking procedure from uncontrolled vessel [them-shipfriendly].",
+    "zh": "[us-shipfriendly]通报，本船即将与无人操控的飞船[them-shipfriendly]脱离对接。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPUndockAllowNoPilot",
+    "field": "strTitle",
+    "en": "Undocking clearance granted",
+    "zh": "已获脱离对接许可"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceUnDock",
+    "field": "strTitle",
+    "en": "Undock",
+    "zh": "脱离对接"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPForceUnDock",
+    "field": "strDesc",
+    "en": "[us-regID] ready for departure, requesting undocking clearance.",
+    "zh": "[us-regID]已准备好离港，申请脱离对接许可。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailMaster",
+    "field": "strTitle",
+    "en": "Hail Them",
+    "zh": "呼叫对方"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailMaster",
+    "field": "strDesc",
+    "en": "[us-regID] hails [them-regID].",
+    "zh": "[us-regID]呼叫[them-regID]。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailBlank",
+    "field": "strTitle",
+    "en": "Hail Them",
+    "zh": "呼叫对方"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailBlank",
+    "field": "strDesc",
+    "en": "[us-regID] hails [them-regID]",
+    "zh": "[us-regID]呼叫[them-regID]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHail",
+    "field": "strTitle",
+    "en": "Hail Them List",
+    "zh": "呼叫方式列表"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHail",
+    "field": "strDesc",
+    "en": "Hail Them List",
+    "zh": "呼叫方式列表"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailBlankNoAck",
+    "field": "strTitle",
+    "en": "Hail Them",
+    "zh": "呼叫对方"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailBlankNoAck",
+    "field": "strDesc",
+    "en": "CODE 7451: Target unresponsive.",
+    "zh": "代码 7451：目标无应答。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailCheerful",
+    "field": "strTitle",
+    "en": "Hail Them",
+    "zh": "呼叫对方"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailCheerful",
+    "field": "strDesc",
+    "en": "Howdy [them-captain].",
+    "zh": "嗨，[them-captain]船长。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailNeutral",
+    "field": "strTitle",
+    "en": "Hail Them",
+    "zh": "呼叫对方"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailNeutral",
+    "field": "strDesc",
+    "en": "[us-regID] hails [them-shipfriendly].",
+    "zh": "[us-regID]呼叫[them-shipfriendly]。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailMinimal",
+    "field": "strTitle",
+    "en": "Hail Them",
+    "zh": "呼叫对方"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailMinimal",
+    "field": "strDesc",
+    "en": "...click...",
+    "zh": "……咔哒……"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowList",
+    "field": "strTitle",
+    "en": "Hail Allow List",
+    "zh": "呼叫应答列表"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowList",
+    "field": "strDesc",
+    "en": "Hail allow list",
+    "zh": "呼叫应答列表"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllow",
+    "field": "strTitle",
+    "en": "Hail Allow",
+    "zh": "接听呼叫"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllow",
+    "field": "strDesc",
+    "en": "[us-regID] accepts the hail and opens a channel to [them-regID].",
+    "zh": "[us-regID]接听了呼叫，与[them-regID]建立了通信。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowTarget",
+    "field": "strTitle",
+    "en": "Hail Allow Targeted",
+    "zh": "接听呼叫（被锁定）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowTarget",
+    "field": "strDesc",
+    "en": "Why are you target locking us?",
+    "zh": "你们为什么要锁定我们？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowClose",
+    "field": "strTitle",
+    "en": "Hail Allow Close",
+    "zh": "接听呼叫（亲近）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowClose",
+    "field": "strDesc",
+    "en": "Hey [them-friendly], how's it going?",
+    "zh": "嘿，[them-shipfriendly]，最近怎么样？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowEnemy",
+    "field": "strTitle",
+    "en": "Hail Allow Enemy",
+    "zh": "接听呼叫（敌对）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowEnemy",
+    "field": "strDesc",
+    "en": "Sigh. What do you want?",
+    "zh": "唉。你又想干什么？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowLikes",
+    "field": "strTitle",
+    "en": "Hail Allow Likes",
+    "zh": "接听呼叫（有好感）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowLikes",
+    "field": "strDesc",
+    "en": "Good to see you, [them-regID].",
+    "zh": "很高兴见到你，[them-regID]。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowDislikes",
+    "field": "strTitle",
+    "en": "Hail Allow Likes",
+    "zh": "接听呼叫（反感）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowDislikes",
+    "field": "strDesc",
+    "en": "This better be good.",
+    "zh": "你最好真有要紧事。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowAltruismBad",
+    "field": "strTitle",
+    "en": "Hail Allow Alt Bad",
+    "zh": "接听呼叫（利他心低）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowAltruismBad",
+    "field": "strDesc",
+    "en": "How can I help you?",
+    "zh": "有什么能帮你的吗？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowAltruismGood",
+    "field": "strTitle",
+    "en": "Hail Allow Alt Good",
+    "zh": "接听呼叫（利他心高）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowAltruismGood",
+    "field": "strDesc",
+    "en": "Another captain in need?",
+    "zh": "又有船长需要帮忙？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowPrivacyBad",
+    "field": "strTitle",
+    "en": "Hail Allow Priv Bad",
+    "zh": "接听呼叫（隐私不足）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowPrivacyBad",
+    "field": "strDesc",
+    "en": "What.",
+    "zh": "什么事。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowPrivacyGood",
+    "field": "strTitle",
+    "en": "Hail Allow Priv Good",
+    "zh": "接听呼叫（隐私充足）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowPrivacyGood",
+    "field": "strDesc",
+    "en": "To whom do I have the pleasure of speaking today?",
+    "zh": "今天是哪位贵客赏脸来电？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowSecurityBad",
+    "field": "strTitle",
+    "en": "Hail Allow Sec Bad",
+    "zh": "接听呼叫（安全感低）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowSecurityBad",
+    "field": "strDesc",
+    "en": "W-what is it?",
+    "zh": "出、出什么事了？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowSecurityGood",
+    "field": "strTitle",
+    "en": "Hail Allow Sec Good",
+    "zh": "接听呼叫（安全感高）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowSecurityGood",
+    "field": "strDesc",
+    "en": "What have we here?",
+    "zh": "哟，瞧瞧这是谁？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowLEOWantedOKLG",
+    "field": "strTitle",
+    "en": "Hail Allow Wanted OKLG",
+    "zh": "接听呼叫（遭 OKLG 通缉）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowLEOWantedOKLG",
+    "field": "strDesc",
+    "en": "Warning, [them-regID], you are wanted in OKLG space.",
+    "zh": "警告，[them-regID]，你方在 OKLG 辖区内被通缉。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowLEOWantedVenus",
+    "field": "strTitle",
+    "en": "Hail Allow Wanted Venus",
+    "zh": "接听呼叫（遭金星通缉）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailAllowLEOWantedVenus",
+    "field": "strDesc",
+    "en": "Warning, [them-regID], you are wanted in Venus space.",
+    "zh": "警告，[them-regID]，你方在金星辖区内被通缉。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoPrepareBoarding",
+    "field": "strTitle",
+    "en": "Leo prepare boarding",
+    "zh": "执法船准备登船检查"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoPrepareBoarding",
+    "field": "strDesc",
+    "en": "Prepare to be boarded for inspection.",
+    "zh": "请准备接受登船检查。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoUndock",
+    "field": "strTitle",
+    "en": "Leo undock for boarding",
+    "zh": "执法船要求脱离对接以便登船"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoUndock",
+    "field": "strDesc",
+    "en": "Undock your vessel, stand off, and prepare to be boarded.",
+    "zh": "请解除对接，驶离泊位，准备接受登船检查。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoLicenseDivert",
+    "field": "strTitle",
+    "en": "Leo license ok",
+    "zh": "执法船确认许可有效"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoLicenseDivert",
+    "field": "strDesc",
+    "en": "Your transponder's salvage permit appears to be in good order. Have a good day, citizen.",
+    "zh": "你方应答器中的回收许可有效。祝你今天愉快，公民。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoFined",
+    "field": "strTitle",
+    "en": "Leo fine",
+    "zh": "执法船开出罚单"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeoFined",
+    "field": "strDesc",
+    "en": "Failure to comply, a warrant was issued for your arrest.",
+    "zh": "因你方拒不配合，现已对你签发逮捕令。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPCorrectingCourse",
+    "field": "strTitle",
+    "en": "CorrectingCourse",
+    "zh": "正在修正航向"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPCorrectingCourse",
+    "field": "strDesc",
+    "en": "[us-regID] correcting course.",
+    "zh": "[us-regID]正在修正航向。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPCopyCourseCorrection",
+    "field": "strTitle",
+    "en": "Copy",
+    "zh": "收到"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPCopyCourseCorrection",
+    "field": "strDesc",
+    "en": "[them-regID] Copy, proceed on new vector",
+    "zh": "[them-regID]，收到，按新航向前进"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSetCourseForAssistance",
+    "field": "strTitle",
+    "en": "Leo",
+    "zh": "执法船"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSetCourseForAssistance",
+    "field": "strDesc",
+    "en": "[them] set course to submitted coordinates and inspect ship [3rd]",
+    "zh": "[them]，请前往指定坐标，检查飞船[3rd]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAffirmativeAssistance",
+    "field": "strTitle",
+    "en": "Affirmative",
+    "zh": "确认"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAffirmativeAssistance",
+    "field": "strDesc",
+    "en": "Affirmative! Heading out.",
+    "zh": "收到！这就出发。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSetCourseForPickup",
+    "field": "strTitle",
+    "en": "Hauler",
+    "zh": "运输船"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSetCourseForPickup",
+    "field": "strDesc",
+    "en": "[them-regID] set course to submitted coordinates and retrieve ship [3rd-regID].",
+    "zh": "[them-regID]，请前往指定坐标，带回飞船[3rd-regID]。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHaulerTargetNotReachable",
+    "field": "strTitle",
+    "en": "Hauler",
+    "zh": "运输船"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHaulerTargetNotReachable",
+    "field": "strDesc",
+    "en": "Correction, [them-regID], assistance canceled, no ship with sufficient range is on standby.",
+    "zh": "更正，[them-regID]，支援已取消。待命船只的航程都不足以抵达你方位置。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAskRaceStatus",
+    "field": "strTitle",
+    "en": "RACING",
+    "zh": "竞速"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAskRaceStatus",
+    "field": "strDesc",
+    "en": "[us-regID] to [them-regID], requesting League options.",
+    "zh": "[us-regID]呼叫[them-regID]，请求查看联赛选项。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceNotRegistered",
+    "field": "strTitle",
+    "en": "Not registered",
+    "zh": "尚未报名"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceNotRegistered",
+    "field": "strDesc",
+    "en": "[them-regID] you are not registered for any racing leagues. Please visit a racing kiosk to register.",
+    "zh": "[them-regID]，你尚未报名参加任何竞速联赛。请前往竞速终端报名。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceSelection",
+    "field": "strTitle",
+    "en": "Select an option",
+    "zh": "选择一项"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceSelection",
+    "field": "strDesc",
+    "en": "Select an option.",
+    "zh": "请选择一项。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceCancel",
+    "field": "strTitle",
+    "en": "End session",
+    "zh": "结束本场"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceCancel",
+    "field": "strDesc",
+    "en": "[them-regID], end the session, I'm done here.",
+    "zh": "[them-regID]，我这边完事了，结束这场吧。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceCancelAllow",
+    "field": "strTitle",
+    "en": "Ending session",
+    "zh": "正在结束本场"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRaceCancelAllow",
+    "field": "strDesc",
+    "en": "Roger that [them-regID], transmitting results to Confederação Encantadense de Aeroespaciais.",
+    "zh": "收到，[them-regID]，正在将成绩传送给恩坎塔多航空航天联合会。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartPractice",
+    "field": "strTitle",
+    "en": "Start practice",
+    "zh": "开始练习"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartPractice",
+    "field": "strDesc",
+    "en": "Start a practice session.",
+    "zh": "开始一场练习。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartRace",
+    "field": "strTitle",
+    "en": "Start race",
+    "zh": "开始比赛"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartRace",
+    "field": "strDesc",
+    "en": "Start the race.",
+    "zh": "开始比赛。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartPracticeAllow",
+    "field": "strTitle",
+    "en": "Acknowledged",
+    "zh": "已收到"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartPracticeAllow",
+    "field": "strDesc",
+    "en": "[them-regID] practice request acknowledged! Sending waypoint data to your NAV now. Cross the starting line to begin the session.",
+    "zh": "[them-regID]，已收到练习申请！正在向你的导航台（NAV）发送航点数据。越过起跑线即开始练习。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartRacAllow",
+    "field": "strTitle",
+    "en": "Acknowledged",
+    "zh": "已收到"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStartRacAllow",
+    "field": "strDesc",
+    "en": "[them-regID] Acknowledged! Sending waypoint data to your NAV now. Cross the starting line to begin the race.",
+    "zh": "[them-regID]，收到！正在向你的导航台（NAV）发送航点数据。越过起跑线即开始比赛。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeagueFinished",
+    "field": "strTitle",
+    "en": "Can't do that",
+    "zh": "无法执行"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPLeagueFinished",
+    "field": "strDesc",
+    "en": "[them-regID], your league has finished, visit the Race Kiosk to see more details.",
+    "zh": "[them-regID]，你的联赛已经结束。请前往竞速终端查看详情。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosThreatApproaching",
+    "field": "strTitle",
+    "en": "SOS Threat Approaching",
+    "zh": "SOS 求救（威胁逼近）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosThreatApproaching",
+    "field": "strDesc",
+    "en": "[us] threat approaching, requesting defensive support.",
+    "zh": "[us]报告，有威胁正在逼近，请求防卫支援。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSOSDispatchLEO",
+    "field": "strTitle",
+    "en": "Acknowledged",
+    "zh": "已收到"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSOSDispatchLEO",
+    "field": "strDesc",
+    "en": "[them] Acknowledged! Sending assistance!",
+    "zh": "[them]，收到！正在派人支援！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosStranded",
+    "field": "strTitle",
+    "en": "SOS Out of fuel",
+    "zh": "SOS 求救（燃料耗尽）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosStranded",
+    "field": "strDesc",
+    "en": "[us-regID] out of fuel, requesting assistance.",
+    "zh": "[us-regID]燃料耗尽，请求支援。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayer",
+    "field": "strTitle",
+    "en": "SOS Out of fuel",
+    "zh": "SOS 求救（燃料耗尽）"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayer",
+    "field": "strDesc",
+    "en": "I ran out of fuel. Since you are close by, can you help me out?",
+    "zh": "我的燃料用光了。你就在附近，能帮我一把吗？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPWarnBeforeCombat",
+    "field": "strTitle",
+    "en": "Warn",
+    "zh": "发出警告"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPWarnBeforeCombat",
+    "field": "strDesc",
+    "en": "Cut your lock, now! Next ping and I open fire.",
+    "zh": "立刻解除锁定！再扫我一次，我就开火。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayerAffirmative",
+    "field": "strTitle",
+    "en": "Agree to help",
+    "zh": "同意帮忙"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayerAffirmative",
+    "field": "strDesc",
+    "en": "What do you need?",
+    "zh": "你需要什么？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayerAmountNeeded",
+    "field": "strTitle",
+    "en": "Amount needed",
+    "zh": "所需数量"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayerAmountNeeded",
+    "field": "strDesc",
+    "en": "I need at least [data] fuel.",
+    "zh": "我至少需要 [data] 燃料。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayerNegative",
+    "field": "strTitle",
+    "en": "Decline to help",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSosAskPlayerNegative",
+    "field": "strDesc",
+    "en": "Sorry [them-regID], no fuel to spare, good luck.",
+    "zh": "抱歉，[them-regID]，我没有多余的燃料。祝你好运。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuel",
+    "field": "strTitle",
+    "en": "Initiate Fuel Transfer",
+    "zh": "开始输送燃料"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuel",
+    "field": "strDesc",
+    "en": "Initiated fuel transfer. Transferring fuel now.",
+    "zh": "已启动燃料输送程序，正在输送燃料。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuelAllow",
+    "field": "strTitle",
+    "en": "Transferring fuel.",
+    "zh": "正在输送燃料。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuelAllow",
+    "field": "strDesc",
+    "en": "Affirmative",
+    "zh": "确认"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuelComplete",
+    "field": "strTitle",
+    "en": "Fuel transfer complete",
+    "zh": "燃料输送完毕"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuelComplete",
+    "field": "strDesc",
+    "en": "Fuel transfer complete.",
+    "zh": "燃料输送完毕。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuelingOngoing",
+    "field": "strTitle",
+    "en": "Fuel transfer ongoing",
+    "zh": "正在输送燃料"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPTransferFuelingOngoing",
+    "field": "strDesc",
+    "en": "Transfer in progress, fuel levels at [data].",
+    "zh": "输送中，目前燃料存量为 [data]。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStealFuel",
+    "field": "strTitle",
+    "en": "Took fuel",
+    "zh": "取走燃料"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPStealFuel",
+    "field": "strDesc",
+    "en": "Unauthorized fuel transfer detected.",
+    "zh": "检测到未经授权的燃料输送。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAffirmative",
+    "field": "strTitle",
+    "en": "Affirmative",
+    "zh": "确认"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAffirmative",
+    "field": "strDesc",
+    "en": "[them-regID], affirmative.",
+    "zh": "[them-regID]，确认。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSOSDispatchHauler",
+    "field": "strTitle",
+    "en": "Acknowledged",
+    "zh": "已收到"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSOSDispatchHauler",
+    "field": "strDesc",
+    "en": "[them-regID] Acknowledged! Sending assistance!",
+    "zh": "[them-regID]，收到！正在派人支援！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAcknowledged",
+    "field": "strTitle",
+    "en": "Acknowledged",
+    "zh": "已收到"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAcknowledged",
+    "field": "strDesc",
+    "en": "[them-regID] Acknowledged.",
+    "zh": "[them-regID]，收到。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPNegativeNoAction",
+    "field": "strTitle",
+    "en": "Negative",
+    "zh": "拒绝"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPNegativeNoAction",
+    "field": "strDesc",
+    "en": "[them-regID], nothing we can do at the moment, good luck!",
+    "zh": "[them-regID]，我们现在也无能为力，祝你好运！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSurrenderAI",
+    "field": "strTitle",
+    "en": "Surrender",
+    "zh": "投降"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSurrenderAI",
+    "field": "strDesc",
+    "en": "Ceasefire requested! Not worth dying over this.",
+    "zh": "请求停火！没必要为这事把命搭上。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSurrender",
+    "field": "strTitle",
+    "en": "Offer Surrender",
+    "zh": "主动投降"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPSurrender",
+    "field": "strDesc",
+    "en": "[us] is standing down.",
+    "zh": "[us]停止抵抗。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAcceptSurrender",
+    "field": "strTitle",
+    "en": "Accept Surrender",
+    "zh": "接受投降"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPAcceptSurrender",
+    "field": "strDesc",
+    "en": "[us-regID] standing down.",
+    "zh": "[us-regID]停止攻击。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDenySurrender",
+    "field": "strTitle",
+    "en": "Deny Surrender",
+    "zh": "拒绝投降"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDenySurrender",
+    "field": "strDesc",
+    "en": "Negative, we will end this here and now!",
+    "zh": "不行，今天就在这儿做个了断！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDenySurrenderBreakLock",
+    "field": "strTitle",
+    "en": "Demand unlock",
+    "zh": "要求解除锁定"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDenySurrenderBreakLock",
+    "field": "strDesc",
+    "en": "Unlock us first, then we will consider your request!",
+    "zh": "先解除对我们的锁定，再谈你的请求！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorList",
+    "field": "strTitle",
+    "en": "Ask for Rumor",
+    "zh": "打听传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorList",
+    "field": "strDesc",
+    "en": "Heard of any rumors?",
+    "zh": "最近听到什么传闻了吗？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorNothing",
+    "field": "strTitle",
+    "en": "Rumor Nothing",
+    "zh": "没什么传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorNothing",
+    "field": "strDesc",
+    "en": "Whole lotta nothing, [them-regID]. I'm beginning to think we're the only two ships out here.",
+    "zh": "什么消息都没有，[them-regID]。我都开始怀疑这一带只剩咱们两艘船了。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorSpam",
+    "field": "strTitle",
+    "en": "Spam Rumor",
+    "zh": "垃圾数据包的传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorSpam",
+    "field": "strDesc",
+    "en": "Another ship got spammed an empty packet. Uncompressed, all zeroes. Fifth time this week. Either someone is playing a prank or...well, I don't know what.",
+    "zh": "又有艘船收到了莫名其妙的空数据包。没压缩过，里面全是零。这都本周第五回了。要么有人在恶作剧，要么……唉，我也说不上来。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorFreezer",
+    "field": "strTitle",
+    "en": "Freezer Rumor",
+    "zh": "冷库的传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorFreezer",
+    "field": "strDesc",
+    "en": "A couple of dopes in the OE managed to get themselves locked in the Mescaform freezer. Barkeep found them the next morning frostbitten and drunk as all sin. One of them lost a finger.",
+    "zh": "OE 那边有两个傻瓜，居然把自己锁在了梅斯卡福姆酒吧的冷库里。第二天一早，酒保发现他俩时，两人都冻伤了，醉得跟烂泥一样。其中一个还丢了根手指。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorFightClub",
+    "field": "strTitle",
+    "en": "Fight Club Rumor",
+    "zh": "搏击俱乐部的传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorFightClub",
+    "field": "strDesc",
+    "en": "There's a fight club on OKLG, apparently. Bunch of desk jockeys getting their anger out. Not a fighter myself, but I'd take a gander.",
+    "zh": "听说 OKLG 有家搏击俱乐部，一帮坐办公室的家伙跑去那儿撒气。我自己不爱打架，倒是想去瞧瞧。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorUnion",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorUnion",
+    "field": "strDesc",
+    "en": "Breaker's Union can't get enough support from the rank and file for a strike. I'm starting to think Ayo is seeding it with saboteurs.",
+    "zh": "拆船工会想罢工，可底下响应的人不够。我开始怀疑阿尤提米瓦往工会里安插了捣乱的内鬼。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorMariner1",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorMariner1",
+    "field": "strDesc",
+    "en": "Folks keep saying they're seeing something purple floating outside their ship. Ever heard of The Mariner? I'm not superstitious myself but that one...that one gets me. ",
+    "zh": "老有人说，看见船外头飘着个紫色的东西。你听过“水手”的故事吗？我这人不迷信，可那故事……那故事真让我发毛。 "
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorMariner2",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorMariner2",
+    "field": "strDesc",
+    "en": "More and more punk kids wearing purple and getting stoned on OKLG. I know what they're getting at, who they are trying to meet. But I'm not gonna say it.",
+    "zh": "OKLG 那帮穿一身紫、嗑得晕头转向的小混混越来越多了。我知道他们打的什么主意，想见的是谁。不过我可不会说出来。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorVenusPiracy",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorVenusPiracy",
+    "field": "strDesc",
+    "en": "Piracy is completely out of control around the Venus aerostats. They hit a dozen ships last week. Folks won't even fly from Newcal to Encantado to watch the races. Shameful shit if you ask me.",
+    "zh": "金星那几座浮空城附近，海盗简直无法无天了。上周就有十二艘船遭了殃。现在连从新加州飞去恩坎塔多看比赛都没人敢了。要我说，这他妈也太不像话了。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorPAClerk1",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorPAClerk1",
+    "field": "strDesc",
+    "en": "New clerk at the Port Authority seems like a pushover. Buddy of mine sweet talked her way out of a few docking fees. She's a looker, but still.",
+    "zh": "港务局新来的办事员好像挺好说话的。我有个朋友，光靠嘴甜就让人免了好几笔对接费。她是长得漂亮，可这也太容易了吧。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorPAClerk2",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorPAClerk2",
+    "field": "strDesc",
+    "en": "New clerk at the Port Authority scares easy. They dropped my docking fee after I gave them the ol' prison yard stare. Who says you can't learn anything in the joint?",
+    "zh": "港务局新来的办事员胆子真小。我拿出在监狱放风时瞪人的那一套，对接费就给免了。谁说蹲牢房学不到东西？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorStatic",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorStatic",
+    "field": "strDesc",
+    "en": "Buddy of mine, a porter, heard something banging around one of their empty cabins the other night. Thought it was a stowaway. When they checked the cams, though, there was static in the center of the picture, near the bed. Damndest thing.",
+    "zh": "我有个朋友是搬运工。前几天夜里，他听见船上一间空舱里咚咚作响，还以为有人偷渡。可调出监控一看，画面正中间、床边那块儿，全是雪花。真是见鬼了。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLesserKey",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLesserKey",
+    "field": "strDesc",
+    "en": "You remember that ship that escaped the Perpetual Protein lab breach? Name of The Lesser Key of Solomon? I heard it was spotted along the Ganymed orbit.",
+    "zh": "还记得“永续蛋白计划”实验室出事时逃出来的那艘船吗？叫“所罗门的小钥匙号”的那艘。听说有人在小行星伽倪墨得的轨道附近看见它了。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorVatCat",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorVatCat",
+    "field": "strDesc",
+    "en": "I've been seeing more and more of those vat grown cats, you know? From Hyun Lee Petware? I don't understand the appeal myself.",
+    "zh": "最近我见到的那些培养罐里长出来的猫越来越多了。你知道吧，Hyun Lee Petware 出的那种？我是真不明白它们哪儿招人喜欢。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorProtein",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorProtein",
+    "field": "strDesc",
+    "en": "I don't understand why everyone is so freaked out about the Perpetual Protein thing. Meat is meat, as far as I'm concerned. You think Trencher's is any better?",
+    "zh": "我搞不懂，“永续蛋白计划”那点事怎么就把大伙吓成这样了。要我说，肉就是肉。你觉得 Trenchers 口粮能好到哪儿去？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLee",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLee",
+    "field": "strDesc",
+    "en": "That Professor Park Hyun Lee is a true bastard. Unleashing that monstrosity on the world. And for what? G-mod goat meat? Space him, I say.",
+    "zh": "那个 Park Hyun Lee 教授真是个混蛋，居然把那种怪物放出来祸害世人。图什么？就为吃上转基因羊肉？要我说，该把他扔出气闸舱。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorGoatShanty",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorGoatShanty",
+    "field": "strDesc",
+    "en": "Two horns, two eyes and a smiling tooth. Arranged just above his cloven hoof. Then from the void you'll hear the drums. For this is how the Goatman comes.",
+    "zh": "两只角，两只眼，一颗牙儿笑得欢。统统排在分蹄上，虚空深处鼓声响。山羊人就这样来啦。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorProkofiev",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorProkofiev",
+    "field": "strDesc",
+    "en": "Heard some freak managed to climb up the well at Prokofiev, if you can believe it.",
+    "zh": "听说有个怪胎居然从普罗科菲耶夫流放地的井里爬了上来。你敢信吗？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLuscaFood",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLuscaFood",
+    "field": "strDesc",
+    "en": "You ever tried lusca before? A buddy of mine says they serve it at weddings on Hangzhou. Melts like butter, he said.",
+    "zh": "你吃过卢斯卡吗？我有个朋友说，杭州宫的婚宴上会端这道菜。他说那东西跟黄油一样，入口就化。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorOssifex",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorOssifex",
+    "field": "strDesc",
+    "en": "I've been off of long-hauling for so long now, my body aches when I put my boots on. I gotta get a line on some Ossifex.",
+    "zh": "我都好久没跑长途了，现在一穿上靴子就浑身疼。得找个门路弄点 Ossifex 才行。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLEO1",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLEO1",
+    "field": "strDesc",
+    "en": "The Harbourmaster has been more paranoid than usual lately. Has a private detail guarding his quarters all night. Running 12 hour shifts. The whole thing has become a huge drain on department resources.",
+    "zh": "港务长最近疑心病比平常还重，派了私人卫队通宵守着他的住处，12 小时一班。光这事就耗掉了局里大把的人力物力。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLEO2",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLEO2",
+    "field": "strDesc",
+    "en": "We keep seeing tags of the number 79 around the station, especially over there in the OE? I think it's bored kids but my boss insists it's some kind of cult.",
+    "zh": "最近常在站里看到有人到处涂着数字 79，尤其是 OE 那边。我觉得是小孩闲得慌，老板却一口咬定是什么邪教。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLEO3",
+    "field": "strTitle",
+    "en": "Offer Rumor",
+    "zh": "分享传闻"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRumorLEO3",
+    "field": "strDesc",
+    "en": "I don't know what to make of this living meat story. Everyone I've seen talk about it seems half-insane.",
+    "zh": "这“活肉”的传闻，我也不知道该怎么想。我见过的那些谈起它的人，个个看着都快疯了。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailDeny",
+    "field": "strTitle",
+    "en": "Hail Deny",
+    "zh": "拒接呼叫"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPHailDeny",
+    "field": "strDesc",
+    "en": "[us-regID] does not react.",
+    "zh": "[us-regID]毫无反应。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestCrew",
+    "field": "strTitle",
+    "en": "Request crew list",
+    "zh": "索取船员名单"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestCrew",
+    "field": "strDesc",
+    "en": "[us-regID] requests crew list.",
+    "zh": "[us-regID]请求提供船员名单。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestStatus",
+    "field": "strTitle",
+    "en": "Ship status",
+    "zh": "飞船状态"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestStatus",
+    "field": "strDesc",
+    "en": "[them-regID] report status!",
+    "zh": "[them-regID]，报告当前状况！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestCrewAllow",
+    "field": "strTitle",
+    "en": "Crew list transmitted",
+    "zh": "已发送船员名单"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestCrewAllow",
+    "field": "strDesc",
+    "en": "Data received - Crew list: [data]",
+    "zh": "已收到数据，船员名单：[data]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestDeny",
+    "field": "strTitle",
+    "en": "Request Denied",
+    "zh": "请求被拒"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestDeny",
+    "field": "strDesc",
+    "en": "Request denied.",
+    "zh": "请求已被拒绝。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestStatusAllow",
+    "field": "strTitle",
+    "en": "Status transmitted",
+    "zh": "已发送状态报告"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestStatusAllow",
+    "field": "strDesc",
+    "en": "Response: [data]",
+    "zh": "回复：[data]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestStatusDerelictDeny",
+    "field": "strTitle",
+    "en": "Derelict Request Denied",
+    "zh": "废弃飞船未响应请求"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestStatusDerelictDeny",
+    "field": "strDesc",
+    "en": "Response: ...<static>...",
+    "zh": "回复：...<杂音>..."
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestMarket",
+    "field": "strTitle",
+    "en": "Request Market data",
+    "zh": "索取市场数据"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestMarket",
+    "field": "strDesc",
+    "en": "[us-regID] requests market information.",
+    "zh": "[us-regID]请求提供市场信息。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestMarketAllow",
+    "field": "strTitle",
+    "en": "Market data transmitted",
+    "zh": "已发送市场数据"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDataRequestMarketAllow",
+    "field": "strDesc",
+    "en": "Data received - Market information: [data]",
+    "zh": "已收到数据，市场信息：[data]"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPComeHere",
+    "field": "strTitle",
+    "en": "Come here!",
+    "zh": "到这儿来！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPComeHere",
+    "field": "strDesc",
+    "en": "[us-regID] requests [them-regID] to come over.",
+    "zh": "[us-regID]请求[them-regID]过来。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPComingAllow",
+    "field": "strTitle",
+    "en": "Ship will come",
+    "zh": "飞船正赶来"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPComingAllow",
+    "field": "strDesc",
+    "en": "Roger, [them-regID] is en route.",
+    "zh": "收到，[them-regID]正在赶来。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPComeHereDeny",
+    "field": "strTitle",
+    "en": "Ship will not come",
+    "zh": "飞船拒绝前来"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPComeHereDeny",
+    "field": "strDesc",
+    "en": "Negative, request denied",
+    "zh": "不行，请求驳回"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRequestSurrender",
+    "field": "strTitle",
+    "en": "Pew Pew",
+    "zh": "咻！咻！"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPRequestSurrender",
+    "field": "strDesc",
+    "en": "[us-regID] makes shooting sounds.",
+    "zh": "[us-regID]模仿开火的声音。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPBeAnnoyed",
+    "field": "strDesc",
+    "en": "You need some ass whoopin'?",
+    "zh": "想挨揍是吧？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPJustAPrank",
+    "field": "strTitle",
+    "en": "Just a prank, relax and besides this is only MS13, you cannot shoot me :-P",
+    "zh": "开个玩笑，别紧张。再说这才 MS13，你又不能朝我开枪 :-P"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPJustAPrank",
+    "field": "strDesc",
+    "en": "Just a prank, relax and besides this is only MS13, you cannot shoot me :-P",
+    "zh": "开个玩笑，别紧张。再说这才 MS13，你又不能朝我开枪 :-P"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPReally",
+    "field": "strTitle",
+    "en": "U sure?",
+    "zh": "你确定？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPReally",
+    "field": "strDesc",
+    "en": "You sure about this bro?",
+    "zh": "兄弟，你真确定？"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPBlockadeComing",
+    "field": "strTitle",
+    "en": "Blockade Warning",
+    "zh": "封锁区警告"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPBlockadeComing",
+    "field": "strDesc",
+    "en": "Vessel [them-regID], you are in a restricted area. Vacate immediately or be destroyed.",
+    "zh": "飞船[them-regID]，你方已进入限制区域。立即撤离，否则予以击毁。"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDerelictHailsPlayer",
+    "field": "strTitle",
+    "en": "cheat",
+    "zh": "废船发来的信号"
+  },
+  {
+    "file": "interactions/interactions_ship_to_ship.json",
+    "id": "SHIPDerelictHailsPlayer",
+    "field": "strDesc",
+    "en": "<static noise>010: 0000 0000 0000 0000 0000 0000 0000 0000 0x0020: 0000 0000 0000 0000 0000 0000 0000 <transmission ended>",
+    "zh": "<杂音>010: 0000 0000 0000 0000 0000 0000 0000 0000 0x0020: 0000 0000 0000 0000 0000 0000 0000 <通信结束>"
+  }
+]

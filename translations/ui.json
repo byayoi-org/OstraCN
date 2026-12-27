@@ -1,0 +1,378 @@
+[
+  {
+    "key": "GUI_CONFIRM_ACCEPT",
+    "en": "Accept",
+    "zh": "接受"
+  },
+  {
+    "key": "GUI_CONFIRM_CANCEL",
+    "en": "Cancel",
+    "zh": "取消"
+  },
+  {
+    "key": "GUI_CONFIRM_CONFIRM",
+    "en": "Confirm",
+    "zh": "确认"
+  },
+  {
+    "key": "GUI_CONFIRM_QTD",
+    "en": "Are you sure you want to quit to desktop?",
+    "zh": "确定要退出到桌面吗？"
+  },
+  {
+    "key": "GUI_CONFIRM_QTM",
+    "en": "Are you sure you want to quit to main menu?",
+    "zh": "确定要返回主菜单吗？"
+  },
+  {
+    "key": "GUI_CONFIRM_QTSE",
+    "en": "Are you sure you want to quit to ship editor?",
+    "zh": "确定要返回飞船编辑器吗？"
+  },
+  {
+    "key": "GUI_CONFIRM_RESET",
+    "en": "Are you sure you want to reset all settings and key bindings?",
+    "zh": "确定要重置所有设置和按键绑定吗？"
+  },
+  {
+    "key": "GUI_QUIT_CONFIRM",
+    "en": "QUIT",
+    "zh": "退出"
+  },
+  {
+    "key": "GUI_QUIT_DENY",
+    "en": "RETURN",
+    "zh": "返回"
+  },
+  {
+    "key": "GUI_QUIT_DESCRIPTION",
+    "en": "QUIT GAME?",
+    "zh": "退出游戏？"
+  },
+  {
+    "key": "GUI_QUIT_MANUAL",
+    "en": "User Manual",
+    "zh": "用户手册"
+  },
+  {
+    "key": "GUI_SAVE_NOT_DOWNLOADED_TITLE",
+    "en": "ZIP is not present locally",
+    "zh": "本机没有这个存档压缩包"
+  },
+  {
+    "key": "GUI_SAVE_NOT_DOWNLOADED_BODY",
+    "en": "The game will try to download it from the cloud when loaded",
+    "zh": "读取存档时，游戏会尝试从云端下载。"
+  },
+  {
+    "key": "GUI_OPTIONS_ACCESSIBILITY_SETTINGS",
+    "en": "ACCESSIBILITY SETTINGS",
+    "zh": "辅助功能"
+  },
+  {
+    "key": "GUI_OPTIONS_AI_BUDGET",
+    "en": "PATHFINDER/AI LIMIT PER FRAME",
+    "zh": "每帧寻路与 AI 运算上限"
+  },
+  {
+    "key": "GUI_OPTIONS_ASSETS",
+    "en": "Assets",
+    "zh": "资源"
+  },
+  {
+    "key": "GUI_OPTIONS_AUDIO",
+    "en": "AUDIO",
+    "zh": "音频"
+  },
+  {
+    "key": "GUI_OPTIONS_AUDIO_HEADING",
+    "en": "AUDIO SETTINGS",
+    "zh": "音频设置"
+  },
+  {
+    "key": "GUI_OPTIONS_AUDIO_SLIDER_EFFECTS",
+    "en": "EFFECTS",
+    "zh": "音效"
+  },
+  {
+    "key": "GUI_OPTIONS_AUDIO_SLIDER_MASTER",
+    "en": "MASTER",
+    "zh": "主音量"
+  },
+  {
+    "key": "GUI_OPTIONS_AUDIO_SLIDER_MUSIC",
+    "en": "MUSIC",
+    "zh": "音乐"
+  },
+  {
+    "key": "GUI_OPTIONS_AUTOSAVE_INTERVAL",
+    "en": "AUTOSAVE INTERVAL",
+    "zh": "自动保存间隔"
+  },
+  {
+    "key": "GUI_OPTIONS_AUTOSAVE_MAX",
+    "en": "MAX AUTOSAVES COUNT",
+    "zh": "自动存档数量上限"
+  },
+  {
+    "key": "GUI_OPTIONS_AUTOSAVE_SETTINGS",
+    "en": "AUTOSAVE SETTINGS",
+    "zh": "自动保存设置"
+  },
+  {
+    "key": "GUI_OPTIONS_BACKGROUND_ROTATION",
+    "en": "BACKGROUND ROTATION",
+    "zh": "背景旋转"
+  },
+  {
+    "key": "GUI_OPTIONS_CONTROL_SETTINGS",
+    "en": "Control Settings",
+    "zh": "操作设置"
+  },
+  {
+    "key": "GUI_OPTIONS_CONTROL_SETTINGS_NOTE",
+    "en": "Left click key to begin adding new combo and right click to remove last combo.",
+    "zh": "左键点击按键可添加组合键，右键点击可移除最后一组。"
+  },
+  {
+    "key": "GUI_OPTIONS_CONTROLS",
+    "en": "CONTROLS",
+    "zh": "操作"
+  },
+  {
+    "key": "GUI_OPTIONS_DATE_AND_TIME_FORMAT",
+    "en": "DATE AND TIME FORMAT SETTINGS",
+    "zh": "日期与时间格式"
+  },
+  {
+    "key": "GUI_OPTIONS_FILES",
+    "en": "FILES",
+    "zh": "文件"
+  },
+  {
+    "key": "GUI_OPTIONS_FLICKER_AMOUNT",
+    "en": "FLICKER AMOUNT",
+    "zh": "闪烁强度"
+  },
+  {
+    "key": "GUI_OPTIONS_GENERAL",
+    "en": "GENERAL",
+    "zh": "常规"
+  },
+  {
+    "key": "GUI_OPTIONS_GENERAL_SETTINGS",
+    "en": "GENERAL SETTINGS",
+    "zh": "常规设置"
+  },
+  {
+    "key": "GUI_OPTIONS_HELMET_OVERLAY",
+    "en": "HELMET OVERLAY",
+    "zh": "头盔视野遮罩"
+  },
+  {
+    "key": "GUI_OPTIONS_INTERFACE_SETTINGS",
+    "en": "INTERFACE SETTINGS",
+    "zh": "界面设置"
+  },
+  {
+    "key": "GUI_OPTIONS_MANUALS",
+    "en": "Manuals",
+    "zh": "手册"
+  },
+  {
+    "key": "GUI_OPTIONS_MODS",
+    "en": "Mods",
+    "zh": "模组"
+  },
+  {
+    "key": "GUI_OPTIONS_OPEN_FOLDERS",
+    "en": "OPEN FOLDERS",
+    "zh": "打开文件夹"
+  },
+  {
+    "key": "GUI_OPTIONS_RESET_SETTINGS",
+    "en": "Reset Settings",
+    "zh": "重置设置"
+  },
+  {
+    "key": "GUI_OPTIONS_SAVE",
+    "en": "Save",
+    "zh": "保存"
+  },
+  {
+    "key": "GUI_OPTIONS_SAVE_ON_CLOSE",
+    "en": "SAVE ON CLOSE",
+    "zh": "关闭时保存"
+  },
+  {
+    "key": "GUI_OPTIONS_SAVES",
+    "en": "Saves",
+    "zh": "存档"
+  },
+  {
+    "key": "GUI_OPTIONS_SCREENSHOTS",
+    "en": "Screenshots",
+    "zh": "截图"
+  },
+  {
+    "key": "GUI_OPTIONS_SETTINGS",
+    "en": "Settings",
+    "zh": "设置"
+  },
+  {
+    "key": "GUI_OPTIONS_TEMPERATURE_UNITS",
+    "en": "TEMPERATURE UNITS",
+    "zh": "温度单位"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO",
+    "en": "VIDEO",
+    "zh": "画面"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_AO_HEADING",
+    "en": "Ambient Occlusion",
+    "zh": "环境光遮蔽"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_CUSTOMPARAMETERS_HEADING",
+    "en": "Custom Parameters",
+    "zh": "自定义参数"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_FPS_LIMIT_HEADING",
+    "en": "FPS LIMIT",
+    "zh": "帧率上限"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_HEADING",
+    "en": "VIDEO SETTINGS",
+    "zh": "画面设置"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_KEY_NOTE",
+    "en": "To work Custom Parameters must be formatted correctly as Key Value pairs separated by a colon. For example:\n\nKey:Value\nKey2:Value2",
+    "zh": "自定义参数须按键值对填写，键和值之间用半角冒号分隔。例如：\n\nKey:Value\nKey2:Value2"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_LOS_HEADING",
+    "en": "Line of Sight",
+    "zh": "视线"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_PARALLAX_HEADING",
+    "en": "Parallax",
+    "zh": "视差"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_RESOLUTION_HEADING",
+    "en": "RESOLUTION",
+    "zh": "分辨率"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_RESOLUTION_NOTE",
+    "en": "NOTE: FOR BEST RESULTS, USE A WIDESCREEN* ASPECT RATIO",
+    "zh": "提示：建议使用宽屏*比例以获得最佳显示效果"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_SS_HEADING",
+    "en": "Screen Shake",
+    "zh": "画面震动"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_TURBO_HEADING",
+    "en": "Turbo",
+    "zh": "加速模式"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_WINDOWSTYLE_FULLSCREEN",
+    "en": "FULLSCREEN",
+    "zh": "全屏"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_WINDOWSTYLE_HEADING",
+    "en": "WINDOW STYLE",
+    "zh": "窗口模式"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_WINDOWSTYLE_WINDOWED",
+    "en": "WINDOWED",
+    "zh": "窗口化"
+  },
+  {
+    "en": "New",
+    "zh": "新游戏"
+  },
+  {
+    "en": "New Game",
+    "zh": "新游戏"
+  },
+  {
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "en": "Options",
+    "zh": "选项"
+  },
+  {
+    "en": "Ship Edit",
+    "zh": "飞船编辑器"
+  },
+  {
+    "en": "Ship Editor",
+    "zh": "飞船编辑器"
+  },
+  {
+    "en": "Load",
+    "zh": "读取"
+  },
+  {
+    "en": "Load Game",
+    "zh": "读取存档"
+  },
+  {
+    "en": "Save Game",
+    "zh": "保存游戏"
+  },
+  {
+    "en": "Main Menu",
+    "zh": "主菜单"
+  },
+  {
+    "en": "Quit Game",
+    "zh": "退出游戏"
+  },
+  {
+    "en": "Credits",
+    "zh": "制作人员"
+  },
+  {
+    "en": "Back",
+    "zh": "返回"
+  },
+  {
+    "en": "Resume",
+    "zh": "继续游戏"
+  },
+  {
+    "en": "Open Mod Folder",
+    "zh": "打开模组文件夹"
+  },
+  {
+    "en": "Apply",
+    "zh": "应用"
+  },
+  {
+    "en": "Toggle Power",
+    "zh": "切换电源"
+  },
+  {
+    "en": "Not Wanted",
+    "zh": "不收购"
+  },
+  {
+    "en": "Remote ship zones not loaded yet. Please close UI and try again.",
+    "zh": "对方飞船的区域尚未加载，请关闭界面后重试。"
+  }
+]

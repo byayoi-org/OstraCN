@@ -1,0 +1,1892 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger",
+    "field": "strTitle",
+    "en": "Trigger for the Merga Plot Start Beat",
+    "zh": "梅尔加 · 金星异动"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger",
+    "field": "strDesc",
+    "en": "[us] [senses] disturbances near Venus.",
+    "zh": "[us]察觉到金星附近有些异动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger2",
+    "field": "strTitle",
+    "en": "Trigger for the Merga Plot Start Beat",
+    "zh": "梅尔加 · 金星异动"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger2",
+    "field": "strDesc",
+    "en": "[us] [senses] disturbances near Venus.",
+    "zh": "[us]察觉到金星附近有些异动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger3",
+    "field": "strTitle",
+    "en": "Trigger for the Merga Plot Start Beat",
+    "zh": "梅尔加 · 金星异动"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger3",
+    "field": "strDesc",
+    "en": "[us] [senses] disturbances near Venus.",
+    "zh": "[us]察觉到金星附近有些异动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger4",
+    "field": "strTitle",
+    "en": "Trigger for the Merga Plot Start Beat",
+    "zh": "梅尔加 · 金星异动"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger4",
+    "field": "strDesc",
+    "en": "[us] [senses] disturbances near Venus.",
+    "zh": "[us]察觉到金星附近有些异动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger5",
+    "field": "strTitle",
+    "en": "Trigger for the Merga Plot Start Beat",
+    "zh": "梅尔加 · 金星异动"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_StartTrigger5",
+    "field": "strDesc",
+    "en": "[us] [senses] disturbances near Venus.",
+    "zh": "[us]察觉到金星附近有些异动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFoundTrigger",
+    "field": "strTitle",
+    "en": "Strange Call from Ursula K.",
+    "zh": "厄休拉·K 的奇怪来电"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFoundTrigger",
+    "field": "strDesc",
+    "en": "[us] [receives] a strange call from Ursula K. pointing [us-obj] to meet a detective on Venus named [3rd].",
+    "zh": "[us]接到厄休拉·K 打来的一通怪电话。她让[us-obj]去金星找一位名叫[3rd]的警探。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFoundTriggerReply",
+    "field": "strTitle",
+    "en": "Strange Call from Ursula K.",
+    "zh": "厄休拉·K 的奇怪来电"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFoundTriggerReply",
+    "field": "strDesc",
+    "en": "Ursula K. says she noticed [us] [was] looking closely into black handprint deaths and the Camellia Middlemist case. They're connected, and Detective [3rd] knows more. You should visit the Detective in a bar called Sol Vermelho Lounge, on Encantado aerostat.",
+    "zh": "厄休拉·K 说，她注意到[us]一直在追查黑手印命案和卡梅莉亚·米德尔米斯特案。这两起案子有联系，[3rd]警探知道更多内情。你该去恩坎塔多浮空城的索尔·韦尔梅略酒廊找这位警探。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Merga Plot's Signs Discussed Beat",
+    "zh": "梅尔加 · 调查线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussedTrigger",
+    "field": "strDesc",
+    "en": "[us] [begins] investigating the Middlemist case. Start by visiting suspects (around Encantado), then check their alibis.",
+    "zh": "[us]开始调查米德尔米斯特案。先去恩坎塔多一带找嫌疑人谈谈，再核实各自的不在场证明。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngagedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Merga Plot's Merga Engaged Beat",
+    "zh": "梅尔加 · 追查嫌疑人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngagedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] gathered clues to a Middlemist suspect. Take the findings to the Detective",
+    "zh": "[us]找到了米德尔米斯特案的新线索，矛头指向一名嫌疑人。把调查结果交给警探。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaKnownTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Merga Plot's Merga Known Beat",
+    "zh": "梅尔加 · 追查真相"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaKnownTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] risked harm to engage products of a deeper truth.",
+    "zh": "[us]冒险接触了那些怪异的事物，离真相又近了一步。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgamePreparedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Merga Plot's Endgame Prepared Beat",
+    "zh": "梅尔加 · 最后的准备"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgamePreparedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] collected and prepared an Endgame related to a deeper truth.",
+    "zh": "[us]已集齐线索，准备揭开最后的真相。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgameCompletedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Merga Plot's Endgame Completed Beat",
+    "zh": "梅尔加 · 尘埃落定"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgameCompletedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] met a conclusion of a deeper truth.",
+    "zh": "[us]亲眼见证了真相揭开后的结局。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Merga Plot's End Beat",
+    "zh": "梅尔加 · 尾声"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] ended the Merga plot.",
+    "zh": "[us]为梅尔加的故事画上了句号。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01",
+    "field": "strTitle",
+    "en": "View News: Beloved Entertainer Missing",
+    "zh": "查看新闻《知名艺人失踪》"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01",
+    "field": "strDesc",
+    "en": "A knot of curious spacers gather around the television and murmur to one another as the OWNG \"News in Brief\" program updates the Inner Planets on the latest goings on. \r\n\r\nYou cram yourself between two distraught union workers in EVA suits to catch a glimpse of what is causing such a stir. On screen you see footage of a beautiful woman in a red dress. The montage moves through sequences in rapid pace: the woman on stage singing in a moody lounge ahead of velvet drapes, the same woman fleeing paparazzi photographers and pulling her sunglasses down over her eyes, a sequence of photographs of her arm-in-arm with a dashing athlete you don't recognize. \r\n\r\nSuperimposed above all of this is an alarming chyron scrolling in bold letters: \r\n\r\nVENUSIAN POP ICON CAMILLIA MIDDLEMIST, AKA MISS M, STILL MISSING.\r\n\r\nBeside you a young woman lowers her head and brings her hand to her eyes.\r\n\r\n\"That arrogant fucker,\" she mutters to nobody in particular.\r\n\r\n\"Who?\" you ask.\r\n\r\n\"Who do you think,\" she says, and nods towards the screen. The footage shows the dashing athlete again, Rex Korin, this time stepping into a nimble RCS racer at the Encantado Grand Prix. Later footage shows Korin hoisting the trophy.\r\n\r\n\"Those hotshit nitro-burners are all the same,\" the woman says, and then walks away to gather herself. \r\n\r\nA sidebar shows a schedule for the upcoming broadcast. Most of the spacers gathered seem glued to the TV.\r\n",
+    "zh": "一群好奇的太空人围在电视前，交头接耳。OWNG 的《新闻简报》正在向内行星区播报最新消息。 \n\n两个穿着舱外宇航服的工会工人一脸愁容。你从他们中间挤进去，想看看究竟是什么惹得大伙儿这么骚动。屏幕上出现了一位身穿红裙的美丽女子。画面飞快切换。灯光幽暗的酒廊里，她在舞台的丝绒帷幕前放声歌唱。一转眼，她又在躲避狗仔队的镜头，伸手拉下墨镜遮住眼睛。接着是一连串照片，她与一位你不认识的英俊运动员挽臂同行。 \n\n这些画面上叠着一行触目惊心的粗体大字，滚动播出。 \n\n金星流行乐偶像卡梅莉亚·米德尔米斯特，人称“M 小姐”，至今下落不明。\n\n身旁一位年轻女子低下头，抬手捂住眼睛。\n\n“那个自以为是的混蛋。”她喃喃骂道，也没特意说给谁听。\n\n“谁？”你问。\n\n“你说还能是谁。”她朝屏幕点了点头。那位英俊的运动员又出现了，原来是雷克斯·科林。这回，他正在恩坎塔多大奖赛上登上一艘轻巧灵活的 RCS 赛艇。随后，画面里又出现了科林高举奖杯的场景。\n\n“这帮烧推进剂的，个个都觉得自己牛得要命，全他妈一个德行。”她说完，走到一旁平复心情去了。 \n\n屏幕侧栏列出了接下来的节目安排。围在这里的太空人，大半还盯着电视，连眼睛都舍不得眨一下。\n"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01",
+    "field": "strTooltip",
+    "en": "Pay more attention to the news to learn details about a beloved entertainer missing from Venus.",
+    "zh": "仔细看新闻，了解那位深受金星民众喜爱的艺人失踪的经过。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01Reply",
+    "field": "strTitle",
+    "en": "Newsroom with Trevor Bank: Who Was Miss M?",
+    "zh": "特雷弗·班克的《新闻编辑室》　M 小姐究竟是谁？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01Reply",
+    "field": "strDesc",
+    "en": "The program begins as it always does: a brief animation of the title that zooms in on the host's name before it races off through a render of the Inner System, passing above all the planets until eventually landing on Mars and falling into an austere studio where Banks sits beside his cohost, Weihan Wing. \r\n\r\nBanks, usually a model of stoicism and state-enforced Martian \"objectivity,\" seems tired and sad. The host reports that the hour will be dedicated to a history of the missing Miss M. The proceedings carry a distinct elegiac tone. \r\n\r\nBefore this, Banks restates the obvious: Camellia Middlemist, famed Venusian pop icon beloved system wide, has been missing for nearly four days. The authorities have brought in Rex Korin, her recent spouse, for questioning. No leads have been made in the case. \r\n\r\nThe host throws to Weihan, who offers a survey of Middlemist's rich biography.\r\n",
+    "zh": "节目照例先放一段简短的片头动画。节目标题推近，镜头对准主持人的名字，随即飞进模拟的内太阳系，掠过一颗颗行星上空，最终降落在火星，俯冲进一间陈设简朴的演播室。班克和搭档魏翰·温并肩坐在那里。 \n\n平日里，班克向来不动声色，堪称火星当局倡导的“客观公正”的典范。今天他却显得疲惫而悲伤。他宣布，接下来这一小时将用来回顾失踪的 M 小姐的生平。节目中透着一股再明显不过的悼念意味。 \n\n开始之前，班克先重述了人所共知的案情。金星著名流行乐偶像卡梅莉亚·米德尔米斯特，这位全太阳系的宠儿，已经失踪将近四天。当局传唤了与她新婚不久的雷克斯·科林进行问话。案件至今没有任何头绪。 \n\n主持人把镜头交给魏翰，由他为观众回顾米德尔米斯特丰富多彩的人生。\n"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound02",
+    "field": "strTitle",
+    "en": "View News: String of Deaths",
+    "zh": "收看连环死亡事件的报道"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound02",
+    "field": "strDesc",
+    "en": "[us] [watches] [them] more closely and [learns] about a mysterious string of deaths in the OKLG region and beyond. Apparently spacers are being found deceased with no obvious cause beyond a blackened handprint on their body.",
+    "zh": "[us]凑到[them]跟前看新闻。OKLG 一带乃至更远的地方都有人离奇死亡。报道说，最近陆续发现了几名太空人的尸体，身上都留着一个黑手印，却看不出明显死因。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound02",
+    "field": "strTooltip",
+    "en": "Pay more attention to the news to learn details about a strange string of deaths.",
+    "zh": "仔细看新闻，了解一连串离奇死亡事件的详情。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound02Reply",
+    "field": "strTitle",
+    "en": "View News: Handprint Murders",
+    "zh": "收看黑手印命案的报道"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound02Reply",
+    "field": "strDesc",
+    "en": "[them] [finds] more coverage of the strange deaths. In addition to the necrotized skin tissue in the shape of a hand with inhumanly long fingers, many of the victims appear to be loners and outcasts. In one case, a victim's entire residence had been ransacked, and certain storage drives were stolen.",
+    "zh": "[them]又找到几篇报道。这几起怪案里，死者皮肤上都有一片手印状的坏死组织，指印长得不像是人能留下的。许多死者生前独来独往，有些还受人排挤。其中一人的住处被翻了个底朝天，偏偏只丢了几块存储盘。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound03",
+    "field": "strTitle",
+    "en": "Damn Hands Rumor",
+    "zh": "那该死的手印又出现了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound03",
+    "field": "strDesc",
+    "en": "Another one of those bodies was found with the black handprint on their body, this time around Venus. Was it that missing celebrity? Damndest thing...",
+    "zh": "又发现一具带黑手印的尸体，这回是在金星附近。会不会就是那个失踪的大明星？真他妈邪门……"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound04",
+    "field": "strTitle",
+    "en": "Miss M Rumor",
+    "zh": "M 小姐的传闻"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound04",
+    "field": "strDesc",
+    "en": "I can't stop thinking about Miss M going missing from her home on Encantado aerostat, over on Venus? My money says [3rd] had something to do with it. I don't care how many Grande Prêmio races [3rd-contractHas] nabbed. That one is shady.",
+    "zh": "M 小姐从家里失踪的事，我老是放不下。就金星那边，恩坎塔多浮空城的家，你知道吧？我敢打赌，这事跟[3rd]脱不了干系。我才不管[3rd-subj]拿过几回大奖赛冠军。那个人有鬼。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound05",
+    "field": "strTitle",
+    "en": "View News: Champion RCS Racer",
+    "zh": "收看 RCS 赛艇冠军的报道"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound05",
+    "field": "strDesc",
+    "en": "[us] [watches] [them] more closely and [learns] about Venusian racing icon [3rd], and [3rd-pos] recent scandals.",
+    "zh": "[us]凑到[them]跟前看新闻，听说了金星赛艇巨星[3rd]的近况，还有[3rd-pos]几桩丑闻。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound05Reply",
+    "field": "strTitle",
+    "en": "View News: Champion RCS Racer",
+    "zh": "看新闻，RCS 赛艇冠军"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound05Reply",
+    "field": "strDesc",
+    "en": "Phenom RCS racer [3rd] won a record fourth Grande Prêmio do Encantado this week. Suspicion and intrigue surround the otherwise joyous occasion as the racer's spouse, lounge singer Camellia Middlemist, remains missing.",
+    "zh": "本周，RCS 赛艇奇才[3rd]创纪录地第四次夺得恩坎塔多大奖赛冠军。然而，冠军的配偶、酒廊歌手卡梅莉亚·米德尔米斯特至今下落不明，原本值得欢庆的胜利也因此蒙上了重重疑云。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06",
+    "field": "strTitle",
+    "en": "Ask about Missing Celebrity",
+    "zh": "打听失踪的明星"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06",
+    "field": "strDesc",
+    "en": "[us] [discusses] with [them] news and rumors surrounding the fate of a Venusian entertainer.",
+    "zh": "[us]和[them]聊起那位金星艺人的下落，交换了一些消息和传闻。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06ReplyManager",
+    "field": "strTitle",
+    "en": "Complain About Productivity",
+    "zh": "抱怨工作效率下降"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06ReplyManager",
+    "field": "strDesc",
+    "en": "[us] [grumbles] to [them] about the loss of productivity in [us-pos] work force since Miss M's dissappearance. It's like nobody wants to work anymore...",
+    "zh": "[us]向[them]抱怨，自打 M 小姐失踪，[us-pos]手下干活就没了劲头。简直没一个人想上班了……"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06ReplyLEO",
+    "field": "strTitle",
+    "en": "Discuss Popular Case",
+    "zh": "谈谈这桩备受关注的案子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06ReplyLEO",
+    "field": "strDesc",
+    "en": "[us] [assures] [them] that local authorities are investigating, so no need to panic. Sure, the circumstances are strange, and everybody loved them, but any perpetrators will be found and punishment will follow.",
+    "zh": "[us]让[them]放心，当地执法部门正在调查，没必要惊慌。情况确实有些蹊跷，大伙儿也都喜欢那位明星，可无论凶手是谁，总会被揪出来，受到应有的惩罚。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06Reply",
+    "field": "strTitle",
+    "en": "Discuss Celebrity Being Gone",
+    "zh": "聊聊明星失踪的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound06Reply",
+    "field": "strDesc",
+    "en": "[us] gladly [gossips] with [them] about the missing celebrity, including salacious rumors about foul play, superstitious possible causes, and personal stories of relationships with them before they died.",
+    "zh": "[us]兴致勃勃地跟[them]八卦起那位失踪的明星。有人说她遭了毒手，还编排出些香艳的内情。有人把这事归到鬼神头上。还有些人讲起了她生前跟自己的那点交情。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07",
+    "field": "strTitle",
+    "en": "Ask for Theories on Camellia Middlemist",
+    "zh": "打听 M 小姐的下落"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] for [them-pos] current theory on where the missing lounge singer might be.",
+    "zh": "[us]问起那位失踪的酒廊歌手，想听听[them]怎么说。照[them-pos]猜测，歌手现在会在哪儿？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07ReplyAngry",
+    "field": "strTitle",
+    "en": "Blow Off Theory",
+    "zh": "懒得理会传闻"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07ReplyAngry",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [tries] not to pay attention to the tabloid rags.",
+    "zh": "[us]说，[us-subj]平时能不看那些八卦小报就不看。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07ReplyLEO",
+    "field": "strTitle",
+    "en": "Discuss Missing Persons",
+    "zh": "谈谈失踪案"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07ReplyLEO",
+    "field": "strDesc",
+    "en": "[us] [says] [us-contractHas] seen people go missing before. After 72 hours, you should probably assume the worst.",
+    "zh": "[us]说，[us-subj]以前也见过人失踪。过了 72 小时，大概就该做最坏的打算了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply1",
+    "field": "strTitle",
+    "en": "Discuss first Theory on Missing Celeb",
+    "zh": "猜测赛艇手和俱乐部老板合谋"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply1",
+    "field": "strDesc",
+    "en": "[us] enthusiastically [replies] with an elaborate tale involving a conspiracy between Middlemist's spouse, a famous RCS racer, and the man who owns the club where she sings.",
+    "zh": "[us]兴致勃勃地讲起了一桩阴谋，说得有鼻子有眼。照这说法，米德尔米斯特的配偶，也就是那位大名鼎鼎的 RCS 赛艇手，跟她驻唱的俱乐部老板串通好了，整件事就是两人一手策划的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply2",
+    "field": "strTitle",
+    "en": "Discuss second Theory on Missing Celeb",
+    "zh": "怀疑剪辑演唱会视频的人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply2",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] been watching concert splices made by someone who seems legitimately unhinged. [us-subj] [insists] this person is somehow involved.",
+    "zh": "[us]说，[us-subj]最近看了几段演唱会混剪，剪视频的人看着简直像个疯子。[us-subj]一口咬定，这人跟案子脱不了干系。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply3",
+    "field": "strTitle",
+    "en": "Discuss third Theory on Missing Celeb",
+    "zh": "谈起绯闻和克隆人的传言"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply3",
+    "field": "strDesc",
+    "en": "[us] read on a forum that Middlemist was having an affair with someone in law enforcement. [us-subj] also [insists] she is a clone.",
+    "zh": "[us]在论坛上读到一条消息，说米德尔米斯特跟执法部门的某个人有一腿。[us-subj]还坚持说她是个克隆人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply4",
+    "field": "strTitle",
+    "en": "Discuss fourth Theory on Missing Celeb",
+    "zh": "猜她是为了躲清静"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound07Reply4",
+    "field": "strDesc",
+    "en": "[us] [says] Middlemist probably couldn't handle the attention and ran off. She's done it before, after all.",
+    "zh": "[us]说，米德尔米斯特多半是受不了整天被人盯着，自己跑了。毕竟，她以前也干过这种事。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound08",
+    "field": "strTitle",
+    "en": "Express Personal Theory on Camellia Middlemist",
+    "zh": "说说自己对 M 小姐下落的猜测"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound08",
+    "field": "strDesc",
+    "en": "[us] [describes] [us-pos] current theory on where the missing lounge singer might be to [them].",
+    "zh": "[us]向[them]说起那位失踪的酒廊歌手，谈了谈[us-pos]最新猜测。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound08_Agree",
+    "field": "strTitle",
+    "en": "Support Theory",
+    "zh": "赞同推测"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound08_Agree",
+    "field": "strDesc",
+    "en": "[us] [listens] to [them-pos] theory and [adds] details to support the possibility.",
+    "zh": "[us]听完[them-pos]推测，又补充了几个细节。看来事情还真有可能是这样。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound08_Disagree",
+    "field": "strTitle",
+    "en": "Support Theory",
+    "zh": "质疑推测"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound08_Disagree",
+    "field": "strDesc",
+    "en": "[us] [listens] closely, and [offers] several crucial details that contradict and challenge [them-pos] theory.",
+    "zh": "[us]听得很仔细，随即指出几个关键细节，和[them-pos]推测对不上。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09",
+    "field": "strTitle",
+    "en": "Ask for Theories on the Black Hand Deaths",
+    "zh": "打听黑手印命案的缘由"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] [them-pos] theory as to why people keep turning up dead with black handprints on their bodies.",
+    "zh": "[us]问[them]，最近接二连三有人死得蹊跷，身上还都留着黑手印。按[them-pos]看法，这是怎么回事？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09ReplyAngry",
+    "field": "strTitle",
+    "en": "Blow Off Theory",
+    "zh": "斥为谣言"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09ReplyAngry",
+    "field": "strDesc",
+    "en": "[us] [insists] it is just a rumor. People wind up dead all the time around here.",
+    "zh": "[us]坚持说这只是传言。在这地方，隔三差五就得死个人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09ReplyLEO",
+    "field": "strTitle",
+    "en": "Angry Theory Replay",
+    "zh": "警告对方保密"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09ReplyLEO",
+    "field": "strDesc",
+    "en": "[us] [says] that is meant to be privileged information, and suggests [them] [doesn't] talk about it anymore.",
+    "zh": "[us]说，这些消息本该保密，劝[them]别再提了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply1",
+    "field": "strTitle",
+    "en": "Black Hand Reply Pattern",
+    "zh": "指出黑手印命案的规律"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply1",
+    "field": "strDesc",
+    "en": "[us] [says] there is a pattern to the victims, and anyone who looks close enough will find it.",
+    "zh": "[us]说，受害者有个共同点，只要仔细点，谁都能看出其中的规律。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply2",
+    "field": "strTitle",
+    "en": "Black Hand Reply Nervous",
+    "zh": "紧张地回应黑手印传闻"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply2",
+    "field": "strDesc",
+    "en": "[us] [glances] around the room and [starts] to say something before waving [them] off.",
+    "zh": "[us]环顾四周，张嘴刚想说些什么，又摆摆手让[them]走开。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply3",
+    "field": "strTitle",
+    "en": "Black Hand Reply Ayo",
+    "zh": "怀疑黑手印命案与阿尤提米瓦有关"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply3",
+    "field": "strDesc",
+    "en": "[us] [says] Ayotimiwa has to be involved somehow.",
+    "zh": "[us]说，阿尤提米瓦肯定跟这事有牵连。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply4",
+    "field": "strTitle",
+    "en": "Black Hand Reply Earth",
+    "zh": "提起地球上的黑手印"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound09Reply4",
+    "field": "strDesc",
+    "en": "[us] [says] [us-pos] grandfather saw something like this before, back on Earth.",
+    "zh": "[us]说，[us-pos]祖父早年还在地球上时，就见过类似的东西。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound10",
+    "field": "strTitle",
+    "en": "Express Personal Theory on Black Hand Deaths",
+    "zh": "说说自己对黑手印命案的推测"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound10",
+    "field": "strDesc",
+    "en": "[us] [describes] [us-pos] current theory to [them], regarding the bodies turning up dead on OKLG with black hand prints on them.",
+    "zh": "[us]和[them]聊起 OKLG 接连发现的几具尸体。为什么每具尸体上都有个黑手印？[us-pos]最新猜想也许能解释这一点。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound10_Agree",
+    "field": "strTitle",
+    "en": "Support Theory",
+    "zh": "赞同推测"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound10_Agree",
+    "field": "strDesc",
+    "en": "[us] [listens] to [them-pos] theory and [adds] details to support the possibility.",
+    "zh": "[us]听完[them-pos]推测，又补充了几个细节。看来事情还真有可能是这样。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound10_Disagree",
+    "field": "strTitle",
+    "en": "Support Theory",
+    "zh": "质疑推测"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound10_Disagree",
+    "field": "strDesc",
+    "en": "[us] [listens] closely and [offers] several crucial details that contradict and challenge [them-pos] theory.",
+    "zh": "[us]听得很仔细，随即指出几个关键细节，和[them-pos]推测对不上。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed01",
+    "field": "strTitle",
+    "en": "Ask about Middlemist Suspects",
+    "zh": "打听米德尔米斯特案的嫌疑人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed01",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about the six major suspects in the Middlemist case.",
+    "zh": "[us]向[them]警探打听米德尔米斯特案中的六名主要嫌疑人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SuspectList",
+    "field": "strTitle",
+    "en": "Reply Suspects",
+    "zh": "介绍嫌疑人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SuspectList",
+    "field": "strDesc",
+    "en": "Detective [us] [offers] information on the six main suspects in the Middlemist case. \"Take some notes, kid.\"",
+    "zh": "[us]警探把米德尔米斯特案的六名主要嫌疑人挨个介绍了一遍。“拿笔记下来，年轻人。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Racing_Icon",
+    "field": "strTitle",
+    "en": "Ask About Racing Icon",
+    "zh": "打听赛艇巨星"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Racing_Icon",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about the racing icon.",
+    "zh": "[us]向[them]警探打听那位赛艇巨星。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Racing_Icon_Reply",
+    "field": "strTitle",
+    "en": "Racing Icon Suspect Brief",
+    "zh": "嫌疑人简报 · 赛艇巨星"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Racing_Icon_Reply",
+    "field": "strDesc",
+    "en": "Detective [us] [says] that one major suspect is [3rd], a five-time Grande Prêmio do Encantado winner and Middlemist's current spouse. [3rd-pos] tumultuous relationship is the subject of many a tabloid reel.",
+    "zh": "[us]警探说，[3rd]是重点嫌疑人，拿过五次恩坎塔多大奖赛冠军，也是米德尔米斯特现在的配偶。[3rd-pos]这段婚姻三天两头闹风波，八卦小报不知拿来做了多少条短片。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Journalist",
+    "field": "strTitle",
+    "en": "Ask About Journalist",
+    "zh": "打听记者"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Journalist",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about the journalist.",
+    "zh": "[us]向[them]警探打听那名记者。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Journalist_Reply",
+    "field": "strTitle",
+    "en": "Journalist Suspect Brief",
+    "zh": "嫌疑人简报 · 记者"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Journalist_Reply",
+    "field": "strDesc",
+    "en": "Detective [us] [describes] that [3rd] produces a rumor rag that is wildly popular, especially in NewCal. Middlemist has been [3rd-pos] sole subject since the case began.  ",
+    "zh": "[us]警探说，[3rd]办了份很火的八卦小报，尤其受新加州人追捧。案发以来，[3rd-pos]报道就只写米德尔米斯特一个人。  "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Superfan",
+    "field": "strTitle",
+    "en": "Ask About Superfan",
+    "zh": "打听狂热粉丝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Superfan",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about the Superfan.",
+    "zh": "[us]向[them]警探打听那位狂热粉丝。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Superfan_Reply",
+    "field": "strTitle",
+    "en": "Superfan Suspect Brief",
+    "zh": "嫌疑人简报 · 狂热粉丝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Superfan_Reply",
+    "field": "strDesc",
+    "en": "Detective [us] [says] that [3rd] is absolutely obsessed with Miss M and appeared at nearly every show until Middlemist put out a restraining order against them.",
+    "zh": "[us]警探说，[3rd]痴迷于 M 小姐，几乎每场演出都要去看。后来米德尔米斯特申请了限制令，这人才没法再靠近她。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Mogul",
+    "field": "strTitle",
+    "en": "Ask About Mogul",
+    "zh": "打听商界巨头"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Mogul",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about the Mogul.",
+    "zh": "[us]向[them]警探打听那位商界巨头。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Mogul_Reply",
+    "field": "strTitle",
+    "en": "Mogul Suspect Brief",
+    "zh": "嫌疑人简报 · 商界巨头"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Mogul_Reply",
+    "field": "strDesc",
+    "en": "Detective [us] [says] that [3rd] is a prominent business exec on Encantado who owns, among many other things, the lounge where Miss M used to sing.",
+    "zh": "[us]警探说，[3rd]是恩坎塔多一位有头有脸的企业高管。名下产业众多，M 小姐从前驻唱的那家酒廊就是其中之一。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Tanner",
+    "field": "strTitle",
+    "en": "Ask About Tanner",
+    "zh": "打听坦纳"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Tanner",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about the ex-cop.",
+    "zh": "[us]向[them]警探打听那位前警员。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Tanner_Reply",
+    "field": "strTitle",
+    "en": "Tanner Suspect Brief",
+    "zh": "嫌疑人简报 · 坦纳"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Tanner_Reply",
+    "field": "strDesc",
+    "en": "Detective [us] [says] that Josephus Tanner is their former partner, someone who went off the deep end chasing down leads for a strange case. For reasons [us-subj] [doesn't] fully understand, Middlemist recently became a part of that investigation.",
+    "zh": "[us]警探说，约瑟夫斯·坦纳是自己的前搭档。他一门心思追查一桩怪案，追着追着，连人都疯了。最近米德尔米斯特也被卷了进去，至于怎么卷进去的，连[us-subj]都没搞明白。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Middlemist",
+    "field": "strTitle",
+    "en": "Ask About Middlemist",
+    "zh": "打听米德尔米斯特"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Middlemist",
+    "field": "strDesc",
+    "en": "[us] [asks] Detective [them] about Middlemist",
+    "zh": "[us]向[them]警探打听米德尔米斯特。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Middlemist_Reply",
+    "field": "strTitle",
+    "en": "Middlemist Suspect Brief",
+    "zh": "嫌疑人简报 · 米德尔米斯特"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Middlemist_Reply",
+    "field": "strDesc",
+    "en": "Detective [us] [says] the famous singer Camellia Middlemist, Miss M, was recently found dead in her green room at the Sol Vermelho Lounge on Encantado. There was a black handprint on her lower back but otherwise no clear cause of death.",
+    "zh": "[us]警探说，著名歌手卡梅莉亚·米德尔米斯特，也就是 M 小姐，前些天被人发现死在后台休息室。出事的是恩坎塔多的索尔·韦尔梅略酒廊。她后腰上有个黑手印，除此之外，没什么能说明她是怎么死的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Return",
+    "field": "strTitle",
+    "en": "Done Asking About Suspects",
+    "zh": "结束对嫌疑人的询问"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Suspect_Return",
+    "field": "strDesc",
+    "en": "[us] [says] [us-contractWill] think further on this. Next, Detective [them] [advises] talking to suspects and checking their alibis.",
+    "zh": "[us]说，[us-subj]还得再琢磨琢磨。[them]警探建议接下来去找嫌疑人谈谈，核实他们的不在场证明。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02",
+    "field": "strTitle",
+    "en": "Ask for Alibi",
+    "zh": "询问不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] where [them-subj] [was] the night Middlemist went missing.",
+    "zh": "[us]问[them]，米德尔米斯特失踪那天晚上，[them-subj]在哪里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi",
+    "field": "strTitle",
+    "en": "Reply with Alibi",
+    "zh": "提供不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [was] blackout drunk with [us-pos] buddies celebrating [us-pos] recent threepeat Grande Prêmio do Encantado win.",
+    "zh": "[us]说，[us-subj]那晚跟[us-pos]一帮朋友喝到断片。庆祝什么？当然是庆祝[us-pos]恩坎塔多大奖赛三连冠！"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat",
+    "field": "strTitle",
+    "en": "Interrogate with Fear",
+    "zh": "威胁对方开口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat",
+    "field": "strDesc",
+    "en": "[us] [leans] hard on [them], threatening all kinds of harm if [them-subj] [doesn't] start talking.",
+    "zh": "[us]步步紧逼，威胁[them]，要是[them-subj]再不开口，有的是苦头吃。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat_Fail",
+    "field": "strTitle",
+    "en": "Resist Fear",
+    "zh": "不受威胁"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat_Fail",
+    "field": "strDesc",
+    "en": "[us] [says] folks from Venus don't scare easy and that maybe [them] should head back to the dark corner [them-subj] crawled out of on OKLG.",
+    "zh": "[us]说，金星人可没那么好吓唬。[them]最好滚回 OKLG，滚回[them-subj]爬出来的那条臭水沟去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat_Succeed",
+    "field": "strTitle",
+    "en": "Succumb to Fear",
+    "zh": "被吓得开了口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Threat_Succeed",
+    "field": "strDesc",
+    "en": "[us] [shrinks] away and [says] the person to look into is officer Josephus Tanner. He couldn't stay away from her before she disappeared.",
+    "zh": "[us]吓得往后一缩，说要查就去查约瑟夫斯·坦纳警官。M 小姐失踪前，那家伙整天跟在她身边。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Charm",
+    "field": "strTitle",
+    "en": "Interroate with Charm",
+    "zh": "套近乎打探消息"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Charm",
+    "field": "strDesc",
+    "en": "[us] [speaks] softly to [them], making [them-obj] feel like a friend before asking what else [them-subj] [knows] about the night Miss M disappeared.",
+    "zh": "[us]放软了语气和[them]拉家常，等[them-obj]把自己当成了朋友，才问起 M 小姐失踪那晚的事，看[them-subj]还知道些什么。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Charm_Succeed",
+    "field": "strTitle",
+    "en": "Succumb to Charm",
+    "zh": "被哄得开了口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Charm_Succeed",
+    "field": "strDesc",
+    "en": "[us] [smiles] and [says] that before M went missing she was being followed around by officer Josephus Tanner.",
+    "zh": "[us]笑着说，M 小姐失踪之前，约瑟夫斯·坦纳警官一直跟在她身后，走到哪儿跟到哪儿。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Charm_Fail",
+    "field": "strTitle",
+    "en": "Resist Charm",
+    "zh": "不吃这套"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Racing_Icon_Alibi_Charm_Fail",
+    "field": "strDesc",
+    "en": "[us] [scowls] and [says] [us-subj] [doesn't] have any reason to talk to a stranger from OKLG.",
+    "zh": "[us]沉下脸，说[us-subj]没什么好跟一个从 OKLG 来的陌生人说的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03",
+    "field": "strTitle",
+    "en": "Ask for Alibi",
+    "zh": "询问不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] where [them-subj] [was] the night Middlemist went missing.",
+    "zh": "[us]问[them]，米德尔米斯特失踪那天晚上，[them-subj]在哪里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03_Superfan_Alibi",
+    "field": "strTitle",
+    "en": "Reply with Alibi",
+    "zh": "提供不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03_Superfan_Alibi",
+    "field": "strDesc",
+    "en": "[us] [flashes] a strange grin, and [says] [us-subj] [was] at home editing video of Middlemist's recent performances that night.",
+    "zh": "[us]咧嘴一笑，笑得有些古怪。按[us-subj]的说法，那晚一直在家剪辑米德尔米斯特最近几场演出的录像。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03_Superfan_Alibi_SeeVid_Charm",
+    "field": "strTitle",
+    "en": "Charm Them into Sharing Video",
+    "zh": "套近乎，请对方放段视频"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03_Superfan_Alibi_SeeVid_Charm",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] are a fan of [them-pos] reels and [us-asks] if [us-subj] can see the one [them-subj] made that night.",
+    "zh": "[us]说，[us-subj]特别爱看[them-pos]短片，想问问[us-subj]能不能欣赏一下[them-subj]那晚剪的那一段。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Charm_Succeed",
+    "field": "strTitle",
+    "en": "Succumb to Charm",
+    "zh": "被哄得开了口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Charm_Succeed",
+    "field": "strDesc",
+    "en": "[us] eagerly [retrieves] [us-pos] PDA and [shows] [them] a montage of shaky cam footage set to bubbly pop music. One shot stands out: [3rd] leaving Encantado on the night of [3rd-pos] most recent Grande Prêmio win. [3rd-subj] [steps] soberly into [3rd-pos] racer, undock, and dart nimbly into the clouds.",
+    "zh": "[us]兴冲冲地掏出[us-pos] PDA，给[them]放了一段剪辑。画面晃个不停，配乐倒是轻快活泼。一个镜头引起了你的注意。画面里，[3rd]正要离开恩坎塔多，时间恰好是[3rd-pos]上一次大奖赛夺冠当晚。[3rd-subj]脚步稳稳地登上[3rd-pos]赛艇，松开对接夹，转眼就冲进了云层。哪有半点醉意？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Charm_Fail",
+    "field": "strTitle",
+    "en": "Resist Charm",
+    "zh": "不吃这套"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Charm_Fail",
+    "field": "strDesc",
+    "en": "[us] [says] [us-contractHas] never seen you in the comments and then retrieves [us-pos] PDA. The video is a montage of shaky cam footage set to bubbly pop music. One shot stands out: [3rd] leaving Encantado on the night of [3rd-pos] most recent Grande Prêmio win. [3rd-subj] [steps] soberly into [3rd-pos] racer, undock, and dart nimbly into the void.",
+    "zh": "[us]嘀咕说，[us-subj]在评论区可从没见过你，不过还是掏出了[us-pos] PDA，放起了那段剪辑。画面晃个不停，配乐倒是轻快活泼。一个镜头引起了你的注意。画面里，[3rd]正要离开恩坎塔多，时间恰好是[3rd-pos]上一次大奖赛夺冠当晚。[3rd-subj]脚步稳稳地登上[3rd-pos]赛艇，松开对接夹，转眼就冲进了太空。哪有半点醉意？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03_Superfan_Alibi_SeeVid_Threat",
+    "field": "strTitle",
+    "en": "Scare Them into Sharing Video",
+    "zh": "威胁对方拿出视频"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed03_Superfan_Alibi_SeeVid_Threat",
+    "field": "strDesc",
+    "en": "[us] [plays] the bad cop card and [tries] to intimidate [them] into showing the reel.",
+    "zh": "[us]板起脸吓唬[them]，逼对方放那段视频。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Threat_Succeed",
+    "field": "strTitle",
+    "en": "Succumb to Threat",
+    "zh": "屈服于威胁"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Threat_Succeed",
+    "field": "strDesc",
+    "en": "[us] quickly [retrieves] [us-pos] PDA and [shows] [them] a montage of shaky cam footage set to bubbly pop music. One shot stands out: [3rd] leaving Encantado on the night of [3rd-pos] most recent Grande Prêmio win. [3rd-subj] [steps] soberly into [3rd-pos] racer, undock, and dart nimbly into the void.",
+    "zh": "[us]赶紧掏出[us-pos] PDA，给[them]放了一段剪辑。画面晃个不停，配乐倒是轻快活泼。一个镜头引起了你的注意。画面里，[3rd]正要离开恩坎塔多，时间恰好是[3rd-pos]上一次大奖赛夺冠当晚。[3rd-subj]脚步稳稳地登上[3rd-pos]赛艇，松开对接夹，转眼就冲进了太空。哪有半点醉意？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Threat_Fail",
+    "field": "strTitle",
+    "en": "Resist Threat",
+    "zh": "不受威胁"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed02_Superfan_Alibi_Threat_Fail",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [doesn't] scare easy but is always happy to have a new fan. [us-subj] [shows] a montage of shaky cam footage set to bubbly pop music. One shot stands out: [3rd] leaving Encantado on the night of [3rd-pos] most recent Grande Prêmio win. [3rd-subj] [steps] soberly into [3rd-pos] racer, [undocks], and [darts] nimbly into the void.",
+    "zh": "[us]说，[us-subj]可没那么好吓唬，不过多一个粉丝总是好事。说完，[us-subj]就放起了那段剪辑。画面晃个不停，配乐倒是轻快活泼。一个镜头引起了你的注意。画面里，[3rd]正要离开恩坎塔多，时间恰好是[3rd-pos]上一次大奖赛夺冠当晚。[3rd-subj]脚步稳稳地登上[3rd-pos]赛艇，松开对接夹，转眼就冲进了太空。哪有半点醉意？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed04",
+    "field": "strTitle",
+    "en": "Ask for Alibi",
+    "zh": "询问不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed04",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] where [them-subj] [was] the night Middlemist went missing.",
+    "zh": "[us]问[them]，米德尔米斯特失踪那天晚上，[them-subj]在哪里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed04_Mogul_Alibi",
+    "field": "strTitle",
+    "en": "Reply with Alibi",
+    "zh": "提供不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed04_Mogul_Alibi",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [was] out to dinner with [us-pos] Lead Counsel at a prominent NewCal restaurant that night.",
+    "zh": "[us]说，案发当晚，[us-subj]正和[us-pos]首席法律顾问在新加州一家名餐厅吃晚饭。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed05",
+    "field": "strTitle",
+    "en": "Ask for Alibi",
+    "zh": "询问不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed05",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] where [them-subj] [was] the night Middlemist went missing.",
+    "zh": "[us]问[them]，米德尔米斯特失踪那天晚上，[them-subj]在哪里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed05_Journalist_Alibi",
+    "field": "strTitle",
+    "en": "Ask for Alibi",
+    "zh": "询问不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed05_Journalist_Alibi",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [was] at the office in NewCal interviewing the lead counsel representing the owner of the Sol Vermelho Lounge for an upcoming story about race fixing. The interview was several hours long and video taped.",
+    "zh": "[us]说，案发当晚，[us-subj]正在新加州的办公室里采访索尔·韦尔梅略酒廊老板的首席法律顾问，为一篇揭露操纵赛果的报道取材。采访持续了好几个小时，全程都有录像。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed06",
+    "field": "strTitle",
+    "en": "Examine Strange Stain",
+    "zh": "查看奇怪的污渍"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed06",
+    "field": "strDesc",
+    "en": "[us] [finds] a deep purple residue seemingly burned into the bartop in front of [3rd-pos] favorite bar seat.",
+    "zh": "[us]在[3rd-pos]惯常座位前发现了一些深紫色残留物，像是烙进了吧台台面。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed07",
+    "field": "strTitle",
+    "en": "Track Superfan Location",
+    "zh": "追查狂热粉丝的行踪"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed07",
+    "field": "strDesc",
+    "en": "[us] [uses] the LEO login to track [3rd-pos] location. On the night of Middlemist's disappearance local networks pinged [3rd-obj] all over San Diego making what appears to be repeat visits to different shops in the area.",
+    "zh": "[us]用执法部门的账号追查[3rd-pos]行踪。米德尔米斯特失踪当晚，圣迭戈各处的网络接入点都曾记录到[3rd-obj]的信号。看起来，那人曾反复光顾当地的几家商店。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed08",
+    "field": "strTitle",
+    "en": "Ask About Superfan Shopping Spree",
+    "zh": "打听狂热粉丝的购物行踪"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SignsDiscussed08",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [them-subj] [remembers] seeing [3rd] on the night in question.",
+    "zh": "[us]向[them]打听案发那晚的事。[them-subj]还记不记得见过[3rd]？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyNegative1",
+    "field": "strTitle",
+    "en": "Spree No Reply One",
+    "zh": "客人太多，记不清了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyNegative1",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [sees] so many people in a day there's no way [us-subj] could remember someone like that.",
+    "zh": "[us]说，[us-subj]每天要招呼那么多客人，哪能指望[us-subj]个个都记得住？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyNegative2",
+    "field": "strTitle",
+    "en": "Spree No Reply Two",
+    "zh": "没见过这样的人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyNegative2",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [wishes] [us-subj] could help but [us-subj] didn't see anyone who matches that description.",
+    "zh": "[us]说，[us-subj]倒是想帮忙。可要问[us-subj]那晚见没见过这样的人，[us-subj]只能说没见过。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyNegative3",
+    "field": "strTitle",
+    "en": "Spree No Reply Three",
+    "zh": "那人没来过店里"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyNegative3",
+    "field": "strDesc",
+    "en": "[us] [appears] annoyed at the intrusion and [says] [us-subj] [is] very confident that person didn't come to [us-pos] shop that day.",
+    "zh": "[us]被问得不耐烦了，说[us-subj]敢肯定，那人当天绝没进过[us-pos]店。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyRenbao",
+    "field": "strTitle",
+    "en": "Spree Reply Renbao",
+    "zh": "仁宝 · 高档电子产品"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyRenbao",
+    "field": "strDesc",
+    "en": "[us] [says], actually yes. A disturbed seeming person returned many times to purchase high end electronics that night.",
+    "zh": "[us]说，还真见过这么个人。那人看起来精神不太对劲，那晚来了好几趟，买的都是高档电子产品。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyShoes",
+    "field": "strTitle",
+    "en": "Spree Reply Shoes",
+    "zh": "鞋店 · 三双高跟鞋"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyShoes",
+    "field": "strDesc",
+    "en": "[us] [remembers] them well. They purchased three pairs of expensive heels in a very particular size and had them all gift wrapped.",
+    "zh": "[us]对那人印象很深。那人挑了三双价格不菲的高跟鞋，指定要同一个尺码，还让店里把三双鞋都包成礼物。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyClothes",
+    "field": "strTitle",
+    "en": "Spree Reply Clothes",
+    "zh": "服装店 · 晚礼服和内衣"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyClothes",
+    "field": "strDesc",
+    "en": "[us] [says] yes. This person was extremely sweaty and bought evening wear and lingerie from the private stock.",
+    "zh": "[us]说见过。那人浑身是汗，从店里不对外陈列的存货里挑了晚礼服和内衣。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyCurio",
+    "field": "strTitle",
+    "en": "Spree Reply Curio",
+    "zh": "珍玩店 · 买不起的珍品"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplyCurio",
+    "field": "strDesc",
+    "en": "[us] gazes into the distance and recalls a person of this description asking what the most expensive thing in stock was. They couldn't afford it and left very, very angry.",
+    "zh": "[us]望着远处，想起确实有这么个人来打听店里最贵的东西。结果一问价钱，买不起，气得七窍生烟，扭头就走了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplySulaiman",
+    "field": "strTitle",
+    "en": "Spree Reply Sulaiman",
+    "zh": "苏莱曼 · 给女士挑礼物"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_SD_Trader_ReplySulaiman",
+    "field": "strDesc",
+    "en": "Oh yes, [us] [remembers]. Someone matching this description kept demanding to see the most expensive thing in the store. They then asked if the item would appeal to a woman with discerning taste.",
+    "zh": "[us]一下想起来了。确实有这么个人，非要看看店里最贵的东西，看过以后又问，一位眼光挑剔的女士会不会喜欢它。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged01",
+    "field": "strTitle",
+    "en": "Ask to Present Evidence",
+    "zh": "提出要向警探出示证据"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged01",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [us-subj] can present evidence on a certain suspect in the Middlemist case.",
+    "zh": "[us]问[them]，说到米德尔米斯特案，[us-subj]手里有些指向某位嫌疑人的证据，现在方便看看吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged_Done_Present_Evidence",
+    "field": "strTitle",
+    "en": "Done Presenting Evidence For Now",
+    "zh": "先谈到这里"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged_Done_Present_Evidence",
+    "field": "strDesc",
+    "en": "[us] [finishes] up presenting evidence, for now.",
+    "zh": "[us]说，手头的证据就先谈到这里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged01_Present_Suspects",
+    "field": "strTitle",
+    "en": "Ask Who They Want to Hear About",
+    "zh": "询问证据指向谁"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged01_Present_Suspects",
+    "field": "strDesc",
+    "en": "[us] [asks] who [them] [has] evidence on.",
+    "zh": "[us]问[them]，手里的证据指向谁？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon",
+    "field": "strTitle",
+    "en": "Offer Evidence on Racing Icon",
+    "zh": "出示指向赛艇巨星的证据"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] the evidence gathered so far to support the famous racing icon as the potential killer of Camellia Middlemist.",
+    "zh": "[us]向[them]出示了目前搜集到的证据，表明那位赛艇巨星可能就是杀害卡梅莉亚·米德尔米斯特的凶手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue0",
+    "field": "strTitle",
+    "en": "Racing Icon No Clues",
+    "zh": "赛艇巨星，暂无线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue0",
+    "field": "strDesc",
+    "en": "[us] [says] you don't have much. Try pressing them for an alibi as a start.",
+    "zh": "[us]说，眼下证据还不够。先去问问那位赛艇手，案发时人在哪儿。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue1",
+    "field": "strTitle",
+    "en": "Racing Icon One Clue",
+    "zh": "赛艇巨星，一条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue1",
+    "field": "strDesc",
+    "en": "[us] [says] being three sheets after a win like that is reasonable enough. If they were that drunk somebody would have seen it. We should ask around.",
+    "zh": "[us]说，赢了这么一场大赛，喝得烂醉倒也说得通。可要是真醉成那样，总该有人看见吧？咱们得四处打听打听。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue2",
+    "field": "strTitle",
+    "en": "Racing Icon Two Clues",
+    "zh": "赛艇巨星，两条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue2",
+    "field": "strDesc",
+    "en": "Detective [us] [says] the footage is certainly suspicious. Try confronting them about it. The racer is also a constant presence in the Sol Vermelho Lounge center bar. Maybe looking around there will yield more information.",
+    "zh": "[us]警探说，录像的确可疑，拿去找赛艇手当面对质，看看那人怎么解释。那人还是索尔·韦尔梅略酒廊中央吧台的常客，到那儿四处瞧瞧，兴许还有发现。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue3",
+    "field": "strTitle",
+    "en": "Racing Icon Three Clues",
+    "zh": "赛艇巨星，三条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_RacingIcon_Clue3",
+    "field": "strDesc",
+    "en": "[us] [says] [us-contractHas] heard enough. [us-subj] [is] going to examine the bar, and then together you can confront the racer.",
+    "zh": "[us]说，[us-subj]已经听明白了。等[us-subj]查过吧台，你们就可以一起去找赛艇手对质了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Mogul",
+    "field": "strTitle",
+    "en": "Offer Evidence on Business Mogul",
+    "zh": "出示指向商界巨头的证据"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Mogul",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] the evidence gathered so far to support the wealthy business mogul as the potential killer of Camellia Middlemist.",
+    "zh": "[us]向[them]出示了目前搜集到的证据，表明那位财力雄厚的商界巨头可能就是杀害卡梅莉亚·米德尔米斯特的凶手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Mogul_Clue0",
+    "field": "strTitle",
+    "en": "Mogul Clue Zero",
+    "zh": "商界巨头，暂无线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Mogul_Clue0",
+    "field": "strDesc",
+    "en": "[us] [says] you don't have much. Try pressing them for an alibi as a start.",
+    "zh": "[us]说，眼下证据还不够。先去问问那位商界巨头，案发时人在哪儿。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Mogul_Clue1",
+    "field": "strTitle",
+    "en": "Mogul Clue One",
+    "zh": "商界巨头，一条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Mogul_Clue1",
+    "field": "strDesc",
+    "en": "[us] [says] breaking an alibi with a lawyer involved is almost impossible, especially that lawyer. Sounds like a dead end, for now.",
+    "zh": "[us]说，有律师作证，这份不在场证明就很难推翻了，何况作证的还是那位律师。这条线眼下怕是走不通了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan",
+    "field": "strTitle",
+    "en": "Offer Evidence on Superfan",
+    "zh": "出示指向狂热粉丝的证据"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] the evidence gathered so far to support the superfan as the potential killer of Camellia Middlemist.",
+    "zh": "[us]向[them]出示了目前搜集到的证据，表明那位狂热粉丝可能就是杀害卡梅莉亚·米德尔米斯特的凶手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue0",
+    "field": "strTitle",
+    "en": "Superfan No Clues",
+    "zh": "狂热粉丝，暂无线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue0",
+    "field": "strDesc",
+    "en": "[us] [says] you don't have much. Try pressing them for an alibi as a start.",
+    "zh": "[us]说，眼下证据还不够。先去问问那位狂热粉丝，案发时人在哪儿。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue1",
+    "field": "strTitle",
+    "en": "Superfan One Clue",
+    "zh": "狂热粉丝，一条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue1",
+    "field": "strDesc",
+    "en": "[us] [says] the video isn't proof [us-subj] [was] home all night. Besides, being at home is hardly an alibi. The detective gives [them] login credentials for LEO software and says to use any terminal to check the superfan's network access point log data to get a sense of where they were that night.",
+    "zh": "[us]说，依[us-subj]看，那段视频可证明不了狂热粉丝整晚都待在家。再说，就算一直在家，也未必能排除嫌疑。警探把执法系统的登录凭据交给[them]，说随便找台终端，查查那名粉丝的网络接入点记录，就能大致还原那晚的行踪。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue2",
+    "field": "strTitle",
+    "en": "Superfan Two Clues",
+    "zh": "狂热粉丝，两条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue2",
+    "field": "strDesc",
+    "en": "[us] [says] the next step is obviously retracing the superfan's moves that night. Go to San Diego and talk to the shopkeepers there to see if they remember seeing anyone suspicious.",
+    "zh": "[us]说，下一步得把那名狂热粉丝当晚走过的路再走一遍。去圣迭戈问问店主们，看谁还记得那晚店里有没有来过可疑的人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue3",
+    "field": "strTitle",
+    "en": "Superfan Three Clues",
+    "zh": "狂热粉丝，至少三条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Superfan_Clue3",
+    "field": "strDesc",
+    "en": "[us] [says] this is suspicious enough to at least have a hard chat with the superfan. Together you find and confront them. ",
+    "zh": "[us]说，光凭这些疑点，也够把那位狂热粉丝叫来好好盘问一番了。你们一起找到那人，当面对质。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Journalist",
+    "field": "strTitle",
+    "en": "Offer Evidence on Journalist",
+    "zh": "出示指向记者的证据"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Journalist",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] the evidence gathered so far to support the Journalist as the potential killer of Camellia Middlemist.",
+    "zh": "[us]向[them]出示了目前搜集到的证据，表明那位记者可能就是杀害卡梅莉亚·米德尔米斯特的凶手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Journalist_Clue0",
+    "field": "strTitle",
+    "en": "Journalist Clue Zero",
+    "zh": "记者，暂无线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Journalist_Clue0",
+    "field": "strDesc",
+    "en": "[us] [says] you don't have much. Try pressing them for an alibi as a start.",
+    "zh": "[us]说，眼下证据还不够。先去问问那位记者，案发时人在哪儿。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Journalist_Clue1",
+    "field": "strTitle",
+    "en": "Journalist Clue One",
+    "zh": "记者，一条线索"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Journalist_Clue1",
+    "field": "strDesc",
+    "en": "[us] [says] running that alibi against the lawyer of a big shot club owner might be an uphill climb. Sounds like a dead end, for now.",
+    "zh": "[us]说，要找那位俱乐部大老板的律师核实这份不在场证明，恐怕得费一番周折。这条线眼下怕是走不通了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Tanner",
+    "field": "strTitle",
+    "en": "Offer Evidence on Detective Josephus Tanner",
+    "zh": "出示指向约瑟夫斯·坦纳警探的证据"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_Present_Evidence_Tanner",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] the evidence gathered so far to support Detective Josephus Tanner as the potential killer of Camellia Middlemist.",
+    "zh": "[us]向[them]出示了目前搜集到的证据，表明约瑟夫斯·坦纳警探可能就是杀害卡梅莉亚·米德尔米斯特的凶手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged02",
+    "field": "strTitle",
+    "en": "Consider Racing Icon as Suspect",
+    "zh": "考虑赛艇巨星作案的可能性"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged02",
+    "field": "strDesc",
+    "en": "It's always the spouse. With associates in the Briar Rose and money to spare, [racing_icon-surname] certainly has the means to kill Middlemist. But why would they risk their reputation so publicly?",
+    "zh": "十有八九都是枕边人干的。[racing_icon-surname]在“荆棘玫瑰”里有人脉，手头又不缺钱，当然有本事杀了米德尔米斯特。可为什么偏要在众目睽睽之下拿自己的名声冒险？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged05",
+    "field": "strTitle",
+    "en": "Nurture Hunch for Racing Icon",
+    "zh": "深究对赛艇巨星的怀疑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged05",
+    "field": "strDesc",
+    "en": "[racing_icon] almost certainly lied about [racing_icon-pos] alibi, as [racing_icon-subj] was likely sober on the night of Middlemist's disappearance. But where was [racing_icon-subj] going in such a hurry?",
+    "zh": "关于[racing_icon-pos]不在场证明，[racing_icon]几乎肯定撒了谎。米德尔米斯特失踪那晚，[racing_icon-subj]很可能根本没醉。可[racing_icon-subj]那么急着赶去哪儿？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged06",
+    "field": "strTitle",
+    "en": "Disprove Alibi",
+    "zh": "戳穿不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged06",
+    "field": "strDesc",
+    "en": "[us] [shows] [them] the footage [3rd] made of [racing_icon-surname] sober on the night of Middlemist's disappearance and [us-asks] why [them-subj] would lie about being drunk.",
+    "zh": "[us]把[3rd]拍的录像放给[them]看，追问[them-subj]为什么要谎称自己喝醉了。画面里的[racing_icon-surname]清醒得很，而那一晚正是米德尔米斯特失踪的日子。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged06_Reply",
+    "field": "strTitle",
+    "en": "Reply Disprove Alibi",
+    "zh": "回应对不在场证明的质疑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged06_Reply",
+    "field": "strDesc",
+    "en": "[us] [says] [3rd] [is] a nosy little freak. Besides, the footage doesn't prove [us-subj] [was] sober. [us-contractHas] always been able to hold [us-pos] liquor.",
+    "zh": "[us]骂[3rd]是个爱管闲事的小怪胎。再说，光凭这段录像，怎么能断定[us-subj]没喝醉？[us-subj]一向喝得多也站得稳，[us-pos]酒量可好着呢。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged07",
+    "field": "strTitle",
+    "en": "Disprove Alibi",
+    "zh": "戳穿不在场证明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged07",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] why [them-subj] lied, and why [them-subj] made so many visits to the shops in San Diego on the might of Miss M's disappearance.",
+    "zh": "[us]当面质问[them]，[them-subj]为什么要撒谎？M 小姐失踪那晚，[them-subj]又为什么一趟趟往圣迭戈那几家店跑？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged07_Reply",
+    "field": "strTitle",
+    "en": "Reply Disprove Alibi",
+    "zh": "回应对不在场证明的质疑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_MergaEngaged07_Reply",
+    "field": "strDesc",
+    "en": "[them] [giggles] and [speaks] at length about how there's nothing [them-subj] [loves] more than shopping.",
+    "zh": "[them]咯咯笑着，滔滔不绝地聊起逛街的乐趣。世上再没有比这更让[them-subj]开心的事了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgamePrepared01",
+    "field": "strTitle",
+    "en": "Start Racer Encounter",
+    "zh": "开始与赛艇手对质"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgamePrepared01",
+    "field": "strDesc",
+    "en": "Together you leave to confront the suspect.",
+    "zh": "你们一道动身，去找嫌疑人当面对质。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgamePrepared02",
+    "field": "strTitle",
+    "en": "Start Superfan Encounter",
+    "zh": "开始与狂热粉丝对质"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_EndgamePrepared02",
+    "field": "strDesc",
+    "en": "Together you leave to confront the suspect.",
+    "zh": "你们一道动身，去找嫌疑人当面对质。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPLOT_Merga_SuperfanBossStart",
+    "field": "strTitle",
+    "en": "Confronting the Superfan",
+    "zh": "与狂热粉丝对质"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPLOT_Merga_SuperfanBossStart",
+    "field": "strDesc",
+    "en": "You find the superfan and grill them about the footage you found. It's a strange interrogation at first. Every question and demand is met with a giggle or coy smile, no matter how serious the matter at hand.\n\nMaybe sensing an angle, your detective partner lays on the bad cop act, lacing their tone with parental admonishments and scolding. The dam breaks. In an instant the superfan's eerie smile melts into an expression of childish rage and confusion.\n\n\"He promised,\" the superfan manages through bitter tears. \"He promised to make her love me.\"\n\n\"Who promised?\"\n\n\"The cloaked one. With hollow eyes.\"\n\n\"I need you to tell me exactly what he said.\"\n\n\"He said if I told him where Miss M was that night that he would give her the gifts I bought her. That she wouldn't refuse them anymore. That she would take me instead of that awful cop she was always with.\"\n\n\"What cop,\" the detective asks.\n\n\"You know what cop,\" the superfan replies. \"Your little friend. Tanner.\"\n\n\"And if he couldn't? Couldn't convince her?\"\n\n \"He promised,\" the superfan tries. \"That he would make her pay. For choosing Tanner instead of me. Oh god I'm so sorry...\"\n\nThe superfan breaks into racking sobs and continues pleading the detective and Miss M for forgiveness for what they've done.",
+    "zh": "你们找到那位狂热粉丝，拿着查到的录像严加盘问。起初，这场审讯透着一股怪劲儿。无论问题有多严重，语气有多强硬，换来的总是一阵咯咯的笑声，或者一个扭扭捏捏的微笑。\n\n和你搭档的警探似乎瞧出了门道，索性把黑脸唱足，连哄带训，摆出一副家长教训孩子的口气。堤坝一下子垮了。粉丝脸上那抹诡异的笑容瞬间消融，取而代之的是孩子般的愤怒和茫然。\n\n“他答应过我的。”粉丝满脸委屈的泪水，好不容易挤出一句话。“他答应过，要让她爱上我。”\n\n“谁答应过你？”\n\n“披斗篷的那个。眼睛里是空的。”\n\n“我要你告诉我，他的原话是什么，一个字都别漏。”\n\n“他说，只要我告诉他那天晚上 M 小姐在哪儿，他就把我给她买的礼物送过去。她不会再拒收了。她会选我，不会选那个成天跟她在一起的讨厌警察。”\n\n“哪个警察？”警探问。\n\n“你知道是哪个。”粉丝答道，“你的好朋友。坦纳。”\n\n“要是他办不到呢？要是他说服不了她呢？”\n\n “他答应过……”粉丝试着往下说，“说他会让她付出代价。谁让她选了坦纳，没选我。天啊，我真的对不起她……”\n\n粉丝哭得浑身抽搐，一遍遍地求警探和 M 小姐原谅自己犯下的错。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Superfan_Arrest",
+    "field": "strTitle",
+    "en": "Arrest Them",
+    "zh": "逮捕这名粉丝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Superfan_Arrest",
+    "field": "strDesc",
+    "en": "You cuff the sniveling superfan and take them in for processing.\n\nYou lead with the suspect's access to the victim and failed alibi and leave out their crazed tale of the cloaked accomplice. It's more than enough to convince the upper LEO brass and with the entire system begging for a head to roll in the case, you're certain the NewCal DA will convict without much difficulty.\n\nNews of your work on the case circulates quickly among the ranks of the Venusian police. After a meeting with a handful of the department upper brass, you're assured that if you ever find yourself in trouble with the law in and around Venus, it will turn out to be no trouble at all. \n\nWhen the dust settles the detective thanks you for your help and offers their assistance if you ever need it in the future.\n\n\"One more thing,\" they say before you leave. \"What our suspect said about the cloaked figure reminds me of something Josephus Tanner told me about when he was at his worst. Come with me. We should tie up one last loose end.\"",
+    "zh": "你给还在抽泣的粉丝戴上手铐，带回警局办理手续。\n\n你着重讲了嫌疑人有机会接近受害者，不在场证明又站不住脚。至于那个披斗篷的同伙，那番疯话你只字未提。这些已经足够说服执法部门的高层了。何况整个太阳系都眼巴巴等着有人为这桩案子掉脑袋，你确信新加州地方检察官要把罪名坐实，费不了多少工夫。\n\n你在这桩案子里立的功，很快就在金星警界传开了。见过警局里的几位高层之后，你得了一句准话。往后要是在金星及其周边一带惹上什么官司，那就算不上什么麻烦。 \n\n等一切尘埃落定，警探向你道了谢，说今后有用得着的地方，尽管开口。\n\n“还有一件事。”临走前，警探叫住你，“刚才嫌疑人提到那个披斗篷的家伙，倒让我想起一件事。约瑟夫斯·坦纳状态最糟的时候，跟我说过差不多的话。跟我来吧。还有最后一桩事，咱们得办个了结。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Superfan_Kill",
+    "field": "strTitle",
+    "en": "Kill Them",
+    "zh": "杀掉这名粉丝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Superfan_Kill",
+    "field": "strDesc",
+    "en": "Together you lead the blubbering superfan through non trafficked maintenance corridors towards the LA Aerostat, ignoring their pleas all the way. As you do so you're met with the uncanny feeling that this is something your detective friend has done before. \n\nYou reach an abandoned garbage airlock and stuff the superfan inside. There's a brief moment when you wonder who will open the trap door on the other side. You suddenly realize it doesn't matter. You press the button to open the floor and the sniveling accomplice to murder falls to their certain death through Venus's sulfurous, caustic fog.\n\nThe detective turns to you with a look in their eyes you've never seen before.\n\n\"You're mine now,\" they say. \"Forever. Whatever I ask of you. No questions. When I say jump, you say how high. And if you ever speak of this to anyone, you'll find yourself begging for the mercy we just showed that scumbag. \n\nLastly, you'll need this. For when shit hits the fan.\"\n\nThe detective hands you a briefcase. You're surprised by how heavy it is and wonder what could be inside.\n\n\"First order of business: what our suspect said about the cloaked figure reminds me of something Josephus Tanner told me about when he was at his worst. Come with me.\"",
+    "zh": "你们押着哭哭啼啼的粉丝，穿过无人来往的维修通道，朝洛杉矶浮空城走去。一路上，无论那人怎么哀求，你们都没理会。走着走着，你心里冒出一股异样的感觉。你这位警探朋友，以前恐怕也干过这种事。 \n\n你们来到一座废弃的垃圾气闸舱前，把粉丝塞了进去。有那么一瞬间，你还在想，另一头那扇活板门该由谁来开。你突然意识到，这根本无关紧要。你按下按钮，脚下的地板应声开启。那个还在抽噎的谋杀案帮凶一头坠入金星硫气弥漫、腐蚀性极强的浓雾中，断无生还的可能。\n\n警探转过身来看着你。那种眼神，你以前从未见过。\n\n“从今往后，你就是我的人了。”警探说，“一辈子。我要你干什么，你就干什么。别问为什么。我要你跳，你只管问跳多高。今天这事，你要是敢跟任何人提起一个字，到时候你会求我开恩，求我也像刚才对那个人渣一样对你。 \n\n“最后，这东西你拿着。哪天真他妈出大事了，用得上。”\n\n警探递给你一只公文箱。箱子沉得出奇，你不由得好奇里面究竟装了什么。\n\n“先办头一件事。刚才嫌疑人提到那个披斗篷的家伙，倒让我想起一件事。约瑟夫斯·坦纳状态最糟的时候，跟我说过差不多的话。跟我来。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPLOT_Merga_RacerBossStart",
+    "field": "strTitle",
+    "en": "Confronting the Racer",
+    "zh": "与赛艇手对质"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPLOT_Merga_RacerBossStart",
+    "field": "strDesc",
+    "en": "You find the racing icon sipping Cachaca and lime in a dark corner of the Sol Vermelho Lounge. He raises the glass to you as you approach. \n\n\"Rare Earth vintage,\" he says. \"Might be the last bottle in the System.\"\n\n\"Lime ain't cheap, either,\" the detective mutters. \n\n\"So?\" the racer asks. \"This better be quick. I have a shuttle headed to Hangzhou in an hour.\"\n\nYou tell him about the false alibi, how nobody could fly like that while drunk, even them.\n\n\"Proves nothing,\" the racer says before taking a sip. \"She died with a handprint like the rest of them.\"\n\n\"Faked,\" the detective says. \"Checked the body an hour ago. Whatever you used to stain it on matches what we found all over your favorite seat here in the bar. I'm sure we'll find traces of it in your ship when we seize it tonight.\"\n\nThe racing icon stares at you for a long moment, drains his drink, then looks up at the stage.\n\n\"This is where we fell in love, you know\" they say. \"She was singing Mas Que Nada.\"\n\n\"Why, then?\" you ask. \"Why kill her?\"\n\nThe racer wheels towards the detective, tears of rage welling in his eyes. \n\n\"Why don't you ask your partner, you son of a bitch?\"\n\n\"Tanner?\"\n\n\"Pigs,\" the racer scoffs. \"You're all the same. Think everything in the world belongs to you.\"\n\nThe racing icon wipes his eyes and takes a long look at the detective. \"But I have a feeling Tanner isn't going to be much of a problem to anyone anymore.",
+    "zh": "你们在索尔·韦尔梅略酒廊一处昏暗的角落找到了那位赛艇巨星。他正小口啜着加了青柠的卡莎萨酒。见你们走近，他举杯向你致意。 \n\n“地球上来的珍藏老酒。”他说，“没准儿是整个太阳系最后一瓶了。”\n\n“青柠也不便宜。”警探嘀咕道。 \n\n“所以呢？”赛艇手问，“有话快说。一小时后我还得搭接驳船去杭州宫。”\n\n你告诉他，他的不在场证明是假的。谁喝醉了都不可能把船开成那样，哪怕是他也不行。\n\n“这能证明什么？”赛艇手抿了口酒，“她死的时候身上有个手印，跟其他人一样。”\n\n“伪造的。”警探说，“一小时前我刚验过尸。不管你用什么东西染的手印，我们在这酒吧里你最爱坐的位子上到处都找到了同样的东西。今晚扣了你的船，想必也能在上面找到残留。”\n\n赛艇巨星盯着你看了很久，仰头喝干杯里的酒，抬眼望向舞台。\n\n“你知道吗？我们就是在这儿相爱的。”他说，“那时她在唱《Mas Que Nada》。”\n\n“那又是为什么？”你问，“为什么要杀她？”\n\n赛艇手猛地转向警探，愤怒的泪水涌上眼眶。 \n\n“你他妈怎么不去问问你那搭档，狗娘养的？”\n\n“坦纳？”\n\n“条子。”赛艇手嗤之以鼻，“你们都他妈一个样。以为普天之下什么东西都归你们。”\n\n赛艇巨星擦了擦眼睛，久久地看着警探。“不过我有种感觉，坦纳以后恐怕再也没法给人添什么麻烦了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Racer_Arrest",
+    "field": "strTitle",
+    "en": "Arrest Him",
+    "zh": "逮捕他"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Racer_Arrest",
+    "field": "strDesc",
+    "en": "You cuff Korin and take him in for processing. Sure enough, a material analysis of his champion racing vessel yields trace amounts of the same compound stained on Middlemist's hip. It's not a job he could have done alone, but even without accomplices, the evidence is enough to put the champion racer away for a long time.\n\nNews of your work on the case circulates quickly among the ranks of the Venusian police. After a meeting with a handful of the department upper brass, you're assured that if you ever find yourself in trouble with the law in and around Venus, it will turn out to be no trouble at all.\n\nWhen the dust settles the detective thanks you for your help and offers their assistance if you ever need it in the future.\n\n \"One more thing,\" they say before you leave. \"What Korin said about Tanner still isn't sitting right. Come with me. We should tie up one last loose end.\"",
+    "zh": "你给科林戴上手铐，带回警局办理手续。果不其然，对他那艘冠军赛艇的材料分析检出了微量化合物，与米德尔米斯特髋部沾染的完全一致。单凭他一个人干不成这事，可就算没抓到同伙，现有证据也足够让这位冠军赛艇手在牢里待上很长一段时间。\n\n你在这桩案子里立的功，很快就在金星警界传开了。见过警局里的几位高层之后，你得了一句准话。往后要是在金星及其周边一带惹上什么官司，那就算不上什么麻烦。\n\n等一切尘埃落定，警探向你道了谢，说今后有用得着的地方，尽管开口。\n\n “还有一件事。”临走前，警探叫住你，“科林说起坦纳时那几句话，我怎么想都觉得不对劲。跟我来吧。还有最后一桩事，咱们得办个了结。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Racer_Kill",
+    "field": "strTitle",
+    "en": "Kill Him",
+    "zh": "杀了他"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Racer_Kill",
+    "field": "strDesc",
+    "en": "The detective cuffs a defiant Rex Korin, and together, you lead him through non-trafficked maintenance corridors towards the LA Aerostat. Ignoring his insults on the way, you're faced with the uncanny feeling that this is something the detective has done before.\n\nYou reach an abandoned garbage airlock, and it's only then Rex drops his tough guy act. Against his pleas, you stuff him inside. There's a brief moment when you wonder who will open the trap door on the other side. You suddenly realize it doesn't matter. You press the button to open the floor, and the arrogant accomplice to murder disappears through Venus's sulfurous, caustic fog.\n\nThe detective turns to you with a look in their eyes you've never seen before.\n\n\"You're mine now,\" they say. \"Forever. Whatever I ask of you. No questions. When I say jump, you say how high. And if you ever speak of this to anyone, you'll find yourself begging for the mercy we just showed that scumbag.\"\n\n Lastly, you'll need this. For when shit hits the fan.\"\n\nThe detective hands you a briefcase. You're surprised by how heavy it is and wonder what could possibly be inside.\n\n\"First order of business: what was said about the cloaked figure reminds me of something Josephus Tanner told me about when he was at his worst. Come with me.\"",
+    "zh": "警探给仍旧桀骜不驯的雷克斯·科林戴上手铐。你们一起押着他，穿过无人来往的维修通道，朝洛杉矶浮空城走去。他一路破口大骂，你都没理会。走着走着，你心里冒出一股异样的感觉。这位警探以前恐怕也干过这种事。\n\n到了废弃的垃圾气闸舱前，雷克斯才终于装不出那副硬汉做派了。你不顾他的苦苦哀求，把他塞进了气闸舱。有那么一瞬间，你还在想，另一头那扇活板门该由谁来开。你突然意识到，这根本无关紧要。你按下按钮，脚下的地板应声开启。那个傲慢的谋杀案帮凶就此消失在金星硫气弥漫、腐蚀性极强的浓雾中。\n\n警探转过身来看着你。那种眼神，你以前从未见过。\n\n“从今往后，你就是我的人了。”警探说，“一辈子。我要你干什么，你就干什么。别问为什么。我要你跳，你只管问跳多高。今天这事，你要是敢跟任何人提起一个字，到时候你会求我开恩，求我也像刚才对那个人渣一样对你。\n\n “最后，这东西你拿着。哪天真他妈出大事了，用得上。”\n\n警探递给你一只公文箱。箱子沉得出奇，你不由得好奇里面究竟装了什么。\n\n“先办头一件事。刚才说起那个披斗篷的家伙，倒让我想起一件事。约瑟夫斯·坦纳状态最糟的时候，跟我说过差不多的话。跟我来。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Racer_Extort",
+    "field": "strTitle",
+    "en": "Extort Them",
+    "zh": "敲诈对方"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_GoXXX1",
+    "field": "strTitle",
+    "en": "Meet Josephus Tanner",
+    "zh": "去见约瑟夫斯·坦纳"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_GoXXX1",
+    "field": "strDesc",
+    "en": "The detective is silent as you follow them down increasingly shabby corridors deep in the Encantado favelas. Far from the bright and airy world of the aerostat in the upper levels, the world you find yourself in now is dim, the air fouled by the aroma of industries most Venusians pretend don't exist: the acrid tang of formaldehyde in the morgue, earthy notes from food processing plants, all of it laced with sickly sulfurous tones emanating from nearby waste processing facilities. \n\nThe journey terminates in front of a huge red door in what appears to be a warehouse repurposed for illegal housing. The detective approaches the keypad and pauses.\n\n\"I wish I could tell you what we're in for, but the truth is I have no idea,\" they say.\"Tanner started in the deep end with the handprint murders, and only fell deeper after getting involved with Miss M. He kept saying there was a danger he could never share. Brace yourself.\"",
+    "zh": "警探一路沉默，你跟着警探走进恩坎塔多贫民窟深处，沿途的走廊一条比一条破败。浮空城上层那片明亮通透的天地已被远远抛在身后。这里光线昏暗，空气里混着各行各业的臭味。大多数金星人都假装这些行当不存在。停尸房的甲醛味辛辣刺鼻，食品加工厂飘来一股土腥气，又全都掺着附近废物处理设施散出的硫黄味，熏得人作呕。 \n\n你们在一扇巨大的红门前停下。这里看着原本是座仓库，后来被人违规改成了住房。警探走到密码键盘前，停了下来。\n\n“我倒是想先跟你说说，进去会碰上什么。可说真的，我一点底也没有。”警探说，“坦纳刚开始查手印谋杀案的时候，就已经陷得够深了。跟 M 小姐扯上关系以后，他就越陷越深。他一直说有种危险，绝不能跟任何人说。做好心理准备。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_GoXXX2",
+    "field": "strTitle",
+    "en": "Enter the Apartment",
+    "zh": "走进公寓"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_GoXXX2",
+    "field": "strDesc",
+    "en": "You enter the space and learn that if Josephus Tanner was once a respected law enforcement officer his home makes it clear he's since fallen far from grace. The walls are invisible behind stacks of boxes overflowing with papers and data files. The ground is littered with discarded take out cartons. A shabby sleeping sack is bundled in one corner.\n\nThe filth is ringed around three huge boards festooned with photographs and paraphernalia connected by a crazed web of red string. Before the board stands a hunched black form leaking shadows from its edges. The air around it dances with tongues of black flame. You watch as the form plucks a photograph like a ripe fruit, examines it, then sets it ablaze with a dark and smokeless fire.",
+    "zh": "你跨进屋里。就算约瑟夫斯·坦纳曾经是位受人敬重的执法人员，看过他的住处，也该知道他如今潦倒到了什么地步。一摞摞箱子把墙壁挡得严严实实，纸张和数据文件满得直往外溢。地板上到处都是丢弃的外卖盒。角落里蜷着一团破旧的睡袋。\n\n这一地狼藉围着三块巨大的展板。板上贴满照片，挂着各色杂物，红线在其间牵来绕去，结成一张近乎疯狂的网。展板前站着一道佝偻的黑影。它的轮廓不断往外渗出阴影，周身的空气里跳动着漆黑的火舌。你眼看着它像摘一枚熟果那样摘下一张照片，端详片刻，随后用一团幽暗无烟的火焰将照片点燃。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_GoXXX3",
+    "field": "strTitle",
+    "en": "Confront the Form",
+    "zh": "喝止黑影"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_GoXXX3",
+    "field": "strDesc",
+    "en": "\"Police! Hands behind your head,\" shouts the detective before drawing their weapon. In an instant the form blinks a hundred and eighty degrees and freezes as still as a photograph. A pale face sits atop the creature and stares through you with enormous hollow eyes. Your entire body goes cold and you are unable to move. Your vision blurs and in a second instant the form is gone, leaving behind it nothing but the distinct odor of burned carbon. \n\nOn closer inspection the board reveals a nearly incomprehensible conspiracy stretching across the entire system over decades. Just when the story seems to coalesce there are pieces missing, some leaving behind charred remains. The longer you stare at the story the less sense it seems to make. Two names stand out, however: Ursula and Philip.\n\nWhen you finally tear yourself away from the board you see the detective standing in a dark corner above a filthy cot surrounded by jars of various fluids. The body on the makeshift bed is in the fetal position, turned away from you, its pale lower back exposed.\n\nA black bruise stares up at you from Josephus Tanner's long dead body. It is in the shape of a long fingered hand.\n\nThe detective turns to you with a grim expression, their eyes welling up with tears.\n\n\"I have no idea what Tanner was looking into here. But it was dangerous. And that...thing we just saw? I never want to see anything like it again. I don't know how you feel about it but I suggest we bury this. All of it. It's the only way I'd feel safe.\"",
+    "zh": "“警察！双手抱头！”警探一声断喝，拔出武器。那道黑影一闪之间转过了一百八十度，随即定住，像一张静止的照片。怪物顶着一张惨白的脸，一双硕大空洞的眼睛直直望穿了你。你浑身冰凉，动弹不得。视野一阵模糊。再一眨眼，黑影就不见了，只剩下一股分明的焦炭味。 \n\n凑近细看，展板上勾勒出一场几乎无法理解的阴谋，横跨整个太阳系，绵延数十年。每当事情似乎快要串起来了，总会有几块线索不翼而飞，有些地方只剩下烧焦的残片。你盯得越久，越是看不明白这究竟是个怎样的故事。倒有两个名字特别扎眼。厄休拉，还有菲利普。\n\n你好不容易把目光从展板上移开，才看见警探正站在一处阴暗的角落，低头看着一张肮脏的小床。床边围着一罐罐不知名的液体。这张临时搭起的床上有一具尸体，像胎儿一样蜷着，背朝你这边，露出一截苍白的后腰。\n\n约瑟夫斯·坦纳早已死去。他身上有一块乌黑的瘀痕，像在仰面瞪着你。那是一只手的形状，手指长得出奇。\n\n警探转向你，神情凝重，眼眶里蓄满了泪水。\n\n“我不知道坦纳在这儿查的是什么。但那东西很危险。还有我们刚刚看见的那个……东西？我这辈子都不想再见到那种东西了。我不知道你怎么想。我建议把这件事埋了。全都埋掉。只有这样我才能觉得安全。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_BuryEnding",
+    "field": "strTitle",
+    "en": "Bury the Story",
+    "zh": "把真相埋了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_BuryEnding",
+    "field": "strDesc",
+    "en": "You scrub the warehouse of all traces of Tanner's work. The detective places their former partner's body on a dolly and carts it to a nearby industrial district. With that grim work out of mind, you dismantle Tanner's evidence board without another thought of what story it might tell. You pile it on a second dolly and meet the detective at an incinerator.\n\nTogether you shovel Tanner's obsession onto the blazing pyre where it disappears alongside his body. You shake the detective's hand and part ways, knowing that you'll never speak of this to them, or anyone, ever again.\n\nYour life moves forward accompanied by a strange sense that you're being watched. No matter what you do, you can't shake the feeling that one day the story you destroyed will catch up with you. That you'll be asked to return to it, and that you won't have the bravery to refuse.",
+    "zh": "你把仓库里坦纳留下的调查痕迹清理得干干净净。警探把昔日搭档的尸体抬上手推车，推往附近的工业区。你把这桩阴惨的差事抛到脑后，动手拆下坦纳的证据板，再也没去想上面究竟讲了个什么故事。你把拆下来的东西堆上另一辆手推车，到焚化炉旁与警探会合。\n\n你们一起把坦纳毕生的执念铲进熊熊烈火，看着它和他的尸体一道化为灰烬。你和警探握手道别。你知道，往后你再也不会跟警探提起这件事，也不会跟任何人提起。\n\n日子照常往前过，你却总有一种被人盯着的异样感觉。不管做什么，你都甩不掉一个念头。总有一天，那个被你亲手毁掉的故事会追上你。到时候，会有人叫你回到那个故事里去，而你不会有勇气拒绝。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_PublicEnding",
+    "field": "strTitle",
+    "en": "Go Public",
+    "zh": "公之于众"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_PublicEnding",
+    "field": "strDesc",
+    "en": "Ignoring the detective's pleas you dismantle Tanner's conspiracy board and pile the remaining documents into boxes. You collate them as best you can, but the truth is that it is impossible to make sense of sprawling narrative, especially with vital pieces missing or partially burned. But you know someone who can. \n\nThe journalist is surprised to see you given that they were a prime suspect in M's murder. But even if you can't fully trust them, you both understand nobody else in the system has the skills and knowledge to understand the story Tanner was trying to tell. You leave the boxes with them, along with all your hope that anyone will ever know why Middlemist died the way she did.\n\nOver the next few days the journalist releases a slow trickle of news about what are now dubbed The Tanner Files. Based on what you read in those articles, you know it will take months, even years before anything has the chance of making sense.\n\nSoon after you receive another strange message from Ursula. She thanks you for your work on the case, and tells you that you now play a part in something bigger than yourself. The message ends with a cryptic note that you'll be hearing from her again.",
+    "zh": "你不顾警探的恳求，拆下坦纳用来梳理阴谋的展板，把剩下的文件装进箱子。你尽力分门别类，可这故事枝蔓横生，几处要紧的线索又丢的丢、烧的烧，凭你实在理不出头绪。不过，你知道有个人能办到。 \n\n那名记者见到你颇为意外。毕竟，M 小姐遇害后，这位记者一度是头号嫌疑人之一。尽管你没法完全信任对方，你们心里却都明白，放眼整个太阳系，再没有谁兼具这份本事和见识，能读懂坦纳想讲的故事。你把箱子留给了记者。如果这世上还有人能弄清米德尔米斯特为何会那样死去，你的全部希望也一并留在了这里。\n\n接下来几天，记者一点一点披露了这批如今被称为“坦纳档案”的材料。看了那些报道，你就知道，要想让这件事露出一点眉目，至少还得几个月，也许要好几年。\n\n不久后，你又收到厄休拉发来的一条奇怪消息。她感谢你为这桩案子所做的一切，又告诉你，如今你已置身于一件远比你个人更重大的事情之中。消息末尾，她意味深长地留了一句。你还会收到她的消息。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_Flee",
+    "field": "strTitle",
+    "en": "Flee",
+    "zh": "逃跑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_CFinal",
+    "field": "strTitle",
+    "en": "End",
+    "zh": "尾声"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "ENCPlot_Merga_Boss_CFinal",
+    "field": "strDesc",
+    "en": "For now, though, there is little to do but wait until that day arrives.\n\nTime to get back to work.",
+    "zh": "不过眼下，除了等那一天到来，你也没什么可做的。\n\n该回去干活了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01Reply3",
+    "field": "strTitle",
+    "en": "Watch the Biography of Miss M",
+    "zh": "观看 M 小姐的生平专辑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01Reply3",
+    "field": "strDesc",
+    "en": "According to the broadcast, Camellia Middlemist was born in 2049 on NewCal, the year of the aerostat's establishment. Although there is ample evidence disputing this fact, many consider her to be the first person born to Venus, and for that reason she grew up as a child star in the system.\r\n\r\nAfter acting in various feature films for the Xinhua media conglomerate Peacock Pictures, Middlemist abandoned the film industry and struggled with addiction in her teenage years. She fell into obscurity for almost a decade before emerging, somewhat suddenly, on the Encantado aerostat in 2076, where she began a singing residency at the Sol Vermelho Lounge, a bar overlooking the Encantado Grand Prix. \r\n\r\nBecause the Vermelho is owned by imprisoned crime boss Helio Hora and is the primary haunt for the Briar Rose piracy syndicate, it is rumored that organized crime is at least somewhat responsible for Middlemist's return. \r\n\r\nHer reemergence created an immediate media sensation, a redemption story that has captivated the hyperactive Venusian tabloid press for years and created a loyal and sometimes ravenous fanbase. In 2078, a year before her disappearance,  she began a very public relationship leading to a whirlwind marriage to champion Encantado Grand Prix racer Rex Korin. \r\n\r\nAs Weihan closes his segment, he sends the broadcast back to Banks, who offers a heartfelt plea to anyone watching with information on Miss M to please contact authorities as soon as possible. \r\n\r\nEnraptured by the program, you look around to find that most of the spacers are still standing with you. A preview of the next program flashes on the screen: \"Spotlight: Blood on the Rose, a History of Helio Hora\"\r\n",
+    "zh": "据节目介绍，卡梅莉亚·米德尔米斯特于 2049 年出生在新加州，那年这座浮空城刚刚建成。不少人认定她是第一个在金星出生的人。尽管有大量证据对此提出质疑，她还是因此成了整个太阳系瞩目的童星，在聚光灯下长大。\n\n米德尔米斯特为新华传媒巨头孔雀影业拍摄了多部长片，随后便离开影坛。十几岁时，她一直在和成瘾问题苦苦抗争。沉寂将近十年后，2076 年，她颇为突然地在恩坎塔多浮空城重新露面，开始在索尔·韦尔梅略酒廊驻唱。从这家酒吧可以俯瞰恩坎塔多大奖赛。 \n\n韦尔梅略酒廊的老板是正在服刑的犯罪头目埃利奥·奥拉，海盗集团“荆棘玫瑰”的人也最爱往这里跑。因此，坊间一直传言，米德尔米斯特这次复出，背后多少有些黑帮的推力。 \n\n她一复出，媒体顿时轰动。这个浪子回头的故事让金星那些唯恐天下不乱的小报津津乐道了好几年，也为她赢得了一批忠实、有时甚至恨不得把她生吞活剥的粉丝。2078 年，也就是她失踪的前一年，她与恩坎塔多大奖赛冠军雷克斯·科林高调相恋，没过多久就闪电结婚。 \n\n魏翰讲完了这段往事，把镜头交还给班克。班克恳切地呼吁屏幕前每一位知情的观众，只要有 M 小姐的消息，就请尽快与当局联系。 \n\n你听得入了迷。这才环顾四周，发现大多数太空人还和你站在一起。屏幕上闪过下一个节目的预告。“《聚光灯》特别节目，玫瑰染血——埃利奥·奥拉往事。”\n"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01Reply4",
+    "field": "strTitle",
+    "en": "Watch \"Spotlight: Blood on the Rose\"",
+    "zh": "观看《聚光灯》之《玫瑰染血》"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_merga.json",
+    "id": "PLOT_Merga_WhispersFound01Reply4",
+    "field": "strDesc",
+    "en": "OWNG \"Spotlight\" is the network's premier interview program, featuring trenchant conversation between host Pierce Wilcox and an array of fascinating guests. This week, Wilcox has managed to pull a former member of the Briar Rose criminal syndicate: Breno Oscar Vaz.  \r\n\r\nIt's a rare get. Most syndicate members die in service to family, and those who manage to escape it are rarely brave enough to talk.\r\n\r\nThis one, however, seems compelled by the disappearance of Miss M to speak out. He is an aged man, nearly 50, with fading face tattoos and sunken eyes. His shirt is too large for him, and it looks like the first time he's ever worn a tie. The entire ensemble makes the neckpiece look like an inverted noose.\r\n\r\nVaz presents himself as an authority on Helio Hora, a former friend and associate. During the back and forth between himself and host Wilcox, you glean insight on Hora's background.\r\n\r\nThe now imprisoned crime boss was born in 2023 in São Paulo on Earth. Details of his early life are mostly unknown. In the early days of Venusian aerostat development, Hora worked in contracting and eventually materials acquisition, and was thus vital in the construction of both NewCal and Encantado.\r\n\r\nUsing resources and relationships cultivated in the construction of the latter, Hora began the Encantado Grand Prix and eventually established the nearby Sol Vermelho Lounge, where Miss M would eventually perform in residence. \r\n\r\nAccording to the case built against him by law enforcement, at the time of his arrest Hora's criminal empire included race fixing, labor bribery, contract embezzlement, intimidation, piracy, and contract killing. As part of the terms of his arrest, most of Hora's assets were turned over to a still active Venusian business mogul, including ownership of the Sol Vermelho Lounge. \r\n\r\nThe current owner of the famed lounge was in close contact with Miss M up until her disappearance.\r\n",
+    "zh": "《聚光灯》是 OWNG 的王牌访谈节目。主持人皮尔斯·威尔科克斯以犀利的访谈风格著称，来宾也个个都大有看头。这一周，威尔科克斯竟请到了犯罪集团“荆棘玫瑰”的一名前成员，布雷诺·奥斯卡·瓦兹。  \n\n这样的客人实在难请。集团里大多数人都在为家族卖命时送了命。就算有人成功脱身，也很少有胆量开口。\n\n可眼前这位，似乎是因为 M 小姐失踪，觉得自己非说不可了。他年近 50，已显老态，脸上的文身褪了色，眼窝深陷。衬衫穿在他身上大了好几号，领带看着也像这辈子头一回打。一身行头搭在一起，衬得那条领带活像个倒吊的绞索。\n\n瓦兹说起埃利奥·奥拉，一副再了解不过的样子。两人从前是朋友，也是生意伙伴。他和主持人威尔科克斯一来一往，渐渐让你听出了奥拉的来历。\n\n如今身陷囹圄的犯罪头目奥拉于 2023 年出生在地球的圣保罗，早年的经历大多已无从查考。金星浮空城开发初期，奥拉先是承包工程，后来转做物资采购，因而在新加州和恩坎塔多两座城市的建设中都起到了关键作用。\n\n借着在恩坎塔多施工期间积累的资源和人脉，奥拉创办了恩坎塔多大奖赛，后来又在附近开设了索尔·韦尔梅略酒廊。M 小姐日后便是在那里驻唱的。 \n\n根据执法部门搜集的罪证，奥拉被捕时，他的犯罪帝国已涉足操纵比赛、贿赂劳工、侵吞合同款、恐吓、海盗活动和雇凶杀人等勾当。依照被捕时达成的协议，奥拉名下的大部分资产都移交给了金星一位至今仍活跃的商界巨头，其中就包括索尔·韦尔梅略酒廊的所有权。 \n\n这家著名酒廊的现任老板一直和 M 小姐保持着密切联系，直到她失踪。\n"
+  }
+]

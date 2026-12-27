@@ -1,0 +1,303 @@
+[
+  {
+    "file": "info/infoNodes.json",
+    "id": "Index",
+    "field": "strArticleBody",
+    "en": "Welcome to the Ostraka. This is a directory of Ostranauts game knowledge to help you learn the game.\n\nIts primary function is to present an in-depth tutorial for first time players, and to elaborate on some lesser-known mechanics of the game for veterans.\n\n<size=80%><b>ostraka</b>  <i>noun</i>\n1. A fragment of soft stone or pottery bearing jottings, used by archaeologists to piece together clues of an ancient civilization.\n\n2. Ostraka were also used in the practice of ostracism (<i>ostrakismos</i>), a ceremony in which each citizen would write on a potsherd the name of someone whom they wished to see banished.</size>",
+    "zh": "欢迎翻阅《陶片》。这里汇集了《Ostranauts》的游戏知识。\n\n新手可以按教程一步步上手，老玩家也能在这里查到一些鲜为人知的游戏机制。\n\n<size=80%><b>ostraka</b>  <i>名词</i>\n1. 刻有零星文字的软石或陶器碎片。考古学家借此拼凑古代文明的线索。\n\n2. 古希腊人也曾用陶片投票放逐他人。这种仪式叫作陶片放逐法（<i>ostrakismos</i>），每位公民都在陶片上写下希望放逐之人的名字。</size>"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectives",
+    "field": "strNodeLabel",
+    "en": "Tutorial Objectives",
+    "zh": "教程目标"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectives",
+    "field": "strArticleTitle",
+    "en": "Tutorial Companion",
+    "zh": "教程指南"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectives",
+    "field": "strArticleBody",
+    "en": "Welcome to the Ostranauts tutorial!\n\nThis window (<color=#FF0000>2.</color>) acts as a companion to the tutorial objectives (<color=#FF0000>1.</color>) that pop-up in the lower left corner.\n\nAs you take your first steps through the world, you'll receive tutorial objectives which will lead you through some basic gameplay mechanics.\n\nThey will have links to articles like this one, here, with more information and context about that objective.\n\nYou can mute these popups with the mute button in the top right.",
+    "zh": "欢迎来到《Ostranauts》教程！\n\n本窗口（<color=#FF0000>2.</color>）会为左下角弹出的教程目标（<color=#FF0000>1.</color>）提供说明。\n\n刚开始游戏时，你会陆续收到教程目标，跟着它们就能掌握基本操作。\n\n目标中附有链接，点开就能读到这样的文章，了解每一步该做什么、为什么要这么做。\n\n点击右上角的静音按钮即可关闭这些弹窗。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Time Controls",
+    "zh": "教程：时间控制"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause1",
+    "field": "strArticleTitle",
+    "en": "Pause & Unpause",
+    "zh": "暂停与继续"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause1",
+    "field": "strArticleBody",
+    "en": "Ostranauts is a busy game, but you can always pause, take a break, and plan your next move.\n\nThe Pause and Play controls are crucial to navigating the System in the 'third' dimension: time. The game starts with the simulation paused. It's all downhill from here!\n\nPressing ␞Pause␞, or ␞Click␞ the time control play button, will toggle the passage of time.",
+    "zh": "《Ostranauts》里总有忙不完的事。好在你随时可以暂停，喘口气，想想下一步怎么办。\n\n要在太阳系的“第三维度”——时间里穿行，得先学会暂停和继续。游戏开始时处于暂停状态。接下来，事情可就没这么轻松了！\n\n按 ␞Pause␞，或用 ␞Click␞ 点击时间控制栏的播放按钮，即可暂停或继续游戏。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause2",
+    "field": "strNodeLabel",
+    "en": "Time Controls",
+    "zh": "时间控制"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause2",
+    "field": "strArticleTitle",
+    "en": "Time Travel (normal)",
+    "zh": "时间旅行（基础篇）"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause2",
+    "field": "strArticleBody",
+    "en": "The time controls allow you to increase the speed of the simulation, up to 16x Earth-normal of 1s/s. They also allow you to decrease it to 0.25x speed.\n\nPress ␞Increase timescale␞ to speed things up. Press ␞Decrease timescale␞ to slow things down.\n\nIf your character is working on a particularly slow task, setting the speed to 4x, or even up to 16x, can make the wait more manageable. If you're navigating a life-or-death situation, try using 0.5x or 0.25x to prolong your life (or death).",
+    "zh": "地球上的正常速度是每秒走过 1 秒。用时间控制栏，最快能调到 16 倍速，最慢能降到 0.25 倍速。\n\n按 ␞Increase timescale␞ 加速，按 ␞Decrease timescale␞ 减速。\n\n角色手头的活儿太耗时？调到 4 倍速，甚至 16 倍速，等起来就没那么难熬了。要是碰上生死关头，试试 0.5 或 0.25 倍速，或许能延长你的生命（或是临终时光）。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause3",
+    "field": "strNodeLabel",
+    "en": "A Warning",
+    "zh": "一则警告"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause3",
+    "field": "strArticleTitle",
+    "en": "Time Travel (advanced)",
+    "zh": "时间旅行（进阶篇）"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUnpause3",
+    "field": "strArticleBody",
+    "en": "Warning: do not use 16x while docking unless you <i>really</i> know what you're doing.",
+    "zh": "警告！除非你<i>真的</i>胸有成竹，否则千万别开着 16 倍速对接。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Objective Popups",
+    "zh": "教程：目标弹窗"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups",
+    "field": "strArticleTitle",
+    "en": "Objective Popups",
+    "zh": "目标弹窗"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups",
+    "field": "strArticleBody",
+    "en": "While following the tutorial, you'll be seeing a lot of these popups flying around the screen. Once past it, they'll be less frequent.\n\nIf that's not soon enough for you, there's an option in your PDA to mute tutorial notifications.\n\nYour PDA can be opened with the buttons on the left side of the screen, or you can jump to the tutorial settings page with the mute button in the upper right corner of this window.",
+    "zh": "跟着教程走时，屏幕上会接二连三地冒出目标弹窗。等过了教程，弹窗就少多了。\n\n要是现在就嫌太多，可以在 PDA 里关闭教程通知。\n\n点击屏幕左侧的按钮即可打开 PDA。也可以点击本窗口右上角的静音按钮，直接跳到教程设置页。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups2",
+    "field": "strNodeLabel",
+    "en": "Using objective popups",
+    "zh": "使用目标弹窗"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups2",
+    "field": "strArticleTitle",
+    "en": "Using objective popups",
+    "zh": "使用目标弹窗"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups2",
+    "field": "strArticleBody",
+    "en": "␞Click␞ an objective popup will zoom the camera to the position of the objective's target. \n\n␞RightClick␞ an objective popup will mute that objective from appearing on the HUD. You can still refer back to the objective in the GOALS app of your PDA.",
+    "zh": "用 ␞Click␞ 点击目标弹窗，镜头就会拉近到目标所在的位置。\n\n用 ␞RightClick␞ 点击目标弹窗，即可在抬头显示器（HUD）上隐藏该目标。之后仍可在 PDA 的“目标”（GOALS）应用中查看。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups3",
+    "field": "strNodeLabel",
+    "en": "Non-tutorial popups",
+    "zh": "教程之外的目标"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups3",
+    "field": "strArticleTitle",
+    "en": "Non-tutorial popups",
+    "zh": "教程之外的目标"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialObjectivePopups3",
+    "field": "strArticleBody",
+    "en": "From time to time you'll get objectives relating to events you witness or people you meet. They could be someone who needs help with a task, unwanted attention from the law, or maybe something that is making a strange sound on board the ship.\n\nBut if you don't care a fig about any of that, and muting isn't final enough, you can abandon those objectives in the GOALS app of your PDA.",
+    "zh": "有时，你目睹的事件或遇见的人也会带来新目标。也许有人想请你搭把手，也许执法人员盯上了你，又或者船上有什么东西正在发出怪声。\n\n要是你对这些事毫无兴趣，光隐藏提示还不够干脆，也可以到 PDA 的“目标”（GOALS）应用里放弃这些目标。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialHighlightingInteractables",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Highlighting Interactables",
+    "zh": "教程：高亮可交互物体"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialHighlightingInteractables",
+    "field": "strArticleTitle",
+    "en": "Highlighting Interactables & Other Overlays",
+    "zh": "交互高亮与其他叠加显示"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialHighlightingInteractables",
+    "field": "strArticleBody",
+    "en": "By default, holding ␞Show Hotkeys & Interactables␞ highlights interactable objects near your captain. Often this will be crates, compartments, or things with an inventory that your captain can rummage through. \n\nHowever, it also highlights switches, appliances, and anything else that accepts a 'Use' type of action, coloured blue on the item's context menu (a.k.a. Quick Action Bar, or QAB).",
+    "zh": "默认情况下，按住 ␞Show Hotkeys & Interactables␞ 就能高亮显示船长身边可交互的物体。常见的有箱子、储物格，以及其他可以翻找物品的容器。\n\n开关、电器等能执行“使用”类操作的物体也会高亮。这类操作在物体的右键菜单（又称快捷操作栏，简称 QAB）中显示为蓝色。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Interactions & The Quick Action Bar",
+    "zh": "教程：交互与快捷栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch1",
+    "field": "strArticleTitle",
+    "en": "Let's Toggle A Switch",
+    "zh": "试试电灯开关"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch1",
+    "field": "strArticleBody",
+    "en": "Just like in real life, you can use light switches to turn lights on and off. Unlike real life, you'll have to ␞RightClick␞ on them first.\n\nBy the end of the tutorial, the knowledge for how to interact with objects will switch on. Not unlike a light switch.",
+    "zh": "和现实中一样，你可以用开关来开灯或关灯。区别在于，游戏里得先用 ␞RightClick␞ 点击开关。\n\n等你学完这一节，跟物体交互的窍门也就像灯泡一样，在脑子里亮起来了。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2",
+    "field": "strNodeLabel",
+    "en": "The Quick Action Bar",
+    "zh": "快捷操作栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2",
+    "field": "strArticleTitle",
+    "en": "Easy as Q-A-B",
+    "zh": "认识快捷操作栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2",
+    "field": "strArticleBody",
+    "en": "␞RightClick␞ an object in the world will bring up the Quick Action Bar (QAB). The QAB lists the interactions your character can perform on the selected object.\n\nIn the case of our light switch here, you can perform a blue action called 'Toggle Power', which is hard sci-fi lingo meaning 'to turn on or off'.",
+    "zh": "用 ␞RightClick␞ 点击场景中的物体，就会弹出快捷操作栏（QAB），列出角色能对该物体执行的操作。\n\n以眼前的电灯开关为例，蓝色的“切换电源”（Toggle Power）就是可选操作之一。这句硬科幻术语翻成大白话，就是开灯或关灯。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch3",
+    "field": "strNodeLabel",
+    "en": "QAB Hotkeys",
+    "zh": "快捷操作栏热键"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch3",
+    "field": "strArticleTitle",
+    "en": "Easy as 1-2-3",
+    "zh": "按数字就行"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch3",
+    "field": "strArticleBody",
+    "en": "Next to the first four options of the QAB are numbers 1-4. \n\nPressing ␞Quick Action 1␞, ␞Quick Action 2␞, ␞Quick Action 3␞, and ␞Quick Action 4␞ will perform those actions correspondingly. It's a little quicker than clicking into the QAB. \n\nYou know, backlit keys and neon case fans.",
+    "zh": "快捷操作栏的前四项旁边标着数字 1 到 4。\n\n分别按 ␞Quick Action 1␞、␞Quick Action 2␞、␞Quick Action 3␞ 和 ␞Quick Action 4␞ 就能执行对应操作，比用鼠标点选快一点。\n\n这下，背光键盘和霓虹机箱风扇总算派上用场了。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2.5",
+    "field": "strNodeLabel",
+    "en": "The Quick Action Bar",
+    "zh": "快捷操作栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2.5",
+    "field": "strArticleTitle",
+    "en": "Easy as Q-A-B",
+    "zh": "认识快捷操作栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2.5",
+    "field": "strArticleBody",
+    "en": "There are a lot of interactions available to you, especially on fixtures, like 'Uninstall' and 'Bash'. \n\nAvoid those while in this phase of the tutorial. Stay your mighty hand for now.",
+    "zh": "可选操作有很多，尤其是对固定设备，你甚至可以选择“拆卸”（Uninstall）或“猛砸”（Bash）。\n\n教程进行到这一步时，先别碰这两项。还请暂且高抬贵手。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2.55",
+    "field": "strNodeLabel",
+    "en": "QAB Buttons",
+    "zh": "快捷操作栏按钮"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2.55",
+    "field": "strArticleTitle",
+    "en": "At The Touch Of A Button",
+    "zh": "按一下就行"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch2.55",
+    "field": "strArticleBody",
+    "en": "Along the QAB are a series of helpful buttons. In order: 'Expand/Collapse', 'Refresh', 'Pin/Unpin', and 'Close'. They're mostly self-explanatory, but let's talk about 'Pin/Unpin'.\n\n'Pin/Unpin' attaches the QAB to the world position of the selected object. Otherwise, it'll stay in its position on screen for familiarity's sake.\n\nDragging the QAB will leave it pinned it to the last position dragged to. Unpinning it will snap it back to its corresponding item.",
+    "zh": "快捷操作栏上的按钮依次为“展开／收起”“刷新”“固定／取消固定”和“关闭”。大多一看就懂，这里专门说说“固定／取消固定”。\n\n这个按钮可以把操作栏固定在所选物体的位置。另一种模式下，操作栏会留在屏幕上的固定位置，方便你找到它。\n\n拖动操作栏后，它会固定在你松手的地方。取消固定，操作栏就会回到对应物体旁边。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch4",
+    "field": "strNodeLabel",
+    "en": "Interactions & Systems",
+    "zh": "交互与系统"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch4",
+    "field": "strArticleTitle",
+    "en": "The Charge Of The Light Frigate",
+    "zh": "轻型护卫舰，来电了"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialToggleSwitch4",
+    "field": "strArticleBody",
+    "en": "Once your character completes 'Toggle Power', charged electrons from a battery on the station will flow through a diode, and the diode will emit light.\n\nIt's very useful for seeing things that don't illuminate on their own.",
+    "zh": "角色执行完“切换电源”后，带电的电子就会从空间站的电池流经二极管，二极管随之发光。\n\n要想看清那些自己不会发光的东西，这招相当管用。"
+  }
+]

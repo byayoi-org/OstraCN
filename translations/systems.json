@@ -1,0 +1,667 @@
+[
+  {
+    "key": "GUI_BATTERY_CHARGING",
+    "en": "Charging Time:",
+    "zh": "充满还需："
+  },
+  {
+    "key": "GUI_BATTERY_DEPLETING",
+    "en": "Depletion Time:",
+    "zh": "耗尽还需："
+  },
+  {
+    "key": "GUI_CARD_TOGGLE_BODY",
+    "en": "Toggles between single and multi crew view",
+    "zh": "在单人和多人船员视图之间切换。"
+  },
+  {
+    "key": "GUI_CARD_TOGGLE_TITLE",
+    "en": "Toggle Card View",
+    "zh": "切换卡片视图"
+  },
+  {
+    "key": "GUI_CLOSE",
+    "en": "Close this UI \n(hotkey ␞Cancel␞)",
+    "zh": "关闭此界面\n（快捷键 ␞Cancel␞）"
+  },
+  {
+    "key": "GUI_CLOSE_TITLE",
+    "en": "Close",
+    "zh": "关闭"
+  },
+  {
+    "key": "GUI_COMMS_MFDBUTTON",
+    "en": "Press for on-screen option",
+    "zh": "按下以选择屏幕上对应的选项。"
+  },
+  {
+    "key": "GUI_COMMS_MFDBUTTON_TITLE",
+    "en": "Context Button",
+    "zh": "多功能按键"
+  },
+  {
+    "key": "GUI_CONTENT_WARNING_BODY",
+    "en": "<b>Randomised names & Faces</b> \n<size=20>(Characters in-game use random combinations of common names, faces, and facial features. Resemblance to anyone real or otherwise is merely coincidence.)</size>\n\n<b>Flashing lights</b>\n<size=20>(The world and interfaces contain flashing colors which may be dangerous to those with photosensitive epilepsy.)</size>\n\n<b>Mature Topics</b>\n<size=20>(The game contains references to topics such as death, blood, injury, violence, drugs & alcohol, occult, coercion, corruption, and imprisonment.)</size>\n\n<b>Survival Gameplay</b>\n<size=20>(Staying alive is part of the challenge of Ostranauts. You will almost certainly die often at first. Careful preparation and clever problem-solving required ahead.)</size>",
+    "zh": "<b>随机姓名与外貌</b>\n<size=20>（游戏角色的姓名、面孔和五官均由常见素材随机组合而成。如与真实或虚构人物雷同，纯属巧合。）</size>\n\n<b>闪烁画面</b>\n<size=20>（游戏场景和界面会出现闪烁的色彩，可能对光敏性癫痫患者造成危险。）</size>\n\n<b>成人题材</b>\n<size=20>（游戏涉及死亡、血腥、受伤、暴力、药物与酒精、神秘学、胁迫、腐败和监禁等内容。）</size>\n\n<b>生存挑战</b>\n<size=20>（活下去是《Ostranauts》的挑战之一。刚开始时，你几乎免不了会死上许多次。往后的旅程需要周密准备，也需要随机应变。）</size>"
+  },
+  {
+    "key": "GUI_CONTENT_WARNING_TITLE",
+    "en": "CONTENT WARNINGS",
+    "zh": "内容提示"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DESTINATION",
+    "en": "Item or compartment under the pump output (unless reversed), plus current total pressure. If a guage is present, 100% and red indicates nearing rupture pressure",
+    "zh": "显示气泵出口下方的物品或舱室及其当前总压，反向运行时进出口对调。若配有压力表，读数达到 100% 且变红表示接近破裂压力。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DESTINATION_TITLE",
+    "en": "Output Container",
+    "zh": "输出容器"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL",
+    "en": "Set item behavior while powered. LMB: turn one step clockwise. RMB: turn one step counter-clockwise",
+    "zh": "设定设备通电后的运行方式。左键顺时针转一挡，右键逆时针转一挡。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_AUTO",
+    "en": "Item will run only when linked alarm sends a qualifying signal (and while powered)",
+    "zh": "设备通电后，只有关联的报警器发出符合条件的信号时才会运转。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_AUTO_TITLE",
+    "en": "Auto",
+    "zh": "自动"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_OFF",
+    "en": "Item will never run, even when powered",
+    "zh": "即使通电，设备也不会运转。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_OFF_TITLE",
+    "en": "Off",
+    "zh": "关闭"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_ON",
+    "en": "Item will always run while powered",
+    "zh": "只要通电，设备就会持续运转。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_ON_TITLE",
+    "en": "On",
+    "zh": "开启"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_DIAL_TITLE",
+    "en": "Set Dial",
+    "zh": "调节旋钮"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_FLOW",
+    "en": "Direction of airflow from source to destination (container/room)",
+    "zh": "气流从来源流向目标的方向。两端可以是容器或舱室。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_FLOW_TITLE",
+    "en": "Direction",
+    "zh": "气流方向"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_REVERSE",
+    "en": "Swap pump airflow direction (see arrows to the side)",
+    "zh": "让气泵反向输气，方向见旁边的箭头。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_REVERSE_TITLE",
+    "en": "Reverse",
+    "zh": "反向"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SCREW",
+    "en": "Unscrew to connect sensor signal input",
+    "zh": "拧下螺丝即可接入传感器信号。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SCREW_CLOSE",
+    "en": "Close signal connections panel and return to front control panel",
+    "zh": "关闭信号接线面板，返回正面的控制面板。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SCREW_CLOSE_TITLE",
+    "en": "Close Panel",
+    "zh": "关闭面板"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SCREW_SIGNALINPUT",
+    "en": "Connect to a signal provider to control item on auto mode. Valid items will be highlighted then shown here when connected",
+    "zh": "接入信号源，让它在自动模式下控制设备。可用的信号源会高亮显示，连接后会列在这里。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SCREW_SIGNALINPUT_TITLE",
+    "en": "Signal Input",
+    "zh": "信号输入"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SCREW_TITLE",
+    "en": "Open Panel",
+    "zh": "打开面板"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SLOW",
+    "en": "Pump speed is halved. Reduces risk of rupturing due to overpressurizing target",
+    "zh": "气泵减至半速，降低目标容器因压力过高而破裂的风险。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SLOW_TITLE",
+    "en": "Slow",
+    "zh": "低速"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SOURCE",
+    "en": "Item or compartment under the pump input (unless reversed), plus current total pressure. If a guage is present, 100% and red indicates nearing rupture pressure",
+    "zh": "显示气泵入口下方的物品或舱室及其当前总压，反向运行时进出口对调。若配有压力表，读数达到 100% 且变红表示接近破裂压力。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_SOURCE_TITLE",
+    "en": "Input Container",
+    "zh": "输入容器"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_TURBO",
+    "en": "Pump speed is increased. Higher pressure source always pumps faster into lower pressure destination and vice versa",
+    "zh": "提高泵速。从高压端向低压端输气较快，反过来则较慢。"
+  },
+  {
+    "key": "GUI_CONTROLPANEL_TURBO_TITLE",
+    "en": "Turbo",
+    "zh": "高速"
+  },
+  {
+    "key": "GUI_HOMEWORLD_CHANGE",
+    "en": "Changed homeworld to ",
+    "zh": "故乡已改为 "
+  },
+  {
+    "key": "GUI_MANUAL_ZOOM_NEXT",
+    "en": "NEXT",
+    "zh": "下一页"
+  },
+  {
+    "key": "GUI_MANUAL_ZOOM_PREV",
+    "en": "PREV",
+    "zh": "上一页"
+  },
+  {
+    "key": "GUI_MARKET_NO_CARGOPODS",
+    "en": "No Cargopods installed",
+    "zh": "未安装货舱"
+  },
+  {
+    "key": "GUI_MARKET_NO_TRADEABLEITEMS",
+    "en": "No tradeable items found",
+    "zh": "没有可交易的物品"
+  },
+  {
+    "key": "GUI_RACEKIOSK_ERROR_REQUIREMENTS",
+    "en": "League requirements not met",
+    "zh": "未达到联赛要求"
+  },
+  {
+    "key": "GUI_RATING_TOOLTIP_BODY",
+    "en": "COND-SPEC-MAN-SIZE\nCOND : Condition from A(Best) to E(Worst)\nSPEC : Specialisation of rooms (Numbered)\nMAN : Maneuverability from A(Best) to E(Worst) (O = none)\nSIZE : Size of the ship from Small to Ultra Large\nOther sizes: Medium - Lunamax - Ceresmax - Titanmax - Very Large",
+    "zh": "COND-SPEC-MAN-SIZE\nCOND：船况，A 最佳，E 最差\nSPEC：舱室的专用程度（数字评级）\nMAN：机动性，A 最佳，E 最差，O 表示无机动能力\nSIZE：船体尺寸，从小型到超大型\n其余尺寸依次为中型、月球极限型、谷神星极限型、土卫六极限型、特大型"
+  },
+  {
+    "key": "GUI_RATING_TOOLTIP_TITLE",
+    "en": "Ship Rating",
+    "zh": "飞船评级"
+  },
+  {
+    "key": "GUI_REACTOR_ALERT_CORELINER",
+    "en": "blative Core Liner between Field Coils and the ship depletes when reaction temperature is too high. Depleted CORE LINER increases risk of damage to Core, nearby parts, possible meltdown, and X-Ray radiation to crew.",
+    "zh": "反应温度过高时，磁场线圈和船体之间的烧蚀式堆芯内衬会逐渐损耗。内衬耗尽后，堆芯及周边部件更易受损，可能发生堆芯熔毁，船员也更容易受到 X 射线照射。"
+  },
+  {
+    "key": "GUI_REACTOR_ALERT_CORELINER_TITLE",
+    "en": "Core Liner Alert",
+    "zh": "堆芯内衬警报"
+  },
+  {
+    "key": "GUI_REACTOR_ALERT_LASCAP",
+    "en": "Laser Capacitor is fully charged and ready for ignition",
+    "zh": "激光电容器已充满，可以点火。"
+  },
+  {
+    "key": "GUI_REACTOR_ALERT_LASCAP_TITLE",
+    "en": "Laser Capacitor Charged",
+    "zh": "激光电容器已充满"
+  },
+  {
+    "key": "GUI_REACTOR_ALERT_XRAY",
+    "en": "Dangerous X-Ray radiation is detected outside reactor core (possibly due to damaged Ablative Core Liner or Reactor Core)",
+    "zh": "在反应堆堆芯外检测到危险水平的 X 射线辐射。烧蚀式堆芯内衬或堆芯可能已损坏。"
+  },
+  {
+    "key": "GUI_REACTOR_ALERT_XRAY_TITLE",
+    "en": "X-RAY Alert",
+    "zh": "X 射线警报"
+  },
+  {
+    "key": "GUI_REACTOR_BATT_STATUS",
+    "en": "PWR BUS Battery Charge Levels: Charge percent of up to 4 connected batteries (damaged batteries have reduced charge capacity at 100%)",
+    "zh": "电源母线（PWR BUS）最多可显示 4 块相连电池的电量百分比。受损电池即使显示 100%，实际储电量也会减少。"
+  },
+  {
+    "key": "GUI_REACTOR_CAPCHARGE",
+    "en": "Before ignition, capacitor(s) must reach full charge to successfully activate lasers for fuel pellet ignition",
+    "zh": "点火前必须给电容器充满电，激光器才能启动并点燃燃料丸。"
+  },
+  {
+    "key": "GUI_REACTOR_CAPCHARGE_TITLE",
+    "en": "Capacitor Charge Status",
+    "zh": "电容器充电状态"
+  },
+  {
+    "key": "GUI_REACTOR_COREPRESSURE",
+    "en": "Core Pressure: Before ignition, core must be in vacuum. Previous ignition or flying in atmosphere may fill the core, requiring CORE PURGE (which requires functioning Core Pump attached to the core)",
+    "zh": "点火前，堆芯必须处于真空状态。上次点火或在大气中飞行可能使堆芯内残留气体。使用 CORE PURGE 抽空堆芯，需在堆芯上安装能正常工作的抽气泵。"
+  },
+  {
+    "key": "GUI_REACTOR_COREPRESSURE_TITLE",
+    "en": "Core Pressure: Before ignition, core must be in vacuum. Previous ignition or flying in atmosphere may fill the core, requiring CORE PURGE (which requires functioning Core Pump attached to the core)",
+    "zh": "堆芯压力"
+  },
+  {
+    "key": "GUI_REACTOR_COREPURGE",
+    "en": "Purges reactor core of contents to achieve vacuum prior to ignition (requires functioning Core Pump attached to core)\nRGH: Rough purge removes low pressure contents or slowly removes high-pressure contents (requires functioning Core Pump attached to core)\nTRB: Turbo purge removes higher pressure contents (requires functioning Core Pump attached to core)",
+    "zh": "点火前排空堆芯，使其达到真空状态。以下模式都需要堆芯上装有能正常工作的抽气泵。\nRGH（粗抽）：适用于低压气体，也能缓慢排出高压气体。\nTRB（高速抽气）：用于排出压力较高的气体。"
+  },
+  {
+    "key": "GUI_REACTOR_COREPURGE_TITLE",
+    "en": "Core Purge",
+    "zh": "堆芯抽气"
+  },
+  {
+    "key": "GUI_REACTOR_CORETEMP",
+    "en": "High temperature is dangerous; low temperature may stop the reactor",
+    "zh": "温度过高会带来危险，温度过低则可能使反应堆停机。"
+  },
+  {
+    "key": "GUI_REACTOR_CORETEMP_TITLE",
+    "en": "Core Temperature",
+    "zh": "堆芯温度"
+  },
+  {
+    "key": "GUI_REACTOR_CRYO",
+    "en": "Toggle cooling on/off to keep core from overheating (requries functioning cryo pump attached to core and a Cryo Reservoir installed anywhere on the ship. Wear on cryo pumps reduces cryo effectiveness)",
+    "zh": "开启或关闭冷却系统，防止堆芯过热。堆芯上需装有能正常工作的低温泵，船上任意位置还需安装低温储罐。低温泵磨损会降低冷却效率。"
+  },
+  {
+    "key": "GUI_REACTOR_CRYO_TITLE",
+    "en": "Cryo Pump",
+    "zh": "低温泵"
+  },
+  {
+    "key": "GUI_REACTOR_CYCLE",
+    "en": "Increase Cycle to open rear drive aperture to vent reaction plasma through Rear Field Coil as thrust. More open CYCLE increases thrust acceleration (Gs) and reduces Core Temperature. (Thrust must be toggled to Active or Cycle does nothing.)",
+    "zh": "调高 CYCLE 可打开引擎尾部喷口，让反应产生的等离子体经后部磁场线圈喷出，产生推力。开度越大，推力加速度（G）越高，堆芯温度越低。须先将 THRUST 设为 ACTIVE，调节才会生效。"
+  },
+  {
+    "key": "GUI_REACTOR_CYCLE_TITLE",
+    "en": "Cycle Slider",
+    "zh": "喷口开度滑块"
+  },
+  {
+    "key": "GUI_REACTOR_DISPLAY_FUEL",
+    "en": "Ship uses 5:1 He3 to D2O ratio. Usage rate depends on FEED setting (and Pellet Feeder wear)",
+    "zh": "飞船按 5:1 的比例消耗氦-3（He3）和重水（D2O）。消耗速率取决于 FEED 设置和供丸器的磨损程度。"
+  },
+  {
+    "key": "GUI_REACTOR_DISPLAY_FUEL_TITLE",
+    "en": "Reactor Fuel Gauges",
+    "zh": "反应堆燃料表"
+  },
+  {
+    "key": "GUI_REACTOR_FIELDCOIL_FWD",
+    "en": "Activates the forward field coil: Magnetic fields separating the ship from the reaction plasma",
+    "zh": "启动前部磁场线圈，用磁场将反应产生的等离子体与船体隔开。"
+  },
+  {
+    "key": "GUI_REACTOR_FIELDCOIL_FWD_TITLE",
+    "en": "Forward Field Coil",
+    "zh": "前部磁场线圈"
+  },
+  {
+    "key": "GUI_REACTOR_FIELDCOIL_REAR",
+    "en": "Activates the rear field coil: Magnetic fields guiding reaction plasma heat away from the ship as torch drive thrust (when CYCLE is open)",
+    "zh": "启动后部磁场线圈。喷口打开时，磁场会将高温等离子体引向船尾，带走热量并为火炬引擎提供推力。"
+  },
+  {
+    "key": "GUI_REACTOR_FIELDCOIL_REAR_TITLE",
+    "en": "Rear Field Coil",
+    "zh": "后部磁场线圈"
+  },
+  {
+    "key": "GUI_REACTOR_FLOW",
+    "en": "Increase flow of fuel pellets fed into reaction chamber for laser ignition. Higher FLOW increases Core Temperature and consumes more fuel",
+    "zh": "增加送入反应室供激光点燃的燃料丸数量。调高 FLOW 会升高堆芯温度，同时消耗更多燃料。"
+  },
+  {
+    "key": "GUI_REACTOR_FLOW_TITLE",
+    "en": "Flow Slider",
+    "zh": "供料流量滑块"
+  },
+  {
+    "key": "GUI_REACTOR_FUELREG",
+    "en": "Activates Fuel Regulator which combines and cools liquid He3 and D2O fuels into solid hohlraum pellets which are ignited by lasers in the reactor core",
+    "zh": "启动燃料调节器，将液态氦-3（He3）与重水（D2O）混合冷却，制成固态黑腔燃料丸，供堆芯内的激光器点燃。"
+  },
+  {
+    "key": "GUI_REACTOR_FUELREG_TITLE",
+    "en": "Fuel Regulator",
+    "zh": "燃料调节器"
+  },
+  {
+    "key": "GUI_REACTOR_IGNITION",
+    "en": "Starts Reactor ignition once the following are ready (at minimum): Internal Core Pressure is vacuum (use Core Purge or open Cycle)\nFull Capacitor Charge (which requires PWR BUS set to BATT)\nLAS ALIGN toggled\nPELL FEED toggled\nFUEL REG toggled\n\nField Coils and CRYO highly recommended",
+    "zh": "满足以下最低条件后即可启动反应堆点火：堆芯内部处于真空状态（抽空堆芯或打开喷口）。\n电容器已充满（将 PWR BUS 设为 BATT）。\n开启 LAS ALIGN（激光校准）。\n开启 PELL FEED（燃料丸供给）。\n开启 FUEL REG（燃料调节器）。\n\n强烈建议同时开启磁场线圈和 CRYO（低温冷却）。"
+  },
+  {
+    "key": "GUI_REACTOR_IGNITION_TITLE",
+    "en": "Core Ignition Toggle",
+    "zh": "堆芯点火开关"
+  },
+  {
+    "key": "GUI_REACTOR_IGNITIONSEQUENCE",
+    "en": "Ignition Sequence: Steps 1-5 and 7 are required before ignition. White light = part present and functioning. Red light = Not ready for ignition. Green light = ready for ignition",
+    "zh": "点火前必须完成第 1 至 5 步和第 7 步。白灯表示部件已安装且运转正常，红灯表示尚未就绪，绿灯表示可以点火。"
+  },
+  {
+    "key": "GUI_REACTOR_IGNITIONSEQUENCE_TITLE",
+    "en": "Ignition Sequence",
+    "zh": "点火顺序"
+  },
+  {
+    "key": "GUI_REACTOR_LASALIGN",
+    "en": "Toggle on/off laser alignment to properly target fuel pellets. Required prior to ignition",
+    "zh": "开启或关闭激光校准，让激光准确瞄准燃料丸。点火前必须开启。"
+  },
+  {
+    "key": "GUI_REACTOR_LASALIGN_TITLE",
+    "en": "Laser Alignment",
+    "zh": "激光校准"
+  },
+  {
+    "key": "GUI_REACTOR_MHD",
+    "en": "Toggles on/off Magnetohydrodynamic Generator to harness reaction plasma into electricity (required to charge batteries using CHRG setting on PWR BUS",
+    "zh": "开启或关闭磁流体发电机，将反应产生的等离子体能量转化为电能。使用电源母线（PWR BUS）的 CHRG 挡给电池充电时，必须开启发电机。"
+  },
+  {
+    "key": "GUI_REACTOR_MHD_TITLE",
+    "en": "Magnetohydrodynamic (MHD)",
+    "zh": "磁流体发电机（MHD）"
+  },
+  {
+    "key": "GUI_REACTOR_PELLFEED",
+    "en": "Toggle on/off pellet feed of fuel pellets into the core. Required prior to ignition.",
+    "zh": "开始或停止向堆芯输送燃料丸。点火前必须开启。"
+  },
+  {
+    "key": "GUI_REACTOR_PELLFEED_TITLE",
+    "en": "Pellet Feeder",
+    "zh": "供丸器"
+  },
+  {
+    "key": "GUI_REACTOR_PWRBUS",
+    "en": "Set reactor's relationship with attached batteries: OFF: Reactor has no interaction with connected batteries/nBATT: Reactor drains connected batteries as starter power used during ignition/nCHRG: Reactor charges connected batteries, as long as reactor is running with a functioning MHD is attached and MHD toggle is on",
+    "zh": "设置反应堆与所连电池之间的供电方式。OFF：断开反应堆与电池之间的供电。 BATT：由电池为反应堆点火供电。 CHRG：由反应堆为电池充电，要求反应堆正在运行、已连接可用的磁流体发电机且 MHD 开关已开启。"
+  },
+  {
+    "key": "GUI_REACTOR_PWRBUS_TITLE",
+    "en": "Power Bus Setting",
+    "zh": "电源母线设置"
+  },
+  {
+    "key": "GUI_REACTOR_THRUST",
+    "en": "Toggles on/off torch drive function of reactor (allowing open cycle to vent plasma to produce thrust). Active Thrust is prohibited within no-wake zones near station",
+    "zh": "开启或关闭反应堆的火炬引擎功能。开启后，打开喷口即可排出等离子体产生推力。空间站附近的禁推区内禁止启用火炬推力。"
+  },
+  {
+    "key": "GUI_REACTOR_THRUST_ALERT_PROX",
+    "en": "Ship is too near a station to activate torch thrust (in a no-wake zone)",
+    "zh": "飞船离空间站太近，位于禁推区内，无法启用火炬推力。"
+  },
+  {
+    "key": "GUI_REACTOR_THRUST_ALERT_PROX_TITLE",
+    "en": "Station Proximity Alert",
+    "zh": "接近空间站警报"
+  },
+  {
+    "key": "GUI_REACTOR_THRUST_TITLE",
+    "en": "Torch Thrust Toggle",
+    "zh": "火炬推力开关"
+  },
+  {
+    "key": "GUI_REFUEL_BUTTON_SUBMIT",
+    "en": "Submit",
+    "zh": "提交"
+  },
+  {
+    "key": "GUI_REFUEL_DEVICE_FOUND",
+    "en": "Payment Device Found",
+    "zh": "已找到支付设备"
+  },
+  {
+    "key": "GUI_REFUEL_DEVICE_SEARCH",
+    "en": "Scanning for Payment Device...",
+    "zh": "正在搜索支付设备……"
+  },
+  {
+    "key": "GUI_REFUEL_FOOTER_SUB",
+    "en": "Grand Total ($)",
+    "zh": "总计（$）"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_INVENTORY",
+    "en": "Inventory",
+    "zh": "库存"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_MAX",
+    "en": "Max",
+    "zh": "上限"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_ONBOARD",
+    "en": "On Board",
+    "zh": "船上存量"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_PRICE",
+    "en": "Unit Price ($/unit)",
+    "zh": "单价（$/单位）"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_PURCHASED",
+    "en": "Purchased",
+    "zh": "已购"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_SERVICE",
+    "en": "Service (units)",
+    "zh": "服务（单位）"
+  },
+  {
+    "key": "GUI_REFUEL_HEADER_TOTAL",
+    "en": "Total ($)",
+    "zh": "合计（$）"
+  },
+  {
+    "key": "GUI_REFUEL_PORT_SUFFIX",
+    "en": " Port Authority",
+    "zh": " 港务局"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_ABL",
+    "en": "ABL Core Liner Replacement (%)",
+    "zh": "更换烧蚀式堆芯内衬（ABL，%）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_BLACKWATER",
+    "en": "Blackwater Pumping (t) - Out of Order",
+    "zh": "抽排黑水（t）— 暂停服务"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_D2O",
+    "en": "Heavy Water (kg)",
+    "zh": "重水（kg）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_DOCK",
+    "en": "Dockage (Length-Over-All/hr)",
+    "zh": "停泊费（按船体全长和小时计费）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_FACILITIES",
+    "en": "Facilities Fee (/hr)",
+    "zh": "设施费（每小时）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_FINES",
+    "en": "Fines & Other Fees",
+    "zh": "罚款及其他费用"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_FUEL_CONNECT",
+    "en": "Fuel Connection Fee",
+    "zh": "燃料管线接入费"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_HE3",
+    "en": "He3 (kg)",
+    "zh": "氦-3（He3，kg）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_LIFE_EXCHANGE",
+    "en": "Air Exchange Fee",
+    "zh": "空气置换费"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_N2",
+    "en": "N2 (kg)",
+    "zh": "氮气（N2，kg）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_O2",
+    "en": "O2 (kg)",
+    "zh": "氧气（O2，kg）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_POWER",
+    "en": "Power (kWh)",
+    "zh": "电力（kWh）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_POWER_HOOKUP",
+    "en": "Power Hookup & Disconnect",
+    "zh": "接通与断开岸电"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_RCS",
+    "en": "RCS N2 (kg)",
+    "zh": "姿控氮气（RCS N2，kg）"
+  },
+  {
+    "key": "GUI_REFUEL_SERVICE_TOW",
+    "en": "Tow",
+    "zh": "拖带"
+  },
+  {
+    "key": "GUI_REFUEL_SUB1",
+    "en": "Station Service Fee Schedule",
+    "zh": "空间站服务收费表"
+  },
+  {
+    "key": "GUI_REFUEL_SUB2",
+    "en": "Tarriff No. 5   Effective UTC 2079-01-01",
+    "zh": "第 5 号费率表   UTC 2079-01-01 生效"
+  },
+  {
+    "key": "GUI_REFUEL_SUBTOTAL_DOCK",
+    "en": "Dockage Subtotal",
+    "zh": "停泊费小计"
+  },
+  {
+    "key": "GUI_REFUEL_SUBTOTAL_FINES",
+    "en": "Fines & Fees Subtotal",
+    "zh": "罚款及费用小计"
+  },
+  {
+    "key": "GUI_REFUEL_SUBTOTAL_FUEL",
+    "en": "Fuel Subtotal",
+    "zh": "燃料费小计"
+  },
+  {
+    "key": "GUI_REFUEL_SUBTOTAL_LIFE",
+    "en": "Life Support Subtotal",
+    "zh": "生命维持费小计"
+  },
+  {
+    "key": "GUI_REFUEL_SUBTOTAL_POWER",
+    "en": "Power Subtotal",
+    "zh": "电费小计"
+  },
+  {
+    "key": "GUI_REFUEL_VESSEL",
+    "en": "VESSEL:",
+    "zh": "飞船："
+  },
+  {
+    "key": "GUI_ROTATION_WARNING_BODY",
+    "en": "Cannot rotate ship while docked.",
+    "zh": "对接期间无法旋转飞船。"
+  },
+  {
+    "key": "GUI_ROTATION_WARNING_TITLE",
+    "en": "Not possible",
+    "zh": "无法操作"
+  },
+  {
+    "key": "GUI_SOCIAL_NONE_REVEALED",
+    "en": "None Revealed Yet",
+    "zh": "暂未透露"
+  },
+  {
+    "key": "GUI_SOCIAL_WARN_EXIT_BODY",
+    "en": "Forcibly Exits Conversation. May have negative consequences or even break some conversations.\nEmergency use only.",
+    "zh": "强行结束交谈可能会带来不良后果，甚至使某些对话无法继续。\n仅限紧急情况使用。"
+  },
+  {
+    "key": "GUI_SOCIAL_WARN_EXIT_TITLE",
+    "en": "WARNING",
+    "zh": "警告"
+  },
+  {
+    "key": "GUI_ZONE_EDITBTN_BODY1",
+    "en": "Click or drag box around tiles to add them to this zone. Hold ",
+    "zh": "点击或拖框选中地块，即可将它们加入此区域。按住 "
+  },
+  {
+    "key": "GUI_ZONE_EDITBTN_BODY2",
+    "en": " while clicking/dragging to remove tiles.",
+    "zh": " 再点击或框选即可移除地块。"
+  },
+  {
+    "key": "GUI_ZONE_EDITBTN_TITLE",
+    "en": "Edit This Zone",
+    "zh": "编辑此区域"
+  },
+  {
+    "key": "GUI_ZONE_TUTORIAL_FORBID",
+    "en": "Zones UI not available in starting room. (Hold Shift and try again to override.)",
+    "zh": "初始房间内无法使用区域界面。按住 Shift 再试一次即可强制打开。"
+  }
+]

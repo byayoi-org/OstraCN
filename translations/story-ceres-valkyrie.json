@@ -1,0 +1,653 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntro",
+    "field": "strTitle",
+    "en": "Advance crossing",
+    "zh": "前往安检口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntro",
+    "field": "strDesc",
+    "en": "The trip to Mojave would have been short if not for the argument you had with Choong. \r\n\r\nKnowing you'd need some kind of cover story to get through security, you had the brilliant idea to confer with him on the matter. This led to a battery of increasingly maddening clarifying questions from Ben. Then, when you provided answers to those questions, the fastidious scholar produced what felt like dozens of caveats. \r\n\r\nIn the end you were able to pin him down with what you actually needed: forged credentials, namely identifying material for yourself and a plausible manifest declaring whatever the hell you can pretend the brain case is. \r\n\r\nLuckily, Ben was able to provide a contact. It was someone he didn't like very much. Someone he called 'sloppy', which was a damning adjective coming from him. \r\n\r\nIn any case, the papers came through: a false ID and manifest, along with a convincing enough cover story, all loaded into your PDA. \r\n\r\nWith these in hand, the only thing you lack is confidence. But that, too, can be faked.",
+    "zh": "要不是跟本·钟吵了一路，去莫哈韦港这趟本来挺快的。 \n\n你知道，想过安检就得编个像样的说辞。也不知是哪根筋搭错了，你居然想到了找他商量。结果本·钟为了弄清情况，一连串问题问得你越来越抓狂。等你一一答完，这位一丝不苟的学者又列出了一大堆注意事项，感觉少说也有几十条。 \n\n到头来，你总算把他的话头扳回到你真正需要的东西上。假证件。具体来说，一份你的身份证明，再加上一份说得过去的货单。至于货单上申报的货物，就看你能把那该死的脑匣说成什么了。 \n\n好在钟博士还真给你介绍了个人，虽说他不怎么待见对方，嫌人家办事“马虎”。这词从他嘴里说出来，差不多就算判了死刑。 \n\n不管怎么说，证件办下来了。假身份证、假货单，外加一套足以取信于人的说辞，统统装进了你的 PDA。 \n\n有了这些，你唯一欠缺的就是底气。不过，底气也可以装出来。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntro",
+    "field": "strTooltip",
+    "en": "PLACEHOLDER: The player sees this by stepping on a zone trigger on BCRS_ROOF. Zone triggers have no strPlot set, so we set it manually.",
+    "zh": "你已到达莫哈韦港的安检口。证件和货单都在 PDA 里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroTorture",
+    "field": "strTitle",
+    "en": "Advance crossing",
+    "zh": "带着脑匣过关"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroTorture",
+    "field": "strDesc",
+    "en": "It's okay. Act natural. You go through customs with a Renbao Cerebral Armature every day, for all anyone knows. It's not, yet, a crime.",
+    "zh": "没事，放轻松。别人哪知道你是不是天天带着一副仁宝大脑支架过海关？再说，这又不犯法。至少眼下还不犯法。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroTorture",
+    "field": "strTooltip",
+    "en": "PLACEHOLDER: The player sees this by stepping on a zone trigger on BCRS_ROOF. Zone triggers have no strPlot set, so we set it manually.",
+    "zh": "你正带着仁宝大脑支架过海关。放松，表现得自然点。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroCase",
+    "field": "strTitle",
+    "en": "Proceed through security",
+    "zh": "带上脑匣接受安检"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroCase",
+    "field": "strDesc",
+    "en": "Two uniformed agents emerge from the security office to stop your approach. The first, an older gentleman with a soft body and very wet eyes, takes a good long look at you. The second agent is a youngish woman, and at no point does she stop tapping away on her PDA.  \r\n\r\n\"What is the reason for your visit?\" the first agent asks.",
+    "zh": "两名穿制服的关员从安检办公室走出来，拦住你的去路。走在前头的老先生身材发福，眼里泛着水光。他把你从头到脚好好打量了一番。另一位是个还算年轻的女人，自始至终都在 PDA 上敲个不停。  \n\n“您这次来是为了什么？”第一名关员问。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroEmpty",
+    "field": "strTitle",
+    "en": "Proceed empty-handed",
+    "zh": "先不带脑匣过关"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderIntroEmpty",
+    "field": "strDesc",
+    "en": "Realizing you don't have brain case to smuggle through security is a bit of relief, even if it just means kicking the can down the road a bit.\n\nYou pass without incident this time.",
+    "zh": "一想到这回用不着把脑匣偷带过安检，你多少松了口气，尽管这也只是把麻烦往后推了推。\n\n这一次，你顺利过了关。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderInitialJoke",
+    "field": "strTitle",
+    "en": "Make a joke",
+    "zh": "开个玩笑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderInitialJoke",
+    "field": "strDesc",
+    "en": "\"Can't be pleasure if I'm heading to Calico, can it? Business, then.\"\r\n\r\nThe first agent snorts. A good sign.  \r\n\r\n\"Papers, please,\" the second agent says. You glimpse a suite of family tattoos beneath the cuffs of her jumpsuit, a few of which bear the scars of an ongoing removal operation. Must have been a mighty betrayal to her Calicoan elders, shedding their toxic brands to land a coveted municipal job. Proves she's taken the hard road to get to where she's standing, and she's not going to let you or anyone else fuck that up.",
+    "zh": "“去卡利科总不能是为了寻开心吧？那就是公干了。”\n\n第一名关员扑哧一笑。好兆头。  \n\n“请出示证件。”第二名关员说。你瞥见她连身制服的袖口下露出一组家族文身，其中几处带着疤，看来还没洗完。为了谋到一份人人眼红的市政差事，竟要洗掉这些害人不浅的烙印，在她家那群卡利科长辈眼里，这怕是天大的背叛。可见她能站到今天这个位置，走的可不是条好走的路。她绝不会让你，或是别的什么人，把这事给她搞砸了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderFinish1",
+    "field": "strTitle",
+    "en": "Find the rendezvous point ",
+    "zh": "寻找接头地点 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderFinish1",
+    "field": "strDesc",
+    "en": "Your body is in bad shape, but your will remains undaunted. With the brain case dangling from your arm, you drag yourself through the corridors with only a vague understanding of where you're headed.\r\n\r\nFirst you turn a corner. Then you turn another. The pain now is less localised, and has begun to distribute itself across your entire body. Your pace slows. You put your free hand along the wall to maintain what's left of your balance. \r\n\r\nYour vision begins to darken at the edges, creating a tunnel ahead of you. At the end of that tunnel is a door. It is open. There is light inside. \r\n\r\nYou use what's left of your energy to stumble towards the light and collapse inside.",
+    "zh": "你的身体已经不成样子，意志却还没垮。脑匣晃晃荡荡挂在臂弯里，你拖着身子穿过一条条走廊，只依稀知道自己该往哪儿去。\n\n先拐过一个弯。接着又是一个。疼痛已经说不清集中在哪儿了，正一点点散到全身。你的脚步慢了下来。你把空着的那只手搭在墙上，勉强维持着平衡。 \n\n视野边缘开始发黑，眼前只剩下一条隧道。隧道尽头有扇门。门开着。里面有光。 \n\n你使出最后一点力气，跌跌撞撞地奔向那片光，一头栽倒在门里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieInterstitialPostCrossing1",
+    "field": "strTitle",
+    "en": "Enter the rendezvous point ",
+    "zh": "进入接头地点 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieInterstitialPostCrossing1",
+    "field": "strDesc",
+    "en": "\"All clear!\" is the first you hear from them: a squad of Xinhua marines storms the rendezvous point before you realise what's happening, moving with cybernetic swiftness and silence. Lucky they're on your side. They surround you, while a vanguard pair bound ahead to cover the exits.\r\n\r\n\"You're late,\" you say, keeping your cool.\r\n\r\nOne of the marines ratchets open the faceplate on her helmet. You recognise her. \"So are you,\" she says, equally detached. \"I'd call this longer than fifteen minutes. Wouldn't you?\" Tragic. Two ships passing in the void.\r\n\r\n\"Figures,\" you say. \"You got a name?\"\r\n\r\n\"Sure,\" she says. \"But you can call me Banzhang.\" It takes you a second to realise she means 'squad leader'.",
+    "zh": "你最先听到的是一声“安全！”你还没反应过来，新华陆战队的一个班就已经冲进了接头地点。凭着一身义体，他们个个快如闪电，落地无声。幸好他们跟你是一伙的。他们在你周围散开，打头的两人飞身上前，守住了各处出口。\n\n“你们迟到了。”你不动声色地说。\n\n一名陆战队员咔哒咔哒掀开头盔面罩。你认出她来了。“你也一样。”她的口气跟你一样淡漠。“这可不止十五分钟了吧？你说呢？”真是悲剧。两艘船在虚空里就这么错过了。\n\n“我就知道。”你说，“有名字吗？”\n\n“有啊。”她说，“不过，叫我班长就行。”你愣了一下才反应过来，她报的是职务。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieInterstitialPostCrossing1",
+    "field": "strTooltip",
+    "en": "PLACEHOLDER: The player clicks on something to begin approaching the sarcophagus, possibly a character or door or computer.",
+    "zh": "你正要进入约好的接头地点。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieInterstitialPostCrossing2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "跟上陆战队"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieInterstitialPostCrossing2",
+    "field": "strDesc",
+    "en": "The squad patches you into their comms on a managed channel. They shepherd you through enemy territory, flitting ahead and behind as you travel through Ceres tunnel by tunnel. You, personally, don't witness the action. \"I'm not sure what's going on,\" you say into your mic.\r\n\r\n\"Ortega's up ahead with team two,\" says one of the marines. \"We're delivering you to him.\"\r\n\r\n\"Why?\"\r\n\r\n\"That's the mission,\" comes the curt reply.",
+    "zh": "小队让你接入了他们的内部专用频道。他们护着你穿过敌占区，在谷神星一条又一条隧道里穿行，忽而冲到前头，忽而又闪到你身后。一路上，你愣是没看见他们跟谁交过手。“我有点搞不清状况。”你对着麦克风说。\n\n“奥尔特加和二队在前头。”一名陆战队员说，“我们送你去他那儿。”\n\n“为什么？”\n\n“任务就是这个。”对方答得干脆。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagusWilling",
+    "field": "strTitle",
+    "en": "Enter the sarcophagus",
+    "zh": "躺进人形棺"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagusWilling",
+    "field": "strDesc",
+    "en": "You walk to the sarcophagus flanked by an escort. Like an astronaut of yesterday. Or a criminal of any day.\r\n\r\nThey assist you into the box. The lid swings shut. The light goes out.\r\n\r\nLiquid, heard and felt but not seen, sluices in at your hips and ankles. It's breathable, they said, but how the fuck would they know? Your lungs race, in time with the nightmarish sensation of a water level crawling up your neck. You press your face to the lid, desperate for the last pocket of air -\r\n\r\nAnd then it's streaming down your throat, through your nose, in your ears -\r\n\r\n<i>We're skipping straight to human trials!</i> crows a giddy, oxygen-starved part of your brain -\r\n\r\n\"<i>Breathe, [us-firstname]</i>,\" says a muddy voice through an internal speaker, and about a thousand litres of ALIEN GOO.\r\n\r\n\"<i>Breathe!</i>\"",
+    "zh": "护卫一左一右，陪你走向人形棺。像从前送宇航员出征。也像古往今来押送犯人。\n\n他们扶你躺进棺里。盖子翻下来扣紧了。灯灭了。\n\n液体从髋部和脚踝两侧奔涌而入，听得见，摸得着，就是看不见。他们说这东西能让人呼吸，可他们他妈的怎么知道？水位正一点一点爬上脖子，那感觉如同噩梦。你越喘越急，胸口跟着剧烈起伏。你把脸紧贴着棺盖，拼命去够最后那一小团空气——\n\n紧接着，那东西就灌进了你的喉咙，冲进了鼻孔，涌进了耳朵——\n\n<i>好啊，咱们直接跳到人体试验了！</i>脑子里有那么一小块地方缺氧缺得发飘，居然欢呼起来——\n\n“<i>呼吸，[us-firstname]</i>。”一个含混的声音从内置扬声器里传来，中间还隔着差不多一千升外星黏液。\n\n“<i>呼吸！</i>”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus2",
+    "field": "strTitle",
+    "en": "Breathe",
+    "zh": "深呼吸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus2",
+    "field": "strDesc",
+    "en": "A moment in time curves back into itself. You curve with it. You're spinning. Angular force strips your perception apart piece by piece. The feelings of the liquid in your lungs and the sounds of it in your ears tumble to the floor, and you stare down at them. The moment repeats and repeats and repeats. The you that is staring at your other senses is lying on the floor alongside them, looking at nothing at all. \r\n\r\nThe synapses in your brain don't know each other. The electrical signals that constitute your soul are separated, laid out in serried ranks, and unit tested one by one, by you. The first hundred trillion is the hardest. There's a lot of dead wood.\r\n\r\n\"Ego death,\" says a voice. It might be yours. There must be some other you, here, on a separate registry. Perhaps it's a future self doubling back to verify.\r\n\r\n\"Am I talking to myself?\" you ask.\r\n\r\n\"No,\" you say. \"It's Ben.\" Oh; not you, then. Could've fooled <i>you</i>.\r\n\r\n\"I still exist, don't I?\" you ask. Another heartbeat scurries past, during which you relive your life from three to six years old. \"Could I ask that if I didn't exist?\"\r\n\r\nA crack, like wood on wood. A crowd of people cheer. The infinite procession of your self halts, and a great heaving breath rockets through your lungs.\r\n\r\n\"Define <i>exist</i>,\" you reply to yourself.\r\n\r\nThe world is light. Bells are ringing.",
+    "zh": "一瞬间，时间向内折回，你也跟着折了进去。你在旋转。旋转的力道把你的感知一片片剥离。肺里浸着液体的感觉，耳中液体流动的声音，一起滚落在地。你低头盯着它们。这一瞬一遍、一遍、又一遍地重演。低头盯着其余感官的那个你，此刻也躺在地板上，和它们并排，什么也没在看。 \n\n你脑子里的突触彼此素不相识。构成你灵魂的电信号被逐个拆开，列成密密麻麻的整齐方阵，逐一接受单元测试。负责测试的是你。最难熬的是头一百万亿个。里头没用的废料可真不少。\n\n“自我消亡。”一个声音说。也许是你的声音。这里一定还有另一个你，单独登记在册。说不定是未来的自己折回来核对一下。\n\n“我在跟自己说话吗？”你问。\n\n“没有。”你说，“我是本。”哦，那就不是你了。差点连<i>你自己</i>都骗过去了。\n\n“我还存在，对吧？”你问。又一次心跳匆匆掠过。就在这一跳之间，你重新过了一遍三岁到六岁的人生。“要是我不存在，还问得出这句话吗？”\n\n啪的一声，像是两块木头撞在了一起。人群欢呼起来。那支由无数个你排成的无尽长队停了下来，一大口气猛地冲过你的双肺，胸膛剧烈起伏。\n\n“先给<i>存在</i>下个定义。”你这样回答自己。\n\n整个世界只剩下光。钟声响起。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderInitialTruth",
+    "field": "strTitle",
+    "en": "Tell The Truth",
+    "zh": "实话实说"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderInitialTruth",
+    "field": "strDesc",
+    "en": "\"I'm in possession of a strange technology that could turn the tide in the War. Also there's a very irritating man inside that box.\"\r\n\r\nThe first agent blinks his wet eyes twice, then exchanges a glance with the second agent, who begins tapping at her PDA even faster. \r\n\r\n\"Is this your official declaration?\" the second agent asks. \"Let me remind you that we are authorized agents of the CCRE customs house.\"\r\n\r\nYou glimpse a suite of family tattoos beneath the cuffs of her jumpsuit, a few of which bear the scars of an ongoing removal operation. Must have been a mighty betrayal to her Calicoan elders, shedding their toxic brands to land a coveted municipal job. Proves she's taken the hard road to get to where she's standing, and she's not going to let you or anyone else fuck that up. \r\n\r\n\"Papers, please,\" she says before you can reply.",
+    "zh": "“我手里有一样古怪的技术，没准能扭转战局。还有，那匣子里装了个特别烦人的家伙。”\n\n第一名关员眨了两下水汪汪的眼睛，和第二名关员对视了一眼。后者的手指在 PDA 上敲得更快了。 \n\n“这就是您的正式申报内容吗？”第二名关员问，“容我提醒您，我们是 CCRE 海关正式授权的关员。”\n\n你瞥见她连身制服的袖口下露出一组家族文身，其中几处带着疤，看来还没洗完。为了谋到一份人人眼红的市政差事，竟要洗掉这些害人不浅的烙印，在她家那群卡利科长辈眼里，这怕是天大的背叛。可见她能站到今天这个位置，走的可不是条好走的路。她绝不会让你，或是别的什么人，把这事给她搞砸了。 \n\n“请出示证件。”还没等你答话，她就开了口。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderInitialFalseID",
+    "field": "strTitle",
+    "en": "Offer False Identity",
+    "zh": "谎报身份"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderInitialFalseID",
+    "field": "strDesc",
+    "en": "\"I'm a tech consultant to various multinational corporations, usually investment and fintech. I have a meeting with a representative from the Harper Jiang group. They're bidding on a contract to lease an asset I have in tow.\"\r\n\r\nThe first agent blinks his wet eyes twice. \r\n\r\n\"Papers, please,\" the second agent says. You glimpse a suite of family tattoos beneath the cuffs of her jumpsuit, a few of which bear the scars of an ongoing removal operation. Must have been a mighty betrayal to her Calicoan elders, shedding their toxic brands to land a coveted municipal job. Proves she's taken the hard road to get to where she's standing, and she's not going to let you or anyone else fuck that up.",
+    "zh": "“我给好几家跨国公司当技术顾问，主要是做投资和金融科技的。我约了哈珀·江集团的代表见面。他们在竞标一份租赁合同，想租我带来的这项资产。”\n\n第一名关员眨了两下水汪汪的眼睛。 \n\n“请出示证件。”第二名关员说。你瞥见她连身制服的袖口下露出一组家族文身，其中几处带着疤，看来还没洗完。为了谋到一份人人眼红的市政差事，竟要洗掉这些害人不浅的烙印，在她家那群卡利科长辈眼里，这怕是天大的背叛。可见她能站到今天这个位置，走的可不是条好走的路。她绝不会让你，或是别的什么人，把这事给她搞砸了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderForgedCreds",
+    "field": "strTitle",
+    "en": "Give Forged Credentials",
+    "zh": "出示伪造的证件"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderForgedCreds",
+    "field": "strDesc",
+    "en": "You dutifully pass the agent your data card with the fabricated manifest. Thanks to your forger, it lists the brain case as a sophisticated, self powered market analysis platform used to model trade indexes in real time, an overcautious bit of redundancy to ease the minds of finance drones during their long haul travel. You wouldn't want to miss the trade of a lifetime after a micrometeorite severs your power on the way to Venus, after all. \r\n\r\nThe agent stares at his PDA for what feels like an eternity. Just when you think he's about to be finished, he waves over the second agent, who does the same. The partners look to one another, then back to the PDA, then back to you. \r\n\r\n\"What is that,\" the second agent asks, and nods towards the brain case in the corner. \r\n\r\n\"It's a sophisticated, self powered market analysis platform,\" you say. \"It's used to check trade indexes in real time. You wouldn't want to miss the trade of a lifetime after a ...\"\r\n\r\nShe waves away your explanation. \"Not that,\" she says. \"That,\" and points to your transponder. They must have pinged it before the random search. \"You're a long way from home. Rare to see anyone make it off K-LEG these days.\" \r\n\r\n\"Everybody has a home,\" you reply.\r\n\r\n\"And where's home now?\" the second agent asks.\r\n\r\n\"Wherever there's money to be made,\" you tell her.\r\n\r\nShe spends a few more moments examining the manifest, dashes off a quick few lines on her PDA, then looks to her partner. He offers a backwards nod you can't quite interpret.\r\n\r\n\"Continue down the airlock,\" she says, and clears the way for you to pass.",
+    "zh": "你老老实实把存着假货单的数据卡递给关员。多亏那位办假证的，货单上把脑匣写成了一套精密的自供电市场分析平台，能实时为交易指数建模。多备这么一套，纯属谨慎过头，无非是让金融民工跑长途时能安个心。毕竟，谁也不想在飞往金星的半道上，给一粒微陨石砸断了电源，就此错过一辈子才碰得上一回的买卖。 \n\n关员盯着他的 PDA 看了足有一个世纪。就在你以为他总算要看完的时候，他招手叫来另一名关员，后者又照样看了一遍。两名搭档先是对视一眼，又看看 PDA，最后看向你。 \n\n“那是什么？”第二名关员问，朝角落里放着脑匣的方向点了点头。 \n\n“那是一套精密的自供电市场分析平台。”你说，“用来实时查看交易指数的。谁也不想因为一粒……就错过一辈子才碰得上一回的买卖。”\n\n她摆摆手打断了你的解释。“不是那个，”她说，“是那个。”她伸手指向你的应答器。他们准是在抽查之前就向它发过问询信号了。“你离家够远的啊。这年头，能从 K-LEG 走出来的人可不多见。” \n\n“谁还没有个老家呢。”你答道。\n\n“那现在家在哪儿？”第二名关员问。\n\n“哪儿有钱赚，哪儿就是家。”你告诉她。\n\n她又端详了片刻货单，在 PDA 上飞快地敲了几行字，转头望向搭档。他朝后仰了仰下巴，你没太看懂是什么意思。\n\n“沿着气闸通道往里走。”她说着，让开了路。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderGuards",
+    "field": "strTitle",
+    "en": "Proceed to Station",
+    "zh": "往站里走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderGuards",
+    "field": "strDesc",
+    "en": "You see them the moment you leave the customs agents: three armed guards, shoulder to shoulder, standing at the end of the corridor. Two of them hold automatic rifles to their chests. The third, you can't help but notice, is idly thumbing the handcuffs dangling from her hip. \r\n\r\nYou're still walking, it appears. A cold sweat gathers on the back of your neck. The guards aren't exactly blocking your route, but they aren't clearing a path either. \r\n\r\nIf the nosy customs agent blew your cover, you're about to find out.",
+    "zh": "刚离开海关那两位，你就看见了他们。三名全副武装的警卫，肩并肩站在走廊尽头。其中两人把自动步枪抱在胸前。第三位正百无聊赖地用拇指拨弄着胯侧挂着的手铐，这点你想不注意都难。 \n\n看来你的脚还在往前走。后颈上沁出一层冷汗。那些警卫倒也算不上拦着你的去路，可也没有要让路的意思。 \n\n方才那位爱刨根问底的关员究竟有没有识破你，马上就能见分晓了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderBreak",
+    "field": "strTitle",
+    "en": "Make a Break For It",
+    "zh": "拔腿就跑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderBreak",
+    "field": "strDesc",
+    "en": "Your faith in the forged credentials evaporates and leaves behind a vapor of cold fear. Staring into the agent's discerning faces you hear blood pumping through your swimming head, each heartbeat crashing against your skull like the tide against harsh cliffs. Only one way out: run.\r\n\r\nRecalling something you saw in a Breakout highlight, you tuck the brain case under your arm, lower your shoulder, and charge through the blockade at full speed. The quickness of the manoeuvre catches them flatfooted, and you manage to knock one off balance while the others grasp for their weapons. You've already turned a corner when the first shots ring out. \r\n\r\nYou've already taken two more turns before you realize you have no direction, no plan for escape. But with the fate of the war under your arm, you know you have to keep running. \r\n\r\nThree more corners and a couple unlocked doors later you find yourself in a darkened industrial corridor. Markings on the floor beneath you indicate a fork up ahead: it's either a reactor substation or a crowded residential zone. That, or you could take matters into your own hands.",
+    "zh": "你忽然觉得那套假证件靠不住了，一股寒意直往心里钻。迎上关员锐利的目光，你一阵眩晕，听见血液在脑子里奔涌，每一次心跳都像潮水拍击峭壁，重重撞在你的颅骨上。只有一条出路。跑。\n\n你想起突围比赛精彩集锦里的一个镜头，把脑匣往腋下一夹，沉肩，朝人墙全速撞了过去。这一下快得让他们措手不及，你撞得一人踉跄后退，另外几个人忙着去摸武器。头几声枪响传来时，你已经拐过了墙角。 \n\n又拐了两个弯，你才意识到自己既没方向，也没想好怎么脱身。可这场战争的胜负就夹在你腋下，你知道自己只能接着跑。 \n\n再拐三个弯，穿过两扇没上锁的门，你进了一条光线昏暗的工业走廊。脚下的地标显示前面是个岔路口，一边通往反应堆分站，另一边是人头攒动的居住区。再不然，你也可以亲手解决这桩麻烦。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderCool",
+    "field": "strTitle",
+    "en": "Play it Cool",
+    "zh": "镇定地走过去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderCool",
+    "field": "strDesc",
+    "en": "You straighten your posture, smooth your gate, and push the screeching terror to the back of your mind. Your walking pace is brisk enough now that one of the guards is going to have to move, or else be shoulder checked by a very confident traveler.\r\n\r\nJust before that happens, the centre guard steps aside to let you through. You give her a friendly nod, which she returns. \r\n\r\n\"Welcome to Calico,\" she says. \r\n\r\n\"Happy to be here,\" you reply, and walk off towards your rendezvous point.",
+    "zh": "你挺直腰板，稳住步子，把脑子里尖叫着的恐惧撵到一边。你走得又快又稳，那几名警卫里总得有一个挪挪脚，否则就得结结实实挨上这位自信十足的旅客一记肩撞。\n\n眼看就要撞上时，正中的警卫侧身让你过去了。你友好地朝她点点头，她也点头还礼。 \n\n“欢迎来到卡利科。”她说。 \n\n“很高兴能来。”你答道，说完便朝接头地点走去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderReactor",
+    "field": "strTitle",
+    "en": "Run to Reactor Substation",
+    "zh": "冲向反应堆分站"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderReactor",
+    "field": "strDesc",
+    "en": "Opting for the more private route, you bolt ahead through an increasingly narrow and labyrinthine length of corridors. Before long, you've taken so many turns that you couldn't go back the way you came even if you wanted to. Somehow, you still hear the agents in pursuit behind you, drawing ever nearer as your pace starts to slow.\r\n\r\nSuddenly the corridors open up into an expansive chamber with an aging reactor at the center. Knowing this is your only chance to hide, you duck behind a particularly knotty tangle of pipes and conduits. \r\n\r\nAs you sit and catch your breath, you hear the agents in pursuit slow their advance. Though you can't make out their words, you hear a muffled conversation in alternately pleading and demanding tones. After a moment, the voices stop, and you hear their owner's footsteps going back in the direction they came.\r\n\r\nIn the pit of your stomach you find a cold and growing nausea. It's a surprise to you, as you're expecting to feel only relief. With your wits about you now, you look around the room you've decided to make your refuge. \r\n\r\nThe reactor is in bad shape. In fact, you wonder how it is even functional. Most of the components are rattling in their operation, choking out what you're sure are some of their final cycles. One of the two laser arrays has broken loose and is now pointed at the wall. The housing of the pellet feeder is so thin and rusted that you see gaps exposing the inner mechanisms.\r\n\r\nWith horror, you realize that you've sheltered yourself beside the failing cryo pump. Coolant leaks from every surface. An inch from your face, you see the toxic mixture gather, droop, and drip into a pool at your feet. You scrabble away from the lethal sludge as fast as you're able, knowing the damage is already done.  \r\n\r\nAs the sickness unspools from your stomach and begins to thread outward into your extremities, you stumble out of the reactor room towards the rendezvous point , brain case in tow.",
+    "zh": "你选了人少的那条路，沿着越来越狭窄、越来越像迷宫的走廊一路狂奔。没过多久，你拐过的弯就多得连自己想原路折返都办不到了。不知怎的，身后却始终听得见追兵的脚步。你的步子开始慢下来，他们也越追越近。\n\n眼前豁然开朗，走廊尽头是一间宽敞的大厅，正中立着一座老旧的反应堆。你知道这是唯一能躲起来的机会，一矮身钻到了一团格外错综复杂的管线后面。 \n\n你坐下来喘口气，听见追兵也放慢了脚步。一阵说话声闷闷地传来，你听不清内容，只听出语气一会儿像在恳求，一会儿又像在强令对方照办。片刻后，人声停了，脚步声沿着来路渐渐远去。\n\n胃里泛起一阵凉飕飕的恶心，越来越强烈。你有些意外，还以为这会儿只会如释重负。现在总算定下神来，你环顾了一下这间自己挑来藏身的屋子。 \n\n反应堆的状况糟透了。说真的，你都纳闷它怎么还能运转。大多数部件都在哐啷作响，像是气息奄奄地硬撑着跑完最后几个循环。两套激光阵列里有一套已经松脱，正对着墙。供丸器的外壳锈得薄如纸片，几处缝隙里连里面的机械结构都看得一清二楚。\n\n你这才惊恐地发现，自己躲的地方紧挨着一台快坏掉的低温泵。冷却剂从四面八方渗了出来。离你脸不到一英寸的地方，那有毒的混合液正聚成水珠，沉甸甸地坠下来，一滴滴落进你脚下的水洼里。你拼了命地连滚带爬，逃离那摊要命的黏液，心知为时已晚。  \n\n胃里的难受劲儿像线团散开，开始一丝丝缠向四肢。你带上脑匣，踉踉跄跄地走出反应堆室，朝接头地点赶去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderFight",
+    "field": "strTitle",
+    "en": "Turn and Fight",
+    "zh": "转身迎战"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieBorderFight",
+    "field": "strDesc",
+    "en": "Go time. You turn a corner and try to catch your breath, listening as the clatter of bootsteps thunders towards you. When the first agent turns the corner you step forward and swing the brain case in a long arc that begins at your feet and ends at their chin. The strength of your swing collides with the momentum of the agent running full speed, knocking his head straight back and taking him off his feet. \r\n\r\nBriefly you wonder if Choong can feel it in there, if his whole digital world shudders as the case crashes against the world in meat space. \r\n\r\nBefore you can finish the thought, a second agent rounds the corner and trips over the first, his head slamming into the corridor wall. The third agent, not so clumsy, turns and stops before you, pistol at the ready. \r\n\r\nThey settle into a firing position as you charge. You hear a shot and your left shoulder is forced backwards as you torque at the hips. You slam into the agent, managing with great effort to bring him down to the ground. The crook of your elbow finds his neck in a rear naked choke, and you squeeze with all the strength you have left.\r\n\r\nAs the agent hammers away at your head, legs kicking, the only thing you feel is a white hot stinging in your left arm that occasionally gives way to dull, radiating tremors of pain that cascade through your entire body. \r\n\r\nThe agent gives a final pitiful kick before going limp in your arms. You wait a few moments to finalise the blood choke, then drop him.\r\n\r\nAs your wits return to you, you realise the path to the rendezvous point is back the way you came. You pick up the brain case and hobble in that direction, hoping you can reach it before more security finds you.",
+    "zh": "该动手了。你拐过墙角，拼命想喘匀气，听着杂沓的靴声雷鸣般逼近。第一个追兵刚一转过来，你就往前跨出一步，抡起脑匣，从自己脚边一路划出一道长长的弧线，直砸在他下巴上。你这一抡的力道撞上他全速奔跑的冲势，他的脑袋猛地向后一仰，整个人双脚离地，仰面栽倒。 \n\n你有一瞬间忍不住想，本·钟在里面能感觉到吗？当匣子在这有血有肉的现实世界里撞上什么的时候，他那整个数字世界会不会也跟着剧烈震颤？ \n\n这念头还没转完，第二个人就拐了过来，给头一个绊倒，一脑袋撞上走廊的墙壁。第三个没那么笨手笨脚，转过弯在你面前站定，手枪已经举了起来。 \n\n你朝他扑去，他也摆好了射击姿势。枪响了。你的左肩被猛地掀向后方，腰胯随之一扭。你一头撞上那人，费了好大的劲儿才把他扑倒在地。你从背后用臂弯扣住他的脖子，使出最后一点力气死死绞紧。\n\n那人双腿乱蹬，一拳接一拳地捶你的脑袋。你却只感觉到左臂上一阵烧灼般的刺痛，间或化作一波波沉闷的抽痛，从手臂一路震荡着传遍全身。 \n\n那人最后可怜巴巴地蹬了一脚，瘫软在你怀里。你又勒了片刻，确定他脑子里已经没了血流，才松手把他扔下。\n\n等脑子重新清醒过来，你才意识到，要去接头地点还得往回走。你捡起脑匣，一瘸一拐地朝来路走去，但愿赶在更多警卫找到你之前赶到那里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus3",
+    "field": "strTitle",
+    "en": "Wake up",
+    "zh": "醒来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus3",
+    "field": "strDesc",
+    "en": "The sky is blue.\r\n\r\nThat used to be a truth so self-evident someone would have to be a liar or crazy to deny it. This is your first time seeing it. \r\n\r\nBut for the thrust holding you back, you would fall toward it, there to turn to vapour in the perfect empty blue.\r\n\r\nYou have a feeling that in your immediate past there was an awful tumult, and you remember nothing but that it happened.\r\n\r\nYou're lying on grass. Moreover, you're awake. Your eyes are open and you exist. It's a lot to process lying down, so you sit up.\r\n\r\nYou're on Earth. Sitting in a wide green field ringed by a white fence. And there's that blue sky everyone's been talking about.",
+    "zh": "天空是蓝的。\n\n这曾经是个再明白不过的道理，谁敢说不是，谁要么是骗子，要么是疯子。你却是头一回亲眼看见。 \n\n要不是有股推力把你牢牢按在原地，你就会朝着天空坠落，在那片纯净空无的蓝色里化为一缕蒸气。\n\n你隐约觉得，就在刚才，你经历了一场可怕的动荡。除了知道有这么回事，别的什么都不记得了。\n\n你正躺在草地上。而且，你醒着。你睁着眼睛，你存在着。躺着实在消化不了这么多事，于是你坐了起来。\n\n你在地球上。坐在一片开阔的绿地里，周围是一圈白栅栏。头顶上，就是那片人人挂在嘴边的蓝天。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus4",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "试着想起自己的名字"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus4",
+    "field": "strDesc",
+    "en": "Who are you? You try to remember your name.\r\n\r\n\"My name is [us-firstname].\"\r\n\r\nSo far, so good.\r\n\r\nYou get to your feet. No roof overhead. You wait to feel a sense of vertigo, but on the contrary, you've never felt surer. \r\n\r\nA bell peals, shortly joined by uncountable others. Beyond the field where it meets a line of trees, spires stretch up into the sky.\r\n\r\nYou can see nobody else.",
+    "zh": "你是谁？你试着回想自己的名字。\n\n“我叫[us-firstname]。”\n\n到目前为止，一切顺利。\n\n你站起身。头顶是一片开阔的天空。你等着一阵天旋地转袭来，可恰恰相反，你从来没觉得脚下这么踏实。 \n\n一口钟敲响了，很快便有无数口钟跟着齐鸣。绿地尽头，越过那一排树，一座座尖塔直刺蓝天。\n\n除了你，见不到半个人影。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus5",
+    "field": "strTitle",
+    "en": "Walk toward the spires",
+    "zh": "走向尖塔"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus5",
+    "field": "strDesc",
+    "en": "You cross the grass, past painted white lines and freestanding white rectangles. A football field.\r\n\r\nVenturing past the treeline, you learn not all wooded areas are created equally. Some you can walk through, while others are totally impenetrable. You roll your ankle on an exposed root, and that convinces you to hobble back to the field, and to walk beside the trees instead. You're relieved to discover a stone path cutting through the forest. Now if you roll an ankle, it'll be your own damn fault.\r\n\r\nThe path seems to know where to go. It curves back and forth, the spires drawing closer and taller. Before too long, they disappear behind the tree canopy. A keen grasp of trigonometry spoils that you are about to reach the end of the path. The path joins a tarmac road, and standing in the middle of that road, you see the town.",
+    "zh": "你穿过草地，经过一道道画上去的白线和几个独自立着的白色长方框。原来是座足球场。\n\n你试着走进那排树后面，才发现树林跟树林还真不一样。有些地方人能穿过去，有些地方连挤都挤不进去。一根露在地面的树根让你崴了脚，这下你总算肯一瘸一拐地退回球场，改沿着林子边上走。发现一条穿过树林的石板路时，你松了口气。这下要再崴脚，那可真他妈只能怪自己了。\n\n这条路好像认得方向。它一路蜿蜒，尖塔也越靠越近，越升越高。没过多久，树冠就把尖塔挡在了后头。你那一身三角学的好本领却提前泄了底。石板路快到头了。石板路接上一条柏油马路。你站在路中央，看见了那座城镇。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus6",
+    "field": "strTitle",
+    "en": "Go to the town",
+    "zh": "进城"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus6",
+    "field": "strDesc",
+    "en": "Small residential buildings squat next to each other. Behind them larger edifices loom. All of them, big and small, are bedecked with stone spires, reaching up into the endless blue. The largest building you can see is about the size of a Martian mining barge. They're all made from yellow stone bricks of uniform size.\r\n\r\nNone of this can be real, you think, your feet carrying you into the town proper, along streets lined with classic cars. Empty windows stare back at you through iron spiked fences. If this is Earth, everything here should be shelled to bits by meteorites. No PDA on your wrist to identify any of this shit. And where is everybody?\r\n\r\nThe bells peal again, making you jump. Hundreds of them, from every direction, all at once. It's not quite loud enough to be painful, but it is unnerving and terrible for your train of thought.\r\n\r\nWhen the bells finish you are enveloped in silence.",
+    "zh": "一栋栋低矮的小住宅挤挤挨挨地蹲在一起，背后耸立着更大的楼宇。不论大小，栋栋屋顶都装点着石砌的尖塔，伸向无边无际的蓝天。目力所及，最大的那栋建筑约莫有一艘火星采矿驳船那么大。所有房子都用大小一模一样的黄色石砖砌成。\n\n这一切不可能是真的。你一边想，双脚一边带着你走进城里，沿街两旁停满老爷车。隔着顶端带尖刺的铁栅栏，一扇扇空洞的窗子回望着你。要是这里真是地球，一切早该给陨石轰成碎片了。手腕上连个 PDA 都没有，也没法查查这些鬼东西是什么来头。还有，人都上哪儿去了？\n\n钟声再度响起，吓了你一跳。几百口钟，从四面八方，同时敲响。响得还不至于叫人耳朵疼，却吵得人心神不宁，思路全断了。\n\n钟声一停，寂静便把你裹了起来。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus7",
+    "field": "strTitle",
+    "en": "Call out",
+    "zh": "喊人试试"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus7",
+    "field": "strDesc",
+    "en": "\"Hello?\" you call out. It rebounds off the squat cottages and returns to you as echoes. \"Is anybody here?\" Besides these aural vestiges of yourself, nobody replies. You repeat the question in Mandarin. Again nobody replies, but this time with Xinhuan characteristics.",
+    "zh": "“喂？”你喊了一声。声音撞上矮墩墩的小屋，化作回声传了回来。“有人吗？”除了你自己留在耳中的这点余响，没人回答。你换成普通话又问了一遍。还是无人应答，只不过这回颇具新华特色。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus8",
+    "field": "strTitle",
+    "en": "Vent your frustration",
+    "zh": "大骂几声"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus8",
+    "field": "strDesc",
+    "en": "\"Fuck,\" you say. And louder: \"Fuck!\" Now the walls are repeating uck-uck-uck-uck, laughing at you.\r\n\r\n\"Who am I?\" you shout. \"Who are you? What is this?\"\r\n\r\nA garbage bin discovers it is not so securely bolted to the ground as it thought. You wrestle it to your hip and heave it through the window of a city bus. The glass shatters and trash spills everywhere. The sounds of destruction are a welcome reprieve from the silence.\r\n\r\nThe silence returns, cautiously, now that it knows what you're capable of. You feel better having got that out of your system.",
+    "zh": "“操。”你说。接着又提高嗓门，“操！”这下四周的墙壁全在学你，操、操、操、操，像是在笑话你。\n\n“我是谁？”你大喊，“你又是谁？这是怎么回事？”\n\n一只垃圾桶发现，把自己拴在地上的螺栓并没有想象中那么牢靠。你连拽带扛地把它提到腰间，抡起来砸进一辆市区公交车的车窗。玻璃应声碎裂，垃圾撒了一地。听着这一阵打砸的响动，总算能暂时摆脱这片寂静，真是痛快。\n\n寂静又蹑手蹑脚地回来了。这下它知道你的厉害了。发泄了一通，你感觉好多了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus9",
+    "field": "strTitle",
+    "en": "Look up",
+    "zh": "抬头看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus9",
+    "field": "strDesc",
+    "en": "Something catches your eye overhead. There are letters in the sky, English alphabet, in tall white clouds of vapour.\r\n\r\nI LOVE YO, it reads.\r\n\r\nAs you watch, a long vertical begins to form, the start of a letter U.\r\n\r\nYou laugh until your head hurts.",
+    "zh": "你被头顶的景象吸引住了。高空中，一道道白色水汽拼出了几个硕大的英文字母。\n\n写的是“I LOVE YO”。\n\n你正看着，末尾又多了一道长长的竖笔。等那个 U 写完，整句话就是“我爱你”。\n\n你笑得头都疼了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus10",
+    "field": "strTitle",
+    "en": "Explore",
+    "zh": "在城里走走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus10",
+    "field": "strDesc",
+    "en": "You tour the silent streets at random. Your burning questions ebb with each step taken, and you find yourself simply taking in the scenery. It is dreamlike, though not a dream. You're more awake than you've ever been.\r\n\r\nEven the smallest building has an impressive cap of spires and stonework. Closer to the ground, though, they're just as likely to sport shopfronts and advertising, large meaningless signs plastered above display windows. They're offering baked food, books, craft supplies, phones, kitsch and memorabilia, alcohol, groceries, menswear and its alternatives, shoes, camping supplies, and banking services. You grab a couple of pastries. You find them perfectly edible, though whatever is preventing spoilage, you can't begin to guess.\r\n\r\nWhen the bells sound again, as they must do on the hour, you set a course for the largest cathedral you can see. The bells are the only positive motion in this whole place, so it follows that you might as well check them out.\r\n\r\nYou enter through a gatehouse into a square interior lawn, a path crossing it and subdividing it into smaller squares. On the other side of the square, you see a door to the cathedral itself.",
+    "zh": "你漫无目的地在寂静的街道上闲逛。每走一步，那些火烧火燎的疑问就淡去一点，到后来，你发现自己纯粹是在赏景。恍如梦境，却又不是梦。你从没像现在这么清醒过。\n\n就连最小的房子，屋顶上也有气派的尖塔和精美的石雕。不过，视线挪到靠近地面的地方，十有八九就是店面和广告，橱窗上方贴着硕大却不知所云的招牌。店里有卖烘焙食品的、卖书的、卖手工材料的、卖电话的，还有俗气的小摆件和纪念品、酒、杂货、男装以及非男装、鞋、露营用品，甚至还能办银行业务。你顺手拿了两块酥点。尝了尝，完全能吃。至于是什么让它们到现在都没变质，你连猜都无从猜起。\n\n钟声又响了，想必每到整点都要响上一回。你瞄准视野里最大的那座教堂，动身前往。整个地方只有这些钟确确实实在动，那就不妨去看看。\n\n你穿过门楼，进到四方的内院。院里铺着草坪，纵横的小径把它划成一块块更小的方格。院子对面有扇门，通往教堂正殿。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus11",
+    "field": "strTitle",
+    "en": "Enter the cathedral",
+    "zh": "走进大教堂"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus11",
+    "field": "strDesc",
+    "en": "The vaulted ceiling takes your breath away. Real or fake, or whatever shade of in-between this place is, you're certain that the stonework above was derived from some original, an authentic article. Real people must have made this. The gravity here is crushing. How the hell did they get up there to chisel it?\r\n\r\nThe sound of a human cough obliterates the quiet.\r\n\r\nYou proceed down the aisle between row after row of empty pews. Someone is sitting in the front row, just to one side. They're facing away from you. They're dressed in white. The back of their head is thick brown shaggy hair, topped by some sort of headpiece.",
+    "zh": "穹顶的壮美让你屏住了呼吸。不管这地方是真是假，还是半真半假，你敢肯定，头顶的石雕有原型，世上真有这么一件作品。一定有过活生生的人，亲手做出了这一切。这里的重力压得人喘不过气。他们到底怎么爬上去一凿一凿刻出来的？\n\n忽然有人咳了一声，寂静荡然无存。\n\n你顺着中间的过道往前走，两旁是一排又一排空荡荡的长椅。第一排靠边坐着个人，背朝着你。那人一身白衣，背后披着一头浓密蓬乱的棕发，头顶还戴着什么饰物。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus12",
+    "field": "strTitle",
+    "en": "Call out to them",
+    "zh": "跟那人打个招呼"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus12",
+    "field": "strDesc",
+    "en": "\"Hello?\" you call. \"Who are you?\"\r\n\r\nTheir head turns slightly. They have heard you, but they do not answer.",
+    "zh": "“你好？”你喊道，“你是谁？”\n\n那人的头微微一偏。显然听见了，却没回答。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus13",
+    "field": "strTitle",
+    "en": "Approach them",
+    "zh": "走近那人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus13",
+    "field": "strDesc",
+    "en": "The closer you draw, the harder it is to avoid the obvious, and ridiculous, conclusion: the person in the front row is a conventional rendering of Jesus Christ, a deity made famous by the Abrahamic religions, though not without a lot of controversies along the way.\r\n\r\nYou reach the front row. Yep: it's Jesus. He has a beard, a crown of thorns, a white robe - He's in full religious mode. Does He ever get to dress down, or is He always obligated to wear the full regalia when meeting fans?\r\n\r\nJesus can't ignore you now without being incredibly rude. His tranquility breaks as He sneaks a glance at you. He favours you with a tiny wink.\r\n\r\n\"At last,\" He says. \"I wondered who would get here first. Welcome to Heaven, my child.\"",
+    "zh": "你越走越近，那个显而易见、又荒唐透顶的结论也越来越难以回避。坐在第一排的那个人，是传统画像里的耶稣基督。多亏了亚伯拉罕诸教，这位神祇才得以家喻户晓，不过这一路上也没少惹出争议。\n\n你走到第一排。没错，是耶稣。胡子，荆棘冠，白袍子——祂把全套宗教行头都穿戴上了。祂偶尔也能穿穿便服吗？还是说每回见崇拜者，都得披挂齐全？\n\n到了这份上，耶稣再装没看见你，就实在太失礼了。祂偷偷瞟了你一眼，安详的神色露出一丝破绽。祂还赏了你一个极轻的眨眼。\n\n“总算来了。”祂说，“我还在想谁会先到呢。欢迎来到天堂，我的孩子。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus15",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "让对方卸下伪装"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus15",
+    "field": "strDesc",
+    "en": "\"Take off that ridiculous getup,\" you say.\r\n\r\n'Jesus' pouts. \"Aww. I thought it would be funny.\" Still, he takes off the crown, a plastic prop likely from one of the gift shops outside. \"That thing's itchy. I can see why He hated it.\"\r\n\r\n\"What are you doing here?\" you say.\r\n\r\n\"What do you think? I'm praying,\" he says. \"Though whether it's to myself or someone else, I have no idea. D'you think Jesus knows he's a lesser partner in his Trinity, too?\"\r\n\r\n\"No,\" you say.\r\n\r\n\"Me neither! I've -\" he agrees readily, and you cut him off.\r\n\r\n\"No. I'm not doing this again. I'm not asking one more person what is going on. Everyone else has been holding all the cards, and I'm playing with an open hand,\" you say. \"I'm sick of it.\"\r\n\r\n'Jesus' nods sympathetically. \"True,\" he says. \"We can switch it up. You tell me what you think is going on, and I'll only stop you if you're wrong.\"\r\n\r\n\"Take off the fucking beard, Smiley,\" you say. He smiles, and does so. He removes his beard, his hairpiece, his eyebrows, and smears the makeup on his face enough to signify the facade is no longer necessary without actually fully removing it. He rubs his eyes; out pop some coloured contact lenses. \r\n\r\nWhen he's finished, the Lord and Saviour is gone, and in his place is a hairless human doll, devoid of distinguishing marks or features, with a pan-ethnic complexion. The smile never leaves its face; it lives in the eyes, in the sneering intellect that guides this creature through its facsimile of life. It stares out at you now, all barriers between you removed.\r\n\r\n\"Nice to finally meet you,\" it says.",
+    "zh": "“把这身可笑的行头脱了。”你说。\n\n“耶稣”噘起了嘴。“哎呀，我还以为挺好笑的呢。”他到底还是摘下了荆棘冠，那是顶塑料道具，多半是从外面哪家礼品店弄来的。“这玩意儿戴得头皮发痒。难怪祂讨厌。”\n\n“你在这儿干什么？”你问。\n\n“你说呢？我在祷告。”他说，“不过是向自己祷告，还是向别人，我还真说不上来。你觉得耶稣自己知不知道，在他们那个三位一体里，祂也就是个小股东？”\n\n“不。”你说。\n\n“我也觉得祂不知道！我——”他应得倒快，你打断了他。\n\n“不。我不想再来一遍了。我再也不想问任何人这到底是怎么回事了。一路走来，好牌全攥在别人手里，只有我的牌摊在桌上，谁都看得见。”你说，“我受够了。”\n\n“耶稣”深表同情地点点头。“确实。”他说，“那咱们换个玩法。你来告诉我，你觉得这是怎么回事。只有你说错了，我才会打断你。”\n\n“笑脸，你他妈把那胡子给我摘了。”你说。他笑笑，照办了。他摘掉胡子、假发和眉毛，又在脸上抹了几把。妆花了，意思是没必要再装下去了，倒也没真给擦干净。他揉揉眼，一对彩色隐形眼镜弹了出来。 \n\n等他收拾完，吾主、我们的救世主已不见踪影，原地只剩一个浑身无毛的人偶，肤色像是把各个人种的肤色调在了一起，浑身上下找不出一处与众不同的特征。笑意始终没从它脸上消失。那笑意活在它眼里，活在它那颗惯于冷嘲热讽的脑子里。正是那颗脑子支配着这东西，让它把活人模仿得有模有样。此刻它直直地望向你，你们之间再没有什么遮挡。\n\n“很高兴终于跟你见面了。”它说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus17",
+    "field": "strTitle",
+    "en": "Tell Smiley its true nature",
+    "zh": "揭穿笑脸的身份"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus17",
+    "field": "strDesc",
+    "en": "\"You're the thing that Choong warned me about,\" you say. \"A person possessed by an idea.\"\r\n\r\n\"Right!\" says Smiley happily. \"I might pick you up on a few details but, broadly, that's correct, so far as you understand it. He's got all kinds of theories, our Ben, doesn't he? What was your favourite?\"\r\n\r\n\"You're an alien,\" you say. \"Trying to enter our reality, or destabilise it so you can inhabit it. I don't know how to destabilise reality, but that's what you're doing.\"\r\n\r\nSmiley shrugs, fingering the crappy plastic crown of thorns. \"Ah, 'reality', pshh. It varies from person to person. Everyone's got their blind spots. There's no big conspiracy. It's all legions of useful idiots, fed exactly the right mix of wrong ideas. If I have one preternatural talent, it's engineering stuff like that.\" Its smile turns bashful, humble.\r\n\r\n\"The only thing I don't know is why,\" you say. \"What's so good about humanity and Earth that an alien would come here?\"\r\n\r\n\"You've got me there,\" says Smiley. \"I'm also not privy to that information - hand on heart.\" It places its hand over where its heart ought to be. \"The mothership tells me the winning lottery numbers, it doesn't tell me why.\"",
+    "zh": "“你就是钟博士警告过我要当心的那种东西。”你说，“一个被某种观念附了身的人。”\n\n“对啦！”笑脸高兴地说，“有些细节我或许得挑挑刺，不过就你能理解的程度而言，大体没错。咱们这位钟博士，真是什么稀奇古怪的理论都有，对吧？你最喜欢哪一个？”\n\n“你是外星生物。”你说，“你想进入我们这层现实，或者说，你想让现实失去稳定，好让自己住进来。我不知道怎么才能让现实失去稳定，可你就在干这件事。”\n\n笑脸耸耸肩，手指把玩着那顶蹩脚的塑料荆棘冠。“嗐，‘现实’，嘁。各有各的现实。谁都有自己的盲点。哪有什么惊天大阴谋。无非是有成群结队的傻瓜可供利用，再给他们灌上一剂配比恰到好处的错误观念。要说我有什么超凡的天赋，大概就是擅长安排这种事吧。”它笑得腼腆起来，一脸谦逊。\n\n“我唯一不明白的是为什么。”你说，“人类和地球到底有什么好，值得一个外星生物大老远地跑来？”\n\n“这可把我问住了。”笑脸说，“这事连我也无权知道——我摸着良心说的。”它把手按在了心脏理应在的位置。“母舰会把彩票的中奖号码告诉我，可不会告诉我为什么。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus18",
+    "field": "strTitle",
+    "en": "Tell Smiley what this place is",
+    "zh": "说出这个地方的真相"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus18",
+    "field": "strDesc",
+    "en": "\"We're in the paradise the Colchians were promised, or one they made for themselves,\" you say. Scraps of memory sidle back into your brain, mostly of Choong describing the Colchians, but also snatches of the videotape you discovered. \"And it's a replica of an Earth city.\"\r\n\r\n\"Heaven <i>is</i> a place on Earth,\" Smiley says, as if it's snidely quoting something. \"Oxford, England, circa the early millennium, warts and all. An intellectual property lawyer's wet dream. It makes sense, I suppose. A bunch of illiterate miners trying to recreate the Garden of Eden - you could do a lot worse than a university town from before the world went to shit.\"\r\n\r\n\"Where <i>is</i> it?\" you ask. \"Where <i>are</i> we? Physically, mentally, spiritually, digitally, <i>what is happening right now</i>?\"\r\n\r\n\"Relax,\" says Smiley. It's said in the mode of an interlocutor who does truly want you to relax, for your own sake, before you hurt yourself. \"You don't have the vocabulary. Think of it like an antechamber. A private cosmic room with the physical laws your genes expect, even if your socialisation doesn't.\"\r\n\r\n\"An antechamber before what? What is it <i>ante</i> to?\"\r\n\r\nSmiley just shrugs wordlessly. You get the sense that even it doesn't know.",
+    "zh": "“我们就在当初许诺给科尔基斯人的乐园里。也可能是他们自己造的乐园。”你说。零星的记忆悄悄溜回你的脑海，大多是钟向你讲述科尔基斯人的情景，也夹杂着你发现的那盘录像带里的几个片段。“而且，这地方是照着地球上的一座城市复制出来的。”\n\n“天堂<i>就</i>在人间。”笑脸说，仿佛在阴阳怪气地引用什么名句。“英格兰，牛津，大约在千禧年之初，连毛病也一并照搬了过来。干知识产权这行的律师，做春梦都得梦到这地方。想想也有道理。一群目不识丁的矿工打算重建伊甸园，能挑中一座世界还没烂透时的大学城照着造，眼光已经算挺不错了。”\n\n“这地方<i>到底</i>在哪儿？”你问，“我们<i>到底</i>在哪儿？物质上，精神上，灵魂上，数字层面上，<i>眼下究竟发生了什么</i>？”\n\n“放松点。”笑脸说。听那口气，它是真心为你好，希望你在把自己逼出毛病之前能先放松下来。“你们的语言里还没有能说明白这事的词。就把这儿想成一间前厅吧。宇宙里的一间私人小屋。这里的物理定律或许跟你从小到大习惯的不一样，却恰好是你的基因所期待的。”\n\n“什么地方的前厅？这个‘<i>前</i>’字，指的是什么的前面？”\n\n笑脸只是无言地耸了耸肩。你觉得，可能连它也不知道。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus19",
+    "field": "strTitle",
+    "en": "Tell Smiley it's connected to Choong",
+    "zh": "点破笑脸和钟博士的关系"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus19",
+    "field": "strDesc",
+    "en": "\"You know Ben Choong, and the Colchians. You're connected to them somehow.\"\r\n\r\n\"Of course,\" it says. \"I'm one of them. The last of them, if we're being technical - Ben's a pretender. Touring the slums and picking up our women with his fancy city talk. He makes me sick. I'm a Colchian born and raised.\"\r\n\r\nAn unexpectedly venomous take on the divisive problem of Dr. Choong, you think. Your mouth voices the conclusion as it comes to you. \"You're the one who tortured him.\"\r\n\r\n\"Bingo! Correct! Big points to the Appellant! That's you,\" it adds, <i>sotto</i> voce. \"I was killing two thousand million birds with one stone. I handed him to Xinhua State Security, I had him released, I gave him to the CIA, and had him killed. The form you found him in was by design.\"\r\n\r\n\"You wanted the Great Powers to develop teleportation technology,\" you say.\r\n\r\n\"We need more mass transit solutions,\" Smiley deadpans. \"I can't stand spaceships.\"",
+    "zh": "“你认识本·钟，也认识科尔基斯人。你跟他们之间有某种联系。”\n\n“当然。”它说，“我就是其中之一。严格说来，是最后一个。本·钟是个冒牌货。跑到贫民窟里逛一圈，仗着城里人那张能说会道的嘴，就来勾搭我们的姑娘。真叫我恶心。我可是土生土长的科尔基斯人。”\n\n钟博士这人向来褒贬不一，可你没想到它说起他来竟这么怨毒。你忽然想明白了，一句话脱口而出。“折磨他的人就是你。”\n\n“猜中啦！回答正确！给上诉人重重加分！说的就是你。”它又<i>压低</i>声音补了一句。“人家一石二鸟，我这一石打下来的可是二十亿只。我把他交给新华国安，又安排人把他放了，接着把他送到中情局手里，再安排人杀了他。你找到他时，他那副模样是我特意安排的。”\n\n“你想让列强研发出瞬间传送技术。”你说。\n\n“公共交通总得多几个选择嘛。”笑脸一本正经地说，“我实在受不了坐飞船。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus110",
+    "field": "strTitle",
+    "en": "Tell Smiley it started the war",
+    "zh": "指认笑脸挑起了战争"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus110",
+    "field": "strDesc",
+    "en": "\"The war isn't a coincidence,\" you say. \"It's your doing. Your plans need us to be fighting each other.\"\r\n\r\n\"Haha,\" says Smiley. It doesn't laugh. It says 'haha'. \"Not quite. I needed everyone distrusting each other, viciously, not actually at war. You won't like to hear it but I'm the System's greatest peacenik. I prevented the mouthbreathing morons on either side from knifing each other to death, multiple times.\" Smiley laughs brittily. \"You have any idea how desperate you all were to throw a bunch of relativistic asteroids at each other? How hard I had to work to stop it? Of course not. They'll never build me a statue.\"\r\n\r\n\"The cold war, then, is your doing,\" you say. \"Kept everything in homeostasis on the brink of destruction.\"\r\n\r\n\"Oh, yeah, that was me, for sure.\" Smiley's woe-is-me attitude vanishes, its mood turning on a dime, back to flippant disclosure. \"Not solely my work, but I had a hand in it big time.\"",
+    "zh": "“这场战争绝非巧合。”你说，“是你干的。你的计划需要我们自相残杀。”\n\n“哈哈。”笑脸说。它没笑，只是念了一声“哈哈”。“不全对。我要你们互相猜忌，猜忌到骨子里，可没打算让你们真打起来。这话你听了肯定不高兴，不过我可是全太阳系头号和平主义者。两边那群张着嘴流口水的白痴有好几回都要拔刀互捅，拼个你死我活了，全是我给拦下来的。”笑脸干巴巴地笑了一声。“你知道你们当时有多急着把一堆接近光速的小行星往对方头上扔吗？知道我费了多大劲儿才把这事拦下来吗？当然不知道。他们永远也不会给我立座雕像。”\n\n“那么，冷战总是你干的吧。”你说，“让一切都在毁灭的边缘维持着微妙的平衡。”\n\n“哦，对，那绝对是我干的。”笑脸方才那股自怨自艾的劲儿转眼就没了，话锋一转，又开始满不在乎地抖起了底。“不全是我的功劳，不过里头有我好大一份。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus111",
+    "field": "strTitle",
+    "en": "Tell Smiley it made the videotapes",
+    "zh": "指出录像带出自笑脸之手"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus111",
+    "field": "strDesc",
+    "en": "\"You made the videotapes,\" you say. \"It was you.\"\r\n\r\n\"Holy shit,\" says Smiley. \"It's a big swing and a big hit! Yes, yes, I did! Did you like them? What did you think?\"\r\n\r\n\"You're insane,\" you say. \"You're not human. You don't care what I think.\"\r\n\r\nSmiley looks hurt. \"Don't say that. Of course I care what you think. That's why I asked.\"\r\n\r\nYou're dizzy, all of a sudden. You sit down on the first step of the altar. You put your head in your hands. It all led to this; it all led here. A cynical, circuitous loop, a mystery perpetrated by the object of the mystery. You'll ask why, now. You have to. But no answer could possibly satisfy. The very act of inquiring further was doomed from the start.\r\n\r\n\"Why?\" you ask. \"Why would you do this to me?\"\r\n\r\n\"Ah-ah-ah,\" says Smiley reproachfully. \"It selected for inquisitive minds, which are the only kind worth having, I think you'll agree. People are incurious by default. Most people would see those tapes and go, wow, crazy, and move on with their lives; mostly to work and back. You, though? You had to know more about the tape, about the people in the tape, about the circumstances behind it, and so on.\"\r\n\r\nNausea mounts, and you feel the urge to throw up. You close your eyes. Smiley continues. \"The other Colchians had to go, of course; they were too far indoctrinated and most unhelpfully so. I needed a fresh batch of believers running on void opal, hunting down more, and so on, snowballing until the material requirements for my project were met. It talks to us. It tells us how to find it. You've had the dreams, you know what I'm saying. I spiked Abacho's ganja grow-op and pretty soon we were all having a wonderful time on our way to recreating the Colchian miracle. And I wasn't alone. There'll be cells like us on Mars, on Ceres, on Titan, wherever there are souls we can co-opt into useful service, there'll be a guy like me, dutifully co-opting.\"\r\n\r\nYou open your eyes. Whatever Smiley sees in them, it tries to modulate its tone. \"Don't look at me like that. I was inspired by MK-Ultra. A human program designed for other humans! You might think little of me right now but I promise, I'm far from the worst of humanity.\"",
+    "zh": "“录像带是你做的。”你说，“就是你。”\n\n“我靠！”笑脸说，“这一棒抡得够狠，还真打中了！对，对，是我做的！你喜欢吗？觉得怎么样？”\n\n“你疯了。”你说，“你根本不是人。你才不在乎我怎么想。”\n\n笑脸一副很受伤的样子。“别这么说嘛。我当然在乎你怎么想。不然我问你干吗？”\n\n你突然感到一阵眩晕。你在祭坛最下面一级台阶上坐下，双手抱住脑袋。所有的线索都通向这个结果，都通到这里。兜这么大一个圈子，真是讽刺。你苦苦追查的谜中人，正是亲手设下谜局的那个。接下来，你就要问为什么了。你非问不可。可无论得到什么答案，你都不可能满意。从一开始，继续追问这件事本身就注定没有好结果。\n\n“为什么？”你问，“你为什么要这么对我？”\n\n“哎，哎，哎。”笑脸责怪道，“那可是为了筛出有好奇心的脑袋。只有这种脑袋才值得长在脖子上，我想这点你也同意。人天生就懒得刨根问底。大多数人看了那些带子，顶多说声，哇，真够疯的，然后该干吗干吗去。通常就是上班，下班。可你呢？你非得再多弄明白一点，带子是怎么回事，带子里的人是怎么回事，拍带子的时候发生了什么，没完没了。”\n\n恶心劲儿一阵阵往上涌，你想吐。你闭上眼睛。笑脸继续说了下去。“其他科尔基斯人当然得清除掉。他们给洗脑洗得太彻底了，偏偏洗得对我一点用都没有。我需要一批新的信徒，靠虚空欧泊驱动，再出去找更多的虚空欧泊，如此往复，雪球越滚越大，直到凑够我的项目所需的物资。它会跟我们说话。它会告诉我们上哪儿去找它。你做过那些梦，知道我在说什么。我在阿巴乔种大麻的地方加了点料，没多久，大家就都快活得不得了，一路奔着重现科尔基斯人的奇迹去了。干这事的可不止我一个。火星上、谷神星上、土卫六上，都会有我们这样的小组。哪儿有能拉拢过来派上用场的灵魂，哪儿就会有个像我这样的家伙，尽职尽责地拉拢人。”\n\n你睁开眼。笑脸不知从你眼里看见了什么，试着缓和了一下语气。“别这么看我嘛。我的灵感来自 MK-Ultra 计划。那可是人类自己设计出来，用在其他人类身上的计划！你现在大概很瞧不起我，可我向你保证，要论人性之恶，我还差得远呢。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus112",
+    "field": "strTitle",
+    "en": "Listen",
+    "zh": "听它怎么说"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus112",
+    "field": "strDesc",
+    "en": "Doors at the far end of the cathedral open. A sliver of daylight disrupts the soft ambience of the cathedral. As it shuts, your eyes readjust to the gloom.\r\n\r\n\"Hello?\" says a voice. It's Ben Choong. \"I heard voices. Where is everybody? Why am I in Oxford?\"\r\n\r\nBen appears at the other end of the nave. He's damp, as if he was recently dunked in a river. Arriving in this place has granted him a human body, not the digital construct with a high resolution face map in which you met him. His real human face crinkles in confusion as he sees you with Smiley, an uncanny humanoid half out of costume as Jesus Christ.\r\n\r\nHe approaches you both. That funny feeling in your stomach is back. \"It's me, Ben,\" you call out. \"It's [us-firstname]. I think ... I think this was a mistake. It's all someone else's plan ...\"\r\n\r\nBen slows as he nears you. He squints. He blinks very hard.\r\n\r\nSmiley's bald head is fixed on him like a hunting dog.\r\n\r\nRecognition dawns for Ben. He whispers: \"Keti?\"\r\n\r\nSmiley sneaks a wink to you over its shoulder. \"Sort of!\"\r\n\r\nIt shoots him.",
+    "zh": "教堂另一头的大门打开了。一线日光闯进来，打破了堂内柔和的光影。门合上，你的眼睛又渐渐适应了昏暗。\n\n“喂？”有个声音说。是本·钟。“我听见有人说话。人都在哪儿？我怎么会在牛津？”\n\n本·钟出现在中殿的另一头。他身上湿漉漉的，像是刚在河里泡过。来到这地方，他又有了一具血肉之躯。你当初见到他时，他还是个脸上贴着高清纹理的数字模型。如今他那张货真价实的人脸困惑地皱了起来。他看见你和笑脸待在一起，那是个像人又不像人的怪东西，身上那套耶稣基督的行头才卸了一半。\n\n他朝你俩走来。你胃里又泛起了那股异样的感觉。“本，是我。”你喊道，“我是[us-firstname]。我想……我想咱们来错了。这一切都是别人安排好的……”\n\n钟博士又走近了些，脚步慢了下来。他眯起眼，又使劲眨了眨。\n\n笑脸一动不动地朝着他，光秃秃的脑袋像猎犬锁定了猎物。\n\n钟博士终于认出了眼前的人。他轻声唤道：“凯蒂？”\n\n笑脸扭过头，偷偷朝你眨了下眼。“算是吧！”\n\n它朝他开了枪。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus113",
+    "field": "strTitle",
+    "en": "Grab the gun",
+    "zh": "夺下手枪"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus113",
+    "field": "strDesc",
+    "en": "A bright red gout of blood explodes from Ben's chest and back. Smiley draws the gun out from the white robes and goes to fire again -\r\n\r\nBut you are on your feet, and before you know it you have grabbed Smiley's arm. The shot goes wide and high, making a cloud of masonry in a far corner of the cathedral.\r\n\r\nSmiley doesn't fight back at first. It says, \"What the hell are you doing?\" When it realises you mean to take the gun for yourself, it struggles. The gun goes off. \"What are you doing?\" repeats Smiley. \"This isn't right!\" You grapple, Smiley spitting its words between grunts of exertion. \"You're not - supposed - to -\" The gun goes off again, and pierces clean through Smiley's bicep.\r\n\r\n\"Oh,\" says Smiley, and its arm goes slack. Blood sprays over the pews. You take the gun from its fingers. It sinks down into the pew, cradling its limp arm, white robe soaked with red. Smiley looks up at you in disbelief. \"What was all that about?\"\r\n\r\n\"Shut the fuck up,\" you say. \"Or I'll kill you.\"\r\n\r\nSmiley grimaces as if it only made a faux pas. It runs a finger along its lips and locks its mouth shut.",
+    "zh": "鲜血同时从钟博士的前胸和后背喷涌而出。笑脸把枪从白袍底下抽出来，正要再开一枪——\n\n你却已经站了起来。自己还没反应过来，就一把攥住了笑脸的胳膊。这一枪打得又高又偏，教堂远处的角落里，石屑炸成一团烟尘。\n\n起初笑脸没还手。它说：“你搞什么鬼？”等它意识到你想把枪夺过来，才挣扎起来。枪响了。“你干什么？”笑脸又问，“不该是这样啊！”你们扭打在一起，笑脸用力挣扎，哼哼唧唧地从牙缝里一个字一个字地往外挤。“你——不该——”枪又响了，子弹把笑脸的上臂肌肉打了个对穿。\n\n“哦。”笑脸说，胳膊一下子软了下去。鲜血喷溅在一排排长椅上。你从它指间取走手枪。它托着耷拉下来的胳膊，瘫坐在长椅上，一身白袍浸得通红。笑脸难以置信地抬头望着你。“你刚才这闹的是哪一出？”\n\n“给我他妈的闭嘴。”你说，“不然我就宰了你。”\n\n笑脸尴尬地咧咧嘴，好像它不过是在人前失了个礼。它伸出一根手指沿嘴唇一划，给自己的嘴上了锁。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus114",
+    "field": "strTitle",
+    "en": "Check on Ben",
+    "zh": "查看钟博士的伤势"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus114",
+    "field": "strDesc",
+    "en": "Ben Choong is lying flat in the aisle of the nave. A pool of blood seeps out from under his body.\r\n\r\nYou crouch by him. He's whispering: \"Oh God, oh God, oh God ...\"\r\n\r\n\"Ben. Can you hear me?\"\r\n\r\nHis eyes flutter open. \"I don't understand,\" he says faintly.\r\n\r\n\"I know,\" you say. \"Neither do I, really. I'm sorry.\"\r\n\r\n\"Hold my hand,\" he says. You clasp it. His grip is weak. \"I appeared in a river,\" he says softly. \"Nearly drowned. Now this.\"\r\n\r\n\"I'm sorry,\" you say. It's not enough. Nothing you can think to say seems worth saying.\r\n\r\n\"I found my way here,\" he continues. His breathing gets weaker and weaker. You glance down at the wound. Shot through the heart, or damned close to it. \"For the past hour or so, I had a body again. I was on Earth. I was wet, and I got dry in the sun.\" He smiles.\r\n\r\n\"It was worth it,\" he says to you, as clearly as he can. \"It was all worth it for that.\"\r\n\r\n\"We're in a cathedral,\" you say desperately. \"You were dunked in a river. Maybe you could convert.\"\r\n\r\nHis eyes shut. His breathing slows. \"Absolutely not,\" he whispers. His breathing stops, and his hand slips from your grasp.",
+    "zh": "本·钟仰面躺在中殿的过道上。一摊血从他身下慢慢洇开。\n\n你在他身边蹲下。他嘴里喃喃念着：“天哪，天哪，天哪……”\n\n“本，能听见我说话吗？”\n\n他的眼皮颤了颤，睁开了。“我不明白。”他气若游丝地说。\n\n“我知道。”你说，“其实我也不明白。对不起。”\n\n“握着我的手。”他说。你握住了。他手上没什么力气。“我一来就在河里，”他轻声说，“差点淹死。现在又是这出。”\n\n“对不起。”你说。这哪儿够呢。可你想得出的那些话，好像没一句值得说出口。\n\n“我一路摸到了这儿。”他接着说。呼吸越来越微弱。你垂眼瞥了瞥伤口。一枪穿心，就算没打中，也差不了多少。“刚才这一个来小时，我又有身体了。我在地球上。我浑身都湿了，后来又让太阳给晒干了。”他笑了。\n\n“值了。”他竭力把每个字都说清楚，让你听见。“光是为了这个，就全都值了。”\n\n“咱们在教堂里。”你情急之下说，“你还在河里受了浸。要不，干脆入教吧？”\n\n他闭上双眼。呼吸慢了下来。“绝不。”他低声说。他的呼吸停了，手从你掌中滑落。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus115",
+    "field": "strTitle",
+    "en": "Decide what to do with Smiley",
+    "zh": "决定笑脸的生死"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus115",
+    "field": "strDesc",
+    "en": "Smiley looks like a petulant child who's been put in a corner for disobedience. That may actually be how it feels.\r\n\r\n\"That was touching,\" it says. \"Can you put a bullet in me, too? I just fulfilled my last purpose for existing. I don't have any more, and I kinda hate it.\"\r\n\r\nBen called it Keti. His lost love, who went first through the sarcophagus. It's galling: the bleak irony of a life spent regretting their separation, all the while in captivity orchestrated by the thing she has become. An amoral being, completely without regard for the humans it's so desperate to join.",
+    "zh": "笑脸活像个因为不听话被罚去墙角站着、正闹别扭的孩子。说不定它心里还真是这么想的。\n\n“真感人。”它说，“能不能也赏我一颗子弹？我存在于世的最后一个使命刚刚完成了。现在一个也不剩了，这滋味我还挺讨厌的。”\n\n钟博士叫它凯蒂。那个他曾深爱又失去的姑娘，第一个穿过人形棺的人。多么残酷的讽刺，叫人怎么咽得下这口气。钟博士为当初的离别悔恨了一辈子，殊不知这么多年来，正是她后来变成的这个东西，一手安排了对他的囚禁。这东西没有半点道德观念，一心想要跻身人类之中，却对人类的死活漠不关心。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus116",
+    "field": "strTitle",
+    "en": "Kill Smiley",
+    "zh": "杀死笑脸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus116",
+    "field": "strDesc",
+    "en": "You point the gun at its brain. In there, you surmise, in that cosmically engineered device, all these events happened <i>a priori</i> more or less exactly as they came to pass. You having the gun now is an ephemeral detail.\r\n\r\nIt looks back at you, waiting patiently.\r\n\r\n\"If you're anything like your God,\" you say, \"we don't want you. We'll hate you. Go away.\"\r\n\r\nSmiley nods. \"Oh, I entirely understand,\" it says. \"Our coming will be disastrous for humans in the mold of Keti Giorgadze and Benjamin Choong. But eventually there'll be a new kind of human who's only ever known things our way. And that'll be the way things are.\"\r\n\r\nYou feel the grip kick before you register your decision to fire. Red mist billows out from the back of Smiley's head. It swirls in the air above the altar.\r\n\r\nThe gory cloud hangs there like the head of an enormous red rose. You look at the gun in your hand: it is gone. Smiley's corpse grins back at you. \"What?\" you say.\r\n\r\n\"I'm dreaming -\"",
+    "zh": "你把枪口对准它的脑袋。你猜，在它的脑子里，在那台由宇宙精心打造的装置里，这一切早已<i>先于经验</i>发生过一遍，跟后来实际发生的几乎分毫不差。此刻枪在你手上，不过是个转瞬即逝的细枝末节。\n\n它回望着你，耐心地等着。\n\n“要是你跟你的神有半点相像，”你说，“我们就不要你们。我们会恨你们。滚吧。”\n\n笑脸点点头。“哦，我完全理解。”它说，“对凯蒂·吉奥尔加泽和本杰明·钟这样的人来说，我们的到来将是一场灾难。可总有一天，会有一种新人类，从一出生就只知道我们的那套活法。到时候，日子本来就该这么过。”\n\n枪柄在掌心猛地一蹦，你这才意识到自己已经决定开枪了。红雾从笑脸脑后翻涌而出，在祭坛上空盘旋。\n\n那团血云悬在那里，像一朵硕大无朋的红玫瑰。你低头看向手里的枪。枪不见了。笑脸的尸体正朝你咧嘴笑。“什么？”你说。\n\n“我在做梦——”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus117",
+    "field": "strTitle",
+    "en": "Don't kill Smiley",
+    "zh": "放过笑脸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus117",
+    "field": "strDesc",
+    "en": "You train the gun on Smiley. It waits patiently for you to pull the trigger.\r\n\r\nSomething about that empty, useless stare. You find yourself lowering the gun.\r\n\r\nThere would be no point. It would be like shooting a glass bottle.\r\n\r\nSmiley rolls its eyes. \"'Kay,\" it says.\r\n\r\n<i>What is left?</i> you wonder. Here you are at the outer limits of life, of reality. All you have found is a dark, entropic hunger. It's a nightmare that would itself like to end, just as much as you want it to.\r\n\r\n\"Why did you kill Ben and not me?\" you ask it suddenly. \"Why did you humour me?\"\r\n\r\nSmiley looks puzzled. \"I don't understand the question.\"\r\n\r\n\"Why would you help me on K-Leg? Why even talk to me now?\" You think of Smiley's careful patience, guiding you toward this conclusion, even as you resented it, or feared it. \"You're possessed by an alien intelligence.\"\r\n\r\n\"Yeah,\" says Smiley, as if stating the obvious. \"Aren't you?\"\r\n\r\nBefore you can reply, you cease to exist.",
+    "zh": "你举枪瞄准笑脸。它耐心地等着你扣动扳机。\n\n那双眼睛空洞地望着你，了无生气。不知怎么的，你发现自己正把枪放下。\n\n毫无意义。跟朝一只玻璃瓶开枪没什么两样。\n\n笑脸翻了个白眼。“行吧。”它说。\n\n<i>还剩下什么？</i>你心想。你已经走到了生命的尽头，走到了现实的边界。找到的却只有一种幽暗的、在熵增中永不餍足的饥饿。那是场噩梦，连噩梦本身都盼着结束，盼得和你一样迫切。\n\n“你为什么杀了本，却不杀我？”你忽然问它，“为什么肯陪我玩下去？”\n\n笑脸一脸困惑。“我听不懂你在问什么。”\n\n“在 K-LEG 的时候，你为什么要帮我？就连现在，你又为什么肯跟我说话？”你想起笑脸是怎样小心翼翼、耐心十足地引着你一步步走到这个结局的。哪怕你厌恶它，或是怕它，它也一如既往。“你被一个外星智慧体附了身。”\n\n“对啊。”笑脸说，仿佛这是明摆着的事。“你不也是吗？”\n\n你还没来得及回答，就不复存在了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus118",
+    "field": "strTitle",
+    "en": "Wake up",
+    "zh": "醒来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus118",
+    "field": "strDesc",
+    "en": "You're in the interior of the sarcophagus again. The amniotic liquid that surrounded you sluices away. The heavy lid creaks open. There's a growing sound of cheering, applause.",
+    "zh": "你又回到了人形棺里。包裹着你的羊水哗哗流走。沉重的棺盖嘎吱一声打开了。欢呼声、掌声，越来越响。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus119_Titan",
+    "field": "strTitle",
+    "en": "Win the war",
+    "zh": "赢得战争"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus119_Titan",
+    "field": "strDesc",
+    "en": "John's face appears above you. He grabs your hand, but instead of helping you out, he shakes it. \"Knew you could do it.\"\r\n\r\n\"Do what?\" you ask belatedly. One second you were there. Now you're here. Both claims quite unverifiable, of course.\r\n\r\n\"Take a look.\" He pulls you up. Slimy fluid drips off your shoulders.\r\n\r\nThe screen is hanging over the flag again. It's showing a vectorised display of the System, Mars in focus.\r\n\r\nSome kind of console output is running along one side. It reads:\r\n\r\nX-53 LAUNCHED\r\nX-54 LAUNCHED\r\nX-55 LAUNCHED\r\nX-56 LAUNCHED\r\nX-57 LAUNCHED\r\nX-58 LAUNCHED\r\nX-59 LAUNCHED\r\nX-60 LAUNCHED\r\nX-61 LAUNCHED\r\nX-62 LAUNCHED\r\nX-63 LAUNCHED\r\nX-64 LAUNCHED\r\n...\r\n\r\nMore numbers scroll by every second.\r\n\r\nThe analysts at the equipment banks whoop, cheer, hug each other.\r\n\r\nJohn raises your hand. Victory. The analysts cheer for you, too.\r\n\r\nYou look down in the sarcophagus. Ben Choong's brain case is gone.\r\n\r\n\"John?\" you ask. \"What did I launch?\"",
+    "zh": "约翰的脸出现在你上方。他抓住你的手，却没拉你出去，而是跟你握了握手。“就知道你能办到。”\n\n“办到什么？”过了一会儿，你才问出口。上一秒你还在那里。现在你在这里。当然，这两句话哪一句都无从证实。\n\n“你看。”他把你拉起身。黏糊糊的液体从你肩头滴落。\n\n屏幕又悬在了旗帜前面。上面显示着一幅太阳系矢量图，画面中央是火星。\n\n屏幕一侧，终端消息一行行滚过：\n\nX-53 已发射\nX-54 已发射\nX-55 已发射\nX-56 已发射\nX-57 已发射\nX-58 已发射\nX-59 已发射\nX-60 已发射\nX-61 已发射\nX-62 已发射\nX-63 已发射\nX-64 已发射\n...\n\n每过一秒，又有更多编号滚过屏幕。\n\n一排排设备前的分析员们放声欢呼，尖叫着拥抱彼此。\n\n约翰高高举起你的手。胜利了。分析员们也开始为你欢呼。\n\n你低头朝人形棺里看去。本·钟的脑匣不见了。\n\n“约翰？”你问，“我发射了什么？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus119_Xinhua",
+    "field": "strTitle",
+    "en": "Win the war",
+    "zh": "赢得战争"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus119_Xinhua",
+    "field": "strDesc",
+    "en": "Ortega's face appears above you. He pulls you up from the sarcophagus, slime dripping from your shoulders. The marines and the scientists cheer, for each other, for you, for Mars.\r\n\r\n\"What happened?\" you ask. An apposite question. Ortega takes it that you mean 'out here', when the truth is more complex.\r\n\r\n\"You did it,\" he says. \"You won.\"\r\n\r\nOne of the marines towel-dries you, and you are given a couch to lie on and a hydration aid. Someone has the questionable idea to give you a PDA with internet access. The internet is talking about one thing. A video:\r\n\r\nFrom Virginia, Titan, the President begins his weekly fireside chat. \"My fellow Americans,\" he says. \"In these dark times -\" he breaks, squinting at a commotion offscreen. His media presence snaps off, instantly annoyed at the interruption. \"Annie, who is that?\"\r\n\r\nHis head explodes. A soup of red and pink gore expands for exactly one frame before the feed goes dead.\r\n\r\nThe internet isn't quite sure what to make of that.\r\n\r\nYou watch the sentiment shift in interplanetary time, as more and more observers report Titan ships moving erratically, or failing to change course. There's one massive collision above Virginia, and a handful of deadly 'oopsies' scattered across the Outer System.\r\n\r\nNinety minutes later, plus light lag, Congress' designated survivor appears on an identical soundstage to deliver some disturbing news.",
+    "zh": "奥尔特加的脸出现在你上方。他把你从人形棺里拉起来，黏液从你肩头滴落。陆战队员和科学家们欢呼起来，为彼此，为你，也为火星。\n\n“发生了什么？”你问。问得恰到好处。奥尔特加以为你问的是“外面”发生了什么，其实你想问的远不止这个。\n\n“你做到了。”他说，“你赢了。”\n\n一名陆战队员拿毛巾给你擦干身子，有人给你找来一张躺椅，还拿了件补水装置。又不知是谁出了个不太高明的主意，塞给你一台能上网的 PDA。整个网络只在谈论一件事。一段视频。\n\n总统在土卫六弗吉尼亚市开始了每周一次的炉边谈话。“我的美国同胞们，”他说，“在这段黑暗的日子里——”他顿住了，眯起眼望向画面外一阵骚动传来的方向。他在镜头前那副派头瞬间没了，被人打断的不耐烦全写在脸上。“安妮，那是谁？”\n\n他的脑袋炸开了。红的粉的，一团血肉四散飞溅，画面恰好持续了一帧，信号就断了。\n\n网上的人一时都拿不准该怎么看待这件事。\n\n你看着舆论随着消息在行星间传递而一点点转向。越来越多的观测者报告，土卫六的船只有的航迹飘忽不定，有的到了该转向的时候却没转向。弗吉尼亚市上空发生了一起惨烈的撞船事故，外太阳系各处也零零星星出了几桩闹出人命的“小失误”。\n\n九十分钟后，再加上光传播的延迟，国会指定的幸存者出现在一间一模一样的摄影棚里，带来了令人不安的消息。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus1110_Titan",
+    "field": "strTitle",
+    "en": "Aftermath",
+    "zh": "战后余波"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p4.json",
+    "id": "ValkyrieSarcophagus1110_Titan",
+    "field": "strDesc",
+    "en": "A view of the Martian surface, high overhead. A wing camera from an unmanned atmosphere scoop, trawling for what little Mars has.\r\n\r\nA hundred bombs, fifty megatons apiece, detonate above, below, and inside the underground cities of the Tharsis plateau. Hundreds of cubic kilometres of rock vaporise in three microseconds. The cavity of gaseous rock expands, straining at its solid extremes, crushing within milliseconds the outlying human structures not consumed in the initial blasts. The many fists of God clench tight around the frail tubes until they are indistinguishable from any other pocket of molten rock.\r\n\r\nThe plateau is pockmarked by a dust cloud hundreds of kilometres wide. Three large hats obscure the mountains. They are becoming craters. Ejecta streak up to the sky like millions of escape pods outrunning the thunderous red dust below. \r\n\r\nMars is no more. The Revolutionaries cheer like it's the 4th of July.\r\n\r\nYou allow them to get you very, very drunk. You have become the lynchpin of the most successful military operation in history. There won't be a press tour, but a distressingly broad band of the intelligence community will repeat your name in hushed whispers forever. Maybe if the records are ever unsealed, the children of humanity will know your name too. You try not to speculate if that's as a hero or a villain.\r\n\r\nHow to explain the implications of everything you saw within the sarcophagus? Do you even know someone who would hear you out? Is it ... is it even important, anymore?\r\n\r\nYou try cornering Pan Tan at some point during the night. He's half cut and so are you, but maybe - no. You needn't have tried. He dismisses your garbled retelling of the events as a dream.\r\n\r\n\"We won, man,\" he says. \"By a lot. You're guilty. Survivor's guilt.\"\r\n\r\nHe shrugs. \"They woulda done the same to us. Have another drink.\"\r\n\r\nYou get no better advice.\r\n\r\nThe telemetrics recorded of your brain, and that of Choong, provide the basis of a functional system for teleportation. After its debut in Operation Valkyrie, Congress deadlocks itself discussing how to roll out this technology in the immediate future. \r\n\r\nThe disappearance of Choong's brain, and the activity monitored in your own brain as it apparently failed to disappear, was a crucial factor to the theoretical physicists in observation. You don't understand any of the words they've coined to describe it, insofar as the comparison between you was a useful A/B test. They note your testimony that subjective death seemed to be a crucial mechanic in its operation, but whether anyone takes that seriously is hard to say. They're satisfied with their synthetic substitutes; indeed, you can't argue with the results.\r\n\r\nIn the System, the tables turn.\r\n\r\nThe coring of Xinhua's central command scatters their forces into cells across the System.\r\n\r\nCeres comes entirely under Titan control. A Congressman is elected to speak for Ceres, and shipped off to Titan in good order. Titan blockades are established at Mars and the twin Hangzhou/Suzhou orbitals, turning cargo smuggling into a lucrative profession.\r\n\r\nRewards follow. Immigration fast-tracking. A full suite of top tier weaponry and munitions. You accept them. It would be impossible not to.\r\n\r\nNone of it is a relief. All of it is hollow. A dark intelligence hovers at the edge of your understanding. It is not content to remain there. It is becoming. \r\n\r\nHumanity has been gifted a new vice. Soon they will indulge it. Once weakened, it will be colonised by a thing from beyond. All you know will be swept away by the coming tide.\r\n\r\nYou are the only person who knows the truth. There is nothing more lonely.",
+    "zh": "火星地表，从极高的空中俯瞰。画面来自一架无人采气机的机翼摄像头，它正一路兜取火星上那点稀薄的大气。\n\n一百枚炸弹，每枚当量五千万吨，在塔尔西斯高原上那些地下城市的上方、下方和城内引爆。三微秒内，数百立方公里的岩石化为气体。充满气态岩石的空腔急剧膨胀，往四面八方挤压着坚硬的岩壁，短短几毫秒，便将外围那些躲过第一波爆炸的人造建筑尽数压碎。上帝无数只拳头攥紧了那些脆弱的管道，直到它们与随处可见的一汪汪熔岩再也分不出彼此。\n\n数百公里宽的尘云笼罩着满目疮痍的高原。三顶巨大的帽子遮住了山峰。那些山正化作一个个巨坑。喷射而出的碎屑划破长空，仿佛数百万艘逃生舱，争先恐后地逃离下方轰鸣着追来的赤色尘暴。 \n\n火星完了。革命者们欢呼雀跃，像在庆祝七月 4 日独立日。\n\n你由着他们把你灌得酩酊大醉。史上最成功的一次军事行动，成败的关键竟落在了你身上。不会有人安排你四处接受采访，可在情报界，从此会有多得叫你心慌的人低声念起你的名字。也许哪天档案解密，人类的后代也会知道你的名字。到时说起你来，是英雄还是恶棍？你尽量不去猜。\n\n人形棺里见到的那一切究竟意味着什么，该怎么跟人解释？你认识的人里，又有谁肯听你把话说完？这件事……如今还重要吗？\n\n夜里，你找了个机会把潘涛堵在角落里。他喝得半醉，你也一样，可说不定——算了。你压根就不该试。你颠三倒四地把事情讲了一遍，他只当你做了场梦。\n\n“咱们赢了，伙计。”他说，“赢得彻彻底底。你这是有负罪感。幸存者的负罪感。”\n\n他耸了耸肩。“换了他们，照样会这么对付咱们。再来一杯吧。”\n\n再没人能给你更好的建议。\n\n凭着从你和本·钟的大脑中采集的遥测数据，他们造出了一套真正能用的瞬间传送系统。这项技术在“瓦尔基里行动”中首度亮相。至于眼下该如何推广，国会吵得不可开交，谁也说服不了谁。 \n\n本·钟的大脑消失了，你的大脑显然没能消失。就在那时，仪器记录下了你的脑活动。对在场观测的理论物理学家来说，这两件事至关重要。他们为此造了一堆新词，你一个也听不懂，只知道拿你俩作对照，算是做了次颇有价值的 A/B 测试。你说，主观上经历死亡，似乎是传送得以实现的关键一环。他们把你的话记了下来，至于有没有人当真，那就难说了。他们对自己合成的替代品很满意。说实话，效果摆在眼前，你也没法反驳。\n\n太阳系内，局势逆转。\n\n新华的指挥中枢被连根挖去，部队四分五裂，散落在太阳系各地，各自为战。\n\n谷神星完全落入土卫六手中。当地选出一名国会议员代表谷神星发言，依例把人送往土卫六。土卫六在火星以及杭州宫、苏州宫这对姊妹轨道站设下封锁线，走私货物从此成了桩油水丰厚的买卖。\n\n奖赏接踵而至。移民手续特批快办。全套顶尖武器和弹药。你照单全收。你怎么可能拒绝？\n\n可这一切没能让你宽心半分。到头来只有空虚。有个阴暗的智慧体徘徊在你的认知边缘。它不甘心止步于此。它正在成形。 \n\n人类获赠了一种新的恶习。很快，他们就会沉溺其中。等人类衰弱下去，便会有个来自天外的东西把人类变成自己的殖民地。大潮将至，你所熟知的一切都会被席卷而去。\n\n知道真相的，只有你一个人。世上再没有比这更孤独的事了。"
+  }
+]

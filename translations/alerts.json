@@ -1,0 +1,637 @@
+[
+  {
+    "key": "AI_PATHFIND_FORBIDDENZONE_BLOCK",
+    "en": " could not find a path. Forbidden Zone might be in the way.",
+    "zh": " 找不到通路，可能被禁行区挡住了。"
+  },
+  {
+    "key": "AI_PATHFIND_GET_SUIT",
+    "en": " getting a space suit and helmet before using airlock.",
+    "zh": " 正在取宇航服和头盔，准备通过气闸舱。"
+  },
+  {
+    "key": "AI_PATHFIND_NO_AIRLOCK_PERM",
+    "en": " airlock opening denied, per ROSTER permissions.",
+    "zh": " 在船员名册中未获开启气闸舱的权限。"
+  },
+  {
+    "key": "AI_PATHFIND_NO_DISEMBARK",
+    "en": " shore leave denied, per ROSTER permissions.",
+    "zh": " 在船员名册中未获离船上岸的权限。"
+  },
+  {
+    "key": "AI_PATHFIND_NO_EVA_GRAV",
+    "en": " cannot EVA to this point while accelerating/in gravity.",
+    "zh": " 无法在加速或有重力时通过舱外活动到达此处。"
+  },
+  {
+    "key": "AI_PATHFIND_NO_HELMET",
+    "en": " cannot open airlock without space helmet.",
+    "zh": " 未戴舱外头盔，无法开启气闸舱。"
+  },
+  {
+    "key": "AI_PATHFIND_NO_SUIT",
+    "en": " cannot open airlock without space suit.",
+    "zh": " 未穿宇航服，无法开启气闸舱。"
+  },
+  {
+    "key": "AI_PATHFIND_NO_GENERAL",
+    "en": "Cannot reach that location.",
+    "zh": "无法到达该位置。"
+  },
+  {
+    "key": "AI_REL_SWITCH",
+    "en": "Switching attention to ",
+    "zh": "注意力转向： "
+  },
+  {
+    "key": "AI_REL_SWITCH_END",
+    "en": ".",
+    "zh": "。"
+  },
+  {
+    "key": "AI_REL_SWITCH_NOBODY",
+    "en": "nobody",
+    "zh": "无人"
+  },
+  {
+    "key": "AUTOPAUSE_ACT_ENDED",
+    "en": " ended.",
+    "zh": " 已结束。"
+  },
+  {
+    "key": "AUTOPAUSE_ATTACK_FROM",
+    "en": " from ",
+    "zh": " 来自 "
+  },
+  {
+    "key": "AUTOPAUSE_ATTACK_INCOMING",
+    "en": "Incoming ",
+    "zh": "来袭： "
+  },
+  {
+    "key": "AUTOPAUSE_NPC_REPLIED",
+    "en": " replied",
+    "zh": " 已回复"
+  },
+  {
+    "key": "AUTOPAUSE_PREFIX",
+    "en": "|| AutoPause || - ",
+    "zh": "|| 自动暂停 || - "
+  },
+  {
+    "key": "COMBAT_MISSED",
+    "en": " missed!",
+    "zh": " 未命中！"
+  },
+  {
+    "key": "CREW_DEAD",
+    "en": " died.",
+    "zh": " 已死亡。"
+  },
+  {
+    "key": "CREW_LOG_ABOARD",
+    "en": " aboard ",
+    "zh": " 登上 "
+  },
+  {
+    "key": "CREW_LOG_ASSIGNMENT",
+    "en": " completes assignment on ",
+    "zh": " 完成了任务，所在船只为 "
+  },
+  {
+    "key": "CREW_LOG_BOUNDFOR",
+    "en": " bound for ",
+    "zh": " 驶往 "
+  },
+  {
+    "key": "CREW_LOG_DOCKED",
+    "en": " docks at ",
+    "zh": " 停靠在 "
+  },
+  {
+    "key": "CREW_LOG_HAULED",
+    "en": " hauls ",
+    "zh": " 运送 "
+  },
+  {
+    "key": "CREW_LOG_LEAVES",
+    "en": " leaves ",
+    "zh": " 离开 "
+  },
+  {
+    "key": "CREW_LOG_PASSENGER",
+    "en": " to be passenger on ",
+    "zh": " 成为乘客，搭乘 "
+  },
+  {
+    "key": "CREW_LOG_REPORTSFORDUTY",
+    "en": " reports for duty on ",
+    "zh": " 前往报到，任职于 "
+  },
+  {
+    "key": "CREW_LOG_RETURNSTO",
+    "en": " and returns to ",
+    "zh": " 并返回 "
+  },
+  {
+    "key": "CREW_LOG_TO",
+    "en": " to ",
+    "zh": " 前往 "
+  },
+  {
+    "key": "CREW_LOG_TRANSFER",
+    "en": " transfers from ",
+    "zh": " 调离 "
+  },
+  {
+    "key": "DAMAGE_DESC_0",
+    "en": "Like New)",
+    "zh": "近乎全新）"
+  },
+  {
+    "key": "DAMAGE_DESC_1",
+    "en": "Used)",
+    "zh": "有使用痕迹）"
+  },
+  {
+    "key": "DAMAGE_DESC_2",
+    "en": "Worn)",
+    "zh": "磨损）"
+  },
+  {
+    "key": "DAMAGE_DESC_3",
+    "en": "Trashed)",
+    "zh": "破烂不堪）"
+  },
+  {
+    "key": "ERROR_CANT_DO",
+    "en": " cannot do that right now.",
+    "zh": " 现在无法执行该操作。"
+  },
+  {
+    "key": "ERROR_CANT_DO_IA",
+    "en": "Unable to ",
+    "zh": "无法执行： "
+  },
+  {
+    "key": "ERROR_CANT_REACH_DEST",
+    "en": "Can't get to ",
+    "zh": "无法到达 "
+  },
+  {
+    "key": "ERROR_CODE_112",
+    "en": "Not enough free space on the disk.",
+    "zh": "磁盘可用空间不足。"
+  },
+  {
+    "key": "ERROR_CODE_2",
+    "en": "The system cannot find the file specified.",
+    "zh": "系统找不到指定的文件。"
+  },
+  {
+    "key": "ERROR_CODE_267",
+    "en": "The directory name is invalid.",
+    "zh": "目录名无效。"
+  },
+  {
+    "key": "ERROR_CODE_3",
+    "en": "The system cannot find the path specified.",
+    "zh": "系统找不到指定的路径。"
+  },
+  {
+    "key": "ERROR_CODE_32",
+    "en": "The process cannot access the file because it is being used by another process.",
+    "zh": "其他进程正在使用该文件，当前进程无法访问。"
+  },
+  {
+    "key": "ERROR_CODE_5",
+    "en": "Access is denied.",
+    "zh": "访问被拒绝。"
+  },
+  {
+    "key": "ERROR_DRAG_SWAP",
+    "en": "cannot swap dragged items. No room on ground.",
+    "zh": "地面空间不足，无法交换拖动的物品。"
+  },
+  {
+    "key": "ERROR_NO_ROOM_INV",
+    "en": "No room in inventory.",
+    "zh": "物品栏空间不足。"
+  },
+  {
+    "key": "ERROR_STUNNED",
+    "en": " is unable to move right now. ",
+    "zh": " 目前无法移动。 "
+  },
+  {
+    "key": "IA_FAIL_AI",
+    "en": "Not AI-controlled.",
+    "zh": "非 AI 控制。"
+  },
+  {
+    "key": "IA_FAIL_DEFAULT",
+    "en": "Unable to comply.",
+    "zh": "无法照办。"
+  },
+  {
+    "key": "IA_FAIL_FACTION",
+    "en": "Faction incorrect.",
+    "zh": "阵营不符。"
+  },
+  {
+    "key": "IA_FAIL_INV_SPACE",
+    "en": "Not enough inventory space to carry ",
+    "zh": "物品栏空间不足，无法携带 "
+  },
+  {
+    "key": "IA_FAIL_LOS_END",
+    "en": ".",
+    "zh": "。"
+  },
+  {
+    "key": "IA_FAIL_LOS_START",
+    "en": "No line of sight to ",
+    "zh": "视线受阻，看不到 "
+  },
+  {
+    "key": "IA_FAIL_MONEY",
+    "en": "Not enough money.",
+    "zh": "资金不足。"
+  },
+  {
+    "key": "IA_FAIL_NO_EQUIP",
+    "en": "Cannot equip, space is occupied",
+    "zh": "装备位已被占用，无法装备"
+  },
+  {
+    "key": "IA_FAIL_OWNED_US",
+    "en": "Not owned by us.",
+    "zh": "不属于我方。"
+  },
+  {
+    "key": "IA_FAIL_PATH_END",
+    "en": ".",
+    "zh": "。"
+  },
+  {
+    "key": "IA_FAIL_PATH_START",
+    "en": "Cannot reach ",
+    "zh": "无法到达 "
+  },
+  {
+    "key": "IA_FAIL_PLAYER",
+    "en": "Not player.",
+    "zh": "非玩家角色。"
+  },
+  {
+    "key": "IA_FAIL_RANGE_END",
+    "en": ".",
+    "zh": "。"
+  },
+  {
+    "key": "IA_FAIL_RANGE_START",
+    "en": "Out of range from ",
+    "zh": "超出范围，目标为 "
+  },
+  {
+    "key": "IA_FAIL_SHIP_WRONG",
+    "en": "Wrong ship.",
+    "zh": "船只不符。"
+  },
+  {
+    "key": "IA_FAIL_THEM",
+    "en": "Not them.",
+    "zh": "目标不符。"
+  },
+  {
+    "key": "IA_FAIL_US",
+    "en": "Not us.",
+    "zh": "行动者不符。"
+  },
+  {
+    "key": "LOAD_AUTOSAVING",
+    "en": "Autosaving...",
+    "zh": "正在自动保存……"
+  },
+  {
+    "key": "LOAD_FIGHT_FIGHT",
+    "en": "Fight!",
+    "zh": "开战！"
+  },
+  {
+    "key": "LOAD_FIGHT_WAVE",
+    "en": "Wave ",
+    "zh": "波次 "
+  },
+  {
+    "key": "LOAD_SAVING",
+    "en": "Saving...",
+    "zh": "正在保存……"
+  },
+  {
+    "key": "LOAD_SHIPLOAD",
+    "en": "Loading Ship...",
+    "zh": "正在加载船只……"
+  },
+  {
+    "key": "LOAD_WAIT",
+    "en": "one moment please",
+    "zh": "请稍候"
+  },
+  {
+    "key": "LOG_AUTOSAVING_GAME",
+    "en": "Autosaving Game.",
+    "zh": "正在自动保存游戏。"
+  },
+  {
+    "key": "LOG_SAVING_GAME",
+    "en": "Saving Game.",
+    "zh": "正在保存游戏。"
+  },
+  {
+    "key": "OBJECTIVE_COMPLETE",
+    "en": "Objective Complete: ",
+    "zh": "目标达成： "
+  },
+  {
+    "key": "OBJECTIVE_REASON_ABANDONED",
+    "en": "Abandoned",
+    "zh": "已放弃"
+  },
+  {
+    "key": "OBJECTIVE_REASON_COMPLETED",
+    "en": "Completed",
+    "zh": "已完成"
+  },
+  {
+    "key": "OBJECTIVE_REASON_DISMISSED",
+    "en": "Dismissed",
+    "zh": "已忽略"
+  },
+  {
+    "key": "OBJV_CRIME_COMMITTING",
+    "en": "You may be committing a crime: ",
+    "zh": "你可能正在违法： "
+  },
+  {
+    "key": "OBJV_CRIME_FLYING_DARK",
+    "en": "disabled transponder",
+    "zh": "关闭应答器"
+  },
+  {
+    "key": "OBJV_CRIME_NO_LICENSE",
+    "en": "unlicensed salvage",
+    "zh": "无证拆解"
+  },
+  {
+    "key": "OBJV_CRIME_TITLE",
+    "en": "Crime Warning",
+    "zh": "违法警告"
+  },
+  {
+    "key": "OBJV_CRIME_UNREGISTERED_SHIP",
+    "en": "unregistered ship",
+    "zh": "船只未登记"
+  },
+  {
+    "key": "OBJV_CRIME_WITNESSED",
+    "en": "You were witnessed committing a crime: ",
+    "zh": "有人目击了你的违法行为： "
+  },
+  {
+    "key": "OBJV_GRAV_LOSS",
+    "en": " is at severe risk of loss due to falling.",
+    "zh": " 极有可能因坠落而丢失。"
+  },
+  {
+    "key": "OBJV_GRAV_LOST",
+    "en": " was lost due to falling.",
+    "zh": " 已因坠落而丢失。"
+  },
+  {
+    "key": "OBJV_GRAV_NONE_TO_WEAK",
+    "en": "Entering weak gravity field",
+    "zh": "进入弱重力场"
+  },
+  {
+    "key": "OBJV_GRAV_STRONG_TO_WEAK",
+    "en": "Entering weak gravity field",
+    "zh": "进入弱重力场"
+  },
+  {
+    "key": "OBJV_GRAV_WEAK_TO_NONE",
+    "en": "Entering microgravity",
+    "zh": "进入微重力环境"
+  },
+  {
+    "key": "OBJV_GRAV_WEAK_TO_STRONG",
+    "en": "Entering strong gravity field",
+    "zh": "进入强重力场"
+  },
+  {
+    "key": "OBJV_LOW_PRESSURE_DESC",
+    "en": "Warning: Sensor has detected pressure below safe levels.",
+    "zh": "警告！传感器检测到气压低于安全值。"
+  },
+  {
+    "key": "OBJV_LOW_PRESSURE_TITLE",
+    "en": "Low pressure alert",
+    "zh": "低气压警报"
+  },
+  {
+    "key": "OBJV_NAV_AUTOPILOT_DESC",
+    "en": "Alert: Autopilot disengaged.",
+    "zh": "注意！自动驾驶已解除。"
+  },
+  {
+    "key": "OBJV_NAV_PROX_DESC",
+    "en": "Warning: Possible collision imminent.",
+    "zh": "警告！可能即将发生碰撞。"
+  },
+  {
+    "key": "OBJV_NAV_PROX_TITLE",
+    "en": "Proximity Alarm",
+    "zh": "接近警报"
+  },
+  {
+    "key": "OBJV_NAV_TRAK_DESC",
+    "en": "Warning: Tracking lock detected.",
+    "zh": "警告！检测到跟踪锁定。"
+  },
+  {
+    "key": "OBJV_NAV_TRAK_TITLE",
+    "en": "Tracking Alarm",
+    "zh": "跟踪警报"
+  },
+  {
+    "key": "PLOT_CANCELLED",
+    "en": "We decided not to pursue this any further.",
+    "zh": "我们决定不再追查此事。"
+  },
+  {
+    "key": "QAB_IA_TITLE_COMMAND",
+    "en": "CMD: ",
+    "zh": "命令： "
+  },
+  {
+    "key": "QAB_IA_TITLE_CORE",
+    "en": "BAS: ",
+    "zh": "基础： "
+  },
+  {
+    "key": "QAB_IA_TITLE_GAMBIT",
+    "en": "GMB: ",
+    "zh": "策略： "
+  },
+  {
+    "key": "QAB_IA_TITLE_GIG",
+    "en": "GIG: ",
+    "zh": "零工： "
+  },
+  {
+    "key": "QAB_IA_TITLE_SOCIAL",
+    "en": "ADV: ",
+    "zh": "进阶： "
+  },
+  {
+    "key": "QAB_IA_TITLE_STAKES",
+    "en": "NGN: ",
+    "zh": "谈判： "
+  },
+  {
+    "key": "ROOM_NAME_INSIDE",
+    "en": "Compartment",
+    "zh": "舱室"
+  },
+  {
+    "key": "ROOM_NAME_OUTSIDE",
+    "en": "Exterior",
+    "zh": "舱外"
+  },
+  {
+    "key": "SHIFT_CHANGE",
+    "en": " has changed work shift to: ",
+    "zh": " 已更换班次，当前班次为 "
+  },
+  {
+    "key": "SHIFT_WARN_NONWORK",
+    "en": " is not scheduled to do work right now (use PDA's Crew button to change).",
+    "zh": " 当前未排班工作（可在 PDA 的“船员”页面调整）。"
+  },
+  {
+    "key": "SHIP_ORIGIN_UNKNOWN",
+    "en": "UNKNOWN",
+    "zh": "未知"
+  },
+  {
+    "key": "SHIP_TRACK_WARN",
+    "en": "Tracking Warning: Remote ship scan activity detected.",
+    "zh": "跟踪警告！检测到远处船只正在扫描。"
+  },
+  {
+    "key": "SOCIAL_STAKES_COMMA",
+    "en": " or ",
+    "zh": " 或 "
+  },
+  {
+    "key": "SOCIAL_STAKES_FAILS",
+    "en": "Failure When Target Has:",
+    "zh": "若目标满足以下条件则失败："
+  },
+  {
+    "key": "SOCIAL_STAKES_TITLE",
+    "en": "Stakes:",
+    "zh": "谈判条件："
+  },
+  {
+    "key": "TASK_RATE_SKILL",
+    "en": " skills)",
+    "zh": " 技能)"
+  },
+  {
+    "key": "TASK_RATE_TOOL",
+    "en": " tools)",
+    "zh": " 工具)"
+  },
+  {
+    "key": "TOOLTIP_EMERGENCY_REASON_CO2",
+    "en": "Emergency Override: High CO2",
+    "zh": "紧急接管：CO2 浓度过高"
+  },
+  {
+    "key": "TOOLTIP_EMERGENCY_REASON_FIRE",
+    "en": "Emergency Override: Fire-Fighting",
+    "zh": "紧急接管：灭火"
+  },
+  {
+    "key": "TOOLTIP_EMERGENCY_REASON_FIRE_FLEE",
+    "en": "Emergency Override: Fleeing Fire",
+    "zh": "紧急接管：逃离火场"
+  },
+  {
+    "key": "TOOLTIP_EMERGENCY_REASON_O2",
+    "en": "Emergency Override: Low Oxygen",
+    "zh": "紧急接管：缺氧"
+  },
+  {
+    "key": "TOOLTIP_EMERGENCY_REASON_UNKNOWN",
+    "en": "Emergency Override: Unknown Emergency",
+    "zh": "紧急接管：未知紧急情况"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_COMMAND",
+    "en": "<b>COMMAND (CMD)</b> moves are orders that direct the target to do something.",
+    "zh": "<b>命令（CMD）</b>用于指示目标执行某项操作。"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_CORE",
+    "en": "<b>BASIC (BAS)</b> moves are unskilled attempts at chit-chat, and can be used by anyone. But will have little effect.",
+    "zh": "<b>基础（BAS）</b>是无需技能的闲聊方式，人人都能用，但效果有限。"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_GAMBIT",
+    "en": "<b>GAMBITS (GMB)</b> are special moves that can persuade a target to yield a positive outcome in a high-stakes conversation. But they often require the target to be in a specific mood or relationship to work.",
+    "zh": "<b>策略（GMB）</b>是在重要谈判中说服对方让步的特殊手段。通常只有对方处于特定心境，或与你有特定关系时才会奏效。"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_GIG",
+    "en": "<b>GIG</b> moves are actions related to- and only available when- doing gig neXus jobs.",
+    "zh": "<b>零工（GIG）</b>操作只在执行零工中心的委托时可用。"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_SOCIAL",
+    "en": "<b>ADVANCED (ADV)</b> moves are more powerful social moves that usually require specific skills, personality traits, knowledge, or other situations to be used.",
+    "zh": "<b>进阶（ADV）</b>社交手段效果更强，通常需要特定技能、性格特质、知识或其他条件。"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_STAKES",
+    "en": "<b>NEGOTIATION (NGN) </b> moves may change the subject to begin a high-stakes negotiation.",
+    "zh": "<b>谈判（NGN）</b>可以转变话题，发起一场有成败之分的重要谈判。"
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_STAKES_FAIL",
+    "en": "Failure When Target Has:",
+    "zh": "若目标满足以下条件则失败："
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_STAKES_PASS",
+    "en": "Success When Target Has:",
+    "zh": "若目标满足以下条件则成功："
+  },
+  {
+    "key": "TOOLTIP_SOCIAL_TOGGLE",
+    "en": "Shows/Hides a subgroup of additional moves.",
+    "zh": "显示或隐藏一组额外操作。"
+  },
+  {
+    "key": "WEAPON_JAMMED",
+    "en": " jammed!",
+    "zh": " 卡壳了！"
+  },
+  {
+    "key": "WEAPON_MICROMETEOROID_SHOTDOWN",
+    "en": " A micrometeoroid was neutralized",
+    "zh": " 已拦截一颗微流星体"
+  }
+]

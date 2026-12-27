@@ -1,0 +1,464 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDecide",
+    "field": "strTitle",
+    "en": "Decide what to do",
+    "zh": "决定下一步怎么办"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDecide",
+    "field": "strDesc",
+    "en": "Choong, as it stands, seems like a dead end. He has no answers for you about the videotape mystery, nor how it interfaces with the incipient war, besides the origins at New Colchis. Whatever he's hiding, you may have to content yourself that it is beyond your reach ...\r\n\r\nHis life is in your hands, in the most literal sense.",
+    "zh": "看来，钟博士是不肯再说了。你只知道一切都始于新科尔基斯。录像带究竟是怎么回事？它跟这场一触即发的战争又有什么关系？你依旧毫无头绪。至于他藏着的秘密，你也只能认了，恐怕这辈子都别想问出来……\n\n可他的命还握在你手里。实实在在地握在你手里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHim",
+    "field": "strTitle",
+    "en": "Torture him to see what he's hiding",
+    "zh": "动刑逼他开口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHim",
+    "field": "strDesc",
+    "en": "\"I'm running out of options,\" you say, for yourself as much as him. \"The Great Powers are convinced you hold the secret to the war. Even if they're wrong, I have to try. The cost is too high.\"\r\n\r\n\"No,\" he says quietly. One pitiful little no. Even after it all, he still didn't see this coming. He wanted to believe. He had hope.\r\n\r\n\"Then tell me!\" you explode. \"Tell me what you're holding on to! Tell me why they did this to you!\"\r\n\r\nHe closes his eyes, processing, some internal battle between release and guilt, punishment and fear.\r\n\r\nHis expression firms. He opens his eyes. \"No.\"",
+    "zh": "“我快没别的办法了。”你这话既是说给他听，也是说给自己听。“列强都认定你手里握着这场战争的秘密。就算他们错了，我也得试试。代价太大了。”\n\n“不要。”他轻声说。可怜巴巴的两个字。都经历过那么多事了，他还是没料到会有这一出。他愿意相信你。他还抱着希望。\n\n“那你倒是说啊！”你终于爆发了。“说啊，你死活不肯松口，到底藏着什么？告诉我，他们为什么要这么对你！”\n\n他闭上眼睛，权衡着。解脱与愧疚，惩罚与恐惧，几股念头在他心里交战。\n\n他的神情坚定下来。他睁开眼。“不。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimInvestigate",
+    "field": "strTitle",
+    "en": "Investigate the torture features",
+    "zh": "查看刑讯功能"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimInvestigate",
+    "field": "strDesc",
+    "en": "You take off the rig. Blinking away the last images of Choong and the log cabin, you stretch your arms, wondering how long it's been.\r\n\r\nThe device is forthcoming about how to proceed. There are logs of prior sessions, and it's not difficult to recreate one.\r\n\r\nThe scenario they used the most is titled The Pain Room. The application byline calls it the gold standard in the field of Computer Assisted Interrogation, and has many quick setups and user guides to get you started.",
+    "zh": "你摘下头戴设备。眨了几下眼，钟和那间小木屋最后一点残影也消失了。你舒展双臂，心想不知已经过去了多久。\n\n接下来该怎么做，设备上交代得明明白白。以前每次运行都有日志，照着重来一遍不难。\n\n他们用得最多的场景叫“痛苦室”。应用名下那行小字称它是计算机辅助审讯领域的黄金标准。还有不少快速配置方案和用户指南，方便你上手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureReconsider",
+    "field": "strTitle",
+    "en": "Don't do it",
+    "zh": "打消用刑的念头"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureReconsider",
+    "field": "strDesc",
+    "en": "Is there such a thing as morality? Is there really? \r\n\r\nThis much is obvious to you: evil, 'immoral' things happen on the daily, everywhere, and you always hear the same line: everyone thinks they're a good person. They can't both be true - rather most of those people thinking themselves good have to be plain wrong, ipso facto. Good people do evil things, and pretend it was okay afterwards, or that it didn't happen. If it were really so wrong to hurt someone, there would be no war, and if a veteran soldier broadcasted everything they did when they returned home, they would be shunned. We keep right and wrong around when it's useful, and when it's not, we try to ignore it. You could do or say whatever you want, and never tell anyone afterward.\r\n\r\nSo why do you feel so totally averse to this? Why are your hands poised to command it to shut off?\r\n\r\nYou have justification. Primarily, he's concealing information that could decide the fate of millions. Secondarily, he's annoying. Third, or tertiarily as Choong might smugly put it, the damage has already been done, and by whole cadres of state actors from both sides, no less. Who really cares what happens to him? If you have to put anyone in something called The Pain Room, it might as well be someone who's been there plenty of times already.\r\n\r\nStill, with all that rattling around in your head, your hands execute the command, and The Pain Room quits.",
+    "zh": "世上有道德这回事吗？当真有吗？ \n\n有件事你看得很清楚。每天、每个地方，都有人干着邪恶的、“不道德”的事，可你听到的永远是同一句话，人人都觉得自己是好人。这两头总不能都对吧。照这么说，那些自认是好人的人，十有八九根本就想错了。好人也干坏事，事后假装没什么大不了，或者干脆假装没干过。要是伤害别人真有那么不对，世上就不会有战争。可要是有个老兵回了家，把自己干过的事一五一十全抖搂出来，大家又都会躲着他走。是非对错，用得上就留着，用不上就尽量装作看不见。你想干什么就干什么，想说什么就说什么，事后谁也不告诉就是了。\n\n那你心里为什么这么抵触？为什么两只手已经摆好架势，随时准备下令关掉它？\n\n你有理由。头一条，他藏着能决定几百万人命运的情报。第二条，他这人很烦。第三条，或者照钟那副自鸣得意的腔调，该说“其三”，该受的伤害他早就受过了，动手的还是双方政府派来的一批批特工。谁真正在乎他会落得什么下场？要是非得把谁送进一个叫“痛苦室”的地方，那就挑个早进去过不知多少回的人呗。\n\n脑子里还在翻来覆去地琢磨这些，你的手却已经敲下了指令。痛苦室退出了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimReadme",
+    "field": "strTitle",
+    "en": "Read the readme",
+    "zh": "阅读使用说明"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimReadme",
+    "field": "strDesc",
+    "en": "Before you torture him, you decide to torture yourself, first.\r\n\r\nThe Pain Room's readme describes a featureless room where the subject is immobilised and various parts of the brain are directly stimulated to induce pain. There are many different kinds of pain it can do. Vast swathes of grey matter are devoted to modelling damage and abrasion on every other part of the body, and all of them are fair play, each detailed in dedicated chapters. \r\n\r\nThe skin, broad surface that it is, has many different notes to strike - cuts, boils, bruises, burns, all the way up to nasty stuff like degloving and neuropathy.\r\n\r\nThe extremities, lips, mouth, fingers, genitalia, all have trillions of nerve endings to bother, and a forest of subheadings detailing the different ways the program can do it, none of which you feel compelled to expand. \r\n\r\nThe gut has a lengthy chapter on simulating acute inflammation, or a classic gutshot in a variety of calibers. \r\n\r\nFinally the notes explain the program can simply convince the prefrontal cortex it is experiencing pain on a scale of 1 to 10, and warns that above a 7 risks unconsciousness, and 9 or 10 will reliably cause a coma within seconds.",
+    "zh": "折磨他之前，你决定先折磨一下自己。\n\n痛苦室的自述文件里写道，受试者会被固定在一间四壁空空的屋子里。程序通过直接刺激大脑的不同部位引发疼痛。能引发的疼痛五花八门。大脑里有大片大片的灰质，专门负责模拟身体各处的损伤和擦痛。程序可以随意调用，每一处都有专章详述。 \n\n皮肤铺了这么大一片，可供弹拨的音符着实不少。割伤、疖肿、淤伤、烧伤，一路排下去，还有皮肤撕脱、神经病变之类让人头皮发麻的东西。\n\n四肢末端、嘴唇、口腔、手指、生殖器，足有数万亿个神经末梢可供摆弄。底下密密麻麻列了一长串小标题，逐项详述程序能怎么摆弄它们。你一个也不想点开。 \n\n肠胃那一章篇幅很长，讲的是如何模拟急性炎症，或是来点经典的，肚子上挨一枪。口径任选。 \n\n最后，附注说明，程序也可以直接让前额叶皮层相信自己正在经历某一级别的疼痛，等级从 1 到 10。附注还警告说，超过 7 级便有失去意识的风险，而到了 9 级或 10 级，几秒之内就会陷入昏迷，百试不爽。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimSendHim",
+    "field": "strTitle",
+    "en": "Send Choong to the Pain Room",
+    "zh": "把钟博士送进痛苦室"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimSendHim",
+    "field": "strDesc",
+    "en": "You think of all the poor souls on Mars and Titan, Venus and Ganymede, Luna and Ceres; even the handful of souls worth saving on K-LEG, who must surely exist, even if you never met any.\r\n\r\nThere's no other choice. One must suffer so the rest might not.\r\n\r\nYou context-switch Ben Choong from the Moretti Branded Experience to The Pain Room, and in he goes, a portion of water poured from one cup into another.\r\n\r\nNothing changes from the exterior. The brain shell does not move, and the perfusion keeps glugging away. You hear no ghostly cries of anguish.",
+    "zh": "你想起了火星和土卫六、金星和木卫三、月球和谷神星上那些可怜的人，甚至还想起了 K-LEG 上那几个值得一救的家伙。肯定有那么几个，虽说你一个也没遇见过。\n\n别无选择。得有一个人受苦，其他人才有可能幸免。\n\n你把本·钟所在的场景从“莫雷蒂品牌体验”切换到“痛苦室”。他就这么进去了，像一杯水被倒进了另一只杯子。\n\n从外面看，什么也没变。脑匣纹丝不动，灌流装置照旧咕嘟咕嘟地响。没有幽魂般的惨叫传进你耳朵里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimOutput",
+    "field": "strTitle",
+    "en": "Check the logs",
+    "zh": "查看日志"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureHimOutput",
+    "field": "strDesc",
+    "en": "LOG EXCERPT BEGINS:\r\n\r\n(T+0.0) SESSION STARTS\r\n(T+0.0) USER LOGIN\r\n(T+0.0) BEGINNING CONTEXT\r\n(T+7.4) USER: \"What?\"\r\n(T+12.2) CONTEXT ESTABLISHED\r\n\r\n(T+13.2) USER: \"Unbelievable.\"\r\n(T+14.5) USER: \"You had me going for a moment there.\"\r\n(T+18.0) USER: \"[us-fullname], you are a worthless human being, and fucking ugly.\"\r\n(T+22.4) USER: \"You liked asking questions, didn't you? Next time you look in the mirror ask yourself when you became such a piece of fucking shit-\"\r\n(T+26.1) REVOKED USER SPEECH\r\n(T+30.0) PAIN MINIMA SET TO 1\r\n(T+30.2) USER GNASHES TEETH\r\n(T+60.0) PAIN MINIMA SET TO 3\r\n(T+60.1) USER SCREAMS\r\n(T+60.2) REINSTATED USER SPEECH\r\n(T+60.4) USER (speech corrected): \"This is pathetic. We're still at three. I'm fucking BORED.\"\r\n(T+64.7) REVOKED USER SPEECH\r\n(T+90.0) PAIN MINIMA SET TO 4\r\n(T+115.0) DEPLOYING PACKAGE: SECOND DEGREE FACIAL BURNS\r\n(T+150.0) DEPLOYING PACKAGE: CAT O' NINE TAILS (5)\r\n(T+210.0) RESETTING USER DAMAGE\r\n(T+210.0) REINSTATED USER SPEECH\r\n(T+210.2) USER: \"FUCK YOU!\"\r\n(T+210.7) REVOKED USER SPEECH\r\n(T+250.0) PAIN MINIMA SET TO 5\r\n(T+250.0) REINSTATED USER SPEECH\r\n(T+254.3) USER (speech corrected): \"If I could <i>(unintelligible)</i> you'd really see ... you'd see ...\"\r\n(T+275.0) DEPLOYING PACKAGE: INTESTINAL COLITIS\r\n(T+283.9) USER (speech corrected): \"Eye-tiddly eye tie, eat brown bread, I saw a sausage fall down dead-\"\r\n(T+288.2) REVOKED USER SPEECH\r\n(T+300.0) PAIN MINIMA SET TO 6\r\n(T+300.0) REINSTATED USER SPEECH\r\n(T+300.1) USER (speech corrected): \"Death to America death to America death to America-\"\r\n(T+300.6) REVOKED USER SPEECH\r\n(T+330.0) PAIN MINIMA SET TO 7\r\n(T+400.0) DEPLOYING PACKAGE: VIVISECTION\r\n(T+600.0) RESETTING USER DAMAGE\r\n(T+630.0) DEPLOYING PACKAGE: DROWNING\r\n(T+800.0) RESETTING USER DAMAGE\r\n(T+810.0) REINSTATED USER SPEECH\r\n(T+817.8) USER (speech corrected): \"When I'm God ...\"\r\n(T+823.2) USER (speech corrected): \"I'll kill you all.\"\r\n(T+825.5) USER (speech corrected): \"I'll rain fire.\"\r\n(T+831.2) USER (speech corrected): \"I'll burn the stars.\"\r\n(T+835.7) USER (speech corrected): \"Do your worst ... while you can ...\"\r\n(T+837.0) USER (speech corrected): \"I'll pay it back a hundred times!\"\r\n(T+839.1) REVOKED USER SPEECH: SEE PAST LOGS FOR COMPARABLE CLAIMS\r\n(T+900.0) MOVING TO FINAL PHASE\r\n(T+900.0) PAIN MINIMA VARIES 8-9\r\n(T+910.0) USER STIMULUS RESPONSE DECLINING\r\n(T+925.0) USER STIMULUS RESPONSE DECLINING\r\n(T+935.0) USER CEASES CORTEX ACTIVITY\r\n(T+936.0) SESSION ENDS",
+    "zh": "日志摘录开始：\n\n(T+0.0) 会话开始\n(T+0.0) 用户登录\n(T+0.0) 开始构建场景\n(T+7.4) 用户：“什么？”\n(T+12.2) 场景已建立\n\n(T+13.2) 用户：“真不敢相信。”\n(T+14.5) 用户：“刚才有那么一会儿，我还真信了你。”\n(T+18.0) 用户：“[us-fullname]，你这人一无是处，长得还他妈那么丑。”\n(T+22.4) 用户：“你不是爱问问题吗？下次照镜子的时候问问自己，你他妈什么时候变成了这么个狗杂——”\n(T+26.1) 已撤销用户发言权限\n(T+30.0) 疼痛下限设为 1\n(T+30.2) 用户咬牙\n(T+60.0) 疼痛下限设为 3\n(T+60.1) 用户尖叫\n(T+60.2) 已恢复用户发言权限\n(T+60.4) 用户（语音已校正）：“丢人不丢人。才到三级。我他妈都快闷死了。”\n(T+64.7) 已撤销用户发言权限\n(T+90.0) 疼痛下限设为 4\n(T+115.0) 正在加载模块：面部二度烧伤\n(T+150.0) 正在加载模块：九尾鞭 (5)\n(T+210.0) 正在重置用户损伤\n(T+210.0) 已恢复用户发言权限\n(T+210.2) 用户：“我操你妈！”\n(T+210.7) 已撤销用户发言权限\n(T+250.0) 疼痛下限设为 5\n(T+250.0) 已恢复用户发言权限\n(T+254.3) 用户（语音已校正）：“我要是能<i>（无法辨识）</i>你就真能见识到……你就能见识到……”\n(T+275.0) 正在加载模块：结肠炎\n(T+283.9) 用户（语音已校正）：“咿呀咿呀呦，黑面包吃一口，我瞧见一根香肠栽倒断了气哟——”\n(T+288.2) 已撤销用户发言权限\n(T+300.0) 疼痛下限设为 6\n(T+300.0) 已恢复用户发言权限\n(T+300.1) 用户（语音已校正）：“美国去死美国去死美国去死——”\n(T+300.6) 已撤销用户发言权限\n(T+330.0) 疼痛下限设为 7\n(T+400.0) 正在加载模块：活体解剖\n(T+600.0) 正在重置用户损伤\n(T+630.0) 正在加载模块：溺水\n(T+800.0) 正在重置用户损伤\n(T+810.0) 已恢复用户发言权限\n(T+817.8) 用户（语音已校正）：“等我成了神……”\n(T+823.2) 用户（语音已校正）：“我要杀光你们。”\n(T+825.5) 用户（语音已校正）：“我要降下火雨。”\n(T+831.2) 用户（语音已校正）：“我要焚尽群星。”\n(T+835.7) 用户（语音已校正）：“有什么狠招尽管使……趁你们还能……”\n(T+837.0) 用户（语音已校正）：“我会百倍奉还！”\n(T+839.1) 已撤销用户发言权限：类似言论参见以往日志\n(T+900.0) 正在进入最终阶段\n(T+900.0) 疼痛下限在 8-9 之间波动\n(T+910.0) 用户对刺激的反应正在减弱\n(T+925.0) 用户对刺激的反应正在减弱\n(T+935.0) 用户大脑皮层活动停止\n(T+936.0) 会话结束"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongEuthaniseOffer",
+    "field": "strTitle",
+    "en": "Offer to put him out of his misery",
+    "zh": "问他想不想一死解脱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongEuthaniseOffer",
+    "field": "strDesc",
+    "en": "\"After enduring all this,\" you say carefully, \"... I'm sure many people would rather choose death.\"\r\n\r\n\"It crossed my mind many times,\" he says.\r\n\r\n\"How can I put this ...\" You shrug. \"Is that something you want?\"\r\n\r\n\"No. God, no!\" He looks shocked at the mere suggestion. \"Fuck that. I want to live!\"\r\n\r\n\"Oh,\" you say. You look around at the dreamscape, the log cabin, Mr Moretti smoking quietly in a corner. \"Here?\"\r\n\r\n\"Here,\" Choong says fervently. \"Don't kill me on a whim.\" \r\n\r\nHe adds, with an exaggerated and deferential head bob: \"Thank you, please.\"",
+    "zh": "“遭了这么多罪，”你斟酌着开口，“……换成很多人，恐怕宁可一死了之。”\n\n“这念头我动过很多次。”他说。\n\n“我该怎么说呢……”你耸耸肩。“你想这样吗？”\n\n“不。老天爷，当然不想！”光是听你提起，他就大惊失色。“去他妈的。我想活！”\n\n“哦。”你环顾这片梦境，看看这间小木屋，看看在角落里默默抽烟的莫雷蒂先生。“活在这儿？”\n\n“就这儿。”钟说得斩钉截铁。“别一时兴起就把我杀了。” \n\n他又恭恭敬敬地把头使劲一点，夸张地补了句，“多谢，拜托了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskAboutNext",
+    "field": "strTitle",
+    "en": "Ask what he'd like to do next",
+    "zh": "问他接下来想做什么"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskAboutNext",
+    "field": "strDesc",
+    "en": "\"You probably won’t believe me when I say this,\" you say, \"but you’re a free man.\"\r\n\r\n\"Bully for me.\"\r\n\r\nYou press on. \"What would you like to do? Where would you like to go?\"\r\n\r\nHe grimaces. \"I can’t really go anywhere, and it sounds like I’d have precious little time to do anything when I got there, notwithstanding how little I can do for myself.\"\r\n\r\n\"There’s bound to be a biomed outfit who would take you,\" you say steadily. \"You could get sensory input routed in here. Eyes, ears, maybe even legs and arms. I don’t know much about the field but there have been other cases of rehabilitation, victims of the triads on Mars. There’s more to it than you think.\"\r\n\r\nHe sniffs. \"I don’t want to spend the final months of my life as a medical curiosity. Hook me up to a nutrient supply and a power source and leave me be.\"\r\n\r\nOn balance, maybe that’s all one can hope for in life.",
+    "zh": "“我说了你大概也不信，”你说，“可你现在自由了。”\n\n“那我可真该高兴啊。”\n\n你继续问下去。“你想干什么？想去哪儿？”\n\n他苦着脸。“说实话，我哪儿也去不了。就算到了地方，听起来留给我做事的时间也少得可怜。更别提我这副样子，自己能干得了什么？”\n\n“肯定有生物医学机构愿意接收你，”你语气笃定地说，“可以把感官信号接到这里来。给你装上眼睛、耳朵，说不定连胳膊腿儿都能有。我对这行懂得不多，但以前有过康复的例子，火星上那些被三合会害过的人。能办到的事比你想的多。”\n\n他哼了一声。“我可不想在生命的最后几个月里当个医学奇观。给我接上营养液和电源，让我一个人待着吧。”\n\n仔细想想，人活一世，能指望的兴许也就这么多了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskAboutChangeMind",
+    "field": "strTitle",
+    "en": "Ask what would change his mind",
+    "zh": "问怎样才能赢得他的信任"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskAboutChangeMind",
+    "field": "strDesc",
+    "en": "\"You don't trust me. I understand that.\" He bobs his head, having the grace to look abashed. \r\n\r\n\"But ... you have to have some basis for trust, right? There must be something I can do. Whatever it is, I'll do it.\" He looks at you appraisingly. You raise a hand, palm up. \"What? What is it?\"\r\n\r\nHe bites a lip, thinking. \r\n\r\nYou frown. \"It'd better not be expensive.\"",
+    "zh": "“你不信任我。这我理解。”他点点头，好歹还知道有点难为情。 \n\n“可是……信任总得有个起点，对吧？一定有什么事是我能做的。不管是什么，我都干。”他打量着你。你摊开一只手，掌心向上。“怎么？什么事？”\n\n他咬着嘴唇，若有所思。 \n\n你皱起眉头。“最好别太贵。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongListenToIdea",
+    "field": "strTitle",
+    "en": "Hear him out",
+    "zh": "听听他的主意"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongListenToIdea",
+    "field": "strDesc",
+    "en": "\"Everyone I have met in this place,\" he begins, \"who has run me through the program - and it’s happened more times than I can count - would always run it the same way.\" He stands up, for the first time in a while, and stretches. He peers out the window at the coruscating snow. \"We would meet here. Mostly here. They would talk. I would answer. I would frustrate them. They would put me in the torture room, and that would be that. When I woke up, it would start again.\"\r\n\r\nHe lets the silence hang, and you let him let it. The wind soughs in the trees. \"But,\" he says, \"without exception, they never entered the room itself.\" He turns from the window. \"They were very careful to avoid it. I think they actually fear it. It is certainly,\" his head twitches, so subtly you almost dismiss it, \"no picnic, once you're in.\"\r\n\r\n\"So, what,\" you say. \"You want to do it to me? Retrograde burn?\"\r\n\r\n\"Not exactly.\" He clasps his hands behind his back. His posture straightens. \"We will go together. Both of us, in the same space, subjected to the same sensation. If I can witness it firsthand, I can almost believe it.\"\r\n\r\n\"Oh, that's all, then,\" you say. \"I figured you'd be glad for a break.\"\r\n\r\n\"If you are who you say you are, it would be the last time I ever do it,\" he says. \"If you're not, I'd call it just desserts.\"\r\n\r\n\"I am who I say I am, and it sounds really really bad,\" you say. \"Besides, you're in that big complex brain device. I got my headgear from a Renbao bargain outlet. Will it even run?\"\r\n\r\nHe waves a hand impatiently. \"Think about where you are right now.\"\r\n\r\n\"Um,\" you say. \"A spaceship. Or an Italian log cabin.\"\r\n\r\n\"Wrong. You're in your own head.\" He starts pacing the hearth, back and forth. \"In my head, across the link, the same dream is playing in tandem. We're communicating. The hardware doesn't know what it's doing, it just does it. This will work. If you want me to trust you, you've got to be - \" he hesitates, then says it anyway, \"stupid enough to agree to this. Right now, so you don't have time to prepare a fake.\"\r\n\r\nIt's a hard sell. Are you stupid enough - his words - to agree to it?",
+    "zh": "“在这里遇到的那些人，”他开口了，“只要是拿那套程序对付过我的，做法全都一个样。这种事发生过多少回，我早就数不清了。”坐了这么久，他头一回站起身来，伸了个懒腰。他眯眼望着窗外闪闪发亮的积雪。“我们会在这儿见面。大多是在这儿。他们问话。我回答。我把他们的耐心磨光。他们把我送进刑讯室，就这么结束了。等我醒来，再从头来过。”\n\n他沉默了好一阵。你也没催他。风吹过林间，树木沙沙作响。“不过，”他说，“他们从来没亲自进过那间屋子。没有一个例外。”他从窗前转过身来。“他们很小心，想方设法避开它。我觉得他们其实怕得要命。进了那地方，确实……”他的头抽动了一下，轻微得让你差点以为是错觉，“不怎么好受。”\n\n“所以呢？”你说，“你想让我也尝尝？掉头，反推？”\n\n“不全是。”他双手往背后一抄，腰杆挺直了。“咱们一起去。两个人，待在同一个地方，承受同样的感觉。要是能亲眼看见，我差不多就能信你了。”\n\n“哦，就这么点事啊。”你说，“我还以为你好不容易能歇一歇，巴不得多歇会儿呢。”\n\n“要是你的身份真像你说的那样，这就是我这辈子最后一次进去。”他说，“要不是嘛，我管这叫报应。”\n\n“我的身份确实跟我说的一样，可这事听着真的、真的很不妙，”你说，“再说了，你装在那么大、那么复杂的一台大脑设备里。我这头套是从仁宝折扣店淘来的。跑得动吗？”\n\n他不耐烦地挥挥手。“想想你现在在哪儿。”\n\n“呃，”你说，“一艘飞船上。或者意大利的一间小木屋里。”\n\n“错。你在你自己的脑子里。”他开始在壁炉前踱来踱去。“在连接的另一头，在我的脑子里，同一场梦正同步上演。你我在交流。硬件不知道自己在干什么，它只管干。这办法行得通。你要我信你，就得……”他迟疑了一下，终究还是说出了口，“蠢到肯答应这件事。就现在，免得你有时间准备一场骗局。”\n\n这可没那么容易说动你。你真有那么蠢吗？这可是他的原话。你肯答应吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongEnterDeviceYourself",
+    "field": "strTitle",
+    "en": "Enter the torture device with Choong",
+    "zh": "答应跟他一起进痛苦室"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongEnterDeviceYourself",
+    "field": "strDesc",
+    "en": "He offers an outstretched hand. After considering it at length, you take it. You clasp hands for one awkward second too long; he reminds you that, as the user with access privileges, you'll need to set it up. You apologise and disengage, and he guides you through the necessary steps of the simulation menu.",
+    "zh": "他朝你伸出手。你犹豫了好久，终于握了上去。你们就这么干握着，过了一秒，两人都有些尴尬。他提醒你，操作权限在你手里，得你来设置。你道了声歉，松开他的手，照着他的指点，一步步在模拟菜单里设好了参数。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom0",
+    "field": "strTitle",
+    "en": "Enter the torture device with Choong",
+    "zh": "和钟博士一起走进痛苦室"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom0",
+    "field": "strDesc",
+    "en": "A door you've not yet noticed in the cabin - because moments ago it was not present - catches your eye. It's a heavy steel plate perfectly set into the wooden logs. Choong opens it. On the other side is a small room perhaps three metres a side, its walls a dull off-white, evenly lit despite the apparent absence of a source.\r\n\r\nChoong waits in the doorway, holding it open. \"After you,\" he says.\r\n\r\nThere's only one way to do this: pretend nothing bad is going to happen in the face of the evidence, and move your arms and legs, which suddenly feel like jelly, in a manner that approximates walking. In this way, your avatar, your digital or spiritual conscious self, moves between places, and you have entered the torture device.\r\n\r\nYou hear Choong shut the door behind you. Suddenly you can see him, though you haven't moved: your perspective has instantly turned 180 degrees to face him, which disorients you when you realise it. You can't move your arms or legs, either. Choong is standing still opposite you. The door is gone. You experiment, and find you can still speak and move your head.\r\n\r\n\"What happens now?\" you ask.\r\n\r\n\"The simulation is starting,\" he says. \"Giving us enough time to realise where we are, for cases where we were awakened from sleep, and dread what is to come. We have a few more seconds of relative normalcy.\"\r\n\r\nDread what is to come, check. It's faintly nauseating, too, being made to stand like this: so strange to feel an alien volition keeping the muscles still. \r\n\r\nYou try to move your real arms, your real legs, back on the ship - and find you cannot do so.",
+    "zh": "你忽然注意到木屋里有扇门。难怪刚才没瞧见，片刻之前，那儿根本就没有门。那是一块厚重的钢板，严丝合缝地嵌在一根根原木之间。钟拉开门。门那边是间小屋，长宽大概各三米，四壁是暗淡的灰白色。看不见光源，屋里却处处都一样亮。\n\n钟扶着门，站在门口等你。“你先请。”他说。\n\n要迈出这一步，办法只有一个。无视眼前的种种证据，假装接下来不会发生什么坏事，再把突然软得像面条的胳膊和腿摆弄起来，勉强做出走路的样子。就这样，你的化身，你那以数字或灵魂形式存在的自我意识，从一个地方移到了另一个地方。你进了刑讯装置。\n\n你听见钟在身后关上了门。突然间，你看见了他。你明明一动没动，视野却在一瞬间转了 180 度，跟他面对面。意识到这点，你一阵晕眩。胳膊和腿也动不了。钟一动不动地站在你对面。门不见了。你试了试，发现自己还可以说话，也能转动脑袋。\n\n“接下来呢？”你问。\n\n“模拟正在启动，”他说，“万一咱们是从睡梦中被叫醒的，得给咱们留足时间弄清楚身在何处，再好好害怕一下接下来要发生的事。咱们还有几秒钟相对正常的日子。”\n\n害怕接下来要发生的事，这条可以打钩了。被迫这么站着还有点让人犯恶心。能感觉到某个不属于你的意志在控制你的肌肉，让它们一动不动。太古怪了。 \n\n你试着动一动飞船上那双真正的胳膊、那两条真正的腿。你发现，动不了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom",
+    "field": "strTitle",
+    "en": "Tell Choong you can't move",
+    "zh": "告诉钟博士你动不了了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom",
+    "field": "strDesc",
+    "en": "\"I can't move,\" you say to Choong.\r\n\r\n\"That's part of it,\" he says reassuringly.\r\n\r\n\"I can't move in real life,\" you say, a shot of adrenaline chilling your neck. \"I can't move my real body.\"\r\n\r\n\"That's part of it too, obviously,\" says Choong. \"Or you'd remove the device.\"\r\n\r\n\"What the fuck?\" You've never really realised how much you relied on your body to emote. It's tough to freak out while remaining perfectly still. \"How can it do that?\"\r\n\r\nChoong looks as if he doesn't understand you. \"Simple. The device reads the signals your brain tries to send to your real body, and it injects countervailing signals of some kind. You're surprised?\"\r\n\r\n\"Ow!\" A lance of pain shoots through your head, as if you've suddenly developed a mild headache. That's more or less what it is. \"Of course I'm surprised! I've never done this before!\"\r\n\r\nChoong winces, too. \"It begins,\" he says. \"Ah, well. It looks like you're in it for the long haul.\"\r\n\r\nIt never occurred to you that you couldn't take it off. You try to summon your admin interface, any of the various navigation tools you used to get here in the first place - nothing. You're completely trapped, thanks to a mesh sock over your head that makes you resemble a petty criminal. This was supposed to show your willingness to take some licks, convince Choong you're legit, and end when it's too much - now you've doomed yourself to God knows what.\r\n\r\nChoong really must think you're lying. He's blase because he assumes you have a way of stopping this. He assumes you'll leave when the going gets tough. He doesn't know you might both be about to die.",
+    "zh": "“我动不了。”你对钟说。\n\n“本来就会这样。”他安慰你。\n\n“我是说现实里也动不了。”肾上腺素猛地涌上来，你后颈一阵发凉。“我真正的身体动不了了。”\n\n“这当然也是安排好的，”钟说，“不然你早把设备摘了。”\n\n“什么他妈的玩意儿？”你从没意识到，自己表达情绪有多依赖肢体动作。一动不动地发狂还真难。“它怎么能办到的？”\n\n钟一脸不解，好像听不懂你的问题。“很简单。设备读取大脑试图传给你真实身体的信号，再送进去某种抵消它的信号。这让你很意外？”\n\n“嘶！”一阵刺痛穿过脑袋，像是突然犯了点轻微的头疼。差不多也就是这么回事。“我当然意外！我又没干过这个！”\n\n钟也疼得皱了下脸。“开始了。”他说，“唉，好吧。看来你是打算奉陪到底了。”\n\n你压根没想过这东西会摘不下来。你试着调出管理界面，试着调出当初一路带你来到这里的各种导航工具，哪怕一样也好。毫无反应。就凭脑袋上那只让你看起来像个小毛贼的网眼袜套，你就被困得死死的。照你的打算，挨上几下，表个诚意，让钟相信你没骗他，受不了就停。现在你把自己给坑了，鬼知道接下来还有什么等着你。\n\n钟肯定打心眼里认定你在撒谎。他这么满不在乎，是因为他以为你有办法叫停。他以为你一吃不消就会走人。他不知道你们两个可能都要死在这儿了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1",
+    "field": "strTitle",
+    "en": "Alert Choong to the danger",
+    "zh": "警告他情况不对"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1",
+    "field": "strDesc",
+    "en": "\"Dr. Choong, listen to me,\" you say urgently, squinting as the headache waxes and wanes behind your eyes. \"I don't know what's about to happen. But I'm telling the truth. I can't move, and I have no way to end this now it's started.\"\r\n\r\n\"Me neither,\" he says, glib.\r\n\r\n\"Listen, you stupid son of a bitch!\" you yell. \"I'm -\" and find you cannot speak.\r\n\r\n\"Mind your language,\" he says calmly. \"It shuts down your speech centre so you don't waste time cursing the operators. Saves your energy for juicy secrets and begging later. Brace for the next stage.\"\r\n\r\nThe headache expands instantly, as though someone has shoved a spike into your skull. How were you supposed to brace for that? You cry out in spite of yourself. So does Choong.\r\n\r\nYou roll your eyes and head at Choong to try to communicate. He blinks back tears. \"When will your speech return? Thirty seconds, give or take.\"",
+    "zh": "“钟博士，听我说。”你急切地开口。眼窝深处的疼痛时强时弱，疼得你眯起了眼。“我不知道接下来会发生什么。可我说的都是实话。我动不了，现在这东西已经启动了，我没办法让它停下来。”\n\n“我也没办法啊。”他轻飘飘地来了一句。\n\n“听我说，你个狗娘养的蠢货！”你吼道，“我——”你发现自己说不出话了。\n\n“注意用词，”他平静地说，“它会关掉你的语言中枢，省得你浪费时间咒骂操作员。留点力气，待会儿好抖搂点有料的秘密，再求求饶。下一阶段要来了，准备好。”\n\n头痛瞬间炸开，像是有人往你颅骨里钉了根大铁钉。这叫人怎么准备？你忍不住叫出了声。钟也一样。\n\n你又转眼珠又转脑袋，想让钟明白你的意思。他眨眨眼，强忍住泪水。“你什么时候才能开口？三十秒吧，上下差不了多少。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1",
+    "field": "strTitle",
+    "en": "Try again to convince him",
+    "zh": "再劝他一次"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1",
+    "field": "strDesc",
+    "en": "The pain is bad enough to make you want to curl into a ball on the floor and not move, to make no sound but for a whimper. But you're forced to stand and stare straight ahead. It's unfair. On top of everything else, it's unfair.\r\n\r\nYou look in mute recognition at Choong; he looks at you. You both suffer in silence. Finally your voice returns. \"- speak now? Okay,\" you try to order your thoughts. \"Please listen to me. I'm stuck in here, I'm really stuck in here. What happens at the end,\" you pause to swallow, voice faltering, \"what happens at the end of the sim? Is it lethal?\"\r\n\r\n\"It's going to escalate soon, fair warning,\" he says. \"It isn't usually lethal, depending on the presets. It will continue as long as it detects your brain function, or someone outside ends it.\" He shuts his eyes, and carries on. \"Brain function ends with a protective coma, or it dies; or both, one then the other. That's my understanding.\"\r\n\r\n\"You're too smart for your own good,\" you say. No swearing, just pure anger. \"If I'm in a coma I can't keep feeding you glucose, can I?\"\r\n\r\n\"Whatever will I do without my precious glucose,\" he says acidly. Both of you cry out again as the pain ratchets up. \"Fuck!\" he says. \"Fuck, fuck, f-\" his mouth stops moving.",
+    "zh": "你疼得只想蜷成一团，躺在地板上一动不动，除了呜咽什么声音也别发出来。可你非得站着，非得直直地看着前方。这不公平。已经够受的了，偏偏还这么不公平。\n\n你无言地望着钟，他也望着你。彼此心知肚明。两个人都在默默受苦。终于，你又能出声了。“……现在能说话了？好。”你试着理清思绪。“求你听我说。我被困在这儿了，我真的被困在这儿了。到最后会怎么样……”你停下来咽了口唾沫，声音有些发颤，“模拟结束时会怎么样？会死人吗？”\n\n“先跟你提个醒，马上又要加码了，”他说，“一般不会死人，得看预设参数。只要还能检测到你的大脑在运作，它就会继续，除非外面有人叫停。”他闭上眼，接着说，“大脑会因为保护性昏迷而停止工作，或者干脆死掉。也可能两样都来，先昏迷，再死亡。我是这么理解的。”\n\n“你这聪明是要害死人的。”你说。没带半个脏字，只剩下纯粹的愤怒。“我要是昏迷了，谁接着给你供葡萄糖啊？”\n\n“哎呀，没了我宝贝的葡萄糖，我可怎么活啊。”他尖酸地说。疼痛又上了一级，两个人再次惨叫起来。“操！”他说，“操，操，操——”他的嘴不动了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1",
+    "field": "strTitle",
+    "en": "Try <i>again</i> to convince him of the danger",
+    "zh": "<i>再试一次</i>，让他明白有多危险"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1",
+    "field": "strDesc",
+    "en": "The pain is bad enough that rather than speak, you moan involuntarily. It takes a supreme effort of will to stop yourself. There's no dignity in any of this. It just sucks. You try to think of something, anything else, imagining yourself on a sunny spacewalk or at a busy K-LEG bar, but these phantoms do not satisfy, they are ground down, dispelled, eroded by the base note of pain.\r\n\r\n\"Please believe me,\" you say, all of your effort going into concentration. \"Nobody's going to end it. Everything I've told you is true.\"\r\n\r\n\"'Please believe me',\" he says, when his mouth can move again. \"I've tried that one before.\"\r\n\r\n\"I mean it,\" you say.\r\n\r\n\"Tried that one before too.\"\r\n\r\nYour vision doesn't change exactly, but it is difficult to pay attention to it. \"There's nothing I can do. I'm going to die.\"\r\n\r\n\"That too,\" he says.",
+    "zh": "疼得太厉害了，你张开嘴，本想说话，冒出来的却是一声不由自主的呻吟。你用尽了意志力才让自己停下来。什么尊严都没了。真他妈难受。你拼命想点别的，什么都行。想象自己在灿烂的阳光下太空漫步，或者坐在 K-LEG 一间人声鼎沸的酒吧里。可这些幻影一点也不管用。疼痛像一道绵延不绝的低音，把它们一点点磨碎，驱散，蚀尽。\n\n“求你相信我。”你说。光是集中精神就耗尽了你的力气。“不会有人叫停的。我跟你说的每一句话都是真的。”\n\n“‘求你相信我。’”他的嘴又能动了。“这句我以前也试过。”\n\n“我是认真的。”你说。\n\n“这句也试过。”\n\n眼前的景象倒是没怎么变，你却很难再把注意力放在上面。“我什么办法也没有。我要死了。”\n\n“这句也是。”他说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1_1",
+    "field": "strTitle",
+    "en": "Suffer in silence",
+    "zh": "默默忍受"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1_1",
+    "field": "strDesc",
+    "en": "Conversation is not forthcoming. There is nothing to do but stare at each other in mutual agony.\r\n\r\nYou are drowning. No, really: you are drowning. It is so sudden and all-consuming a sensation that you forget the pain - you cannot breathe, your lungs are full of water, your brain is starving for oxygen, you furiously will your body to inhale but nothing happens - and it goes on and on and on without end -\r\n\r\n\"I'm drowning,\" you rasp out the words (where does the air come from?). \"Help me.\"\r\n\r\n\"I'm drowning too,\" says Choong. You almost forgot he exists, even though he never left your sight. His voice is small, as he's preoccupied by other matters.\r\n\r\n\"How,\" you say. At any moment your mind's eye is going to close, the curtain is going to come down on the show. No more you.\r\n\r\n\"It tells your brain it's drowning. So you are drowning,\" he says.\r\n\r\n\"Oh,\" you say. Interesting, but hardly relevant: you're about to die. Even the realisation that you are breathing is no help: they're meaningless breaths, fake, the oxygen is being diverted on the way to your brain - and all of this is a virtual dream, anyway, none of it's real - except your impending death, which is the only real thing left -\r\n\r\nAnd it ends. You are not drowning. You're left with the splitting headache, almost a welcome return, comforting: you are not about to die. Not yet.\r\n\r\nYou gasp, and breathe deep as you can while totally immobilised. Choong does the same. You're crying, and so is he. Sobbing for joy, for pain, for terror, for the momentary abatement.\r\n\r\n\"It gets worse,\" he says through the tears, either an apology or a warning.\r\n\r\n\"It gets worse?\" you say. You wish you could wipe your nose, but mucus trickles down your upper lip and into your mouth. You spit, but no liquid is expelled.\r\n\r\n\"Much worse,\" he says.",
+    "zh": "谁也没了说话的兴致。除了在剧痛中互相瞪着，什么也干不了。\n\n你在溺水。没开玩笑，你真的在溺水。那感觉来得太突然，顷刻间吞没了一切，连疼痛你都忘了。你没法呼吸，肺里灌满了水，大脑极度缺氧。你发疯似的命令身体吸气，可什么也没发生。一直这样，一直这样，一直这样，没完没了——\n\n“我要淹死了。”你嘶哑地挤出这几个字（说话的气是哪儿来的？）。“救我。”\n\n“我也要淹死了。”钟说。他一直没离开过你的视线，你却差点忘了还有这么个人。他的声音很小，正忙着应付别的事。\n\n“怎么会？”你说。随时，只消再过一瞬，你心里的那双眼睛就要闭上，这场戏就要落幕。再也没有你了。\n\n“它告诉你的大脑，你正在溺水。于是你就在溺水了。”他说。\n\n“哦。”你说。有意思，可又有什么关系呢，你就要死了。就算意识到自己其实还在呼吸也没用。吸进来的气毫无意义，是假的，氧气在通往大脑的半路上就被引去了别处。再说，这一切本来就是场虚拟的梦，没一样是真的。除了你马上就要死了，这是仅剩的一件真事——\n\n然后，一切都结束了。你不再溺水了。剩下的只有那阵头痛欲裂的感觉，它回来了，你竟有点欢迎，甚至觉得安心。你没那么快死。至少现在还不会。\n\n你大口喘气，在浑身上下动弹不得的情况下，能吸多深就吸多深。钟也一样。你在哭，他也在哭。为欢喜，为疼痛，为恐惧，也为这片刻的喘息，你们泣不成声。\n\n“还有更糟的。”他流着泪说。不知是在道歉，还是在警告你。\n\n“还有更糟的？”你说。你真想擦擦鼻子，可鼻涕正顺着上唇流进嘴里。你啐了一口，却什么也没吐出来。\n\n“糟得多。”他说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1_1_1",
+    "field": "strTitle",
+    "en": "It gets worse",
+    "zh": "痛苦还在加剧"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1_1_1",
+    "field": "strDesc",
+    "en": "A line of white fire traces itself from your sternum down to your navel. The skin retracts perfectly, and your chest splits apart. Your ribs crack one by one, and with each one you feel it snap and give way, a deep wrongness. You scream and shut your eyes. You've seen your own organs, heart and lungs pulsing in a gooey cavity. It's too much to bear.\r\n\r\nYou're lost to sensation for a moment. Awful, horrible, incandescent things are happening to your insides, but you're not really present: you're a disassembled model tossed to the floor, innumerable separate parts, less than the sum of the whole. Later, when the simulation forces your eyes open and the images to pass in front of you, it's doing it to someone else, you're not seeing them, which is lucky for you and unlucky for them, because they seem to hate it very much.\r\n\r\nReturning to yourself is like awakening: with dismal certainty, you are not in a bed, but still in this fucking room, and screaming is coming from your own mouth. An uncertain amount of time has passed. You stop screaming, almost reluctantly, because screaming actually felt like a good escape from the pain.\r\n\r\nYour body is whole, healed, and you are unfortunately alive.",
+    "zh": "一道白炽的火线从胸骨一路划到肚脐。皮肤整整齐齐地向两边缩开，你的胸膛裂了。肋骨一根接一根地断开，每断一根，你都能感觉到它咔嚓一声，忽然松脱。从骨子里都觉得不该是这样。你尖叫着闭上眼。你已经看见了自己的内脏，看见心和肺在黏糊糊的腔子里一下下搏动。你受不了。\n\n有那么一阵子，你整个人淹没在了感觉里。你的五脏六腑正经历着某些可怕至极、灼热得发白的事，可你本人已经不怎么在场了。你是个拆散了扔在地上的模型，无数零件散落一地，凑在一起也拼不回原来的你。后来，模拟程序强行撑开你的眼睛，让那些画面从眼前掠过。可它折腾的是另一个人，看到那些画面的也不是你。算你走运，算那个人倒霉，因为那个人好像讨厌极了这一切。\n\n回到自己身上就像从梦里醒来。你无比沮丧地确定了一件事。你没躺在床上，你还在这间该死的屋子里，尖叫声正从你自己嘴里传出来。不知道过去了多久。你停下了尖叫，几乎还有点舍不得，因为尖叫时真的好像能从疼痛里逃开一会儿。\n\n你的身体完好无缺，伤全好了。不幸的是，你还活着。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1_1_1_1",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoom_1_1_1_1_1_1",
+    "field": "strDesc",
+    "en": "\"I'm sorry,\" says Choong, who is fine as well. Until recently he was a visceral mess too. Now he's sad, tired, and in as much pain. His eyes are closed, head rolling slowly. \"I shouldn't have suggested this. Every time I think it will be easier. It never is.\"\r\n\r\n\"Why would someone make this,\" you ask. \"Why?\"\r\n\r\n\"They were certain it would never be used on them,\" he says. \"I hope they were wrong.\"\r\n\r\n\"I'm not interrogating you, you know,\" you say. It's past the point of mattering, but you might as well. \"I wanted to help.\"\r\n\r\n\"I know,\" he says. \"I realised a couple of minutes ago. I'm sorry about that, too.\"\r\n\r\nYou laugh. He laughs too. It's brief, and you're both cut short by the constant, intolerable you-guessed-it-it's-pain. But it's a nice reprieve.\r\n\r\nAnd why not go for broke? You think. \"So what happened? What happened on New Colchis. I'm dying to know,\" and you wince. \"Literally.\"\r\n\r\n\"What happened?\" He hesitates. But he parts with his secret. \"I met God, of course.\"",
+    "zh": "“对不起。”钟说。他也完好如初了。就在不久前，他也是一摊血肉模糊的内脏。现在他满脸哀伤和疲惫，疼得和你一样厉害。他闭着眼睛，脑袋缓缓晃动。“我不该提这个主意。每次我都觉得这回会好受点。从来没有。”\n\n“怎么会有人做出这种东西？”你问，“为什么？”\n\n“他们确信这东西永远不会用到自己头上，”他说，“希望他们错了。”\n\n“我没在审你，你知道吧？”你说。这话早就不重要了，可说说也无妨。“我本来是想帮你的。”\n\n“我知道，”他说，“几分钟前我才想明白。这事我也得跟你道歉。”\n\n你笑了。他也笑了。没笑多久，你们俩就都被那没完没了、叫人受不了的东西打断了。猜对了，还是疼。不过能歇这么一小会儿，真好。\n\n都到这份上了，干吗不豁出去问问？你想。“所以到底出了什么事？新科尔基斯上发生了什么？我都快为这事好奇死了。”你疼得一咧嘴。“真要死了。”\n\n“出了什么事？”他迟疑了一下。可他还是交出了自己的秘密。“我见到神了啊，还能是什么？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoomMorettiExit",
+    "field": "strTitle",
+    "en": "Die",
+    "zh": "死去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoomMorettiExit",
+    "field": "strDesc",
+    "en": "\"Seems not worth it,\" you say. The pain ratchets higher, but infinity is beginning to look a lot like infinity plus one. It's blinding. Your mouth is detached from your eyes. \"All this to protect God from me.\"\r\n\r\n\"No,\" he says, his voice distant. \"I was trying to protect you from God.\"\r\n\r\n\"Mission accomplished,\" you say. It might be the last thing you ever say. Beads are sliding along an abacus. Time is running out. Soon there will be nothing. Death, if it is to follow, will be neither welcome nor unwelcome, simply overdue.\r\n\r\nPerhaps you will meet God yourself. He's got a lot to answer for.\r\n\r\nAs these thoughts swirl around the drain that is your vanishing mind, a wooden stick pokes its way out from under Ben Choong's arm. One curved end hooks around his shoulder, pulls him - and he vanishes.",
+    "zh": "“好像不太值。”你说。疼痛又上了一级，不过无穷大和无穷大加一已经越来越像是一回事了。你疼得看不见东西。你的嘴和眼睛仿佛已经分了家。“费这么大劲保护神，免得我伤了他。”\n\n“不，”他的声音远在天边，“我想保护的是你，免得神伤了你。”\n\n“任务完成。”你说。这也许是你这辈子说的最后一句话。算珠正一颗颗滑过算盘。时间快用完了。很快就什么都没有了。接下来要是死亡，你既不会欢迎，也不会抗拒。它只不过早就该来了。\n\n也许你也会亲自见到神。祂欠你一大堆解释。\n\n你的意识正像水流一样消失在排水口，这些念头还在口子上打着旋儿。一根木棍从本·钟腋下探了出来。弯曲的一端勾住他的肩膀，一拉——他不见了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoomMorettiExit_1_1",
+    "field": "strTitle",
+    "en": "Keep dying",
+    "zh": "继续等死"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoomMorettiExit_1_1",
+    "field": "strDesc",
+    "en": "The empty space that was Ben Choong is now a featureless wall. Should you be concerned about that? Maybe God got to him. Maybe a wizard did it.\r\n\r\nNow the wooden hook comes for you. You can't see where the stick goes because you're busy dying. It waves side to side like a cobra poised to strike. Is this death? The hook dips, and slips under your shoulder, too. It pulls you -",
+    "zh": "刚才本·钟所在的位置空了出来，如今只剩一面光秃秃的墙。你该为这事担心吗？也许神把他带走了。也许是哪位巫师干的。\n\n现在那只木钩冲你来了。你忙着去死，顾不上看木棍另一头通向哪儿。它左右摇摆，像条蓄势待扑的眼镜蛇。这就是死亡吗？钩子往下一沉，也滑进了你的腋下。它拽着你——"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoomMorettiExit_1_1_1",
+    "field": "strTitle",
+    "en": "Die?",
+    "zh": "死了？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPainRoomMorettiExit_1_1_1",
+    "field": "strDesc",
+    "en": "You fall across the hearth of the log cabin. A dim part of your psyche, half-remembered from lifetimes ago, observes that you are looking up at Mr. Moretti, who is balancing on the edge of the doorway to the pain room. Careful not to fall in himself, he pulls the door closed. So shut, he turns and leans on his walking stick, both hands resting upon the curve.\r\n\r\n\"<i>Scusi</i>,\" he says. \"I thought it was past time I intervened.\"",
+    "zh": "你一头栽倒在小木屋的壁炉前。你还剩下一丝神志，恍如隔世。过了片刻，你才意识到自己正仰头看着莫雷蒂先生。他小心翼翼地站在痛苦室的门槛边，保持着平衡。他把门拉上，仔细提防着，免得自己也栽进去。门一关严，他便转过身，倚着手杖，双手搭在弯柄上。\n\n“<i>失礼了</i>，”他说，“我想，我早就该插手了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongBrandActivation",
+    "field": "strTitle",
+    "en": "Live",
+    "zh": "活下去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongBrandActivation",
+    "field": "strDesc",
+    "en": "Mr. Moretti doesn't speak as he helps Choong, then you, to your feet, and back into your chairs.\r\n\r\nMeanwhile you are struggling to rehabilitate to a life without pain. The pain is gone. In its place is a peaceful void where you may exist and experience things again, and it is taking up all available mental faculties to come to terms with that. Ignorance is bliss, and bliss is ignorance.\r\n\r\nMr. Moretti places one brimming coffee mug in front of you, and another one in front of Ben. You raise it to your lips like ambrosia. You are alive. You are not in pain. You have also convinced Choong to talk to you. Mission accomplished, indeed.\r\n\r\nYou lower the mug. \"<i>Have more</i>,\" says Mr. Moretti. \"<i>Have Moretti.</i>\" He shuffles back to his seat in the darkness by the window, and resumes his iconic pose.\r\n\r\nBen Choong looks as stunned as you feel. \"That,\" says Choong, when he finds his tongue, \"was one hell of a brand activation.\"",
+    "zh": "莫雷蒂先生一言不发，先扶起钟，又扶起你，把你们送回各自的椅子上。\n\n你正努力回想，不疼的日子该怎么过。痛楚消失了，只留下一片宁静的空白。你又能感觉到自己的存在，也能感觉到周遭的一切。光是想明白这一点，就耗尽了你仅剩的脑力。无知是福，幸福就是一无所知。\n\n莫雷蒂先生把一满杯咖啡放在你面前，又把另一杯放在本面前。你捧到唇边，像是捧着一杯仙露。你活着。你不疼。你还说服了钟，让他肯跟你谈了。果真是任务完成。\n\n你放下杯子。“<i>想再来一杯？</i>”莫雷蒂先生说，“<i>来杯莫雷蒂。</i>”他拖着步子走回窗边暗处的座位，重新摆好他那招牌姿势。\n\n本·钟看起来跟你一样目瞪口呆。“刚才那个，”钟好不容易找回了自己的舌头，“可真他妈是场了不起的品牌推广活动。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruth",
+    "field": "strTitle",
+    "en": "Ask Ben for the truth",
+    "zh": "向本·钟追问真相"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruth",
+    "field": "strDesc",
+    "en": "Time passes. The crackling hearth refuels itself when nobody is looking, so the fire doesn't burn down; no timepieces are on the wall. You refrain from checking the system clock in the admin menu, though you do reassure yourself you have access to it again.\r\n\r\nYou could rip this cursed device off your head, but something tells you Choong would be offended - or worse, jealous.\r\n\r\nSo you sit and recuperate, sipping occasionally from a coffee that, you quickly realise, isn't all that good, which was your previous impression of Moretti coffee. Another uplifting sign that reality is reasserting itself.\r\n\r\n\"I joined the Church,\" says Choong, breaking the silence between you before you can. He has passed in and out of your awareness, but clearly he's been doing some thinking. He's looking into the fire again, the glow of orange and gold.\r\n\r\n\"At first it was unserious,\" he says. \"When I got to New Colchis, I went along both for the experience, and the data, but also as a game. Seeing how far I could inhabit the role. Listening to their hippy dippy sermons, thinking myself so superior. It didn't help that they liked me, talked to me, asked about Luna and Earth with the exact same mix of interest and incredulity I had when I asked about their Christian cult. Great music, too.\" More ghosts haunt his words, but this time they're happy. He's remembering being happy.\r\n\r\n\"I was exposed to their magic rock,\" he says, \"in case you hadn't already guessed. Impossible to avoid. And lo, I heard the Word of God. It spake unto me.\" He shivers. Fear? Joy? Both?\r\n\r\n\"As a rational being I feared for my sanity. But at once I understood everything. The world's first true religion, and I, its first foreign convert. My former life was a joke. I spent my career tracing the development of human culture, and at the first opportunity I joined a primitive tribe. Of course, I didn't know it was all merely a setup for the punchline that would become the rest of my life.\"\r\n\r\nThere's space for a question as he collects his thoughts. \"So, what did God say?\"\r\n\r\nHis face clouds over. \"I'll tell you,\" he says. \"Just not yet. Bear with me a moment longer.\"",
+    "zh": "时间一点点过去。壁炉里的火噼啪作响，没人看时就会自己添上柴，因此火势始终不减。墙上也没挂钟。你忍住没去管理菜单里看系统时间，倒是确认了一下，自己又能打开菜单了。这让你安心了些。\n\n你大可以一把扯掉脑袋上这该死的玩意儿，可直觉告诉你，钟会觉得受了冒犯。更糟的话，他会嫉妒你。\n\n于是你坐着缓神，偶尔啜一口咖啡。你很快发现这咖啡其实不怎么好喝。这恰恰是你从前对莫雷蒂咖啡的印象。又一个令人振奋的好兆头，现实正在一点点恢复原状。\n\n“我加入了教会。”你还没开口，钟先打破了两人之间的沉默。刚才你时而意识到他在身旁，时而又把他忘了。他倒是显然想了不少事。此刻他又在凝望炉火，望着那片橙黄与灿金交织的光。\n\n“起初我没当真，”他说，“我到了新科尔基斯，跟着他们去做礼拜，一来是为了亲身体验，二来是为了收集资料，还有就是好玩。想看看自己能入戏多深。听他们像群嬉皮士一样神神叨叨地讲道，心里别提多有优越感了。偏偏他们还喜欢我，找我聊天，问我月球和地球的事。那股子又好奇又难以置信的劲儿，跟我打听他们那个基督教小教派时一模一样。音乐也棒极了。”他话里又有了往事的幽灵，只是这回的幽灵都是快活的。他在回忆自己快活的日子。\n\n“我接触过他们那块神石，”他说，“要是你还没猜到的话。根本避不开。看哪，我竟听见了神的圣言。祂向我说话了。”他打了个寒战。是恐惧？欢喜？还是两样都有？\n\n“作为一个有理性的人，我担心自己已经疯了。可就在那一刻，我什么都明白了。世上第一个真正的宗教，而我，是它第一个皈依的外乡人。我从前的人生就是个笑话。我以追溯人类文化的演变为毕生事业，结果一有机会，自己就加入了一个原始部落。当然，那时我还不知道，这一切不过是个铺垫。真正的包袱，得拿我的后半辈子来抖。”\n\n他停下来整理思绪，你有空插进一个问题。“那么，神说了什么？”\n\n他的脸色沉了下来。“我会告诉你的，”他说，“还没到时候。再耐着性子听我说一会儿。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthAlien",
+    "field": "strTitle",
+    "en": "Was it an alien?",
+    "zh": "是外星人吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthAlien",
+    "field": "strDesc",
+    "en": "\"It was an alien, then.\"\r\n\r\n\"It was a hallucination,\" he says. He closes his eyes and speaks without inflection, as if he can only divulge the truth by divorcing himself from the act of saying it. \"They are already among us.\"\r\n\r\n\"Who are?\" You're a second slower on the uptake. \"Aliens?\"\r\n\r\n\"Agents,\" he says, again as though half asleep. \"They wish very much to enter this place, but their passage is barred. They can slip messages under the door, in dreams and visions, convincing, seducing, wresting their way until the passage is open. The agents have agents. Secret agents for secret agents.\"\r\n\r\n\"Is this God,\" you say, aware for the first time since knowing him that Choong is not entirely present. \"Or aliens?\"\r\n\r\n\"It is, they are, both,\" he says, \"One mouth with many voices. Or many mouths with one voice.\"\r\n\r\n\"I don't understand,\" you say. He doesn't reply. \"I don't think that makes sense.\"\r\n\r\n\"I know it doesn't,\" he says, opening his eyes. He is at once sad. \"I know it doesn't.\"",
+    "zh": "“这么说来，是个外星人。”\n\n“是一场幻觉。”他说。他闭上眼，语调平得没有一丝起伏，仿佛只有把自己从说话这件事里抽离出来，才能吐露真相。“他们已经在我们中间了。”\n\n“谁？”你慢了一拍才反应过来。“外星人？”\n\n“代理人。”他又像是半梦半醒了。“他们太想进到这里来了，可进来的路被堵死了。他们能从门缝底下塞进来一张张字条，借梦境和异象，劝说，引诱，硬撬，直到通路敞开。代理人也有代理人。替密探办事的密探。”\n\n“你说的是神，”你说，自认识钟以来，你第一次意识到，他有一部分心神已经不在这里了，“还是外星人？”\n\n“祂是，他们是，两者都是。”他说，“一张嘴，许多种声音。又或是许多张嘴，同一个声音。”\n\n“我听不懂。”你说。他没回答。“我觉得这说不通。”\n\n“我知道说不通。”他说着睁开眼，一下子悲伤起来。“我知道说不通。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthAlienMeaning",
+    "field": "strTitle",
+    "en": "Try to follow his meaning",
+    "zh": "试着弄懂他的意思"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthAlienMeaning",
+    "field": "strDesc",
+    "en": "\"You said 'they're already here'.\" He swallows, eyes rimmed red. \"Who are 'they'? Where is 'here'?\"\r\n\r\n\"I can't summarise the communion,\" he says, an apology of sorts. \"It spoke to me. I didn't always understand what it said. 'Said' is too broad, you see? It was a kaleidoscope of ... feelings and suggestions and things that were true sometimes, or true only in certain domains.\"\r\n\r\n\"Dr. Choong.\" His eyes snap back to you. \"Please focus on me. Who are they?\"\r\n\r\n\"Who is the wrong question,\" he says, a measure of strength returning to his voice. \"I can't look you in the eye and say 'they' are x, y, or z. It, or they, or whatever, has an identity in the same way that a hose has water. The closest framework I can lend it is to imagine a sapient idea, a motivated thought, a concept with a will of its own.\"\r\n\r\nThe notion is absurd to you - but maybe it's time to start being more polite to your own thoughts, lest they start having thoughts of their own. \"It's the closest thing to God as we like to think of it,\" he says. \"Omnipotent, atavistic, but totally ineffectual in the real world.\"\r\n\r\n\"And 'here'?\" you prompt him lightly.\r\n\r\n\"Difficult to explain too,\" he says. \"Variously, our solar system, but also reality itself, interchangeably, as if our little grab bag of planets and moons in the year 2079 A.D. is a unique bubble of spacetime. A petri dish left unoccupied in a lab, teeming with misshapen cellular life.\"\r\n\r\nIt's metaphor all the way down. \"Put it together for me. These sentient ideas have penetrated the reality of our solar system, is that it?\"\r\n\r\n\"When you receive a new idea,\" he says, \"when you learn a new fact, is it you that adds it to your collection of knowledge, or, 'it' that adds 'you' to a set of physical reproductions, another of its simulacra written on substrate?\"\r\n\r\nYou think how to answer. You would assume the former, and he's obviously inviting the latter. It may be both, or neither, or a farce. \"I don't know,\" you say. \"Above my paygrade.\"\r\n\r\nHe ignores your tone. \"I believe to truly internalise one of these beings, these concepts, is to invite a foreign body within you, and there are those who have done so. They are ruled by something else, not quite the human, not quite the entity, a synthesis. They look like us. They are part of us. But they are not us. A lightning rod and the lightning, bottled in one being.\"\r\n\r\n\"A human-alien hybrid,\" you say. \"Like a half-elf.\"\r\n\r\nHe frowns. \"I'm not that easy to bait,\" he says, one hand tapping incessantly on the arm of his chair. \"And I don't appreciate it.\"",
+    "zh": "“你说‘他们已经在这里了’。”他咽了口唾沫，眼圈通红。“‘他们’是谁？‘这里’又是哪儿？”\n\n“我没法用几句话概括那次与神的交流。”他像是在为此道歉。“它对我说了话。它说的，我不总能听懂。‘说’这个字太笼统了，你明白吗？那就像万花筒，里面有……感受，暗示，还有些事情，时而为真，时而不真，或是只在特定的领域里才为真。”\n\n“钟博士。”他的目光猛地转回你身上。“请专心听我说。他们是谁？”\n\n“问‘谁’，就问错了。”他的声音恢复了几分力气。“我没法看着你的眼睛，跟你说‘他们’是甲，是乙，还是丙。它，或他们，或不管叫什么，之所以有个身份，就像一根水管里有水一样。我能想到最贴切的解释，是让你想象一个有智慧的念头，一缕有动机的思绪，一个有自主意志的概念。”\n\n这想法在你看来荒唐透顶。不过，或许是该对自己的念头客气一点了，免得哪天它们也有了自己的念头。“要说什么最像我们心目中的神，那就是它了，”他说，“无所不能，原始古老，在现实世界里却起不了半点作用。”\n\n“那‘这里’呢？”你轻声提醒他。\n\n“这也很难解释。”他说，“有时指我们的太阳系，有时又指现实本身，两者可以随意互换。仿佛在公元 2079 年，咱们这一小撮东拼西凑的行星和卫星，恰好构成了一个独一无二的时空泡。像实验室里闲置的一只培养皿，里面却挤满了形状怪异的细胞生物。”\n\n说来说去，一层比喻套一层比喻。“帮我把这些串起来吧。那些有意识的念头已经渗进了我们太阳系所处的现实，是这个意思吗？”\n\n“当你接受一个新观念，”他说，“当你了解到一个新的事实，究竟是你把它收入了自己的知识库，还是‘它’把‘你’收进了自己的实体副本集，在某种载体上又写下了一个它的摹本？”\n\n你琢磨着该怎么回答。你原本会选前者。他显然想引你去选后者。也许两者都对，也许都不对，也许这压根就是场闹剧。“不知道，”你说，“这么大的问题，我这点工资可不够。”\n\n他没理会你的语气。“我相信，要把这些存在、这些概念中的一个真正化为自身的一部分，就等于请一个异物进入你的体内。已经有人这么做了。主宰他们的是另一种东西，不完全是原来那个人，也不完全是那个实体，而是二者的结合。他们看起来和我们一样。他们是我们的一部分。但他们不是我们。避雷针和闪电，一起封在同一个生命里。”\n\n“人类和外星人的混血儿，”你说，“就像半精灵。”\n\n他皱起了眉。“我可没那么容易上钩，”他说，一只手在椅子扶手上敲个不停，“而且我不喜欢你拿这事开玩笑。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthAlienWhy",
+    "field": "strTitle",
+    "en": "Ask why they're here",
+    "zh": "问他们来这里做什么"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthAlienWhy",
+    "field": "strDesc",
+    "en": "\"The secret agents of secret agents,\" you repeat, affecting Choong's monotonous delivery. He stands and pours himself a bourbon from the liquor shelf. He offers you one too, but you wave it off. \"What do they want?\"\r\n\r\nChoong knocks back a measure of bourbon and immediately pours another, suddenly angry. \"I have told you before this was a hallucination, an extended period of psychosis.\" He takes a smaller drink and leans on the mantle. \"I'm not an encyclopaedia. I'm not sure I'm telling you the truth - or for that matter, that I'm sane. You can't expect me to dredge up the fine details of all this shit.\"\r\n\r\nYou follow him to the mantle, waiting at a respectful distance. He looks down at the fire, like he's trying to will it to extinguish itself. \"Dr. Choong,\" you say, your voice soothing, as if he were a confused AI. \"You've been holding this for decades. Get through it. Real or not, whatever it is.\"\r\n\r\nHe looks at you sidelong. He sighs. \"I suppose you're right. You might well be the closest thing I'll ever get to a therapist.\" He pours the remaining half measure of bourbon in the fire. A waste of good bourbon, were it at all real.\r\n\r\nHe sits down on the floor and rubs his eyes. \"I want to go to bed. And read a book.\" You sit down with him. \"Hybrid is as good a word for them as any, though we're in danger of being arrested by the sci-fi cliche police.\" He smiles. \"In my dreams they were everywhere. They were infiltrating centres of power. Controlling the flow of knowledge. A legion of human zombies, suborned by unreal powers, working to bring about - what? I don't know.\r\n\r\n\"It aligns with common themes in delusions formed by schizoaffective disorders,\" he continues, \"which makes me feel really good about it.\" With one finger he rolls the empty shot glass along a stone tile's edge, a clunking clinking sound. \"I'm sorry for the outburst. But you can't know how scary it is to have this tenuous a grasp on reality. Even when the problem might be not that your grip is weak, but that reality has become porous, vaporous, ephemeral in itself.\r\n\r\n\"That was how I felt even before they turned me into a computer program,\" he adds. You're starting to feel that there is not much more to be gained by prodding these dubious beliefs of his.",
+    "zh": "“替密探办事的密探。”你学着钟那毫无起伏的腔调，重复了一遍。他站起来，从酒架上取了波本威士忌给自己倒了一杯。他也问你要不要，你摆摆手。“他们想要什么？”\n\n钟一口喝干杯里的波本，立刻又倒了一杯，突然发起火来。“我早就跟你说过，这是幻觉，是一次持续很久的精神病发作。”他又喝了一小口，靠在壁炉台上。“我又不是百科全书。我连自己说的是不是真话都拿不准。说到底，我拿不准自己是不是清醒的。你总不能指望我把这些破事的每个细枝末节都翻出来吧。”\n\n你跟着他走到壁炉台旁，识趣地隔开一段距离等着。他低头盯着炉火，像是打算凭意念让火自己熄灭。“钟博士，”你声音轻柔，像是在安抚一个犯了糊涂的人工智能，“这些事你憋在心里几十年了。一口气说完吧。不管是什么，是真是假，都说出来。”\n\n他斜眼看你，叹了口气。“你说得大概没错。我这辈子能碰上的人里，大概就数你最像个心理医生了。”他把剩下的半杯波本浇进了火里。好好的波本，可惜了。假如这酒有半点是真的话。\n\n他在地板上坐下来，揉着眼睛。“我想上床睡觉。再读本书。”你在他身边坐下。“叫他们混血儿也行，反正没有更好的说法了。就是当心，专抓科幻老套桥段的警察可能要来逮咱俩了。”他笑了笑。“在我梦里，到处都是他们。他们在渗透权力中枢。控制知识的流通。一支由活死人组成的大军，被根本不属于现实的力量收买，想要促成……什么呢？我不知道。\n\n“这跟分裂情感性障碍患者常见的几种妄想主题完全吻合，”他接着说，“真叫我放心啊。”他用一根手指拨弄空酒杯，让它沿着石砖的边沿滚来滚去，磕得叮当响。“抱歉，刚才发了脾气。可你没法体会，一个人跟现实的联系只剩这么细细一线，有多可怕。哪怕问题可能不在于你抓得不牢，而在于现实本身变得千疮百孔，如烟似雾，转瞬即逝。\n\n“早在他们把我变成一段电脑程序之前，我就有这种感觉了。”他补了一句。你开始觉得，继续追问他这些似是而非的信念，恐怕也问不出什么来了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau7",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau7",
+    "field": "strDesc",
+    "en": "Choong waits for your questions, one last time.",
+    "zh": "钟博士又一次等着你发问。这是最后的机会了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthKetevan",
+    "field": "strTitle",
+    "en": "What happened to Ketevan?",
+    "zh": "克特万后来怎么样了？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthKetevan",
+    "field": "strDesc",
+    "en": "\"What happened to Ketevan?\" you ask. \"Was I right about you and her?\"\r\n\r\n\"Of course you were,\" he says, grinning suddenly. For a moment, he is a boyish twenty-something again, eyes twinkling with life. \"But wrong in the particulars, of course. Everybody always got all that wrong.\"\r\n\r\n\"Enlighten me.\"\r\n\r\nHis eyes glaze slightly, seeing once again the happiest days of his life. \"She was brilliant. One of those people naturally talented at anything they turn their hand to, if they so choose. Once she knew what she wanted she  set her will upon it and it would turn to reality. Including myself.\" He blushes. \"I've never been good at talking to anyone in, ah, a romantic way, a flirtatious way. She swept all that aside. Looking back, I realised I had been targeted by a heat seeking missile. Within a week of meeting her, we were close friends. Within a month, we were engaged. And then we were wed.\r\n\r\n\"There was no hope for me.\" He smiles again. \"In the best possible way. I was a city mouse on my first sabbatical from the institutions that shaped my whole life. She even thought my hair was cool. Certainly nobody else on the Colchian mothership cut their hair like that.\"\r\n\r\nHe sighs, expelling the intervening decades, or shamefully inviting them back in. \"I was a moth to her flame. Or a bug on her windshield.\" You remind yourself to look up the exact definition of a windshield at an appropriate juncture.",
+    "zh": "“克特万后来怎么样了？”你问，“你跟她的事，我猜对了吗？”\n\n“当然猜对了。”他忽然咧嘴一笑。有那么一瞬，他又成了个二十出头、稚气未脱的小伙子，眼睛里神采飞扬。“不过，细节当然都猜错了。这些事，大家从来都猜得一塌糊涂。”\n\n“那就请你指教了。”\n\n他的目光微微失了焦，仿佛又见到了这辈子最幸福的那些日子。“她才华横溢。有那么一种人，只要自己乐意，干什么都有天分。她就是那种人。一旦想清楚要什么，她便一门心思去争取，心想事成。包括我。”他脸红了。“我这人向来不擅长跟人说那种，呃，谈情说爱的话，调情的话。她把这些障碍一扫而空。回头再看我才明白，我是被一枚红外制导导弹锁定了。认识还不到一个星期，我们就成了知心朋友。不到一个月，我们就订了婚。后来，我们结婚了。\n\n“我算是彻底栽了。”他又笑了。“栽得心甘情愿。我就是只城里的耗子，头一回休长假，离开了那些塑造了我整个一生的学术机构。她甚至觉得我这发型很酷。科尔基斯人的母舰上，的确没第二个人把头发剪成那样。”\n\n他叹了口气，仿佛要一口气呼出横亘其间的几十年光阴，又或是怀着羞愧把它们迎回来。“她是火，我就是扑火的飞蛾。又或者，我只是一只撞在她挡风玻璃上的小虫子。”你提醒自己，等找个合适的机会，得查查挡风玻璃究竟是个什么东西。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthKetevanRepeat",
+    "field": "strTitle",
+    "en": "And after she went through?",
+    "zh": "那她过去以后呢？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthKetevanRepeat",
+    "field": "strDesc",
+    "en": "\"She went into the sarcophagus,\" you say.\r\n\r\n\"She went into the sarcophagus,\" he agrees. An exposed nerve, pride and shame. He swallows.\r\n\r\n\"We were supposed to go together,\" he says. \"By coincidence or not, it was the best and brightest who got the call,\" he shakes his head, \"wherever it was coming from. From the day I met her, to the day she left, it was clear to everyone - and her - that sooner or later, the time would be right. The stars would align. And she would climb into the casket and - \" he makes a zapping sound, with a devastating guttural report. \"An angel come to Earth, counting down her days left on our mortal plane, waiting for upper management to recall her to HQ.\r\n\r\n\"And me, her human lover,\" he continues. \"Feet of clay. It was not unheard of for two to go. Probably saved on gas. But at the last minute ...\" He looks away. A tear rolls down his nose. \"I couldn't do it. I couldn't go. Some vestige of my old self. Too afraid of the unknown, of the Almighty, of death. I had it, you understand?\" He grips the leg of the chair, hard. \"I had everything I ever wanted. Love, family, acceptance ... and I blinked. On the precipice of the sublime, I flinched.\"\r\n\r\nHe sits with that. You let him. The concept - his presentation of it - is profound. One of the shutters bangs in the wind, and it jolts him from reverie. \"Every day since then has been a punishment,\" he continues soberly. \"A man confined to the mortal plane. The ludicrous swathe of my life in prison, this indignity,\" he gestures to the air. \"All of that is mere insult to a self-inflicted injury.\" He revises it upwards. \"More injury to injury.\r\n\r\n\"So if I may impart some life advice, from the limited stock I have accumulated,\" he says, \"it's this: if your spouse offers to deliver you to Heaven, let them.\" \r\n\r\nYou offer your mug. He clinks his against it. A toast.",
+    "zh": "“她进了人形棺。”你说。\n\n“她进了人形棺。”他点头。骄傲与羞愧，像一根裸露在外的神经。他咽了口唾沫。\n\n“我们本该一起去的，”他说，“不管是不是巧合，得到召唤的总是最优秀、最聪慧的那批人。”他摇摇头。“不管那召唤是从哪儿来的。从我遇见她那天起，直到她离开的那一天，人人都清楚，她自己也清楚，迟早会等到时机成熟的那一刻。群星就位。她就会爬进那具棺材，然后——”他嘴里模仿着电流一闪的声响，喉咙深处随即迸出一声骇人的轰鸣。“一个降临人间的天使，掐指算着自己在凡世还剩多少日子，等着上头领导把她召回总部。\n\n“至于我，她那凡人情郎，”他接着说，“终究是个泥足凡人。两个人一起走也不是没有过。兴许还能省点油钱。可到了最后一刻……”他别过脸去。一滴眼泪顺着鼻梁滚下来。“我做不到。我走不了。过去的那个我，还残存了那么一点。太害怕未知，害怕全能的主，害怕死亡。我已经得到了，你明白吗？”他死死攥着椅子腿。“我想要的一切都已经得到了。爱，家，归属……我却胆怯了。眼看只差一步就能抵达那至高的境界，我退缩了。”\n\n他就这么坐着，沉浸在这番话里。你由着他。这番道理，至少经他这么一讲，很让人震动。一扇百叶窗被风吹得砰地一响，把他从往事里惊醒。“打那以后，活着的每一天都是惩罚，”他神情肃然，接着说，“一个人，被禁锢在凡间。大半辈子荒唐地耗在牢里，还有眼下这副丢尽尊严的模样。”他朝空中比画了一下。“伤是我自己给自己留下的，这些无非是在伤口上又撒了把盐。”他想了想，又把话说重了些。“是在伤口上又捅了几刀。\n\n“所以，要是容我从这辈子攒下的寥寥几条人生经验里，挑一条送给你，”他说，“那就是，倘若你的另一半愿意送你上天堂，就让人家送吧。” \n\n你递过杯子。他举起自己的杯子，跟你碰了一下。干杯。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthSecret",
+    "field": "strTitle",
+    "en": "Ask why Choong is supposedly key to the war",
+    "zh": "为何战争的关键在他身上？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthSecret",
+    "field": "strDesc",
+    "en": "\"None of this seems like a reason to keep you locked up,\" you say. \"Or tortured, or anything. It feels like a fool's errand, for me and for you.\"\r\n\r\nChoong chews on something, inwardly, working himself up. \"There is a reason. Some of it is speculation and inference, but there it is. Would you like to hear it?\"\r\n\r\n\"Of course,\" you say, fighting the urge to ruin your newfound camaraderie by leaping over the table and strangling him to death.\r\n\r\n\"First of all: gold. Gold is the key.\" He stands, energised. \"The price of gold has remained arbitrarily high throughout history - no mystery there - but you might have noticed in the last few years it's had a sharp uptick on interplanetary commodities markets.\" He points to you dramatically. \"Have you noticed that?\"\r\n\r\n\"Plenty of outfits on Ceres are offering huge bounties for gold,\" you say helpfully. \"I thought they were laundering pirated goods, but maybe they're legit. You think -?\"\r\n\r\n\"Yes. Someone's building their own sarcophagus,\" Choong says confidently. \"Or sarcophagi. I always knew they would. And I knew they would fail. Big fucking waste of time and money if you're not being guided by divine providence.\"\r\n\r\nYou stand too, following him as he paces. \"Okay, so the shipping industry is about to crash,\" you say. \"Once we can teleport everywhere.\"\r\n\r\n\"This won't be <i>The Stars My Destination</i>,\" he says, rounding on you to prod you with the tip of one finger. \"We're not casually jaunting back to Earth. If they're spending this much money, it's from a military budget. It's the nuclear project of the 21st century. Whoever completes it first declares de facto victory and sovereignty over the solar system. Being able to park a battle group over Mars or Titan at whim is game over for whoever can't.\"\r\n\r\n\"You know why they haven't succeeded, don't you,\" you say. \"You have something they need.\"\r\n\r\n\"I suppose I do,\" he says, \"and that, as you say, is why I'm in here. If their replicas worked, they wouldn't have needed me. I would be dead too.\"",
+    "zh": "“听你说的这些，哪一条都不像是非把你关起来不可的理由，”你说，“更别提用刑什么的了。我怎么觉得咱俩都在白费工夫呢？”\n\n钟在心里反复咀嚼着什么，给自己鼓劲儿。“理由是有的。其中一部分是猜测和推断，可理由确实有。想听吗？”\n\n“当然。”你拼命按捺住翻过桌子活活掐死他的冲动，免得毁了你俩刚建立起来的交情。\n\n“首先，黄金。黄金是关键。”他精神抖擞地站起身来。“有史以来，金价就一直没来由地高，这没什么稀奇的。不过你也许注意到了，过去几年里，星际大宗商品市场上的金价猛涨了一截。”他煞有介事地伸手朝你一指。“你注意到了吗？”\n\n“谷神星上有不少公司都在悬赏收黄金，开价高得吓人，”你配合地说，“我还以为他们在替海盗销赃，没准人家做的真是正经买卖。你觉得——？”\n\n“对。有人在自己造人形棺，”钟胸有成竹地说，“没准不止一具。我早知道他们会这么干。也早知道他们会失败。没有上天的指引，花这么多时间和钱，纯他妈是白扔。”\n\n你也站起身，跟着他来回踱步。“行吧，看来航运业马上就得垮了，”你说，“等咱们想传送到哪儿就能传送到哪儿的时候。”\n\n“这可不是<i>《群星，我的归宿》</i>里的故事。”他猛地转过身，伸出一根手指，拿指尖戳了戳你。“咱们可没法心念一动就蹦回地球。能花这么大一笔钱，动用的必定是军费。这就是 21 世纪的核武器计划。谁先造出来，谁实际上就赢了，就能宣布整个太阳系归自己管。一方能随时把一支战斗群摆在火星或土卫六头顶，做不到的那一方就算完了。”\n\n“你知道他们为什么还没成功，对吧？”你说，“他们缺的东西，你有。”\n\n“我想是的，”他说，“正如你说的，这就是我被关在这儿的原因。要是他们造的仿制品管用，就用不着我了。我也早就死了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthSecretFinale",
+    "field": "strTitle",
+    "en": "Ask why Choong is supposedly key to the war",
+    "zh": "追问他究竟藏着什么秘密"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskTruthSecretFinale",
+    "field": "strDesc",
+    "en": "\"For God's sake,\" you say. \"What is it? What's your secret?\"\r\n\r\n\"A little <i>je ne sais quoi</i>,\" he says, smiling thinly. \"Even if they recreate it perfectly, which they can, like you said, it's ...\" He shrugs. \"They've got the car, but they can't turn it on. And even if they do, they'll never figure out how to drive.\"\r\n\r\n\"That's it?\" you say incredulously. \"You know how to pilot the damn thing?\"\r\n\r\n\"Someone realised their mistake too late,\" he says. \"They wiped out the people with the knowledge to operate it. They hope the knowledge was passed on to me, the sole survivor, in a way. And they hope they can convince me to share it before the war truly begins. Otherwise, the death march of humanity will end by more conventional means.\"",
+    "zh": "“老天爷啊，”你说，“到底是什么？你的秘密是什么？”\n\n“就差那么一点<i>说不清道不明的东西</i>。”他淡淡一笑。“就算他们把那东西原样造出来——你也说了，他们办得到——可这就好比……”他耸耸肩。“车是有了，火却打不着。就算打着了，他们也永远弄不懂这车该怎么开。”\n\n“就这？”你难以置信。“你知道怎么开那该死的玩意儿？”\n\n“有人发现自己犯了个错误，可惜为时已晚，”他说，“他们把那些懂得怎么操作的人杀光了。他们指望那些人把这门本事传给了我，毕竟从某种意义上说，我是唯一的幸存者。他们还指望能赶在战争真正打响之前说服我交出这门本事。否则，人类这场死亡行军，就要以更传统的方式走到尽头了。”"
+  }
+]

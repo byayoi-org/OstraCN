@@ -1,0 +1,1129 @@
+[
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo12Gauge",
+    "field": "strDesc",
+    "en": "A once ubiquitous type of workhorse ammunition on Old Earth, it still has many adherents in deep space. It fires tiny pellets in a spread, maximizing chances of hitting and wounding a moving target.",
+    "zh": "这种常规弹药曾在旧地球随处可见，到了深空依然有不少拥趸。一发打出一片细小的弹丸，尽可能提高命中并杀伤移动目标的概率。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo12GaugeHG",
+    "field": "strDesc",
+    "en": "A \"less lethal\" variant of the usual shotgun round, designed for crowd control in pressurized cabins. It uses hollowgel technology that disperses silica gel beads on impact to minimize risk of hull decompression.",
+    "zh": "常规霰弹的“低致命性”改型，专为在加压舱内控制人群而设计。采用空心凝胶技术，击中目标时会散开成硅胶微珠，尽可能降低船体破损失压的风险。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo38",
+    "field": "strDesc",
+    "en": "Rare, Old Earth ammunition rounds once known for low recoil, accuracy, and Wild West gunslingers. Firing one in space is likely to end in rapid unplanned decompression.",
+    "zh": "罕见的旧地球弹药，曾以后坐力小、精度高而闻名，也是当年西部快枪手的最爱。在太空里来上一发，多半会引发一次计划外的快速失压。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo45",
+    "field": "strDesc",
+    "en": "A powerful Old Earth ammunition known for stopping power and robust recoil, more than ready to breach bodies and bulkheads.",
+    "zh": "威力强劲的旧地球弹药，以出色的制止力和猛烈的后坐力闻名。打穿人体和舱壁都绰绰有余。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo556",
+    "field": "strDesc",
+    "en": "A rifle cartridge inherited from Old Earth NATO weapons, this type of ammunition is fairly uncommon outside of military usage in space.",
+    "zh": "沿用自旧地球北约（NATO）制式武器的步枪弹。在太空中，除了军队之外，很少有人用这种弹药。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo55602",
+    "field": "strDesc",
+    "en": "It's special!",
+    "zh": "特别得很！"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo556HG",
+    "field": "strDesc",
+    "en": "A \"less lethal\" variant of the traditional 5.56mm cartridge, typically found in civilian law enforcement and navies. It uses hollowgel technology that disperses silica gel beads on impact to minimize risk of hull decompression.",
+    "zh": "传统 5.56 毫米步枪弹的“低致命性”改型，常见于民事执法部门和海军。采用空心凝胶技术，击中目标时会散开成硅胶微珠，尽可能降低船体破损失压的风险。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo58",
+    "field": "strDesc",
+    "en": "A bottlenecked rifle cartridge developed by the Xinhua military for use by state forces.",
+    "zh": "新华军方为国家武装力量研制的瓶颈式步枪弹。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmo9mm",
+    "field": "strDesc",
+    "en": "Once-common Old Earth ammunition that can still wreck a pressurized compartment even though smaller in size and firing energy than other Old Earth cartridges.",
+    "zh": "曾在旧地球广泛使用的弹药。虽然尺寸和发射动能都比其他旧地球枪弹小，照样能毁掉一个加压舱。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmoHullsafe",
+    "field": "strDesc",
+    "en": "9mm anti-personnel ammunition made with hollowgel technology that disperses silica gel beads on impact to minimize risk of hull decompression.",
+    "zh": "采用空心凝胶技术的 9 毫米杀伤弹。击中目标时会散开成硅胶微珠，尽可能降低船体破损失压的风险。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmAmmoPowerCell01",
+    "field": "strDesc",
+    "en": "A power pack for high-tech energy weapons.",
+    "zh": "为高科技能量武器供电的电池组。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponBaseballBat01",
+    "field": "strDesc",
+    "en": "A classic pick-up weapon from an Old Earth pasttime, usually made of aluminum or fiberglass.",
+    "zh": "本是旧地球棒球运动的用具，也常被人顺手抄来当武器。通常由铝或玻璃纤维制成。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponBaseballBat02",
+    "field": "strDesc",
+    "en": "A rare wooden version of the classic pick-up weapon from an Old Earth pasttime, with a faded signature and re-wrapped grip.",
+    "zh": "本是旧地球棒球运动的用具，也常被人顺手抄来当武器。难得一见的木制款，签名已褪色，握把也重新缠过了。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponCrossbow01",
+    "field": "strDesc",
+    "en": "A compound crossbow that propels sharpened bolts surprisingly well in micro-gravity. This bowed version is a modern interpretation of medieval designs with a rear reloading winch.",
+    "zh": "一把复合弩，在微重力下发射尖锐弩箭的效果出奇地好。这款带弓臂的弩以现代工艺重新演绎了中世纪的设计，尾部装有上弦绞盘。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponCrossbow02",
+    "field": "strDesc",
+    "en": "A limbless crossbow that propels sharpened bolts surprisingly well in micro-gravity. This design is more compact than classic bowed versions, but still requires a removable winch to reload.",
+    "zh": "一把无弓臂弩，在微重力下发射尖锐弩箭的效果出奇地好。比传统的带弓臂弩更紧凑，但仍需用可拆卸的绞盘上弦。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponCutlass01",
+    "field": "strDesc",
+    "en": "This age-of-sail deck weapon may seem anachronistic, but in the right hands, the short, curved blade can be effective against unarmored targets in tight spaces.",
+    "zh": "这种风帆时代的甲板武器看起来或许过时了，但在行家手里，短而弯的刀刃很适合在狭小空间里对付没有护甲的目标。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponGoat01",
+    "field": "strDesc",
+    "en": "A remarkable weapon formed from the skull and spine of a massive goat-human hybrid, barbaric to some, effective nonetheless. It allows both piercing and slashing through most protective wear.",
+    "zh": "一件不同寻常的武器，由一头巨大的半人半羊怪物的头骨和脊柱制成。有人嫌它野蛮，好用倒是真好用。无论刺还是砍，都能穿透大多数防护服。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponKatana01",
+    "field": "strDesc",
+    "en": "A long, curved sword with a 70cm single-edged blade and braided, one- or two-handed grip. Designed for balance, precision, and style, but sometimes long for tight spaces.",
+    "zh": "一把刀身修长、略带弧度的单刃刀，刃长 70 厘米，缠绳刀柄可单手或双手握持。兼顾平衡、精准与美感，只是在狭小空间里有时嫌长。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponKnife01",
+    "field": "strDesc",
+    "en": "A 30.5cm classic combat knife made of carbon steel with leather-ringed handle and partially serrated blade.",
+    "zh": "一把 30.5 厘米长的经典碳钢格斗刀，刀柄由皮革垫圈叠成，部分刀刃带有锯齿。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponKnuckles01",
+    "field": "strDesc",
+    "en": "Brass knuckles for discreetly adding heft and crack to your punches.",
+    "zh": "一副黄铜指虎，能不动声色地让你的拳头更沉，打人更响。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponMachete01",
+    "field": "strDesc",
+    "en": "An urban machete with a 46cm tempered steel blade and textured, synthetic grip. Designed for chopping and hacking through obstacles.",
+    "zh": "一把城市用砍刀，配有 46 厘米长的回火钢刀刃和带防滑纹的合成材料握把，专为劈砍障碍物而设计。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponNightstick01",
+    "field": "strDesc",
+    "en": "A short, side-handle T-baton made of aluminum, fiberglass, or carbon composite. Various batons are often carried by enforcement officers as a defensive compliance tool.",
+    "zh": "一根带侧柄的短款 T 形警棍，由铝、玻璃纤维或碳复合材料制成。执法人员常随身携带各式警棍，用来防身和制服他人。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponNightstick02",
+    "field": "strDesc",
+    "en": "A long, side-handle T-baton made of aluminum, fiberglass, or carbon composite. Tonfa-inspired nightsticks are often carried by enforcement officers as a defensive compliance tool.",
+    "zh": "一根带侧柄的长款 T 形警棍，由铝、玻璃纤维或碳复合材料制成。这类警棍的设计源自旋棍，执法人员常随身携带，用来防身和制服他人。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPistol01",
+    "field": "strDesc",
+    "en": "An Old Earth classic, single-action projectile handgun with wood-inlaid grip. This semi-automatic, recoil-operated pistol typically holds 8 rounds of .45 ACP ammunition.",
+    "zh": "旧地球的经典单动实弹手枪，握把镶木。采用后坐式半自动原理，通常可装 8 发 .45 ACP 弹。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPistol02",
+    "field": "strDesc",
+    "en": "A polymer-frame relic of Old Earth, this lightweight semi-automatic handgun typically holds 17 rounds of 9mm ammunition in a detachable magazine.",
+    "zh": "旧地球流传下来的轻型半自动手枪，采用聚合物套筒座，可拆卸弹匣通常能装 17 发 9 毫米弹。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPistol03",
+    "field": "strDesc",
+    "en": "Even for Old Earth weapons, this K-frame revolver is old-fashioned, holding 6 rounds of .38 Special ammunition in a swing-out cylinder.",
+    "zh": "这把 K 型枪架的左轮手枪，即便按旧地球的标准也算老派。侧摆式弹巢可装 6 发 .38 特种弹。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPistol04",
+    "field": "strDesc",
+    "en": "A jury-rigged firearm improvised from spare or printed parts, slam guns like these are meant to hold together only long enough to fire one or two hefty Old Earth rounds built into the weapon itself.",
+    "zh": "用备用或打印零件临时拼凑的枪。这类撞发枪只求在散架前能打出预装在枪里的那一两发大威力旧地球枪弹。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPistolStun01",
+    "field": "strDesc",
+    "en": "An electronic stun pistol meant to incapacitate theough pain and involuntary muscle contraction. Powered by disposable batteries.",
+    "zh": "一把电击手枪，靠疼痛和肌肉不自主收缩使人丧失行动能力。由一次性电池供电。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPistolEnergy01",
+    "field": "strDesc",
+    "en": "A common, light-weight, polymer-body sidearm popular with law enforcement and security outfits. Chambers a 9mm cartridge.",
+    "zh": "常见的轻型手枪，枪身由聚合物制成，使用 9 毫米弹，深受执法部门和安保机构青睐。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponPocketKnife01",
+    "field": "strDesc",
+    "en": "A small foldable knife that fits in your pocket.",
+    "zh": "一把能放进口袋的小折刀。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponRifle01",
+    "field": "strDesc",
+    "en": "An automatic, projectile combat rifle with lightweight stock, and capacity for 30 rounds of 5.8 mm ammunition. Highly dangerous in pressurized space structures. Developed by Xinhua military for fielding against personnel in armored EVAs.",
+    "zh": "配有轻型枪托的实弹自动步枪，可装 30 发 5.8 毫米弹。在加压的太空设施内使用极其危险。由新华军方研制，用于对付身穿装甲舱外宇航服的人员。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponRifle02",
+    "field": "strDesc",
+    "en": "A Titan-made, high-tech boarding carbine chambered for 5.56mm rounds. Can be loaded with HG rounds for \"safer\" use in pressurized compartments.",
+    "zh": "土卫六制造的高科技卡宾枪，专为登船作战而设计，使用 5.56 毫米弹。可装填空心凝胶（HG）弹，在加压舱内使用时“更安全”。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponShiv01",
+    "field": "strDesc",
+    "en": "An ad hoc blade made of sharpened metal or glass wrapped in cloth, cord, or other similar materials to protect the gripping hand.",
+    "zh": "用磨尖的金属片或玻璃片临时做成的刀。握把包着布、绳索或类似材料，以免割伤手。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponShockProd01",
+    "field": "strDesc",
+    "en": "A stungun designed to deliver incapacitating shock through physical contact with an electrical arc between two conductive prongs. Powered by disposable batteries.",
+    "zh": "接触式电击器，两根导电尖头之间产生的电弧能让接触者丧失行动能力。由一次性电池供电。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponShotgun01",
+    "field": "strDesc",
+    "en": "An Old Earth pump action projectile shotgun, usually with a 6-shell magazine tube. Brutal against bodies at close range. Not advised for use in pressurized space structures.\n\nShotshell has added perks of doing less damage to sealed hull at any distance, and being less easily traced via forensic ballistics.",
+    "zh": "旧地球的泵动式实弹霰弹枪，管式弹仓通常可装 6 发霰弹。近距离命中人体时杀伤力惊人。不建议在加压的太空设施内使用。\n\n霰弹还有两个好处。无论距离远近，对密封船体的破坏都比较小，调查人员也很难通过弹道鉴定追查到开枪的人。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponShotgun02",
+    "field": "strDesc",
+    "en": "A light-weight, polymer-body shotgun, with extended ammo chamber.\n\nLess common than its pistol or rifle siblings, this long gun is nevertheless popular with shooters more concerned with hitting targets than avoiding collateral damage.",
+    "zh": "轻型霰弹枪，枪身由聚合物制成，配有加长弹仓。\n\n这把长枪虽不及同系列的手枪和步枪常见，却很受一类射手欢迎。他们最在意的是打中目标，至于会不会误伤旁人，就顾不了那么多了。"
+  },
+  {
+    "file": "condowners/condowners_combat.json",
+    "id": "ItmWeaponSpear01",
+    "field": "strDesc",
+    "en": "A spear with a sharp steel tip on a meter-long haft.",
+    "zh": "一根长矛，一米长的矛杆上装着锋利的钢制矛头。"
+  },
+  {
+    "file": "condowners/condowners_legacy.json",
+    "id": "OutfitEVA01",
+    "field": "strDesc",
+    "en": "A hermetically sealed suit capable of protecting the user from hard vacuum with its own onboard air rebreather and O2 tank. Even unpowered it's better than nothing, by about four layers of insulation.",
+    "zh": "这套气密舱外宇航服自带循环呼吸器和 O2 储罐，能在真空环境下保护穿戴者。即便没电，也比什么都不穿强，足足强了四层隔热材料。"
+  },
+  {
+    "file": "condowners/condowners_legacy.json",
+    "id": "OutfitEVA01Dmg",
+    "field": "strDesc",
+    "en": "A damaged hermetically sealed suit capable of protecting the user from hard vacuum with its own onboard air rebreather and O2 tank. Even unpowered it's better than nothing, by about four layers of insulation.",
+    "zh": "这套气密舱外宇航服已损坏。它自带循环呼吸器和 O2 储罐，能在真空环境下保护穿戴者。即便没电，也比什么都不穿强，足足强了四层隔热材料。"
+  },
+  {
+    "file": "condowners/condowners_legacy.json",
+    "id": "OutfitPS01",
+    "field": "strDesc",
+    "en": "A Pathfinder protective suit which will insulate the wearer from hard vacuum, and little else. Caution: air supply is limited to what is trapped inside once sealed, which is usually only a few minutes.",
+    "zh": "“探路者”防护服能保护穿戴者免受真空之害，别的基本就指望不上了。注意！密封后只能靠服内留存的空气呼吸，通常只够用几分钟。"
+  },
+  {
+    "file": "condowners/condowners_legacy.json",
+    "id": "OutfitPS01Dmg",
+    "field": "strDesc",
+    "en": "A damaged Pathfinder protective suit which will insulate the wearer from hard vacuum, and little else. Caution: air supply is limited to what is trapped inside once sealed, which is usually only a few minutes.",
+    "zh": "这套“探路者”防护服已损坏。它能保护穿戴者免受真空之害，别的基本就指望不上了。注意！密封后只能靠服内留存的空气呼吸，通常只够用几分钟。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmDocumentMeatPackaging",
+    "field": "strDesc",
+    "en": "Empty industrial packaging for a messy meat product. Bits of protein and blood remain inside, while old-fashioned Brave New World, LLC corporate marketing adorns the outside.",
+    "zh": "肉制品用过的工业包装，里面还黏着些蛋白质碎屑和血迹，外面印着刚劲新世界有限责任公司老掉牙的广告。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01",
+    "field": "strDesc",
+    "en": "An immovably large mass of raw, striated meat. It almost appears to be pulsating.",
+    "zh": "一大团纹理分明的生肉，大得根本搬不动。它似乎还在搏动。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01Loose",
+    "field": "strDesc",
+    "en": "A handful of raw, striated meat.",
+    "zh": "一小把纹理分明的生肉。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01Eye",
+    "field": "strDesc",
+    "en": "An immovably large mass of raw, striated meat. Something round and glossy seems to be moving within.",
+    "zh": "一大团纹理分明的生肉，大得根本搬不动。里面似乎有个圆溜溜、亮闪闪的东西在动。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01EyeLoose",
+    "field": "strDesc",
+    "en": "A huge, yellow goat eye gazes out of a bulging chunk of raw meat.",
+    "zh": "一只硕大的黄色山羊眼从鼓胀的生肉里向外凝视。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01Altar",
+    "field": "strDesc",
+    "en": "An altar comprised of four muscular goat legs, two massive goat horns piercing a huge, yellow goat eye gazing out of a bulging chunk of raw meat.",
+    "zh": "一座由四条肌肉虬结的山羊腿支起的祭坛。一只硕大的黄色山羊眼从鼓胀的生肉里向外凝视，两根巨大的羊角刺穿了眼球。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01Hoof",
+    "field": "strDesc",
+    "en": "An immovably large mass of raw, striated meat. There appears to be a hard surface and patterned hairs in one place.",
+    "zh": "一大团纹理分明的生肉，大得根本搬不动。有一处看起来硬邦邦的，还长着带花纹的毛。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01HoofLoose",
+    "field": "strDesc",
+    "en": "A goat leg stretching out of a raw meat chunk, covered in matted hairs.",
+    "zh": "一条山羊腿从一块生肉中伸出来，腿上的毛都结成了团。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01Horn",
+    "field": "strDesc",
+    "en": "An immovably large mass of raw, striated meat. A hard, sharp protuberance curves out of it.",
+    "zh": "一大团纹理分明的生肉，大得根本搬不动。一截坚硬尖锐的东西从里面弯弯地伸了出来。"
+  },
+  {
+    "file": "condowners/condowners_meat.json",
+    "id": "ItmMeat01HornLoose",
+    "field": "strDesc",
+    "en": "A hard, sharp horn curving out of a raw meat chunk.",
+    "zh": "一根坚硬尖锐的弯角从一块生肉里伸了出来。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmToolDrillMining01",
+    "field": "strDesc",
+    "en": "A Gott handheld power mining pick with inertial compensators. Baseline tool to mine most mineral deposits in micro-gravity.",
+    "zh": "戈特手持式动力矿镐，配有惯性补偿器，是微重力下采掘大多数矿床的基础工具。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmToolDrillMining02",
+    "field": "strDesc",
+    "en": "A Halvorson mining laser, now with collapsible second-hand grip and dust reduction vents.\n\nThe more ergonomic tool of choice for health-conscious micro-gravity mineral extractors.",
+    "zh": "霍尔沃森采矿激光器，现已加装折叠式副握把和降尘通风口。\n\n这款工具握起来更顺手，是注重健康的矿工在微重力环境下的首选。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmExplosiveCharge01",
+    "field": "strDesc",
+    "en": "A Weber canister high-yield explosive: Place, arm, and evacuate. Commonly used for rapidly displacing asteroid regolith.\n\nWARNING: While damage activates a failsafe killswitch, neglect and disrepair can be hazardous to organic and vehicular integrity.",
+    "zh": "韦伯罐装高威力炸药。安放，解除保险，撤离。常用于快速清除小行星表面的岩屑。\n\n警告！产品受损时会自动触发安全断路开关，但疏于维护或年久失修仍可能危及人员和飞船安全。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmExplosiveCharge02",
+    "field": "strDesc",
+    "en": "A Weber precision charge: A compact, \"safer\" demolition charge that is highly effective against objects in direct contact, but less destructive beyond a small air gap. The top brand in forced hull ingress and micro-grav shaft-mining.\n\n\"Weber makes way\"\n\nWARNING: While damage activates a failsafe killswitch, Weber accepts no liability for damages caused by neglect or product disrepair.",
+    "zh": "韦伯精密破障装药。小巧而且“更安全”，对直接接触的物体破坏力极强，哪怕只留一道小小的空隙，威力也会大打折扣。强行破舱和微重力竖井采矿的首选品牌。\n\n“韦伯为你开路。”\n\n警告！产品受损时会自动触发安全断路开关。因疏于维护或产品失修造成的损失，韦伯概不负责。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineralStone01",
+    "field": "strDesc",
+    "en": "Broken rock, dust, and other common byproducts of mining.",
+    "zh": "碎石、粉尘和其他常见的采矿副产物。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral01",
+    "field": "strDesc",
+    "en": "Meteoric Iron: A common iron-nickel alloy with a whitish crystalline structure, and the telltale reddish hue of iron oxide.",
+    "zh": "陨铁。常见的铁镍合金，晶体发白，泛着氧化铁特有的红色。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral02",
+    "field": "strDesc",
+    "en": "Olivine, a magnesium-iron silicate common in asteroids, appearing as translucent green, brittle, quartz-like crystal that easily weathers and absorbs CO2.",
+    "zh": "橄榄石。小行星上常见的镁铁硅酸盐。晶体呈半透明的绿色，质脆，形似石英，容易风化并吸收 CO2。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral03",
+    "field": "strDesc",
+    "en": "Carbon. A dark element vital for organic life, featuring prominent, often hydrated, carbon or carbides.",
+    "zh": "碳。对有机生命至关重要的深色元素。矿石中富含碳或碳化物，常呈水合状态。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral04",
+    "field": "strDesc",
+    "en": "Silicates form a wide variety of crystalline minerals common in asteroids, composed of silicon and oxygen bonded with various metals (often Fe or Al).",
+    "zh": "硅酸盐。硅和氧与各种金属（常为 Fe 或 Al）结合，形成种类繁多的晶体矿物，在小行星上十分常见。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral05",
+    "field": "strDesc",
+    "en": "Platinum. The rock that launched a thousand ships. Still draws a hefty price at the commodity exchange.",
+    "zh": "铂。让千艘飞船竞相启航的石头。时至今日，在商品交易所依然能卖个好价钱。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral06",
+    "field": "strDesc",
+    "en": "Iridium. A highly corrosion-resistant and dense metal, it is useful for applications involving strong acids, bases, or other chemicals, but brittle and challenging to machine except at extreme temperatures. Sometimes contains Os, Ru, Rh, and rarely Pt.",
+    "zh": "铱。密度高，极耐腐蚀，适用于接触强酸、强碱及其他化学品的场合。质地脆，只有在极高温下才便于机械加工。有时含有锇（Os）、钌（Ru）和铑（Rh），极少含铂（Pt）。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral07",
+    "field": "strDesc",
+    "en": "Palladium. The second-hand member of the Platinum Group Metals (PGMs) much coveted by asteroid miners.",
+    "zh": "钯。铂族金属（PGM）是小行星矿工的心头好，钯在其中只能屈居二线。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral08",
+    "field": "strDesc",
+    "en": "Cobalt. A vibrant blue mineral that turns red when hydrated. Demanded in numerous industrial applications.",
+    "zh": "钴。一种鲜蓝色的矿物，水合后会变红。许多工业领域都需要它。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral09",
+    "field": "strDesc",
+    "en": "Gold. Shiny, soft. Intoxicant of Old Earth civilizations. Still treasured for nostalgia, finery, and some fusion reactor fuels.",
+    "zh": "金。闪亮，柔软，曾让旧地球的各大文明为之痴迷。如今人们依然珍视它，有人用它怀旧，有人用它做首饰，有人则把它加进聚变反应堆的燃料里。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral10",
+    "field": "strDesc",
+    "en": "Wolfram. A remarkably dense, robust metal with a high melting point. Suitable for a wide range of applications in industry, electronics, and weapons.",
+    "zh": "钨。密度极高、坚固耐用的高熔点金属，广泛用于工业、电子及武器制造。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral11",
+    "field": "strDesc",
+    "en": "Hydrates: A class of assorted hydrous minerals and compounds made of elements bonded with water or its component parts. Valuable for potential processing into liquid water.",
+    "zh": "水合物。各种元素与水或水的组成成分结合而成的含水矿物和化合物。有望加工成液态水，因而颇有价值。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMineral79",
+    "field": "strDesc",
+    "en": "While not a true opal, its unique visual properties are similar enough to opal's play-of-color to have garnered it the name 'void opal.' It has only been found in space, and is rarely seen on any commodities market, fueling speculation and conspiracies by many.",
+    "zh": "它并非真正的欧泊，但闪烁的异彩酷似欧泊的变彩现象，因此得名“虚空欧泊”。迄今只在太空中发现过，在各大商品市场也极为罕见，惹来无数猜测和阴谋论。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmMiningTrash",
+    "field": "strDesc",
+    "en": "Loose, commercially worthless material surrounding more valuable minerals and ores.",
+    "zh": "散落在贵重矿物和矿石周围的松散物质，毫无商业价值。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmFloorRock021x1",
+    "field": "strDesc",
+    "en": "Bulk asteroid material, with a stony appearance.",
+    "zh": "小行星的主体物质，外观如同石块。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmFloorRock02",
+    "field": "strDesc",
+    "en": "Bulk asteroid material, with a stony appearance. This area may contain a rich deposit.",
+    "zh": "小行星的主体物质，外观如同石块。这里可能有富矿。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmFloorRock02C",
+    "field": "strDesc",
+    "en": "Bulk asteroid material, with a dark appearance. This area may contain a rich deposit.",
+    "zh": "小行星的主体物质，颜色暗沉。这里可能有富矿。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmFloorRock02M",
+    "field": "strDesc",
+    "en": "Bulk asteroid material, with a shiny appearance. This area may contain a rich deposit.",
+    "zh": "小行星的主体物质，表面闪着光泽。这里可能有富矿。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmWallRock031x1",
+    "field": "strDesc",
+    "en": "Bulk asteroid material, with a shiny appearance.",
+    "zh": "小行星的主体物质，表面闪着光泽。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmWallRock051x1",
+    "field": "strDesc",
+    "en": "Bulk asteroid material, with a dark appearance.",
+    "zh": "小行星的主体物质，颜色暗沉。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmIce01",
+    "field": "strDesc",
+    "en": "Chunky, cold, and deliciously life supporting, at least after industrial processing.",
+    "zh": "冰凉凉的一大块，加工成水就能喝个痛快，连命都保住了。当然，得先有工业设备。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmIce02",
+    "field": "strDesc",
+    "en": "Cold, wet, but not great for drinking.",
+    "zh": "又冷又湿，可惜不太适合喝。"
+  },
+  {
+    "file": "condowners/condowners_mining.json",
+    "id": "ItmIceTrash01",
+    "field": "strDesc",
+    "en": "Flakes and shards of cold, cast off ice.",
+    "zh": "剔除下来的冰片和冰碴，冷冰冰的。"
+  },
+  {
+    "file": "condowners/condowners_navmods.json",
+    "id": "ItmNavMod",
+    "field": "strDesc",
+    "en": "Nav Station Module",
+    "zh": "导航台模块"
+  },
+  {
+    "file": "condowners/condowners_navmods.json",
+    "id": "ItmNavModMobo",
+    "field": "strDesc",
+    "en": "Nav Station Module w/Mobo",
+    "zh": "导航台模块（含主板）"
+  },
+  {
+    "file": "condowners/condowners_navmods.json",
+    "id": "ItmNavModMoboScreen",
+    "field": "strDesc",
+    "en": "Nav Station Module w/Mobo & Screen",
+    "zh": "导航台模块（含主板和屏幕）"
+  },
+  {
+    "file": "condowners/condowners_plots.json",
+    "id": "ItmDocumentMeatPackaging2",
+    "field": "strDesc",
+    "en": "Empty industrial packaging for a messy meat product. Bits of protein and blood remain inside, while old-fashioned Brave New World, LLC corporate marketing adorns the outside.",
+    "zh": "肉制品用过的工业包装，里面还黏着些蛋白质碎屑和血迹，外面印着刚劲新世界有限责任公司老掉牙的广告。"
+  },
+  {
+    "file": "condowners/condowners_plots.json",
+    "id": "Videotape",
+    "field": "strDesc",
+    "en": "A thin prism covered in strange marks. The product of an anterior, alien culture: the 1980s.",
+    "zh": "一块薄薄的棱柱体，上面布满了奇怪的符号。这是某个古老而陌生的文明留下的产物。那个时代叫作1980 年代。"
+  },
+  {
+    "file": "condowners/condowners_plots.json",
+    "id": "Braincase",
+    "field": "strDesc",
+    "en": "A black box forty centimetres a side. It houses life support equipment for a disembodied human brain.",
+    "zh": "一个边长四十厘米的黑色方盒，装着为离体人脑维持生命的设备。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionABLWall01Loose",
+    "field": "strDesc",
+    "en": "An ablative reactor core liner replacement for use in Sulaiman fusion reactor cores. Made of carbon and tungsten, the material is designed to ablate when impacted by X-Rays when a nuclear reactor core chamber runs overly hot.\n\nATTENTION: Turn off reactor before replacing ablative core liner within the core.\n\nWARNING: ABL Core Liner should be replaced before reaching a depleted state.",
+    "zh": "专供苏莱曼聚变反应堆更换的烧蚀式堆芯内衬。内衬由碳和钨制成，堆芯腔室过热时，材料会在 X 射线照射下发生烧蚀。\n\n注意！更换堆芯内的烧蚀式内衬前，请先关闭反应堆。\n\n警告！请在烧蚀式堆芯内衬（ABL）耗尽前及时更换。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmCanisterLHe01Loose",
+    "field": "strDesc",
+    "en": "A large tank for storing liquid helium, used as cryogenic agent for cooling and protecting the magnets and other components of an Inertial Confinement Fusion Reactor.",
+    "zh": "储存液氦的大型储罐。液氦用作低温冷却剂，能为惯性约束聚变反应堆的磁体和其他部件降温，防止其过热。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionReactorCore01Batt",
+    "field": "strDesc",
+    "en": "An Inertial Confinement Fusion Reactor. Takes fuel in the form of He3 and D2O. A functioning reactor is capable of producing an immense amount of power, and can be used as part of a \"torch drive\" for interplanetary travel.",
+    "zh": "惯性约束聚变反应堆，以 He3 和 D2O 为燃料。正常运行时能提供极其庞大的功率，还可作为“火炬引擎”的组成部分，用于行星际航行。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionReactorCore01Loose",
+    "field": "strDesc",
+    "en": "Partial housing of an inertial confinement fusion reactor core (1 of 4). A functioning reactor takes fuel in the form of He3 and D2O, and is capable of producing an immense amount of power. It can be used as part of a \"torch drive\" for interplanetary travel.",
+    "zh": "惯性约束聚变反应堆的部分堆芯外壳（1/4）。反应堆以 He3 和 D2O 为燃料。正常运行时能提供极其庞大的功率，还可作为“火炬引擎”的组成部分，用于行星际航行。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionCorePump01Off",
+    "field": "strDesc",
+    "en": "A Sulaiman fusion reactor core pump. It evacuates the core chamber of a nuclear reactor of all gasses and reaction residuals to produce vacuum conditions necessary for a fusion reaction.",
+    "zh": "苏莱曼聚变反应堆的堆芯抽气泵。抽走堆芯腔室内的所有气体和反应残留物，形成聚变反应所需的真空环境。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionCryoPump01Off",
+    "field": "strDesc",
+    "en": "A mass market cryo distribution regulator by Sulaiman. Cools fusion core components from intense plasma temperatures by cycling a cryogenic agent (usually liquid helium) from an installed reservoir canister through an adjacent reactor core.",
+    "zh": "苏莱曼量产的低温循环泵。它调节低温冷却剂（通常为液氦）的供应量，让冷却剂在已安装的储液罐与相邻堆芯之间循环，保护堆芯部件免受等离子体高温的影响。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionFieldCoils01Off",
+    "field": "strDesc",
+    "en": "Sulaiman's forward and rear field coil assemblies generate powerful magnetic fields that contain and direct fusion reaction plasma for both inertial confinement and drive thrust.\n\nWARNING: Field Coil assembly acts as sealed flooring, so uninstalling exposes ship interior to vacuum.",
+    "zh": "苏莱曼的前后磁场线圈组件能产生强磁场，约束并引导聚变反应产生的等离子体，既能实现惯性约束，又能为引擎提供推力。\n\n警告！磁场线圈组件兼作密封地板，拆下后舱内将直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionFieldCoils01Loose",
+    "field": "strDesc",
+    "en": "Partial field coil assembly (1 of 2). Sulaiman's forward and rear field coil assemblies generate powerful magnetic fields that contain and direct fusion reaction plasma for both inertial confinement and drive thrust.\n\nWARNING: Field Coil assembly acts as sealed flooring, so uninstalling exposes ship interior to vacuum.",
+    "zh": "部分磁场线圈组件（1/2）。苏莱曼的前后磁场线圈组件能产生强磁场，约束并引导聚变反应产生的等离子体，既能实现惯性约束，又能为引擎提供推力。\n\n警告！磁场线圈组件兼作密封地板，拆下后舱内将直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionFuelRegulator01Off",
+    "field": "strDesc",
+    "en": "A Sulaiman fuel regulator assembly. It supplies a ship's pellet feeders by combining and cooling reactants D2O and He3 into a mm-scale solid pellet, used for triggering reaction within a reactor core.",
+    "zh": "苏莱曼燃料调节器组件。将反应物 D2O 和 He3 混合冷却，制成毫米级固体燃料丸，送往船上的供丸器，用于在堆芯内引发聚变反应。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionLaserArray01Off",
+    "field": "strDesc",
+    "en": "A Sulaiman fusion ignition laser array. Powered by a laser capacitor, this array coordinates high-energy laser alignment designed to superheat and pressurize fuel pellets into plasma to trigger a fusion reaction.",
+    "zh": "苏莱曼聚变点火激光阵列。由激光电容器供电，控制多束高能激光对准燃料丸，将其加热、加压至等离子态，引发聚变反应。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionMHDGenerator01",
+    "field": "strDesc",
+    "en": "A magnetohydrodynamic generator by Sulaiman. It employs magnets along the path of the reactor's plasma flow and exhaust cycle to produce conventional power generation.",
+    "zh": "苏莱曼磁流体发电机。在反应堆的等离子体流道和排气通路上布设磁体，将等离子体流动的能量转化为常规电力。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmCapacitor01",
+    "field": "strDesc",
+    "en": "A mass market, industrial-grade capacitor from Collective Electric. When connected to a power source, it gathers charge to power adjacent high-energy equipment such as laser arrays.",
+    "zh": "联合电气量产的工业级电容器。接通电源后即可蓄电，为相邻的激光阵列等高能设备供电。"
+  },
+  {
+    "file": "condowners/condowners_reactor.json",
+    "id": "ItmFusionPelletFeeder01Off",
+    "field": "strDesc",
+    "en": "A Sulaiman pellet feeder assembly. In conjunction with a ship's fuel regulator or pellet supply, it propels mm-scale solid reactant pellets into position within the core for lasers to superheat into plasma and trigger a fusion reaction.",
+    "zh": "苏莱曼供丸器组件。配合船上的燃料调节器或燃料丸供应装置，将毫米级固体燃料丸射入堆芯的指定位置，再由激光将其加热至等离子态，引发聚变反应。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmAmmoDecoyMissile01",
+    "field": "strDesc",
+    "en": "The Polaris Guided Decoy Missile GDM-4 is an early-generation decoy, offering limited diversion capability against modern tracking systems.",
+    "zh": "北极星 GDM-4 制导诱饵弹属于早期型号，对现代跟踪系统的诱骗效果有限。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmAmmoDecoyMissile02",
+    "field": "strDesc",
+    "en": "The Polaris Guided Decoy Missile GDM-800 is a current-generation decoy, providing reliable diversion against the majority of known tracking systems.",
+    "zh": "北极星 GDM-800 制导诱饵弹是当代型号，能可靠地诱骗绝大多数已知跟踪系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmAmmoDecoyMissile03",
+    "field": "strDesc",
+    "en": "The Polaris Guided Decoy Missile GDM-X1 is the most advanced decoy of its generation, providing a guaranteed diversion against all known tracking systems.",
+    "zh": "北极星 GDM-X1 制导诱饵弹是同代产品中最先进的型号，保证能骗过所有已知跟踪系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmAmmoMissile01",
+    "field": "strDesc",
+    "en": "The SIM-295A is the most popular heavy missile in use since the ablation cascade. Developed by Smartlink for Titan and its allies, the Rancor packs an unmatched punch along with impressive maneuvering and range.",
+    "zh": "自太空碎片连环碰撞以来，SIM-295A 一直是最受欢迎的重型导弹。智联为土卫六及其盟友研制的这款“怨怒”威力无出其右，机动性和射程也十分出众。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmAmmoMissile02",
+    "field": "strDesc",
+    "en": "A light missile developed by Brave New World for Xinhua and its allies, dominant throughout the inner planets. In the Zodiac, the Xiǎolóng (the Snake) represents adaptability, cunning, and transformation.",
+    "zh": "刚劲新世界为新华及其盟友研制的轻型导弹，在内行星区占据主导地位。在十二生肖中，小龙（蛇）象征着应变、机敏与蜕变。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmAmmoMissile03",
+    "field": "strDesc",
+    "en": "A retrofitted mining charge developed by Soyuzneft as a low-cost guided missile. Slow and ponderous, this missile might even reach its intended destination.",
+    "zh": "联盟石油用采矿炸药改装出的廉价制导导弹。飞得慢，转身也笨，说不定还真能飞到目的地。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorEM01Off",
+    "field": "strDesc",
+    "en": "An electromagnetic (EM) passive sensor by NASA Outer Space Command. Detects electronic signatures such as transponders or active sensors.",
+    "zh": "美国国家航空航天局（NASA）外太空司令部出品的被动式电磁（EM）传感器。能探测应答器、主动传感器等设备发出的电子信号。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorEM02Off",
+    "field": "strDesc",
+    "en": "An electromagnetic (EM) passive sensor by Zhuangzi. Detects electronic signatures such as transponders or active sensors.",
+    "zh": "庄子出品的被动式电磁（EM）传感器。能探测应答器、主动传感器等设备发出的电子信号。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorEOIR01Off",
+    "field": "strDesc",
+    "en": "An out-of-production Miura-brand electro-optical/infra-red passive sensor suite. Detects electronic, thermal and optical signatures based on proximity, target size, and cross velocity. Sensor signal weakens with distance, smaller target profile, and increased relative cross velocity (VCRS).",
+    "zh": "已停产的三浦牌被动式光电／红外传感器套件。可探测电子、热和光学信号，探测效果取决于距离、目标大小和横向速度。距离越远、目标投影面积越小、相对横向速度（VCRS）越大，信号就越弱。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorIR01Off",
+    "field": "strDesc",
+    "en": "An infrared (IR) passive sensor by NASA Outer Space Command. Detects thermal signatures such as thrusters or active torch drives.",
+    "zh": "美国国家航空航天局（NASA）外太空司令部出品的被动式红外（IR）传感器。能探测推进器、运行中的火炬引擎等热源发出的信号。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorIR02Off",
+    "field": "strDesc",
+    "en": "An infrared (IR) passive sensor by Zhuangzi. Detects thermal signatures such as thrusters or active torch drives.",
+    "zh": "庄子出品的被动式红外（IR）传感器。能探测推进器、运行中的火炬引擎等热源发出的信号。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorLidar01Off",
+    "field": "strDesc",
+    "en": "A Weber-brand LiDAR active sensor (Light Detection and Ranging).",
+    "zh": "韦伯牌主动式激光雷达（LiDAR）传感器，利用光进行探测和测距。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorLidar02Off",
+    "field": "strDesc",
+    "en": "A Zhuangzi-brand LiDAR active sensor (Light Detection and Ranging).",
+    "zh": "庄子牌主动式激光雷达（LiDAR）传感器，利用光进行探测和测距。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorOptical01Off",
+    "field": "strDesc",
+    "en": "A Polaris-brand optical passive sensor. Detects signatures based on proximity, target size, and cross velocity. Sensor signal weakens with distance, smaller target profile, and increased relative cross velocity (VCRS).",
+    "zh": "北极星牌被动式光学传感器。探测效果取决于距离、目标大小和横向速度。距离越远、目标投影面积越小、相对横向速度（VCRS）越大，信号就越弱。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorRadar01Off",
+    "field": "strDesc",
+    "en": "A radar active sensor (Radio Detection and Ranging) created by NASA Outer Space Command.",
+    "zh": "美国国家航空航天局（NASA）外太空司令部研制的主动式雷达传感器，利用无线电波进行探测和测距。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmSensorRadar02Off",
+    "field": "strDesc",
+    "en": "A radar active sensor (Radio Detection and Ranging) created by Zhuangzi.",
+    "zh": "庄子研制的主动式雷达传感器，利用无线电波进行探测和测距。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponPDC01Off",
+    "field": "strDesc",
+    "en": "Smartlink proclaims its state-of-the-art Point Defense Cannon suite unrivaled in the System. The ubercorp's rivals, of course, call this grandstanding.",
+    "zh": "智联宣称，旗下最先进的点防御炮系统在整个太阳系无人能敌。当然，这家巨企的竞争对手都说它在哗众取宠。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponPDC02Off",
+    "field": "strDesc",
+    "en": "Brave New World's '钟馗 (Zhong Kui)' CIWS is a renowned solution against unwanted impact protection. Relied on by a healthy majority of the inner planets' spacefarers.",
+    "zh": "刚劲新世界的“钟馗”近防系统以拦截不速之客而闻名。内行星区的太空人，多半都靠它来避免意外撞击。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponPDC03Off",
+    "field": "strDesc",
+    "en": "Soyuzneft doesn't make a lot of promises, but it promises that their Панцирь-Х can throw a lot of ammunition at your problems. And if that doesn't help, maybe nothing can.",
+    "zh": "联盟石油很少打包票，但敢保证“铠甲-Х”能朝你的麻烦倾泻大量弹药。要是这都没用，恐怕也就没辙了。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponPDC03",
+    "field": "strDesc",
+    "en": "Soyuzneft doesn't make a lot of promises, but it promises that their Панцирь-Х can throw a lot of ammunition at your problems. And if that doesn't help, what can?",
+    "zh": "联盟石油很少打包票，但敢保证“铠甲-Х”能朝你的麻烦倾泻大量弹药。要是这都没用，还有什么能管用？"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMassThrower01Off",
+    "field": "strDesc",
+    "en": "This mass-throwing coilgun, produced by the military industrial division of Weber Tools & Oil, uses electromagnetic acceleration to propel solid projectiles at high velocity. The coilgun design results in lower wear than rail gun models at the cost of reduced projectile velocity.",
+    "zh": "韦伯工具与石油公司军工部生产的线圈炮，利用电磁力将实心弹丸加速射出。与轨道炮相比，线圈炮磨损较小，代价是弹速较低。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMassThrower02Off",
+    "field": "strDesc",
+    "en": "This railgun uses the combined cutting-edge research and engineering of Brave New World and Voltaire University. Electromagnetic acceleration propels solid projectiles at massive velocity. The high-performance railgun design comes at the cost of faster wear compared to other mass driver models.",
+    "zh": "这款轨道炮凝聚了刚劲新世界与伏尔泰科技大学的前沿科研和工程成果，能靠电磁加速将实心弹丸以极高速度射出。高性能的代价是磨损快于其他型号的质量投射器。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMassThrower03Off",
+    "field": "strDesc",
+    "en": "This scrappy mass thrower, produced by Soyuzneft from repurposed mining equipment, uses electromagnetic acceleration to propel solid projectiles at high velocity.",
+    "zh": "联盟石油用旧采矿设备拼凑出的质量投射器，利用电磁力将实心弹丸高速射出。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponDecoyLauncher01",
+    "field": "strDesc",
+    "en": "A decoy deployment system, designed by Polaris.",
+    "zh": "北极星设计的诱饵弹发射系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMissileLauncher01Off",
+    "field": "strDesc",
+    "en": "A missile deployment system, designed by Smartlink for Titan Shipyards and its subsidiaries.",
+    "zh": "智联为土卫六造船厂及其子公司设计的导弹发射系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMissileLauncher01DmgLoose",
+    "field": "strDesc",
+    "en": "A missile launching system, designed by Smartlink for Titan Shipyards and its subsidiaries.",
+    "zh": "智联为土卫六造船厂及其子公司设计的导弹发射系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMissileLauncher02Off",
+    "field": "strDesc",
+    "en": "A missile deployment system for light missiles, designed by Brave New World for Xinhua and its allies.",
+    "zh": "刚劲新世界为新华及其盟友设计的轻型导弹发射系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMissileLauncher02Loose",
+    "field": "strDesc",
+    "en": "A missile deployment system for light missiles, designed by Brave New World for Xhinua and its allies.",
+    "zh": "刚劲新世界为新华及其盟友设计的轻型导弹发射系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipWeaponMissileLauncher03Off",
+    "field": "strDesc",
+    "en": "A missile deployment system, designed by Soyuzneft as a derivative of their industrial mining equipment.",
+    "zh": "联盟石油在自家工业采矿设备基础上开发的导弹发射系统。"
+  },
+  {
+    "file": "condowners/condowners_ship_combat.json",
+    "id": "ItmShipCladding01",
+    "field": "strDesc",
+    "en": "'Outrigger' ablative hull cladding, produced by partnering Hangzhou-pedigree naval engineering with the tireless industry of Prokofiev Penal Colony, LLC. A strategic approach to targeted ship armor, securing peace of mind against incoming ballistics, while maintaining elegance and maneuverability.",
+    "zh": "“舷外支架”烧蚀式船体覆层，将杭州宫传承的造船技艺与普罗科菲耶夫流放地有限责任公司的辛勤劳作相结合。只为船体关键部位加装装甲，既能从容抵御来袭弹丸，又能保持优雅外形与灵活机动性。"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigViceroyBox01",
+    "field": "strDesc",
+    "en": "A 20-count Viceroy-brand cigarette box.\n\nThe eponymous red rabbit adorns the front, in the classic salute pose spacers use to signal breaktime.\n\n\"Smoke break. Viceroy's orders.\"",
+    "zh": "一盒 20 支装的总督牌香烟。\n\n盒子正面印着那只名叫“总督”的红兔子，正摆出太空人示意休息时常用的经典敬礼姿势。\n\n“歇会儿，抽根烟。总督有令。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigViceroy01",
+    "field": "strDesc",
+    "en": "A Viceroy-brand cigarette.\n\nFilterless and rough, the preferred brand for those who want raw flavour after hard shift work.\n\n\"Sweeter than oxygen.\"",
+    "zh": "一支总督牌香烟。\n\n没有滤嘴，烟味呛人。那些辛苦干完一班活就想抽口原味烟的人，多半都认这个牌子。\n\n“比氧气还甜。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigViceroyBox02",
+    "field": "strDesc",
+    "en": "A 20-count menthol-flavored Viceroy-brand cigarette box, for a cleaner burn.\n\nThe eponymous red rabbit adorns the front, in the classic salute pose spacers use to signal breaktime.\n\n\"Sweeter than Oxygen.\"",
+    "zh": "一盒 20 支装的总督牌薄荷香烟，燃烧更洁净。\n\n盒子正面印着那只名叫“总督”的红兔子，正摆出太空人示意休息时常用的经典敬礼姿势。\n\n“比氧气还甜。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigViceroy02",
+    "field": "strDesc",
+    "en": "A menthol-flavored Viceroy-brand cigarette, for a cleaner burn.\n\nA slightly filtered and hygiene-masked flavor of the preferred brand for those who want raw flavour after hard shift work.\n\n\"Half the soot, twice the salute.\"",
+    "zh": "一支总督牌薄荷香烟，燃烧更洁净。\n\n那些辛苦干完一班活就想抽口原味烟的人，多半都认这个牌子。这款稍加过滤，又用清新的薄荷味遮了些烟味。\n\n“烟灰减半，敬礼加倍。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigViceroy02Lit",
+    "field": "strDesc",
+    "en": "A menthol-flavored Viceroy-brand cigarette, for a cleaner burn home.\n\nA slightly filtered and hygiene-masked flavor of the preferred brand for those who want raw flavour after hard shift work.\n\n\"Sweeter than oxygen.\"",
+    "zh": "一支总督牌薄荷香烟，伴你一路回家，燃烧更洁净。\n\n那些辛苦干完一班活就想抽口原味烟的人，多半都认这个牌子。这款稍加过滤，又用清新的薄荷味遮了些烟味。\n\n“比氧气还甜。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigDamaskRoseBox01",
+    "field": "strDesc",
+    "en": "A 10-count Damask Rose cigarette box, by The Green Energy Company based in the Rosebud on Tharsis Landing.\n\nThe famously trippy pink and aqua floral design of the system's leading sativa-strain product adorns the front.\n\n\"Smoke a rose.\"",
+    "zh": "一盒 10 支装的大马士革玫瑰香烟，由位于塔寺津玫瑰花蕾区的绿色能源公司出品。\n\n盒子正面是出了名的迷幻花纹，粉红与水绿色交织。这正是太阳系头号长叶大麻产品的招牌图案。\n\n“点一支玫瑰。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigDamaskRose01",
+    "field": "strDesc",
+    "en": "A Damask Rose cigarette.\n\nThe leading brand of marijuana off world due to its history, quality, and affordability. A pure sativa strain bred for adverse growing conditions.\n\n\"The Flower of the Oasis.\"",
+    "zh": "一支大马士革玫瑰香烟。\n\n凭着悠久的历史、上乘的品质和亲民的价格，成了地外最受欢迎的大麻品牌。采用专为恶劣生长环境培育的纯种长叶大麻。\n\n“绿洲之花。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigDamaskRose01Lit",
+    "field": "strDesc",
+    "en": "A Damask Rose cigarette.\n\nThe leading brand of marijuana off world due to its history, quality, and affordability. A pure sativa strain bred for adverse growing conditions.\n\n\"Drift Away.\"",
+    "zh": "一支大马士革玫瑰香烟。\n\n凭着悠久的历史、上乘的品质和亲民的价格，成了地外最受欢迎的大麻品牌。采用专为恶劣生长环境培育的纯种长叶大麻。\n\n“飘然而去。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigUnicornDreamBox01",
+    "field": "strDesc",
+    "en": "A 10-count Unicorn Dream cigarette box, by The Green Energy Company based in the Rosebud on Tharsis Landing.\n\nA more grounded take on Damask Rose's famous floral design adorns the front, with chubbier leaves suggesting the indica-strain product within.\n\n\"Mythic drift.\"",
+    "zh": "一盒 10 支装的独角兽之梦香烟，由位于塔寺津玫瑰花蕾区的绿色能源公司出品。\n\n盒子正面沿用了大马士革玫瑰的招牌花纹，风格更朴实了些。叶片画得更宽厚，暗示里面装的是印度大麻制品。\n\n“飘入神话。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigUnicornDream01",
+    "field": "strDesc",
+    "en": "A Unicorn Dream cigarette.\n\nThe sister strain to the leading brand of marijuana off world due to history, quality, and affordability. A pure indica strain bred for adverse growing conditions.\n\n\"The Leaf of Dreams.\"",
+    "zh": "一支独角兽之梦香烟。\n\n大马士革玫瑰凭着悠久的历史、上乘的品质和亲民的价格，成了地外最受欢迎的大麻品牌。这款姊妹品种采用专为恶劣生长环境培育的纯种印度大麻。\n\n“梦境之叶。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigUnicornDream01Lit",
+    "field": "strDesc",
+    "en": "A Unicorn Dream cigarette.\n\nThe sister strain to the leading brand of marijuana off world due to history, quality, and affordability. A pure indica strain bred for adverse growing conditions.\n\n\"Chase the dream.\"",
+    "zh": "一支独角兽之梦香烟。\n\n大马士革玫瑰凭着悠久的历史、上乘的品质和亲民的价格，成了地外最受欢迎的大麻品牌。这款姊妹品种采用专为恶劣生长环境培育的纯种印度大麻。\n\n“追逐梦境。”"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmCigStub",
+    "field": "strDesc",
+    "en": "A cigarette stub. Ash and yellowed paper.",
+    "zh": "一截烟蒂。只剩烟灰和泛黄的卷纸。"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "Plot_Whodunnit_VictimDNA",
+    "field": "strDesc",
+    "en": "Samples of hair, skin, and other biologicals from a victim's body.",
+    "zh": "从受害者身上采集的毛发、皮肤和其他生物样本。"
+  },
+  {
+    "file": "condowners/condowners_smoking.json",
+    "id": "ItmHygieneWipes01",
+    "field": "strDesc",
+    "en": "A personal hygiene pack, a standard consumable kit with items for cleanliness and grooming on the float.\n\nAlong with general-use wet wipes, kit contents typically include soap, shaving supplies, deodorant, and the packaging passingly works as a single-use comb/hairbrush. Luxe kits may also include dental floss, lip balm, skin cream, nail clippers, sleep mask, and ear plugs.\n\nSpacers often refill from preferred or affordable brands.",
+    "zh": "个人卫生包。供失重环境下清洁身体、打理仪容的标准消耗品套装。\n\n除了通用湿巾，通常还装有肥皂、剃须用品和除臭剂，外包装也能凑合当一次性梳子或发刷用。豪华套装可能还配有牙线、润唇膏、护肤霜、指甲钳、眼罩和耳塞。\n\n太空人常挑自己喜欢或买得起的牌子补充用完的物品。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundArmFractureL",
+    "field": "strDesc",
+    "en": "A wound on a human left arm.",
+    "zh": "人体左臂的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundArmFractureR",
+    "field": "strDesc",
+    "en": "A wound on a human right arm.",
+    "zh": "人体右臂的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundArmLowerL",
+    "field": "strDesc",
+    "en": "A wound on a human lower left arm.",
+    "zh": "人体左前臂的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundArmLowerR",
+    "field": "strDesc",
+    "en": "A wound on a human lower right arm.",
+    "zh": "人体右前臂的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundArmUpperL",
+    "field": "strDesc",
+    "en": "A wound on a human upper left arm.",
+    "zh": "人体左上臂的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundArmUpperR",
+    "field": "strDesc",
+    "en": "A wound on a human upper right arm.",
+    "zh": "人体右上臂的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundAbdomenLower",
+    "field": "strDesc",
+    "en": "A wound on a human lower abdomen.",
+    "zh": "人体下腹部的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundAbdomenUpper",
+    "field": "strDesc",
+    "en": "A wound on a human upper abdomen.",
+    "zh": "人体上腹部的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundChestLower",
+    "field": "strDesc",
+    "en": "A wound on a human lower chest.",
+    "zh": "人体胸部下侧的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundChestUpper",
+    "field": "strDesc",
+    "en": "A wound on a human upper chest.",
+    "zh": "人体胸部上侧的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundHead",
+    "field": "strDesc",
+    "en": "A wound on a human head.",
+    "zh": "人体头部的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundLegFractureL",
+    "field": "strDesc",
+    "en": "A wound on a human left leg.",
+    "zh": "人体左腿的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundLegFractureR",
+    "field": "strDesc",
+    "en": "A wound on a human right leg.",
+    "zh": "人体右腿的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundLegLowerL",
+    "field": "strDesc",
+    "en": "A wound on a human lower left leg.",
+    "zh": "人体左小腿的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundLegLowerR",
+    "field": "strDesc",
+    "en": "A wound on a human lower right leg.",
+    "zh": "人体右小腿的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundLegUpperL",
+    "field": "strDesc",
+    "en": "A wound on a human upper left leg.",
+    "zh": "人体左大腿的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundLegUpperR",
+    "field": "strDesc",
+    "en": "A wound on a human upper right leg.",
+    "zh": "人体右大腿的伤口。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundRobotMovementUnit",
+    "field": "strDesc",
+    "en": "Damage on a robots movement unit.",
+    "zh": "机器人移动单元受损。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundRobotTorso",
+    "field": "strDesc",
+    "en": "Damage on robots torso.",
+    "zh": "机器人躯干受损。"
+  },
+  {
+    "file": "condowners/condowners_wounds.json",
+    "id": "WoundRobotHead",
+    "field": "strDesc",
+    "en": "Damage on robots head.",
+    "zh": "机器人头部受损。"
+  }
+]

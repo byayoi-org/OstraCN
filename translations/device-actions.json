@@ -1,0 +1,464 @@
+[
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmCO2SwitchRedAllow",
+    "field": "strTitle",
+    "en": "CO2 Alert",
+    "zh": "CO2 浓度警报"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmContaminantsSwitchRedAllow",
+    "field": "strTitle",
+    "en": "Contaminants Alert",
+    "zh": "污染物警报"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmN2SwitchRedAllow",
+    "field": "strTitle",
+    "en": "Low N2 pressure alert",
+    "zh": "N2 气压过低警报"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmO2SwitchRedAllow",
+    "field": "strTitle",
+    "en": "Low O2 pressure alert",
+    "zh": "O2 气压过低警报"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmSmokeSwitchRedAllow",
+    "field": "strTitle",
+    "en": "Smoke Alert",
+    "zh": "烟雾警报"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSLock",
+    "field": "strTitle",
+    "en": "Lock via GUI",
+    "zh": "通过面板上锁"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSUnlock",
+    "field": "strTitle",
+    "en": "Unlock via GUI",
+    "zh": "通过面板解锁"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSFusionReactorCore01DamageSwitch",
+    "field": "strTitle",
+    "en": "May explode or basic damage.",
+    "zh": "可能爆炸或受损"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalCloseStart",
+    "field": "strTitle",
+    "en": "Close",
+    "zh": "关闭"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalOpenStart",
+    "field": "strTitle",
+    "en": "Open",
+    "zh": "打开"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSSwitchSwitchOnAllowTut",
+    "field": "strTitle",
+    "en": "OKLG Chargen Tutorial version",
+    "zh": "OKLG 角色创建教程版"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalCloseStart",
+    "field": "strTooltip",
+    "en": "Closes the door. Warning: atmospheric conditions may vary significantly on the other side!",
+    "zh": "关上舱门。警告！门两侧的气体环境可能相差很大。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalCloseStartAddAuto",
+    "field": "strTooltip",
+    "en": "Closes the door, restarting auto-close if it was previously overridden. Warning: atmospheric conditions may vary significantly on the other side!",
+    "zh": "关上舱门。如果先前暂停了自动关门，该功能将恢复。警告！门两侧的气体环境可能相差很大。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalOpenStart",
+    "field": "strTooltip",
+    "en": "Opens the door. Warning: atmospheric conditions may vary significantly on the other side!",
+    "zh": "打开舱门。警告！门两侧的气体环境可能相差很大。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalOpenStartRemoveAuto",
+    "field": "strTooltip",
+    "en": "Opens the door, temporarily overriding auto-close until manually closed. Warning: atmospheric conditions may vary significantly on the other side!",
+    "zh": "打开舱门，暂停自动关门，直至手动关闭。警告！门两侧的气体环境可能相差很大。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSVentCloseStart",
+    "field": "strTooltip",
+    "en": "Closes [them] to prevent free exchange of gas and pressure between compartments.",
+    "zh": "关闭[them]，隔断舱室间的气流，维持两侧压差。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSVentOpenStart",
+    "field": "strTooltip",
+    "en": "Opens [them] to allow free exchange of gas and pressure between compartments.",
+    "zh": "打开[them]，让舱室间的气体自由流通、气压趋于平衡。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAICargo01OffAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] off.",
+    "zh": "[us]已关闭。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAirPump02Damage",
+    "field": "strDesc",
+    "en": "[us] [is] damaged.",
+    "zh": "[us]受损。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAirPump02Destroy",
+    "field": "strDesc",
+    "en": "[us] [is] destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAirPump02OnAllow",
+    "field": "strDesc",
+    "en": "[us] [powers] up.",
+    "zh": "[us]通电启动。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmCO2SwitchGreenAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] to green.",
+    "zh": "[us]切换为绿色。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmCO2SwitchYellowAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] to yellow.",
+    "zh": "[us]切换为黄色。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmCO2SwitchOnAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] on.",
+    "zh": "[us]已开启。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmCO2SwitchRedAllow",
+    "field": "strDesc",
+    "en": "Warning: Sensor has detected a high concentration of CO2.",
+    "zh": "警告！传感器检测到 CO2 浓度过高。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmContaminantsSwitchRedAllow",
+    "field": "strDesc",
+    "en": "Warning: Sensor has detected unsafe levels of H2SO4 and/or NH3.",
+    "zh": "警告！传感器检测到 H2SO4 或 NH3 浓度超出安全范围。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmN2SwitchRedAllow",
+    "field": "strDesc",
+    "en": "Warning: Sensor has detected N2 pressure below optimal levels.",
+    "zh": "警告！传感器检测到 N2 气压低于理想值。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmO2SwitchRedAllow",
+    "field": "strDesc",
+    "en": "Warning: Sensor has detected O2 pressure below safe levels.",
+    "zh": "警告！传感器检测到 O2 气压低于安全值。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmSmokeSwitchRedAllow",
+    "field": "strDesc",
+    "en": "Warning: Sensor has detected the presence of smoke and/or CO.",
+    "zh": "警告！传感器检测到烟雾或 CO。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmTempSwitchBlueAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] to blue.",
+    "zh": "[us]切换为蓝色。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmTempSwitchRedAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] to red.",
+    "zh": "[us]切换为红色。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAlarmTempSwitchWhiteAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] to white.",
+    "zh": "[us]切换为白色。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSAmmoSpentDefault",
+    "field": "strDesc",
+    "en": "[us] [is] spent.",
+    "zh": "[us]已耗尽。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSArcadeGame01OnAllow",
+    "field": "strDesc",
+    "en": "[us] powers-up.",
+    "zh": "[us]通电启动。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSCanisterO2SmallNormal",
+    "field": "strDesc",
+    "en": "[us] stops injecting.",
+    "zh": "[us]停止注入。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSCrate01LockAllow",
+    "field": "strDesc",
+    "en": "[us] [locks].",
+    "zh": "[us]已上锁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSCrate01UnlockAllow",
+    "field": "strDesc",
+    "en": "[us] [unlocks].",
+    "zh": "[us]已解锁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPlanterMeatProduceHarvest",
+    "field": "strDesc",
+    "en": "[us] produces meat.",
+    "zh": "[us]产出了肉。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDestroyMeatEvolveEye",
+    "field": "strDesc",
+    "en": "[us] evolves.",
+    "zh": "[us]发生了进化。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDestroyCanister",
+    "field": "strDesc",
+    "en": "[us] is destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDockSysAutoCloseAllow",
+    "field": "strDesc",
+    "en": "[us] auto-closes.",
+    "zh": "[us]自动关闭。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDockSysCloseAllow",
+    "field": "strDesc",
+    "en": "[us] [closes].",
+    "zh": "[us]已关闭。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDockSysOpenAllow",
+    "field": "strDesc",
+    "en": "[us] [opens].",
+    "zh": "[us]已打开。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDoor01ClosedOpenDeny",
+    "field": "strDesc",
+    "en": "[us] [doesn't] have power.",
+    "zh": "[us]没有供电。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDoor01ClosedOpenDenyLocked",
+    "field": "strDesc",
+    "en": "[us] [is] locked, and won't open.",
+    "zh": "[us]已上锁，无法打开。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSDoor01OpenedCloseDenyLocked",
+    "field": "strDesc",
+    "en": "[us] [is] locked, and won't close.",
+    "zh": "[us]已上锁，无法关闭。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSLock",
+    "field": "strDesc",
+    "en": "[us] tries to lock [them].",
+    "zh": "[us]试图给[them]上锁。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSUnlock",
+    "field": "strDesc",
+    "en": "[us] tries to unlock [them].",
+    "zh": "[us]试图解锁[them]。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSFloor01Dismantle",
+    "field": "strDesc",
+    "en": "[us] [is] dismantled.",
+    "zh": "[us]已被拆解。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSFusionReactorCore01SwitchBattAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] power bus to battery.",
+    "zh": "[us]将电源母线切换到电池供电。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSFusionReactorCore01SwitchIgnitionAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] on ignition.",
+    "zh": "[us]启动点火。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalCloseStart",
+    "field": "strDesc",
+    "en": "[us] [starts] closing [them].",
+    "zh": "[us]开始关闭[them]。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSPortalOpenStart",
+    "field": "strDesc",
+    "en": "[us] [starts] opening [them].",
+    "zh": "[us]开始打开[them]。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSSensorEM01Damage",
+    "field": "strDesc",
+    "en": "[us] is damaged.",
+    "zh": "[us]受损。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSSensorEM01OffAllow",
+    "field": "strDesc",
+    "en": "[us] switches off.",
+    "zh": "[us]已关闭。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSStrengthTrainer01Standby",
+    "field": "strDesc",
+    "en": "[us] [switches] to standby mode.",
+    "zh": "[us]切换到待机模式。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSSwitch02SwitchOnAllow",
+    "field": "strDesc",
+    "en": "[us] grants service dock access via ship comms hereafter.",
+    "zh": "[us]已开放作业泊位，此后可通过舰船通信申请停靠。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSVent03OffAllow",
+    "field": "strDesc",
+    "en": "[us] [switches] off and closes.",
+    "zh": "[us]断电并关闭。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSVent03OnAllow",
+    "field": "strDesc",
+    "en": "[us] [powers] up and opens.",
+    "zh": "[us]通电并打开。"
+  },
+  {
+    "file": "interactions/interactions_modeswitch.json",
+    "id": "MSCigStub",
+    "field": "strDesc",
+    "en": "[us] [is] reduced to a stub.",
+    "zh": "[us]只剩下烟蒂了。"
+  },
+  {
+    "file": "interactions/interactions_slots.json",
+    "id": "SLOTBodyFoot",
+    "field": "strDesc",
+    "en": "[us] is slotted on [them].",
+    "zh": "[us]已装到[them]上。"
+  },
+  {
+    "file": "interactions/interactions_slots_wield.json",
+    "id": "SLOTWieldGrinder02L",
+    "field": "strDesc",
+    "en": "[them-subj] [is] wielding [us].",
+    "zh": "[them-subj]正手持[us]。"
+  },
+  {
+    "file": "interactions/interactions_slots_wield.json",
+    "id": "UNSLOTWieldCrowbar01L",
+    "field": "strDesc",
+    "en": "[them-subj] [is] no longer wielding [us].",
+    "zh": "[them-subj]收起了[us]。"
+  },
+  {
+    "file": "interactions/interactions_qol.json",
+    "id": "MarkAsScrap",
+    "field": "strDesc",
+    "en": "[us] [marks] [them] as scrap.",
+    "zh": "[us]将[them]标为废料。"
+  },
+  {
+    "file": "interactions/interactions_qol.json",
+    "id": "MarkAsNotScrap",
+    "field": "strDesc",
+    "en": "[us] [unmarks] [them] as scrap.",
+    "zh": "[us]取消了[them]的废料标记。"
+  },
+  {
+    "file": "interactions/interactions_legacy.json",
+    "id": "MSDestroyEVASuit",
+    "field": "strDesc",
+    "en": "[us] [is] damaged.",
+    "zh": "[us]受损。"
+  }
+]

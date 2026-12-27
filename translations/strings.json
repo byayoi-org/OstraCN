@@ -1,0 +1,1267 @@
+[
+  {
+    "key": "GUI_CAREER_CANCEL",
+    "en": "Cancel",
+    "zh": "取消"
+  },
+  {
+    "key": "GUI_CAREER_EVENTS",
+    "en": "<b>Event History:</b>",
+    "zh": "<b>经历回顾：</b>"
+  },
+  {
+    "key": "GUI_CAREER_LABOR_DEPT",
+    "en": " LABOR DEPARTMENT",
+    "zh": " 劳工部"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME",
+    "en": "Work On Self",
+    "zh": "提升自我"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_DESC",
+    "en": "Man, life is dull. You decide to work on yourself.",
+    "zh": "日子真够无聊的。你决定花点时间提升自己。"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_MONEY",
+    "en": "Save Some Money",
+    "zh": "存一些钱"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_RESUME",
+    "en": "Review Resume",
+    "zh": "查看履历"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_SKILLS",
+    "en": "Tweak Skills & Traits",
+    "zh": "调整技能与特质"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_SKILLS_DESC",
+    "en": "As the world around you rages, you spend time cultivating your inner garden.\n\nYou do a deep dive of the Old Earth Archive and find there an infinite wealth of resources to aid your quest to become a better you: psychological journals, religious texts, self-help books, how-to manuals, poetry, novels -- an entire world of self improvement available to anyone with the discipline to achieve it.\n\nIt will take time, but time is something you have. What will you change about yourself?\n\n",
+    "zh": "任凭外面风起云涌，你决定静下心来，好好打磨自己。\n\n你一头扎进旧地球档案馆，发现那里有取之不尽的资源。心理学期刊、宗教典籍、自助读物、实用手册、诗歌、小说……只要能坚持下去，人人都能在这里找到让自己变得更好的办法。\n\n改变需要时间，而你恰好有时间。你想改变自己的哪一点？\n\n"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_TRAITS",
+    "en": "Work On Traits",
+    "zh": "调整特质"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_BIDE_TIME_TRAITS_DESC",
+    "en": "As the world around you rages, you spend time cultivating your inner garden.\n\nYou do a deep dive of the Old Earth Archive and find there an infinite wealth of resources to aid your quest to become a better you: psychological journals, religious texts, self-help books, how-to manuals, poetry, novels -- an entire world of self improvement available to anyone with the discipline to achieve it.\n\nIt will take time, but time is something you have. What will you change about yourself?\n\n",
+    "zh": "任凭外面风起云涌，你决定静下心来，好好打磨自己。\n\n你一头扎进旧地球档案馆，发现那里有取之不尽的资源。心理学期刊、宗教典籍、自助读物、实用手册、诗歌、小说……只要能坚持下去，人人都能在这里找到让自己变得更好的办法。\n\n改变需要时间，而你恰好有时间。你想改变自己的哪一点？\n\n"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_DESC",
+    "en": "Despite your best efforts, your dream of owning your own salvage ship still eludes you. You find yourself wondering if a change of strategy is in order.\n\nHow will you spend the upcoming years?",
+    "zh": "你已经尽了全力，可拥有一艘自己的回收船依然是个遥不可及的梦。你不禁开始琢磨，是不是该换个办法了。\n\n接下来的几年，你打算怎么过？"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_LIVE_FAST",
+    "en": "Live Life & Gain Experience",
+    "zh": "体验生活，积累阅历"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_SEEK_SHIP",
+    "en": "Seek Ship & End Career",
+    "zh": "选购飞船，结束生涯"
+  },
+  {
+    "key": "GUI_CAREER_NEXT_STEPS_TITLE",
+    "en": "Next Steps",
+    "zh": "下一步"
+  },
+  {
+    "key": "GUI_CAREER_OK",
+    "en": "OK",
+    "zh": "确定"
+  },
+  {
+    "key": "GUI_CAREER_RESUME_EVENT_1",
+    "en": "\n\n<b>Age:</b> ",
+    "zh": "\n\n<b>年龄：</b> "
+  },
+  {
+    "key": "GUI_CAREER_RESUME_EVENT_2",
+    "en": ", <b>Career:</b> ",
+    "zh": "，<b>职业：</b> "
+  },
+  {
+    "key": "GUI_CAREER_RESUME_EVENT_EARLY",
+    "en": "Early Life",
+    "zh": "早年经历"
+  },
+  {
+    "key": "GUI_CAREER_RESUME_SKILLS",
+    "en": "<b>Skills:</b> ",
+    "zh": "<b>技能：</b> "
+  },
+  {
+    "key": "GUI_CAREER_RESUME_TITLE",
+    "en": "Review Resume",
+    "zh": "查看履历"
+  },
+  {
+    "key": "GUI_CAREER_RESUME_TRAITS",
+    "en": "<b>Traits:</b> ",
+    "zh": "<b>特质：</b> "
+  },
+  {
+    "key": "GUI_CAREER_RESUME_WORK_SELF",
+    "en": "Worked On Self: ",
+    "zh": "自我提升："
+  },
+  {
+    "key": "GUI_CAREER_RESUME_WORK_SELF_REMOVE",
+    "en": "Removed ",
+    "zh": "已移除"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_AGE",
+    "en": "<b>Age:</b> ",
+    "zh": "<b>年龄：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_ANTI",
+    "en": "<b>Can be blocked by opposite:</b> ",
+    "zh": "<b>互斥特质：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_CAREER_CHANGE",
+    "en": "<b>Career Change:</b> ",
+    "zh": "<b>新职业：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_CAREER_CONT",
+    "en": "<b>Career Cont'd:</b> ",
+    "zh": "<b>职业不变：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_COST_1",
+    "en": "<b>Cost:</b> ",
+    "zh": "<b>耗时：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_COST_2",
+    "en": " year(s)",
+    "zh": " 年"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_HOMEWORLD",
+    "en": "<b>Homeworld:</b> ",
+    "zh": "<b>故乡：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_LIVE_FAST",
+    "en": "Spend the year living your life and looking for opportunities.\n\nOpportunities will change your traits, skills, and cash depending on your choices, and are the only way to gain relationships and starting items during character creation.\n\n<b>Cost:</b> 1 year",
+    "zh": "花一年时间体验生活，寻找机遇。\n\n你在机遇中的选择会影响特质、技能和现金。创建角色时，只有这样才能结识他人并获得初始物品。\n\n<b>耗时：</b>1 年"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_NAME",
+    "en": "<b>Name:</b> ",
+    "zh": "<b>姓名：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_NET_WORTH",
+    "en": "<b>Net Worth:</b> $",
+    "zh": "<b>净资产：</b> $"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_NOTABLE_CONTACTS",
+    "en": "<b>Notable Contacts:</b> ",
+    "zh": "<b>重要人脉：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_NOTABLE_CONTACTS_FROM",
+    "en": " from ",
+    "zh": "，来自"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_NOTABLE_CONTACTS_NEW",
+    "en": "New ",
+    "zh": "新结识："
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_PROCEED_LAUNCH",
+    "en": "Proceed to Launch Area.",
+    "zh": "前往出发区。"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_REVIEW_RESUME",
+    "en": "View a summary of your choices so far.",
+    "zh": "回顾你目前的生涯经历。"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_REWARDS",
+    "en": "<b>Rewards:</b> $",
+    "zh": "<b>收益：</b> $"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_SAVE_MONEY",
+    "en": "Tighten your belt and focus on work to pocket some guaranteed cash, at the expense of all else.\n\n<b>Cost:</b> 1 year",
+    "zh": "省吃俭用，专心工作。这一年你肯定能攒下一笔钱。\n\n<b>耗时：</b>1 年"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_SEEK_SHIP",
+    "en": "See if any affordable ships are available on the market.\n\nSelecting a ship ends career history.\n\n<b>Cost:</b> 1 year",
+    "zh": "去市场看看有没有买得起的飞船。\n\n一旦选好飞船，生涯阶段就会结束。\n\n<b>耗时：</b>1 年"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_SHIP_ACQUIRED_1",
+    "en": "Ship ",
+    "zh": "飞船“"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_SHIP_ACQUIRED_2",
+    "en": " acquired. Career ended.",
+    "zh": "”已到手。生涯阶段结束。"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_SKILLS_TRAITS",
+    "en": "<b>Skills & Attributes:</b> ",
+    "zh": "<b>技能与特质：</b> "
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_SKILLS_TRAITS_NONE",
+    "en": "None\n",
+    "zh": "无\n"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_WORK_ON_SKILLS",
+    "en": "Invest time mastering useful skills or changing personal traits. Typically used toward the end of career to fine-tune details.\n\n<b>Cost:</b> 1-3 years each (Note that aging will impact your traits as well.)",
+    "zh": "学习实用技能，或改变个人特质。你可以在生涯阶段结束前，利用这段时间做最后调整。\n\n<b>耗时：</b>每项 1 至 3 年。年龄增长也会影响特质。"
+  },
+  {
+    "key": "GUI_CAREER_SIDEBAR_WORK_ON_TRAITS",
+    "en": "Lie low to invest time in changing your personality or physical traits, either adding or removing one trait.\n\n<b>Cost:</b> 1-3 years each (Note that aging will impact your traits as well.)",
+    "zh": "暂时淡出社交，花时间调整性格或体质。每次可以增加或移除一项特质。\n\n<b>耗时：</b>每项 1 至 3 年。年龄增长也会影响特质。"
+  },
+  {
+    "key": "GUI_CAREER_SPECIAL_EVENTS_TITLE_AGE",
+    "en": "       Age: ",
+    "zh": "       年龄："
+  },
+  {
+    "key": "GUI_CAREER_SPECIAL_EVENTS_TITLE_FUNDS",
+    "en": "       Net Worth: $",
+    "zh": "       净资产：$"
+  },
+  {
+    "key": "GUI_BODY_ERROR_SAME_NAME1",
+    "en": "Error: The name: ",
+    "zh": "错误：名字“"
+  },
+  {
+    "key": "GUI_BODY_ERROR_SAME_NAME2",
+    "en": " is taken.",
+    "zh": "”已有人使用。"
+  },
+  {
+    "key": "GUI_BODY_INFO_PRONOUN_BODY",
+    "en": "This will determine which pronouns get displayed when you are referred to in the message log. (Can be changed later.)",
+    "zh": "决定消息日志用什么代词称呼你。以后可以更改。"
+  },
+  {
+    "key": "GUI_BODY_INFO_PRONOUN_TITLE",
+    "en": "Pronoun Choice",
+    "zh": "选择人称代词"
+  },
+  {
+    "key": "GUI_BODY_INFO_SEEKING_BODY",
+    "en": "With whom will your character flirt, if anyone? Note: This controls character behavior during AUTOTASK mode. (Can be changed later.)",
+    "zh": "角色会和哪些人调情，还是谁都不选？此设置影响自动任务模式下的行为，以后可以更改。"
+  },
+  {
+    "key": "GUI_BODY_INFO_SEEKING_TITLE",
+    "en": "Flirting Choice",
+    "zh": "调情偏好"
+  },
+  {
+    "key": "GUI_LAUNCH_CONFIRM",
+    "en": "<color=#FFCC00>WARNING:</color> Pressing \"LAUNCH\" will end character creation",
+    "zh": "<color=#FFCC00>警告：</color>点击“出发”（LAUNCH）即结束角色创建。"
+  },
+  {
+    "key": "GUI_LAUNCH_NO_SHIP",
+    "en": "You have not yet selected a ship in the career kiosk.\n\n<color=#FFCC00>You must select your starting ship before launch.</color>\n\nUse \"CANCEL\"",
+    "zh": "你还没有在职业终端选好飞船。\n\n<color=#FFCC00>出发前必须选定初始飞船。</color>\n\n请点击“取消”。"
+  },
+  {
+    "key": "GUI_LAUNCH_UNBALANCED",
+    "en": "Your character traits are not yet balanced.\n\n<color=#FFCC00>Use the self-care kiosk to balance your traits before launch.</color>\n\nUse \"CANCEL\"",
+    "zh": "你的角色特质尚未平衡。\n\n<color=#FFCC00>请先在自我调理终端平衡特质，再出发。</color>\n\n请点击“取消”。"
+  },
+  {
+    "key": "GUI_INV_NO_CLOSE",
+    "en": "Cannot close inventory while item attached to cursor.",
+    "zh": "手里还拿着物品，无法关闭物品栏。"
+  },
+  {
+    "key": "GUI_INV_NO_CYCLE",
+    "en": "Cannot change characters while item attached to cursor.",
+    "zh": "手里还拿着物品，无法切换角色。"
+  },
+  {
+    "key": "GUI_INV_NO_FIT",
+    "en": "Cannot place item here.",
+    "zh": "这里放不下这件物品。"
+  },
+  {
+    "key": "GUI_INV_NO_UNDO",
+    "en": "Cannot undo trash while item attached to cursor.",
+    "zh": "请先放下手里的物品，再撤销丢弃。"
+  },
+  {
+    "key": "GUI_INV_OPEN_ALL_TITLE",
+    "en": "Open All",
+    "zh": "全部打开"
+  },
+  {
+    "key": "GUI_INV_OPEN_ALL",
+    "en": "Pressing will open all containers. \n(Hold ␞Pan camera faster␞ to open all nested).",
+    "zh": "点击打开所有容器。\n（按住 ␞Pan camera faster␞ 可同时打开里面的容器。）"
+  },
+  {
+    "key": "GUI_INV_PIN",
+    "en": "Pressing will unpin the Window to auto-arrange itself",
+    "zh": "点击取消固定，让窗口自动排列。"
+  },
+  {
+    "key": "GUI_INV_PIN_TITLE",
+    "en": "[Pin]/Unpin",
+    "zh": "[固定]／取消固定"
+  },
+  {
+    "key": "GUI_INV_PIN_TITLE_UNPIN",
+    "en": "Pin/[Unpin]",
+    "zh": "固定／[取消固定]"
+  },
+  {
+    "key": "GUI_INV_PIN_UNPIN",
+    "en": "Pressing will pin the Window to a fixed screen position",
+    "zh": "点击将窗口固定在屏幕上。"
+  },
+  {
+    "key": "GUI_INV_SLOT_BLOCKED_0",
+    "en": "Cannot slot in ",
+    "zh": "无法装入"
+  },
+  {
+    "key": "GUI_INV_SLOT_BLOCKED_1",
+    "en": ". Blocked by items: ",
+    "zh": "。被以下物品挡住："
+  },
+  {
+    "key": "GUI_INV_SLOT_BLOCKED_2",
+    "en": ".",
+    "zh": "。"
+  },
+  {
+    "key": "GUI_INV_TRASH_UNDO",
+    "en": "Undo Trash...",
+    "zh": "撤销丢弃……"
+  },
+  {
+    "key": "GUI_INV_WOUND_FRAC",
+    "en": "Fractured bone. (Slower to heal without a splint.)",
+    "zh": "骨折。没有夹板固定，愈合较慢。"
+  },
+  {
+    "key": "GUI_INV_WOUND_FRAC_SPLINT",
+    "en": "Fractured bone. (Splint is aiding healing.)",
+    "zh": "骨折。夹板固定有助于愈合。"
+  },
+  {
+    "key": "GUI_INV_WOUND_GRAV",
+    "en": "Reduced healing due to microgravity.",
+    "zh": "微重力使伤口愈合变慢。"
+  },
+  {
+    "key": "GUI_INV_WOUND_PAIN_NEG",
+    "en": "Pain: Negligible",
+    "zh": "疼痛：几乎没有"
+  },
+  {
+    "key": "GUI_AUTO_PAUSE_BODY",
+    "en": "When enabled, will automatically pause the game if the player is spoken to or attacked.",
+    "zh": "开启后，有人向你搭话或发动攻击时，游戏会自动暂停。"
+  },
+  {
+    "key": "GUI_AUTO_PAUSE_TITLE",
+    "en": "Auto Pause",
+    "zh": "自动暂停"
+  },
+  {
+    "key": "GUI_AUTO_TASKS_BODY",
+    "en": "When enabled, will automatically assign tasks without player input.",
+    "zh": "开启后，角色会自行分配任务，无需你下达指令。"
+  },
+  {
+    "key": "GUI_AUTO_TASKS_TITLE",
+    "en": "AI Behaviour",
+    "zh": "AI 行为"
+  },
+  {
+    "key": "GUI_AUTO_WALLET_BODY",
+    "en": "Will display the player's finances.",
+    "zh": "查看你的财务状况。"
+  },
+  {
+    "key": "GUI_AUTO_WALLET_TITLE",
+    "en": "Player Finances",
+    "zh": "个人财务"
+  },
+  {
+    "key": "GUI_STAT_ACHIEVEMENT",
+    "en": "Achievement",
+    "zh": "成就感"
+  },
+  {
+    "key": "GUI_STAT_ALTRUISM",
+    "en": "Altruism",
+    "zh": "利他心"
+  },
+  {
+    "key": "GUI_STAT_ATMO_PRESSURE",
+    "en": "Gas Pressure",
+    "zh": "气压"
+  },
+  {
+    "key": "GUI_STAT_ATMO_TEMP",
+    "en": "Gas Temperature",
+    "zh": "气温"
+  },
+  {
+    "key": "GUI_STAT_AUTONOMY",
+    "en": "Autonomy",
+    "zh": "自主性"
+  },
+  {
+    "key": "GUI_STAT_BODY_TEMP",
+    "en": "Body Temperature",
+    "zh": "体温"
+  },
+  {
+    "key": "GUI_STAT_CONTACT",
+    "en": "Contact",
+    "zh": "社交"
+  },
+  {
+    "key": "GUI_STAT_DEFECATE",
+    "en": "Bowels",
+    "zh": "排便需求"
+  },
+  {
+    "key": "GUI_STAT_ENCUMBERANCE",
+    "en": "Encumbrance",
+    "zh": "负重"
+  },
+  {
+    "key": "GUI_STAT_ESTEEM",
+    "en": "Esteem",
+    "zh": "受尊重感"
+  },
+  {
+    "key": "GUI_STAT_FAMILY",
+    "en": "Family",
+    "zh": "家庭归属"
+  },
+  {
+    "key": "GUI_STAT_FATIGUE",
+    "en": "Fatigue",
+    "zh": "疲劳"
+  },
+  {
+    "key": "GUI_STAT_HUNGER",
+    "en": "Satiety",
+    "zh": "饱腹度"
+  },
+  {
+    "key": "GUI_STAT_HUNGER2",
+    "en": "Nourishment",
+    "zh": "营养"
+  },
+  {
+    "key": "GUI_STAT_HYDRATION",
+    "en": "Hydration",
+    "zh": "水分"
+  },
+  {
+    "key": "GUI_STAT_HYGIENE",
+    "en": "Hygiene",
+    "zh": "卫生"
+  },
+  {
+    "key": "GUI_STAT_INTIMACY",
+    "en": "Intimacy",
+    "zh": "亲密感"
+  },
+  {
+    "key": "GUI_STAT_MEANING",
+    "en": "Meaning",
+    "zh": "意义感"
+  },
+  {
+    "key": "GUI_STAT_NONE",
+    "en": "Status Normal",
+    "zh": "状态正常"
+  },
+  {
+    "key": "GUI_STAT_PAIN",
+    "en": "Pain",
+    "zh": "疼痛"
+  },
+  {
+    "key": "GUI_STAT_PRIVACY",
+    "en": "Privacy",
+    "zh": "隐私"
+  },
+  {
+    "key": "GUI_STAT_SECURITY",
+    "en": "Security",
+    "zh": "安全感"
+  },
+  {
+    "key": "GUI_STAT_SELFRESPECT",
+    "en": "Self Respect",
+    "zh": "自尊"
+  },
+  {
+    "key": "GUI_STAT_SLEEP",
+    "en": "Sleep",
+    "zh": "睡眠"
+  },
+  {
+    "key": "GUI_STAT_TOGGLE_BODY",
+    "en": "Toggles between status bar modes",
+    "zh": "切换状态栏显示模式"
+  },
+  {
+    "key": "GUI_STAT_TOGGLE_TITLE",
+    "en": "Toggle Stats",
+    "zh": "切换状态"
+  },
+  {
+    "key": "GUI_TIME_FF_BODY",
+    "en": "Doubles current game speed",
+    "zh": "游戏速度加倍"
+  },
+  {
+    "key": "GUI_TIME_FF_TITLE",
+    "en": "Fast Forward",
+    "zh": "快进"
+  },
+  {
+    "key": "GUI_TIME_HALF_BODY",
+    "en": "Halves current game speed",
+    "zh": "游戏速度减半"
+  },
+  {
+    "key": "GUI_TIME_HALF_TITLE",
+    "en": "Slow Down",
+    "zh": "减速"
+  },
+  {
+    "key": "GUI_TIME_PAUSE_BODY",
+    "en": "Freezes game time",
+    "zh": "暂停游戏时间"
+  },
+  {
+    "key": "GUI_TIME_PAUSE_TITLE",
+    "en": "Pause",
+    "zh": "暂停"
+  },
+  {
+    "key": "GUI_TIME_PLAY_BODY",
+    "en": "Resumes from pause, or plays game back at 1x",
+    "zh": "解除暂停，或恢复到 1 倍速"
+  },
+  {
+    "key": "GUI_TIME_PLAY_TITLE",
+    "en": "Play",
+    "zh": "继续"
+  },
+  {
+    "key": "GUI_TIME_SFF_BODY",
+    "en": "Allows larger time skips",
+    "zh": "允许一次跳过更长时间"
+  },
+  {
+    "key": "GUI_TIME_SFF_TITLE",
+    "en": "Super Fast Forward",
+    "zh": "超级快进"
+  },
+  {
+    "key": "GUI_CREW_BAR_AUTOPAUSE",
+    "en": "AUTOPAUSE",
+    "zh": "自动暂停"
+  },
+  {
+    "key": "GUI_CREW_BAR_AUTOTASK",
+    "en": "AUTOTASK",
+    "zh": "自动任务"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcAchievement05",
+    "en": "\n\n<size=85%><color=yellow>Improve by successfully completing work and productivity tasks</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：顺利完成工作和生产任务</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcAltruism05",
+    "en": "\n\n<size=85%><color=yellow>Improve by being kind to others, or having other be unkind to you</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：善待他人，或遭他人苛待</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcAutonomy05",
+    "en": "\n\n<size=85%><color=yellow>Improve by asserting your independence, and being on AUTOTASK</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：坚持独立自主，或开启自动任务</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcContact05",
+    "en": "\n\n<size=85%><color=yellow>Improve by socializing with others</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：与他人交往</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcEsteem05",
+    "en": "\n\n<size=85%><color=yellow>Improve by impressive or respectable activity</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：做出让人佩服或尊敬的事</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcFamily05",
+    "en": "\n\n<size=85%><color=yellow>Improve by experiencing belonging with others</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：与他人相处时获得归属感</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcIntimacy05",
+    "en": "\n\n<size=85%><color=yellow>Improve by spending quality time with NPCs</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：与其他角色共度美好时光</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcMeaning05",
+    "en": "\n\n<size=85%><color=yellow>Improve by experiencing beauty and moments of joy and purpose</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：欣赏美好事物，感受快乐和人生目标</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcPrivacy05",
+    "en": "\n\n<size=85%><color=yellow>Improve by spending time away from social interactions</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：暂别社交，独处一阵</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcSecurity05",
+    "en": "\n\n<size=85%><color=yellow>Improve by avoiding danger, sitting and sleeping, wielding weapons, and succeeding in aggressive activity</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：远离危险、坐下休息、睡觉、手持武器或在冲突中取胜</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_BONUS_DcSelfRespect05",
+    "en": "\n\n<size=85%><color=yellow>Improve by self-care and standing up for yourself</color></size>",
+    "zh": "\n\n<size=85%><color=yellow>改善方法：照顾自己，维护自身权益</color></size>"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_STATUSUNAVAILABLE",
+    "en": "Status is not available",
+    "zh": "无法查看状态"
+  },
+  {
+    "key": "GUI_CREW_BAR_PHYSIO_UNKNOWN",
+    "en": "Unknown",
+    "zh": "未知"
+  },
+  {
+    "key": "GUI_CREW_BAR_SHIFT",
+    "en": "SHIFT",
+    "zh": "班次"
+  },
+  {
+    "key": "GUI_CREW_BAR_TOGGLE_CREW",
+    "en": "CREW",
+    "zh": "船员"
+  },
+  {
+    "key": "GUI_CREW_BAR_TOGGLE_STATS",
+    "en": "STATS",
+    "zh": "状态"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_CURRENTOBJECTIVE_BODY",
+    "en": "Jump to current active objective.",
+    "zh": "跳到当前目标。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_CURRENTOBJECTIVE_TITLE",
+    "en": "Current",
+    "zh": "当前目标"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_HIDEHIERARCHY_BODY",
+    "en": "Hide hierarchy list.",
+    "zh": "隐藏章节目录。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_HIDEHIERARCHY_TITLE",
+    "en": "Hide List",
+    "zh": "隐藏目录"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_HOME_BODY",
+    "en": "Return to Home screen.",
+    "zh": "返回首页。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_HOME_TITLE",
+    "en": "Home",
+    "zh": "首页"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_IN_BODY",
+    "en": "Navigate into this chapter.",
+    "zh": "进入本章。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_IN_TITLE",
+    "en": "In",
+    "zh": "进入"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_LOOKUPLEFT_BODY",
+    "en": "Go back one page.",
+    "zh": "翻到上一页。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_LOOKUPLEFT_TITLE",
+    "en": "Previous Page",
+    "zh": "上一页"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_LOOKUPRIGHT_BODY",
+    "en": "Proceed to next page.",
+    "zh": "翻到下一页。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_LOOKUPRIGHT_TITLE",
+    "en": "Next Page",
+    "zh": "下一页"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_MUTETUTORIALS_BODY",
+    "en": "Open muting controls.",
+    "zh": "打开静音设置。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_MUTETUTORIALS_TITLE",
+    "en": "Mute",
+    "zh": "静音"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_NEXT_BODY",
+    "en": "Jump to next chapter.",
+    "zh": "跳到下一章。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_NEXT_TITLE",
+    "en": "Next Chapter",
+    "zh": "下一章"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_OUT_BODY",
+    "en": "Navigate out to top of this chapter.",
+    "zh": "返回本章开头。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_OUT_TITLE",
+    "en": "Out",
+    "zh": "返回上层"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_PREVIOUS_BODY",
+    "en": "Jump to previous chapter.",
+    "zh": "跳到上一章。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_PREVIOUS_TITLE",
+    "en": "Previous Chapter",
+    "zh": "上一章"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_RESIZE_BODY",
+    "en": "Resize this window.",
+    "zh": "调整窗口大小。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_RESIZE_TITLE",
+    "en": "Resize",
+    "zh": "调整大小"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_SHOWHIERARCHY_BODY",
+    "en": "Show hierarchy list.",
+    "zh": "显示章节目录。"
+  },
+  {
+    "key": "GUI_OSTRAKA_BTN_SHOWHIERARCHY_TITLE",
+    "en": "Show List",
+    "zh": "显示目录"
+  },
+  {
+    "key": "GUI_ROSTER_CREWMEMBERNAME",
+    "en": "Crewmember's name",
+    "zh": "船员姓名"
+  },
+  {
+    "key": "GUI_ROSTER_CREWMEMBERNAME_TITLE",
+    "en": "Crewmember",
+    "zh": "船员"
+  },
+  {
+    "key": "GUI_ROSTER_DISEMBARK",
+    "en": "Toggle permission to disembark the ship",
+    "zh": "允许或禁止船员离船"
+  },
+  {
+    "key": "GUI_ROSTER_DISEMBARK_TITLE",
+    "en": "Disembark Permission",
+    "zh": "离船权限"
+  },
+  {
+    "key": "GUI_ROSTER_DUTIES",
+    "en": "Open Duties UI to set task priorities per crewmember",
+    "zh": "打开职责界面，设置每位船员的任务优先级。"
+  },
+  {
+    "key": "GUI_ROSTER_DUTIES_TITLE",
+    "en": "Duties App",
+    "zh": "职责应用"
+  },
+  {
+    "key": "GUI_ROSTER_HOURLYSTATUS",
+    "en": "Assigned shift per hour: (Untime must be free)",
+    "zh": "按小时安排班次（非工作时段 Untime 必须留空）"
+  },
+  {
+    "key": "GUI_ROSTER_HOURLYSTATUS_TITLE",
+    "en": "Shift",
+    "zh": "班次"
+  },
+  {
+    "key": "GUI_ROSTER_IDLE",
+    "en": "Notification if this character currently has claimed no work tasks",
+    "zh": "该角色尚未认领工作时发出通知。"
+  },
+  {
+    "key": "GUI_ROSTER_OPENAIRLOCKS",
+    "en": "Toggle permission to open doors with low pressure on the other side while on AUTOTASK (Characters can still open any door while under manual control)",
+    "zh": "允许或禁止角色在自动任务模式下打开另一侧气压过低的门。手动控制时仍可打开任何门。"
+  },
+  {
+    "key": "GUI_ROSTER_OPENAIRLOCKS_TITLE",
+    "en": "Airlock Permission",
+    "zh": "气闸舱权限"
+  },
+  {
+    "key": "GUI_ROSTER_REPAIRPARTS",
+    "en": "Toggle permission to restore worn ship parts or repair damaged parts (while on AUTOTASK, during WORK shift hours, with required tools)",
+    "zh": "允许或禁止船员翻新磨损部件或维修损坏部件。需要在工作班次开启自动任务，并备齐工具。"
+  },
+  {
+    "key": "GUI_ROSTER_REPAIRPARTS_TITLE",
+    "en": "Repair Permission",
+    "zh": "维修权限"
+  },
+  {
+    "key": "GUI_ROSTER_SHIFTFREE",
+    "en": "Character will focus on actions that meet physiological needs or improve attitude (will not accept work tasks or orders)",
+    "zh": "角色会优先满足生理需求或改善心情，不接受工作任务或命令。"
+  },
+  {
+    "key": "GUI_ROSTER_SHIFTFREE_TITLE",
+    "en": "Shift Free",
+    "zh": "自由活动"
+  },
+  {
+    "key": "GUI_ROSTER_SHIFTSLEEP",
+    "en": "Character gains full benefits from sleeping, though may pursue free time activities",
+    "zh": "睡觉时获得完整的休息效果，也可能安排自由活动。"
+  },
+  {
+    "key": "GUI_ROSTER_SHIFTSLEEP_TITLE",
+    "en": "Shift Sleep",
+    "zh": "睡眠"
+  },
+  {
+    "key": "GUI_ROSTER_SHIFTWORK",
+    "en": "Character will focus on assigned work tasks or repair and restore damaged or worn items on an owned ship (if permission is toggled)",
+    "zh": "角色会优先处理分配的任务。有权限时，还会维修或翻新己方飞船上损坏或磨损的物品。"
+  },
+  {
+    "key": "GUI_ROSTER_SHIFTWORK_TITLE",
+    "en": "Shift Work",
+    "zh": "工作"
+  },
+  {
+    "key": "GUI_ROSTER_UNTIME_WARN",
+    "en": "Warning: You cannot schedule workers during Untime.",
+    "zh": "警告：非工作时段（Untime）不能排班。"
+  },
+  {
+    "key": "GUI_DOCKING_MANEUVER_CLAMPS",
+    "en": "Engage or disengage docking clamps (while within 10m)",
+    "zh": "在 10 米以内接合或松开对接夹。"
+  },
+  {
+    "key": "GUI_DOCKING_MANEUVER_CLAMPS_TITLE",
+    "en": "Docking clamps",
+    "zh": "对接夹"
+  },
+  {
+    "key": "GUI_DOCKING_SCREEN",
+    "en": "When docking, align target's ring with yours. When operating comms, recent messages display here",
+    "zh": "对接时，让目标的对接环与本船的环重合。使用通信功能时，这里会显示最近的消息。"
+  },
+  {
+    "key": "GUI_DOCKING_SCREEN_TITLE",
+    "en": "Display Screen",
+    "zh": "显示屏"
+  },
+  {
+    "key": "GUI_DOCKING_SWITCHTONAV",
+    "en": "Switch to Nav Controls UI",
+    "zh": "切换到导航操作界面。"
+  },
+  {
+    "key": "GUI_DOCKING_SWITCHTONAV_TITLE",
+    "en": "To Nav UI",
+    "zh": "前往导航界面"
+  },
+  {
+    "key": "GUI_HUD_DATETIME",
+    "en": "Date and Time in Coordinated Universal Time (UTC)",
+    "zh": "以协调世界时（UTC）显示日期和时间。"
+  },
+  {
+    "key": "GUI_HUD_DATETIME_TITLE",
+    "en": "Date/Time",
+    "zh": "日期与时间"
+  },
+  {
+    "key": "GUI_HUD_DEBUG_CONSOLE",
+    "en": "Debug Console: Click for more debug info and console. \nOrange = warning, \nRed = bug/error. \n(hotkey ␞Toggle Debug Console␞)",
+    "zh": "点击打开调试控制台，查看更多调试信息。\n橙色表示警告，\n红色表示故障或错误。\n（快捷键 ␞Toggle Debug Console␞）"
+  },
+  {
+    "key": "GUI_HUD_DEBUG_CONSOLE_TITLE",
+    "en": "Debug Console",
+    "zh": "调试控制台"
+  },
+  {
+    "key": "GUI_HUD_LOG",
+    "en": "Recent log events involving or noticeable to the selected character. Click and drag or use scrollwheel to scroll.",
+    "zh": "记录所选角色近期亲历或留意到的事件。按住并拖动，或用滚轮翻看。"
+  },
+  {
+    "key": "GUI_HUD_LOG_TITLE",
+    "en": "Event Log",
+    "zh": "事件日志"
+  },
+  {
+    "key": "GUI_HUD_MTT",
+    "en": "Detail information about selected item",
+    "zh": "查看所选物品的详细信息。"
+  },
+  {
+    "key": "GUI_HUD_MTT_SELECTED_PORTRAIT",
+    "en": "This item is selected. Click with LMB to hide tooltip.",
+    "zh": "已选中此物品。点击鼠标左键隐藏提示。"
+  },
+  {
+    "key": "GUI_HUD_MTT_SELECTED_PORTRAIT_TITLE",
+    "en": "Selected Item",
+    "zh": "已选物品"
+  },
+  {
+    "key": "GUI_HUD_MTT_TITLE",
+    "en": "MTT Info Panel",
+    "zh": "详情面板（MTT）"
+  },
+  {
+    "key": "GUI_HUD_MTT_UNSELECTED_PORTRAIT",
+    "en": "This item is in the same tile as the selected item. LMB a portrait to select it, or repeat RMB on the same tile to cycle through selecting lower items on the tile.",
+    "zh": "这件物品与已选物品在同一格。左键点击图标选中，也可以反复右键点击同一格，依次选中下层的物品。"
+  },
+  {
+    "key": "GUI_HUD_MTT_UNSELECTED_PORTRAIT_TITLE",
+    "en": "Unselected Item",
+    "zh": "未选物品"
+  },
+  {
+    "key": "GUI_HUD_OSTRAKA",
+    "en": "Click to open Ostraka, a collection of help and tutorial pages.",
+    "zh": "点击打开《陶片》，查阅帮助与教程。"
+  },
+  {
+    "key": "GUI_HUD_OSTRAKA_TITLE",
+    "en": "Help & Tutorial",
+    "zh": "帮助与教程"
+  },
+  {
+    "key": "GUI_HUD_PORTRAIT",
+    "en": "Active character's face expression indicates status. \n␞Click␞ to open INVENTORY (hotkey ␞Player Inventory␞). \n␞RightClick␞ to select and open MEGA TOOLTIP.",
+    "zh": "当前角色的表情反映其状态。\n用 ␞Click␞ 打开物品栏（快捷键 ␞Player Inventory␞）。\n用 ␞RightClick␞ 选中角色并查看详细信息。"
+  },
+  {
+    "key": "GUI_HUD_PORTRAIT_TITLE",
+    "en": "Active Character",
+    "zh": "当前角色"
+  },
+  {
+    "key": "GUI_HUD_QAB_ALL",
+    "en": "Shows all available actions in the Quick Action Bar",
+    "zh": "在快捷操作栏显示所有可用操作。"
+  },
+  {
+    "key": "GUI_HUD_QAB_ALL_TITLE",
+    "en": "Show all",
+    "zh": "显示全部"
+  },
+  {
+    "key": "GUI_HUD_QAB_EXPAND",
+    "en": "Expand/Collapse the Quick Action Bar",
+    "zh": "展开或收起快捷操作栏。"
+  },
+  {
+    "key": "GUI_HUD_QAB_EXPAND_TITLE",
+    "en": "Expand/Collapse",
+    "zh": "展开／收起"
+  },
+  {
+    "key": "GUI_HUD_QAB_FIGHT",
+    "en": "Show only Fight actions in the Quick Action Bar",
+    "zh": "快捷操作栏只显示战斗操作。"
+  },
+  {
+    "key": "GUI_HUD_QAB_FIGHT_TITLE",
+    "en": "Fight Filter",
+    "zh": "筛选战斗"
+  },
+  {
+    "key": "GUI_HUD_QAB_PIN",
+    "en": "Pressing will align the Quick Action Bar to the item in the world",
+    "zh": "点击让快捷操作栏跟随场景中的物品。"
+  },
+  {
+    "key": "GUI_HUD_QAB_PIN_TITLE",
+    "en": "[Pin]/Unpin",
+    "zh": "[固定]／取消固定"
+  },
+  {
+    "key": "GUI_HUD_QAB_PIN_TITLE_UNPIN",
+    "en": "Pin/[Unpin]",
+    "zh": "固定／[取消固定]"
+  },
+  {
+    "key": "GUI_HUD_QAB_PIN_UNPIN",
+    "en": "Pressing will pin the Quick Action Bar to a fixed screen position",
+    "zh": "点击将快捷操作栏固定在屏幕上。"
+  },
+  {
+    "key": "GUI_HUD_QAB_RESET",
+    "en": "Reloads all items in the Quick Action Bar ",
+    "zh": "重新加载快捷操作栏中的所有选项。"
+  },
+  {
+    "key": "GUI_HUD_QAB_RESET_TITLE",
+    "en": "Refresh",
+    "zh": "刷新"
+  },
+  {
+    "key": "GUI_HUD_QAB_TALK",
+    "en": "Show only Talk actions in the Quick Action Bar",
+    "zh": "快捷操作栏只显示交谈操作。"
+  },
+  {
+    "key": "GUI_HUD_QAB_TALK_TITLE",
+    "en": "Talk Filter",
+    "zh": "筛选交谈"
+  },
+  {
+    "key": "GUI_HUD_QAB_USE",
+    "en": "Show only Use actions in the Quick Action Bar",
+    "zh": "快捷操作栏只显示使用操作。"
+  },
+  {
+    "key": "GUI_HUD_QAB_USE_TITLE",
+    "en": "Use Filter",
+    "zh": "筛选使用"
+  },
+  {
+    "key": "GUI_HUD_QAB_WORK",
+    "en": "Show only Work actions in the Quick Action Bar",
+    "zh": "快捷操作栏只显示工作操作。"
+  },
+  {
+    "key": "GUI_HUD_QAB_WORK_TITLE",
+    "en": "Work Filter",
+    "zh": "筛选工作"
+  },
+  {
+    "key": "GUI_HUD_SHIFT",
+    "en": "Progress through 6-hour shifts. Mortgage payments are due each shift",
+    "zh": "显示当前班次进度。每班 6 小时，每班需偿还一次贷款。"
+  },
+  {
+    "key": "GUI_HUD_SHIFT_TITLE",
+    "en": "Shift",
+    "zh": "班次"
+  },
+  {
+    "key": "GUI_HUD_TIMEMULTIPLIER",
+    "en": "Current game speed time multiplier",
+    "zh": "当前游戏时间的流逝倍率。"
+  },
+  {
+    "key": "GUI_HUD_TIMEMULTIPLIER_TITLE",
+    "en": "Game Speed Speed",
+    "zh": "游戏速度"
+  },
+  {
+    "key": "GUI_LOCK_HACK_BTN",
+    "en": "USE PDA TO HACK PIN CODE",
+    "zh": "用 PDA 破解密码"
+  },
+  {
+    "key": "GUI_LOCK_HACK_FAIL01",
+    "en": "You crack your knuckles and prepare to h4ck 7h3 pl4n37...",
+    "zh": "你活动了一下指关节，准备大展黑客身手……"
+  },
+  {
+    "key": "GUI_LOCK_HACK_FAIL02",
+    "en": "but you don't have any hacking skills.",
+    "zh": "这才想起自己根本不会入侵系统。"
+  },
+  {
+    "key": "GUI_LOCK_NO_POWER_BTN",
+    "en": "NO POWER",
+    "zh": "无电力"
+  },
+  {
+    "key": "GUI_LOCK_NO_POWER_MSG1",
+    "en": "This door requires power to operate its controls. Close this UI and use the ",
+    "zh": "这扇门的控制装置需要供电。关闭此界面，按 "
+  },
+  {
+    "key": "GUI_LOCK_NO_POWER_MSG2",
+    "en": " key to toggle PowerViz on, and see if there is a switch or damaged conduit stopping power flow to this door.",
+    "zh": " 键打开供电视图，检查是否有开关断开或电缆损坏，导致舱门断电。"
+  },
+  {
+    "key": "GUI_CONFIRM_DELETE",
+    "en": "Are you sure you want to delete ",
+    "zh": "确定要删除 "
+  },
+  {
+    "key": "GUI_CONFIRM_LOAD_VERSION",
+    "en": " is from an incompatible game version, and may cause errors. Still load?",
+    "zh": " 来自不兼容的游戏版本，可能会引发错误。仍要读取吗？"
+  },
+  {
+    "key": "GUI_CONFIRM_OVERWRITE",
+    "en": "Are you sure you want to overwrite ",
+    "zh": "确定要覆盖 "
+  },
+  {
+    "key": "GUI_CONTROLS_GAMEPAD",
+    "en": "Gamepad",
+    "zh": "手柄"
+  },
+  {
+    "key": "GUI_CONTROLS_KEYBOARD",
+    "en": "Mouse & Keyboard",
+    "zh": "鼠标与键盘"
+  },
+  {
+    "key": "GUI_CONTROLS_LOCK_GLYPHS",
+    "en": "Force UI to Show Inputs For:",
+    "zh": "固定显示以下设备的按键提示："
+  },
+  {
+    "key": "GUI_DOCKSYS_MATCHSPEED",
+    "en": "MATCH SPEED IS ACTIVE",
+    "zh": "速度匹配已开启"
+  },
+  {
+    "key": "GUI_DOCKSYS_NOCLEARANCE",
+    "en": "WARNING:\nNO CLEARANCE",
+    "zh": "警告：\n未获对接许可"
+  },
+  {
+    "key": "GUI_DOCKSYS_NODOCKINGPORT",
+    "en": "WARNING:\nNO EMPTY DOCKING PORT",
+    "zh": "警告：\n没有空闲对接口"
+  },
+  {
+    "key": "GUI_DOCKSYS_TOW_BRACE",
+    "en": "WARNING:\nTOW BRACE SECURED",
+    "zh": "警告：\n拖曳支架已锁定"
+  },
+  {
+    "key": "GUI_DOCKSYS_WRONGWAY",
+    "en": "WRONG WAY",
+    "zh": "方向错误"
+  },
+  {
+    "key": "GUI_MTT_GAS_KPA",
+    "en": "Gas",
+    "zh": "气体"
+  },
+  {
+    "key": "GUI_MTT_GAS_Smoke",
+    "en": "Smoke",
+    "zh": "烟雾"
+  },
+  {
+    "key": "GUI_MTT_SHOW_LESS",
+    "en": "Show Less",
+    "zh": "收起详情"
+  },
+  {
+    "key": "GUI_MTT_SHOW_MORE",
+    "en": "Show More",
+    "zh": "展开详情"
+  },
+  {
+    "key": "GUI_OPTIONS_VIDEO_KEY_HEADING",
+    "en": "Key",
+    "zh": "键名"
+  },
+  {
+    "key": "GUI_SFFWD_COLLISION",
+    "en": "Cannot Super-Fast-Forward that far. Collision imminent.",
+    "zh": "即将发生碰撞，无法快进到指定时间。"
+  },
+  {
+    "key": "GUI_SFFWD_TARGETOFSHIP",
+    "en": "Cannot Super-Fast-Forward. Another ship is closing in on you!",
+    "zh": "有飞船正在接近，无法超级快进！"
+  },
+  {
+    "key": "GUI_SHIPEDIT_EYEDROPPER1",
+    "en": "Eyedropper:\n    ",
+    "zh": "吸管工具：\n    "
+  },
+  {
+    "key": "GUI_SHIPEDIT_EYEDROPPER2",
+    "en": " + L - Click",
+    "zh": " + 鼠标左键"
+  },
+  {
+    "key": "GUI_SHIPEDIT_REPLACE_FLOORS",
+    "en": "Replace XXX selected floors with cursor.",
+    "zh": "用光标所持地板替换选中的 XXX 块地板。"
+  },
+  {
+    "key": "GUI_SHIPEDIT_REPLACE_WALLS",
+    "en": "Replace XXX selected walls with cursor.",
+    "zh": "用光标所持墙体替换选中的 XXX 面墙。"
+  }
+]

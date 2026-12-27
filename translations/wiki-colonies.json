@@ -1,0 +1,506 @@
+[
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLG",
+    "field": "strTitle",
+    "en": "Nnamdi Azikiwe Station, 'K-Leg'",
+    "zh": "恩纳姆迪·阿齐基韦空间站（K-Leg）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLG",
+    "field": "strDesc",
+    "en": "K-Leg is the customary name for Nnamdi Azikiwe Station, a wildcat Nigerian colony on 1036 Ganymed. Ganymed is a 33 km diameter asteroid in an eccentric near-Earth orbit, like Eros, which also passes near Mars. K-Leg acts both as an occasional stopover point for Belt/Mars/Earth travel and a hub for spacefarers, but is most well-known for its shipbreaking services and facilities.",
+    "zh": "恩纳姆迪·阿齐基韦空间站俗称 K-Leg，是尼日利亚人在 1036 号小行星伽倪墨得上自行开拓的殖民地。伽倪墨得直径 33 公里，和爱神星一样，沿离心率较大的近地轨道运行，途中也会从火星附近经过。往返小行星带、火星和地球的飞船偶尔会在 K-Leg 停靠。这里也是太空人的集散地，最出名的当属拆船业务和配套设施。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGStats",
+    "field": "strTitle",
+    "en": "K-Leg Statistics",
+    "zh": "K-Leg 概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Corporate republic\n<b>Head of State:</b> Harbourmaster Adeyemi\n<b>Sovereignty:</b> Independent (owned by Ayotimiwa Shipbreakers Company)\n<b>Location:</b> 1036-Ganymed\n<b>Established:</b> 2032\n<b>Major Ports:</b> Port Azikiwe\n<b>Industries:</b> Spaceship construction\n<b>Currency:</b> XNY, USD\n<b>Population Estimate:</b> 200,000\n<b>Languages:</b> English, Mandarin\n<b>Religions:</b> Bantu, Buddhism",
+    "zh": "<b>政体：</b>公司共和国\n<b>国家元首：</b>港务长阿德耶米\n<b>主权：</b>独立（归阿尤提米瓦拆船公司所有）\n<b>位置：</b>1036 号小行星伽倪墨得\n<b>建立时间：</b>2032 年\n<b>主要港口：</b>阿齐基韦港\n<b>产业：</b>飞船建造\n<b>货币：</b>XNY、USD\n<b>估计人口：</b>200,000\n<b>语言：</b>英语、普通话\n<b>宗教：</b>班图传统信仰、佛教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGHistory",
+    "field": "strTitle",
+    "en": "K-Leg History",
+    "zh": "K-Leg 历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGHistory",
+    "field": "strDesc",
+    "en": "K-Leg was established in 2032 as a stopover point for Ayotimiwa, a Nigerian shipping company. The settlement consisted of five structures: a refueling station, a fuel and supply dump, a bubble dormitory, and a bar called Mescaform. Of the original settlement, only the refueling station and the bar remain.\n\nIn 2036 K-Leg grew as Ayotimiwa's practise of mothballing its ships on Ganymed allowed the corporation to market itself successfully as a shipbreaker. It accepted large contracts from Mars, Earth, and the Belt, and attracted talent and immigration from across the System. Later the corporation would accept material and financial assistance from Tharsis to upgrade its infrastructure with a view to it becoming an official territory of Tharsis. However, after several initial payments, negotiations between the two parties stalled. The materials meant for a command and control center were allegedly used to build the Harbourmaster's Residence, a lavish tied accommodation for the position.\n\nAfter Kessler Syndrome, and losing one of its biggest contracts, K-Leg has invested heavily in its shipyards and retrofitting services in an attempt to forestall long term economic decay.",
+    "zh": "2032 年，尼日利亚航运公司阿尤提米瓦设立了 K-Leg 空间站，供旗下船只中途停靠。空间站起初只有五座建筑，包括加注站、燃料和物资仓库、气泡式宿舍，还有一家叫“梅斯卡福姆”的酒吧。留存至今的只有加注站和酒吧。\n\n阿尤提米瓦向来把闲置船只封存在伽倪墨得，凭着这份经验，公司成功打响了拆船业务的招牌。2036 年，K-Leg 随之发展壮大。公司接下火星、地球和小行星带的大笔订单，吸引了太阳系各地的人才和移民。后来，塔尔西斯出钱出物，资助公司升级基础设施，希望将 K-Leg 正式纳入其版图。然而头几笔款项拨付后，双方的谈判就陷入了僵局。据说，原定用来建造指挥控制中心的材料，最后盖成了港务长官邸，一座供历任港务长居住的豪宅。\n\n凯斯勒效应爆发后，K-Leg 又丢掉了一份数一数二的大合同。为了避免经济长期衰退，当地开始大举投资造船厂和飞船改装业务。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGShipyard",
+    "field": "strTitle",
+    "en": "The K-Leg Shipbreaker's Yard",
+    "zh": "K-Leg 拆船场"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGShipyard",
+    "field": "strDesc",
+    "en": "Ships are deconstructed in one of three Main Bays near the centre of the Shipbreaker's Yard. Ayotimiwa maximises its profit by completing its contracts as quickly as possible, stripping and salvaging raw materials and easily accessible components. This has led to a secondary economy in the Boneyard of scavengers who hunt for rarer parts. Deconstruction may take several weeks for smaller vessels and up to several months for larger vessels like deep space freighters or barges.",
+    "zh": "拆船场中央附近有三个主作业舱，飞船会被送进其中一个拆解。为了尽可能多赚钱，阿尤提米瓦只拆取原材料和容易够到的零部件，力求尽早交工。这也让废船场衍生出另一门生意，拾荒者专门来这里搜寻较为稀有的零件。拆一艘小船可能要花上几个星期，深空货船、驳船这样的大船则可能要拆上几个月。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGBoneyard",
+    "field": "strTitle",
+    "en": "The K-Leg Boneyard",
+    "zh": "K-Leg 废船场"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOKLGBoneyard",
+    "field": "strDesc",
+    "en": "Around the Shipbreaker's Yard is the Boneyard, where dozens, even hundreds of low priority derelicts await deconstruction. Ayotimiwa allows scavengers to pick over its wrecks for rare or legacy parts - publicly it condemns the practise but makes no real effort to end it - knowing that it benefits from the secondary economy their existence creates on K-Leg, and from the traffic of ships which seek it out. Finding old or rare parts in the System is very often simply a matter of trying your luck at K-Leg, and much cheaper than tracking down the original manufacturer.",
+    "zh": "环绕拆船场的是废船场。几十艘乃至几百艘拆解顺序靠后的废船停在这里，等着开工。拾荒者来残骸里翻找稀有零件或停产的老零件，阿尤提米瓦嘴上谴责，实际上却放任不管。公司心里清楚，拾荒者在 K-Leg 带起的生意，连同慕名而来的往来船只，都能给它带来收益。在太阳系里要找老旧或稀有的零件，往往只消来 K-Leg 碰碰运气，花费也比四处打听原厂的下落低得多。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantis",
+    "field": "strTitle",
+    "en": "Atlantis Station, Europa, Moon of Jupiter",
+    "zh": "亚特兰蒂斯站（木星系·木卫二）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantis",
+    "field": "strDesc",
+    "en": "Atlantis is an American colony situated in the subsurface ocean of Europa. The Nerean Ocean was the site of the discovery of Lusca, multicellular forms of alien life. Atlantis is one of the few exclusively submarine colonies in the System.",
+    "zh": "亚特兰蒂斯是美国人在木卫二冰下海洋中建立的殖民地。人们正是在这片涅柔斯洋里发现了“卢斯卡”，一类多细胞地外生命。亚特兰蒂斯是太阳系里少有的整座建在水下的殖民地。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantisStats",
+    "field": "strTitle",
+    "en": "Atlantis Statistics",
+    "zh": "亚特兰蒂斯概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantisStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Presidential republic\n<b>Head of state:</b> President Lydia Walker\n<b>Sovereignty:</b> Independent (formerly US-owned)\n<b>Location:</b> Europa\n<b>Established:</b> 2035\n<b>Major ports:</b> Porto Nuevo\n<b>Industries:</b> Water mining, xenobiology\n<b>Currency:</b> USD\n<b>Population estimate:</b> 200,000\n<b>Languages:</b> English\n<b>Religions:</b> Christianity",
+    "zh": "<b>政体：</b>总统制共和国\n<b>国家元首：</b>莉迪娅·沃克总统\n<b>主权：</b>独立（原属美国）\n<b>位置：</b>木卫二\n<b>建立时间：</b>2035 年\n<b>主要港口：</b>新港\n<b>产业：</b>水资源开采、地外生物学\n<b>货币：</b>USD\n<b>估计人口：</b>200,000\n<b>语言：</b>英语\n<b>宗教：</b>基督教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantisHistory",
+    "field": "strTitle",
+    "en": "Atlantis History",
+    "zh": "亚特兰蒂斯历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantisHistory",
+    "field": "strDesc",
+    "en": "Europa was settled in 2035 by an American research expedition, Nereus-3. Nereus-3 established a research outpost in Europa's subsurface ocean to search for extraterrestrial life. The search was successful; at Point Mosman, an enormous thermal vent, ROVs found a complex biomarine ecosystem of long, thin sea life, which were named Lusca.\n\nDuring the Ganymede Coup, Atlantis remained neutral. Opinion polls conducted by the Atlantean Census Bureau found that only 11% of citizens held strong beliefs about the ongoing conflict in the other Galilean moons, and only 26% were even aware of the issue at all. Isolationism remains one of the defining traits of Atlantean politics, and many of the youngest generation are unlikely to leave the colony during their lifetime.\n\nAs a result of this position, the Galilean Confederacy maintains a blockade at Porto Nuevo, designed to sanction offworld trade with Atlantis. To-date, this has had little effect on the mostly self-sufficient colony, though it has reportedly created a lucrative smuggling opportunity for those willing and able.",
+    "zh": "2035 年，美国“涅柔斯 3 号”科考队在木卫二定居。为了寻找地外生命，涅柔斯 3 号在木卫二的冰下海洋里建起一座科考前哨。搜寻有了结果。在莫斯曼角这处巨大的热液喷口，遥控潜水器发现了一个复杂的海洋生态系统，栖息其中的细长生物后来被命名为“卢斯卡”。\n\n木卫三政变期间，亚特兰蒂斯保持中立。亚特兰蒂斯人口普查局的民调显示，对于其他伽利略卫星上正在发生的冲突，只有 11% 的公民持鲜明立场，甚至只有 26% 的人知道有这回事。孤立主义至今仍是亚特兰蒂斯政治的一大特色。当地最年轻的一代人中，有许多很可能终其一生都不会离开这座殖民地。\n\n由于亚特兰蒂斯坚持这一立场，伽利略邦联至今仍然封锁着新港（Porto Nuevo），限制亚特兰蒂斯与外界的贸易往来。这座殖民地基本能自给自足，封锁迄今收效甚微。倒是据说，有心又有本事干走私的人从中找到了赚大钱的门路。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantisInfrastructure",
+    "field": "strTitle",
+    "en": "Atlantis Infrastructure",
+    "zh": "亚特兰蒂斯基础设施"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIAtlantisInfrastructure",
+    "field": "strDesc",
+    "en": "Atlantis is a submarine colony in the meso- and bathypelagic zones of the ocean. The ocean floor is too deep to anchor the colony, so it anchors itself to the ice sheets 'overhead'. Modular habitats are linked together in long strands descending into the sea. Areas of high traffic, like commerce, industry, and services, tend to sit at the top, while residential zones and public works like sea farms and power generators sit below. Submersible docks are interspersed haphazardly every few hundred metres.\n\nOffworld visitors are restricted to areas tagged 'Lemuria', which includes the aforementioned commercial and industrial zones. Areas tagged as 'Hyperborea', or 'Hyperborean', are off limits, including military bases, research institutions, and many private residences.",
+    "zh": "亚特兰蒂斯坐落在海洋的中层和深层水域。海底太深，没法下锚，于是居民把这座海底殖民地锚定在了“头顶”的冰盖上。模块化居住舱彼此相连，结成长串，垂向深海。商业、工业和服务业等人流密集的区域多在上层，住宅区以及海洋农场、发电设施等公共工程则设在下层。每隔几百米，就有潜航器码头零星散布其间。\n\n外来访客只能在标为“利莫里亚”的区域活动，其中包括上文提到的商业区和工业区。凡是标有“许珀耳玻瑞亚”或“许珀耳玻瑞亚辖区”的地方一律禁止入内，包括军事基地、科研机构和许多私人住宅。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIFortSimpson",
+    "field": "strTitle",
+    "en": "Fort Simpson Station, Ganymede, Moon of Jupiter",
+    "zh": "辛普森堡站（木星系·木卫三）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIFortSimpson",
+    "field": "strDesc",
+    "en": "Fort Simpson is the capital colony of the revolutionary government The Galilean Confederacy. It is located on and under the palimpsest crater Lagash Sulcus on Jupiter's moon Ganymede.",
+    "zh": "辛普森堡是革命政权伽利略邦联的首府，坐落在木星的卫星木卫三上。殖民地横跨拉伽什沟一带古老撞击坑的地表与地下，陨石坑原有的轮廓如今已依稀难辨。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIFortSimpsonStats",
+    "field": "strTitle",
+    "en": "Fort Simpson Statistics",
+    "zh": "辛普森堡概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIFortSimpsonStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Federal democracy\n<b>Head of state:</b> President Edmund Markham\n<b>Sovereignty:</b> Owned by the Galilean Confederacy\n<b>Location:</b> Ganymede\n<b>Established:</b> 2054\n<b>Major ports:</b> Port Independence\n<b>Industries:</b> Textiles, munitions\n<b>Currency:</b> USD, XNY\n<b>Population estimate:</b> 1,200,000\n<b>Languages:</b> English, Mandarin\n<b>Religions:</b> Christian",
+    "zh": "<b>政体：</b>联邦民主制\n<b>国家元首：</b>埃德蒙·马卡姆总统\n<b>主权：</b>归伽利略邦联所有\n<b>位置：</b>木卫三\n<b>建立时间：</b>2054 年\n<b>主要港口：</b>独立港\n<b>产业：</b>纺织、军火制造\n<b>货币：</b>USD、XNY\n<b>估计人口：</b>1,200,000\n<b>语言：</b>英语、普通话\n<b>宗教：</b>基督教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIFortSimpsonHistory",
+    "field": "strTitle",
+    "en": "Fort Simpson History",
+    "zh": "辛普森堡历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIFortSimpsonHistory",
+    "field": "strDesc",
+    "en": "The American colony at Lagash Sulcus was originally named Ganymede City, settled in 2035 alongside the other offworld colonies of China, Brazil, and Nigeria. The relatively hospitable conditions on Ganymede - the presence of a magnetosphere, mild background radiation, heated regolith from tidal flexing, and surface ice and other minerals which could be accessed by small scale industry - encouraged private or 'wildcat' colonialism. Relationships between Ganymede City, other national colonies, and the wildcat colonies were at first mutually supportive, but soured as corporate interests attempted to prevent outgoing aid and/or trade. The corporations' hostile attitude toward the wildcat colonies mounted for decades. It finally exploded into what is sometimes known as the Ganymede Coup, or as the War of Galilean Self Determination.\n\nThe Galilean Confederacy, largely composed of Old-American nationals, currently controls the region, and the amalgamated settlements, by virtue of holding two of the three spaceports on Ganymede and Porto Nuevo at Europa. However, dozens of small to medium settlements still claim sovereignty, even down to contiguous neighbourhoods in the original domes.",
+    "zh": "拉伽什沟的美国殖民地最初叫木卫三城，建于 2035 年，与中国、巴西和尼日利亚的地外殖民地同期开拓。木卫三的环境相对宜居。这里有磁层，背景辐射较弱，潮汐形变给岩屑层带来热量，地表的冰和其他矿物靠小规模工业就能开采。这些条件吸引了大批私人前来拓荒，自行建立殖民地。起初，木卫三城、其他国家的殖民地和民间拓荒者的聚居地彼此扶持。后来，各大公司为自身利益，试图阻止对外援助或贸易，有时两者都要阻挠，各方关系也随之恶化。几十年间，公司对民间拓荒者的敌意日益加深，终于爆发了后人所称的木卫三政变，又称伽利略自决战争。\n\n伽利略邦联的成员多为旧美国公民。邦联掌握着木卫三三座太空港中的两座，还控制了木卫二的新港，因而统辖这一地区及合并后的各处聚居地。不过，仍有几十个中小型聚居地宣称拥有主权，就连当初同一座穹顶下紧挨着的街区，也有各自宣称独立的。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIGalileanConfederacyHistory",
+    "field": "strTitle",
+    "en": "The Galilean Confederacy History pt 1",
+    "zh": "伽利略邦联史（第 1 部分）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIGalileanConfederacyHistory",
+    "field": "strDesc",
+    "en": "American and Chinese corporations in the national colonies pressured local authorities to outlaw Ganymede's wildcat colonists, or to tax them. At the same time, they hired detectives from agencies like Obeid to investigate wildcat stakes. These detectives, often posing as labour for hire, would search the stakes for anything criminal or immoral which their contract holders could use to leverage public interests against the colonists, and then force the authorities to take action. The colonists, however, quickly grew accustomed to this skulduggery, and their reprisals against the spies were brutal.\n\n<b>The McCluskey Killings</b>\nThe friction between corporations and freeholders came to a head when Obeid responded in force to the execution of one of its agents. A posse of twelve heavily armed detectives entered McCluskey, subdued the adult men and women, and one by one removed their helmets in the settlement's courtyard, lethally exposing them to Ganymede's thin atmosphere. Microlight drone footage of the event was leaked back to the cities. In response, six other homesteads formed a posse numbering fifty-two, and retook the compound in a one-sided firefight.\n\nAs the second posse retreated with the rescued adults and children, gunships from Ganymede City arrived. After firing air to ground smart missiles at the homesteaders, the gunships were seen to break off, and the few remaining homesteaders fled. The order to stop the attack was found to have originated within the Governor's office, and then from Governor Simpson herself, leading to her resignation one week later.",
+    "zh": "在各国设立的殖民地里，美中两国的公司向地方当局施压，要求取缔木卫三的民间拓荒者，或是向他们征税。与此同时，公司从奥贝德等侦探社雇人，调查拓荒者圈占的土地。侦探常常假扮成找活干的雇工，四处搜罗违法或有悖道德的证据，好让雇主煽动公众反对拓荒者，迫使当局出手。可拓荒者很快摸清了这套把戏，对付起眼线来毫不留情。\n\n<b>麦克拉斯基惨案</b>\n奥贝德的一名探员被处死后，侦探社出动武力报复，公司与独立拓荒者之间的摩擦由此达到顶点。十二名全副武装的侦探结队进入麦克拉斯基，制服了当地的成年男女，在聚居地的院子里逐个摘下他们的头盔。众人暴露在木卫三稀薄的大气中，接连丧命。一架超轻型无人机拍下了这一幕，影像随后流回各座城市。附近另外六处农庄闻讯集结了五十二人，在一场一边倒的交火中夺回了这片院落。\n\n这支救援队正带着救出的成人和孩子撤离，木卫三城的武装飞船赶到了现场。目击者看到，飞船朝农庄居民发射了空对地智能导弹，随即中止攻击。幸存的寥寥几名农庄居民逃离现场。事后查明，叫停攻击的命令出自总督办公室，继而追查到辛普森总督本人。她因此在一周后辞职。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIGalileanConfederacyHistory2",
+    "field": "strTitle",
+    "en": "Galilean History pt 2: Civil War & the Ganymede Coup",
+    "zh": "伽利略邦联史（第 2 部分）：内战与木卫三政变"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIGalileanConfederacyHistory2",
+    "field": "strDesc",
+    "en": "Ganymede's wildcat colonists, knowing further reprisals were inevitable after the McCluskey killings, organised under the banner of The Galilean Confederacy. They agitated for a violent revolution and the ban of uber corporations like Allied Chemicals and Troy Jupiter from the Galilean moons. In the cities, revolutionaries, mobs, and disparate factions rallied independently in the name of the Confederacy. While former Governor Simpson joined the wildcat colonists at Essex, a revolutionary mob in Ganymede City lynched her replacement, Carl Stoupis, an Allied Chemicals executive. In Xilai, revolutionaries destroyed a hydrox facility and commandeered three interplanetary freighters in drydock. In Novo Salvador rioting and looting by Confederates left sixteen dead to decompression.\n\nGanymede authorities were unequipped to handle organised dissension, and sent for assistance from private military forces in Ceres. From request to arrival, this process took well over a month. In the intervening period, the militias on Ganymede made contact with each other and set about waging guerrilla warfare on the major cities. The defenders, though better armed and trained, were fewer in number, and rapidly losing public support as pro-revolutionary propaganda flooded local feeds. The assassination of the exiled Governor Simpson by Obeid detectives backfired spectacularly, effectively martyring her. After Ganymede City fell to the Confederacy, it was renamed Fort Simpson in her honour, amid frantic attempts to fortify the colony against the approaching Ceresian forces.\n\nColonies at Io and Callisto declared their allegiance to the new Confederacy, however their relative size resulted in commensurately fewer and smaller revolutionary actions. Porto Nuevo on Europa allied itself with the Confederacy, but the much larger colony Atlantis remained neutral to the conflict.",
+    "zh": "麦克拉斯基惨案发生后，木卫三的民间拓荒者预料到接下来免不了更多报复，便在伽利略邦联的旗帜下联合起来。他们号召发动武装革命，把联合化工、特洛伊木星等超级企业逐出伽利略诸卫星。各座城市里的革命者、暴民和形形色色的派别也各自打着邦联的旗号集结。前总督辛普森在埃塞克斯投奔拓荒者之际，木卫三城的革命群众对她的继任者、联合化工高管卡尔·斯图皮斯动用私刑，将其处死。在西来，革命者摧毁了一座氢氧燃料厂，征用了干船坞里的三艘行星际货船。在新萨尔瓦多，邦联支持者的骚乱和劫掠造成舱内失压，十六人丧生。\n\n木卫三当局无力应对有组织的反抗，向谷神星的私营武装求援。从发出请求到援军抵达，前后花了一个多月。其间，木卫三各路民兵相互联络，开始对各大城市展开游击战。守军的装备和训练虽占优势，人数却少。随着支持革命的宣传涌入当地信息流，守军迅速失去民心。奥贝德的侦探刺杀了流亡中的辛普森总督，结果大出所料，反倒让她成了烈士。木卫三城落入邦联之手后，为了抵御日益逼近的谷神星部队，城里正争分夺秒地加固防御。人们也在这时把城市改名为辛普森堡，以纪念这位前总督。\n\n木卫一和木卫四的殖民地宣布效忠新成立的邦联。两地本身规模较小，爆发的革命行动也相应较少，声势有限。木卫二的新港与邦联结盟，规模大得多的亚特兰蒂斯殖民地却在冲突中保持中立。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIGalileanConfederacyHistory3",
+    "field": "strTitle",
+    "en": "Galilean History pt 3: Confederacy & the Guns of Ganymede",
+    "zh": "伽利略邦联史（第 3 部分）：邦联与木卫三之炮"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIGalileanConfederacyHistory3",
+    "field": "strDesc",
+    "en": "By the time Ceresians forces reached Ganymede space after the Coup, none of the Confederate cities were well-prepared to fight a space war, lacking both significant surface-to-orbit thrust capabilities in the form of ships and fuel, and long range armaments. Nevertheless the cities refused the terms offered by the hostile military and resolutely prepared to fight. The unlikely victory of the Confederacy is attributed to the devastating effects of a few key orbital defences disguised as asteroids or space debris. The Guns of Ganymede, as they are known, fragmented many of the decelerating mercenary ships, severely limiting their offensive capabilities, though the guns were quickly destroyed by the invaders once they were known. In the end, after landings at Xilai and Fort Simpson and initially successful surface battles, the mercenaries withdrew, citing a contract dispute and unpaid damages. The older colonial interests were unwilling to continue hostilities. The Galilean Confederacy had survived.\n\nOver the next year, the Confederacy divided its territory into states according to its constituent factions, and incarcerated both dissenters and enemy sympathisers. The abuses of human rights by the early Confederacy, including indefinite detention without trial, torture, and unlawful executions, are a matter of record offworld, though strongly denied by its current leadership. In response to Europa's continued neutrality, Confederate ships blockaded its spaceport, without apparent effect.\n\nNearby, mines belonging to Troy Jupiter suffered month-long strikes at Jupiter's L4 supercluster, copycats inspired by the Galilean saga. These strikes were ultimately viciously quelled, as the miners lacked the resources, personnel, and other advantages of the Galilean moons.",
+    "zh": "政变后，谷神星部队抵达木卫三空域时，邦联各城都还没准备好打一场太空战。要把兵力从地表送上轨道，飞船和燃料都远远不够，手头也缺乏远程武器。即便如此，各城仍然拒绝了敌军开出的条件，决意迎战。邦联最终以弱胜强，靠的是几座伪装成小行星或太空碎片的关键轨道防御设施。这些后人称为“木卫三之炮”的武器火力惊人。虽然入侵者一发现它们就迅速将其摧毁，但在此之前，许多正在减速的雇佣兵飞船已被轰成碎片，敌军的进攻能力大为削弱。雇佣兵在西来和辛普森堡登陆，地面战起初也打得顺利，最后却以合同纠纷和损害赔偿金未付为由撤了军。旧殖民势力无意再战。伽利略邦联就这样存续了下来。\n\n接下来的一年里，邦联依照各成员派系的分布将领土划分为若干州，同时监禁异议人士和同情敌方的人。早期邦联侵犯人权的行为，包括未经审判无限期拘押、施行酷刑和非法处决，在其他星球都有案可查，现任领导层却坚决否认。由于木卫二继续保持中立，邦联派船封锁了当地的太空港，收效并不明显。\n\n附近的木星 L4 大型特洛伊小行星群里，特洛伊木星公司的矿区爆发了长达一个月的罢工。矿工们受到伽利略革命的鼓舞，纷纷效仿。可惜他们缺少伽利略诸卫星拥有的资源、人手等有利条件，罢工最终遭到残酷镇压。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhou",
+    "field": "strTitle",
+    "en": "Hangzhou Orbital, O'Neill cylinder in Mars orbit",
+    "zh": "杭州宫，火星轨道上的奥尼尔圆筒式太空城"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhou",
+    "field": "strDesc",
+    "en": "Hangzhou Orbital (Hangzhou Gong, 杭州宫) is an O'Neill Cylinder space habitat. Over two decades, it was constructed from mineral-rich trojan asteroids at Mars' 5th Lagrange point. The interior of the colony was designed to resemble, and even improve on, Earth environments, from its near 1G spin gravity, its 24-hour Earth day, and its sustainable, symbiotic ecosystem.",
+    "zh": "杭州宫（Hangzhou Orbital，Hangzhou Gong）是一座奥尼尔圆筒式太空城。建设者耗时二十年，就地取材，利用火星第 5 拉格朗日点上矿藏丰富的特洛伊小行星建成了这座太空城。设计者希望在这里重现地球的环境，甚至让它更宜居。太空城靠自转产生近 1G 的重力，昼夜交替的周期和地球一样是 24 小时。城内各种生物相互依存，共同维系着这里的生态系统。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouStats",
+    "field": "strTitle",
+    "en": "Hangzhou Statistics",
+    "zh": "杭州宫概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Plutocracy\n<b>Head of state:</b> President Bai Zhihao\n<b>Sovereignty:</b> Independent\n<b>Location:</b> Mars L5\n<b>Established:</b> Construction began 2035, completed 2055\n<b>Major ports:</b> Qiantangmen (钱塘门)\n<b>Industries:</b> Financial services, agriculture\n<b>Currency:</b> XNY\n<b>Population estimate:</b> 3,000,000\n<b>Languages:</b> Mandarin, English\n<b>Religions:</b> Buddhism, Christianity, Islam, Hinduism",
+    "zh": "<b>政体：</b>财阀统治\n<b>国家元首：</b>白志豪总统（Bai Zhihao）\n<b>主权：</b>独立\n<b>位置：</b>火星 L5 点\n<b>建立时间：</b>2035 年动工，2055 年竣工\n<b>主要港口：</b>钱塘门（Qiantangmen）\n<b>产业：</b>金融服务、农业\n<b>货币：</b>XNY\n<b>估计人口：</b>3,000,000\n<b>语言：</b>普通话、英语\n<b>宗教：</b>佛教、基督教、伊斯兰教、印度教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouHistory",
+    "field": "strTitle",
+    "en": "Hangzhou History",
+    "zh": "杭州宫历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouHistory",
+    "field": "strDesc",
+    "en": "Hangzhou Orbital was constructed by a joint venture dozens of Earth nations, and hundreds of private investors spanning the System. The design firm Apogee Megaengineering (now 'Apogee') pitched an idyllic Earthlike environment, a home away from home. From conception to delivery, Hangzhou took almost twenty years to complete—and most investors underwent one or more changes in leadership over that period, so enthusiasm in the project waxed and waned—however it is universally agreed that the ROI for those lucky few that bought in is inconceivably high.",
+    "zh": "杭州宫由地球上数十个国家和遍布太阳系的数百名私人投资者合资建造。负责设计的远地点巨构工程公司（现称“远地点”）向投资者描绘了一幅田园牧歌般的地球景象，让人远离故乡也能有家可归。从最初构想到交付使用，杭州宫用了将近二十年。这期间，多数出资方的领导层都换过一届甚至几届，对项目的热情也时高时低。不过有一点公认无疑，少数有幸入股的人拿到的投资回报高得难以想象。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouTourismAndImmigration",
+    "field": "strTitle",
+    "en": "Hangzhou Tourism & Immigration",
+    "zh": "杭州宫的旅游与移民"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouTourismAndImmigration",
+    "field": "strDesc",
+    "en": "Access to and within the station is highly regimented. Citizens may move freely but must present ID when crossing the border at the ring hub or by air taxi. Noncitizens can purchase affiliate status, generally reserved for visitors with regular business on the station, which allows them to apply on arrival for the HG-1 seventy-two hour business entry visa. Ships' passengers may enter a lottery for a G-2 twenty-four hour tourist visa. Overstaying a visa triggers a security alert, a hefty fine, and a security drone escort back to the vessel, or deportation to the Labyrinth.\n\nThe E-2A and E-2B are permanent work visas for skilled and unskilled labor. While they were created to grant entry to engineers and construction workers for station maintenance, and they are technically still used for that purpose, in practice they are used for indentured servitude. Estates can sponsor anywhere from one to dozens of live-in E-2 workers. Hangzhou's living standards, when compared with the rest of the System, are so high that demand far outweighs supply. There is a shortlist of applicants in near-Mars space for the next decade, and desperate people frequently use their last funds to travel to Qiantangmen, hoping to impress Hangzhou residents they meet in transit.\n\nE-2s must wear a slim silver RFID-chipped wristband which contains their visa details and biometric data.",
+    "zh": "杭州宫对人员入境和站内通行都有严格规定。公民可以自由往来，但经环形枢纽或搭乘空中出租车出入境时必须出示证件。非公民可付费取得关联人员资格，通常只有经常来站办事的人才有此待遇。凭此资格，抵达时即可申请有效期七十二小时的 HG-1 商务入境签证。随船乘客可抽签申领有效期二十四小时的 G-2 旅游签证。逾期滞留会触发安保警报。除了缴纳高额罚款，当事人还会被安保无人机押送回船，或被遣送到迷宫区。\n\nE-2A 和 E-2B 是两种永久工作签证，分别面向技术工人和非技术工人。杭州宫最初签发这两类签证，是为了让工程师和建筑工人进站维护设施。名义上，这一用途沿用至今。实际上，永久工签已经成了让人签下卖身契的工具。一座宅邸可以担保一人乃至数十人持 E-2 签证住家做工。与太阳系其他地方相比，杭州宫的生活条件实在太好，名额远远不够分。单是火星近旁空域里通过初选的申请者，名单就排到了十年后。时常有走投无路的人花光最后一点钱赶到钱塘门，盼着给途中遇见的杭州宫居民留下好印象。\n\nE-2 签证持有人必须佩戴银色细腕带，内置的 RFID 芯片存有个人签证详情和生物识别数据。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouWestLake",
+    "field": "strTitle",
+    "en": "Hangzhou's West Lake",
+    "zh": "杭州宫的西湖"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHangzhouWestLake",
+    "field": "strDesc",
+    "en": "West Lake is the name of Hangzhou's reservoir and the landscape surrounding it. Property in and around West Lake is bar none the most expensive real estate in the System. The median sale value for a house on West Lake has remained at or near two hundred times the yearly salary (before tax) of an apprenticed technician, or a junior non-commissioned officer in the Tharsis Navy.\n\nThe typical household sits on a volumetric plot of almost one acre, including a private airspace and no-fly zone. The main structure is a traditional Chinese arrangement of bay houses around a courtyard, and depending on the size and wealth of the estate, may have multiple inner courtyards and wings added modularly. Numerology is incorporated into the design after ancient Imperial fashion, and households will attempt to have 9, 99, or 999 rooms wherever possible. Houses will typically face toward the Orbital's sun mirror. For colour, red tiles and walls are for happiness, and many have yellow roof tiles in Imperial style.\n\nGardens surrounding the house are largely self-maintaining, though E-2s will often visibly tend to them or the systems that monitor them. A nanotech security carpet layer listens and feels for intruding presences, and public security drones patrol the sky, scanning the area through hyperspectral imaging (carefully avoiding seeing into private households). The gardens themselves are arranged carefully around specific viewing positions and the feeling-states they offer, such as the best place to view 'dawn', or where rain on the leaves is most striking. Other parts conceal secluded kiosks and pavillions blending harmoniously with nature, where private parties and meetings may be held.\n\nA sign of great status is a private jetty extending onto West Lake itself so that one may fish. The law there is as the rest of the System: what you can catch, you own.",
+    "zh": "西湖是杭州宫蓄水湖及周边景区的统称。论房价，西湖内外稳居全太阳系之首。西湖畔住宅的成交价中位数，长期相当于技术学徒或塔尔西斯海军初级军士税前年薪的两百倍左右。\n\n这里的宅地通常占地近一英亩，地界还一直划到空中，附带私人空域和禁飞区。正宅沿用中国传统院落的格局，一间间房屋围绕庭院排布。视宅地大小和家底厚薄，主人还可以按模块增建几进内院和厢房。设计也仿照古代皇家的做法，讲究数字的吉凶。只要条件允许，各家都会凑足 9 间、99 间或 999 间房。房屋通常朝向太空城的太阳反射镜。配色上，红瓦红墙图个喜庆，屋顶则常仿照皇家建筑铺上黄瓦。\n\n屋外的花园大多能自行养护，尽管如此，人们还是常能看见持 E-2 签证的工人在打理花园或检修监控系统。地表铺着一层纳米技术安防毯，能凭声音和触感察觉闯入者。公共安保无人机在空中巡逻，以高光谱成像扫描这片区域，始终小心避开私人住宅内部。园林的布局颇费心思，每一处取景都照顾到赏景人的心境。哪里最宜看“日出”，哪里听雨打叶声最动人，都有讲究。别处还藏着幽静的亭台楼阁，巧妙融入山水之间，适合私下聚会、商谈。\n\n在这里，能有一座伸入西湖的私人码头供自己垂钓，才算真正有头有脸。这里的法律和太阳系其他地方一样，鱼归钓到它的人所有。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbit",
+    "field": "strTitle",
+    "en": "Jade Rabbit, Luna, moon of Earth",
+    "zh": "玉兔（地月系·月球）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbit",
+    "field": "strDesc",
+    "en": "Jade Rabbit (Yutu, 玉兔) is the oldest offworld colony in the System besides the International Space Station. It began as a research base established in 2021, shortly after the completion of China's space elevator. It was named for the Chinese lunar rover, which was itself named for the pet rabbit of Chang'e, the goddess of the Moon in Chinese mythology.",
+    "zh": "除国际空间站外，月球上的玉兔（Yutu）是太阳系最古老的地外殖民地。2021 年，中国的太空电梯刚建成不久，一座科研基地便在这里落成。这就是玉兔的前身。这座殖民地沿用了中国月球车“玉兔号”的名字。而月球车得名于中国神话中月神嫦娥身边的那只兔子。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitStats",
+    "field": "strTitle",
+    "en": "Jade Rabbit Statistics",
+    "zh": "玉兔概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Socialist republic\n<b>Head of state:</b> Chairman Li\n<b>Sovereignty:</b> De jure owned by Old China, de facto independent\n<b>Location:</b> Mare Imbrium, Luna\n<b>Established:</b> 2022\n<b>Major ports:</b> Shajiang (Mortar, 砂浆)\n<b>Industries:</b> He3 mining, tourism\n<b>Currency:</b> CNY\n<b>Population estimate:</b> 800,000\n<b>Languages:</b> Mandarin, English\n<b>Religions:</b> Buddhism",
+    "zh": "<b>政体：</b>社会主义共和国\n<b>国家元首：</b>李主席\n<b>主权：</b>法理上归旧中国所有，事实上独立\n<b>位置：</b>月球雨海\n<b>建立时间：</b>2022 年\n<b>主要港口：</b>砂浆港（Shajiang）\n<b>产业：</b>He3 开采、旅游业\n<b>货币：</b>CNY\n<b>估计人口：</b>800,000\n<b>语言：</b>普通话、英语\n<b>宗教：</b>佛教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitHistory",
+    "field": "strTitle",
+    "en": "Jade Rabbit History",
+    "zh": "玉兔历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitHistory",
+    "field": "strDesc",
+    "en": "Before the colony rush, Jade Rabbit was developed simultaneously as a staging point for Earth-Mars missions and as a mega-wealthy tourist destination. However, space tourism did not become a viable industry until much later in the century, and not at Luna, as the majority of the early emigrants from Earth were blue-collar labourers bound for the Belt, Mars, and lucrative Outer System stakes.\n\nWhen Xinhua overthrew Old China in 2051, many in the Communist Party fled to Pakistan; fewer still were able to travel in secret to Jade Rabbit, where the leadership had publicly denounced the new regime. Diplomatic efforts by Xinhua to (re)assert its ownership of Jade Rabbit lasted until 2059 when they were halted by Kessler Syndrome. Jade Rabbit's intermittent communication with Xinhua is one of the few sources of information in the System about Earth, though many claim it to be false given Jade Rabbit's refusal to explain how they have this link.",
+    "zh": "殖民热潮兴起前，玉兔的开发兼顾两大用途，一是作为地球前往火星的任务中转站，二是吸引超级富豪来此度假。然而，首批离开地球的移民大多是奔赴小行星带、火星或外太阳系高收益开拓区的蓝领工人。直到本世纪晚些时候，太空旅游才真正成了有利可图的产业，兴起的地方也并非月球。\n\n2051 年，新华推翻旧中国政权，许多共产党人逃往巴基斯坦。能秘密前往玉兔的更是寥寥无几。当地领导层此前已公开谴责新政权。新华一直试图通过外交手段重申对玉兔的主权，直至 2059 年凯斯勒效应爆发，外交努力才告中断。玉兔与新华之间时断时续的通信，是太阳系了解地球近况的少数渠道之一。不过，玉兔不肯解释这条通信链路是怎么建立的，因而有不少人指称消息是假的。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitDevelopmentAndDecay",
+    "field": "strTitle",
+    "en": "Jade Rabbit Development & Decay",
+    "zh": "玉兔的兴建与衰落"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitDevelopmentAndDecay",
+    "field": "strDesc",
+    "en": "Much of Luna's infrastructure was never finished, and was abandoned as business interests left for Mars and the Belt. Workers walked off excavation sites mid-development, leaving wiring exposed, enormous mining drones idle or even actively digging, processed meals and card games lying in tableaux to gather dust, preserved by vacuum. Launch facilities might feature two completed launchpads, but a grid of zoning beacons show where another seven were due. A maglev network between Jade Rabbit and prominent settlements was never finished, and major lines end abruptly in half-dug trenches waiting for supporting pylons. Settlements not connected by the maglev largely failed, leading to economic depression and ghost towns.\n\nThe prevalence of empty and unfinished living areas and disused launch facilities made Luna attractive to squatters and other persons living outside the law. Luna has a large transient population who, by and large, lead lives made dangerous and desperate without the support of social services or basic necessities. Entering abandoned compounds on Luna stands a fair chance of finding its transient population dead from starvation or asphyxiation, or alive but hostile and envious of newcomers.\n\nLuna's livelihood is in the Helium-3 mining and processing facilities at Jade Rabbit. Jade Rabbit can't compete with the abundance of resources at Uranus, Saturn and Neptune, but it boasts the most mature extraction process in the system, the mining having begun in the infancy of space colonisation. The smaller overhead when shipping fuel to the Inner System allows it to remain competitive. Lunar shipping companies put fuel barges into low energy transfer orbits, allowing these 'slowboats' to travel to Inner System destinations for a fraction of the cost of a regular burn, but over the course of weeks or months.",
+    "zh": "随着各路商家转战火星和小行星带，月球上许多基础设施还没建成就被弃置了。开挖到一半的工地上，工人一走，线路就那么裸露在外，庞大的采矿无人机有的闲置，有的甚至还在挖。速食餐点和没打完的牌局封存在真空里，任尘埃一点点落下，仿佛一幕幕定格的场景。一座发射场里也许只有两座建好的发射台，成排的分区信标却还标着另外七座的预定位置。连接玉兔与各大聚居地的磁悬浮交通网始终没能完工。一条条干线到了只挖了一半的沟槽便戛然而止，等不到架起支柱的那一天。没通上磁悬浮列车的聚居地大多无以为继，当地经济陷入萧条，许多城镇沦为空城。\n\n大片空置或烂尾的住宅区和废弃的发射场，吸引了许多擅自占屋者和其他游走在法律之外的人。月球上有庞大的流动人口。他们大多得不到社会服务，也缺乏基本生活物资，日子既危险又绝望。走进月球上一处废弃院落，很可能会发现寄居在这里的人已经死于饥饿或窒息。即使还有人活着，见到新来者也往往又是眼红，又是敌视。\n\n月球的经济命脉是玉兔的氦-3 开采和加工设施。论资源储量，玉兔比不过天王星、土星和海王星。可这里早在太空殖民之初就开始采矿，提取工艺在太阳系最为成熟。向内太阳系运送燃料的成本也较低，因而仍有竞争力。月球航运公司将燃料驳船送上低能转移轨道。这些“慢船”抵达内太阳系各地，花费仅为常规点火飞行的几分之一，代价是要在路上走上几周乃至几个月。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitTourism",
+    "field": "strTitle",
+    "en": "Jade Rabbit Tourism",
+    "zh": "玉兔的旅游业"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIJadeRabbitTourism",
+    "field": "strDesc",
+    "en": "Early parts of Jade Rabbit and nearby settlements were developed by space services in partnership with international hotel companies for space tourism. To attract mega-wealthy investors and clientele, these hotels were designed in classic art-deco style, and featured comforts on par with five star plus pleasure destinations on Earth.\n\nSome simply didn't find enough business. Others, like the Hotel Mare Imbrium, experienced freak, high-profile episodes of mass psychosis and death. The heyday of space tourism left the System just as soon as it had arrived, and did not return for nearly thirty years—and not to Luna.",
+    "zh": "玉兔和附近聚居地早期建成的部分街区，由航天服务机构与国际酒店集团合作开发，专做太空旅游生意。为了吸引身家巨万的投资者和住客，酒店采用经典的装饰艺术风格，舒适程度足以媲美地球上超五星级的度假胜地。\n\n有些酒店只是客源不足。另一些酒店，比如雨海酒店，却接连发生了几起离奇的集体精神失常和死亡事件，轰动一时。太空旅游的黄金时代在太阳系里来得快，去得也快。又过了将近三十年，热潮才再度兴起，但这回与月球无缘。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcal",
+    "field": "strTitle",
+    "en": "Newcal, Aerostat City in Venus atmosphere",
+    "zh": "新加州，金星大气层中的浮空城"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcal",
+    "field": "strDesc",
+    "en": "New California, Newcal, is the de facto capital of Venus's aerostat colonies, and the only one large enough to be considered a metropolitan area. The city is a modern aerostat designed after the first wave of experimental habitats in Venus's upper atmosphere.",
+    "zh": "新加利福尼亚，简称新加州（Newcal），是金星各浮空殖民地事实上的首府，也是其中唯一称得上大都市的地方。这座现代浮空城的设计借鉴了金星高层大气中首批试验性居住站的经验。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalStats",
+    "field": "strTitle",
+    "en": "Newcal Statistics",
+    "zh": "新加州概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Presidential republic\n<b>Head of state:</b> President Luciana Altman\n<b>Sovereignty:</b> Independent (formerly US-owned)\n<b>Location:</b> Venus's upper atmosphere\n<b>Established:</b> 2049\n<b>Major ports:</b> Long Beach terminal\n<b>Industries:</b> Plastics, shipbuilding, media & entertainment\n<b>Currency:</b> USD\n<b>Population estimate:</b> 3 million\n<b>Languages:</b> English, Spanish, Mandarin\n<b>Regional dialect:</b> Fenghua ('float')\n<b>Religions:</b> Christianity, Buddhism",
+    "zh": "<b>政体：</b>总统制共和国\n<b>国家元首：</b>卢西亚娜·奥尔特曼总统\n<b>主权：</b>独立（原属美国）\n<b>位置：</b>金星高层大气\n<b>建立时间：</b>2049 年\n<b>主要港口：</b>长滩终点站\n<b>产业：</b>塑料、造船、传媒与娱乐\n<b>货币：</b>USD\n<b>估计人口：</b>3 百万人\n<b>语言：</b>英语、西班牙语、普通话\n<b>地区方言：</b>风话（Fenghua，意为“漂浮”）\n<b>宗教：</b>基督教、佛教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalHistory",
+    "field": "strTitle",
+    "en": "Newcal History",
+    "zh": "新加州历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalHistory",
+    "field": "strDesc",
+    "en": "In 2045 the United States commissioned a review of first-generation Venusian aerostats. Contentiously, it did not inform the sovereign colonies of its intentions and refused to share its data, data which then greatly benefited Newcal's design. In 2049, the US launched the first of Newcal's modular aerostats, the San Francisco. The San Jose, San Bernardino, and San Diego followed, each one expanding in size and feature scope. The final aerostat, the Los Angeles, is projected to join the city proper in 2083.\n\nNewcal declared its independence from the Old United States in 2059 after the NCN Stevie Nicks, while attempting to make contact with the US government on Earth, was destroyed by automated defences in Low Earth Orbit. Surviving astronauts Jane Erickson and Carlotta Valdez reported failure to raise USNORTHCOM on comms multiple times before the attack. It is the position of Newcal government that the US command structure has been compromised.",
+    "zh": "2045 年，美国委托有关机构评估金星第一代浮空城。美方事先没有向各主权殖民地说明意图，事后又拒绝共享数据，引发了争议。这批数据后来给新加州的设计提供了极大帮助。2049 年，美国放飞了新加州的首座模块化浮空城“旧金山”。随后升空的有“圣何塞”“圣贝纳迪诺”和“圣迭戈”，一座比一座大，功能也越来越齐全。最后一座浮空城“洛杉矶”预计于 2083 年并入市区。\n\nNCN“史蒂维·尼克斯号”试图与地球上的美国政府取得联系，却被近地轨道的自动防御系统击毁。此后，新加州于 2059 年正式宣布脱离旧美国，独立建国。据幸存的宇航员简·埃里克森和卡洛塔·巴尔德斯报告，遇袭前她们曾多次呼叫美国北方司令部（USNORTHCOM），始终无人应答。新加州政府至今仍坚持认为，美国的指挥体系出了问题。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalDesign",
+    "field": "strTitle",
+    "en": "Newcal Technical Design",
+    "zh": "新加州的技术设计"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalDesign",
+    "field": "strDesc",
+    "en": "Newcal's lifting components are technically airships, not aerostats, because they are untethered and capable of self-propulsion; however the propulsion is rarely used, and then only for correctional purposes, the lifters are shaped un-aerodynamically for stability, and the term aerostat is habitual. All aerostats are filled with breathable air, which at 50km above Venus's surface is a lifting gas. To withstand the corrosive Venusian atmosphere, and the clouds of sulfuric acid, Newcal aerostats are made from the purpose-designed plastic fiber Caylon.",
+    "zh": "严格说来，为新加州提供升力的各个单元都属于飞艇。它们没有系留索，也能自行推进。不过，推进装置很少启用，仅供修正航向之用。为了稳定，艇身也刻意放弃了流线型设计，因此人们习惯上仍称其为浮空器。所有浮空器里充的都是可供呼吸的空气。在距金星地表 50 公里的高空，空气就能充当升力气体。为了抵御金星大气和硫酸云的腐蚀，新加州的浮空器采用专为此开发的塑料纤维“凯隆”制成。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalPiracy",
+    "field": "strTitle",
+    "en": "Newcal Piracy",
+    "zh": "新加州的海盗活动"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKINewcalPiracy",
+    "field": "strDesc",
+    "en": "Newcal is suffering from piracy directed at shipments of resources and new colonists. Striking from a hidden base, pirates hit the major atmo-to-orbit transfers and local Venus trade (Newcal suffers first from any direct losses, secondly from critical shortages of raw materials and consumer goods, and finally again from decreased consumer confidence). Other aerostat colonies afflicted include Encantado, an early Brazilian colony, and Cloudbreak, owned and run by a contract research organisation of the same name researching the Venusian surface.\n\nUsing small, fast, fixed-wing attack craft and hit & run tactics, the pirates are able to force anything less than heavily guarded shipments into an unpleasant choice: cede control of the shipment to the pirates, or be 'sunk', forced down into the crushing atmosphere at Venus's surface. If the Newcal Air Navy attempts to respond in force, the pirates vanish in the thick gas. When negotiating for their lives, traders talk to an icon of a thorned rose calling itself 'Briar Rose'. The identity of Briar Rose is otherwise unknown.",
+    "zh": "运送物资和新移民前往新加州的船只常遭海盗袭击。海盗从秘密基地出击，专挑往返大气层与轨道的主要运输航线下手，也劫掠金星本地的商船。新加州先要承受劫掠造成的直接损失，接着是原材料和消费品严重短缺，最后还要再挨一次消费信心下滑的打击。同样深受其害的还有巴西早期殖民地恩坎塔多，以及破云城。破云城的所有者和运营方是一家同名的科研机构，专门承接金星地表研究项目。\n\n海盗驾驶小巧高速的固定翼攻击机，打了就跑。除非有重兵护航，否则运输船要么交出货物，要么就会被“击沉”——被一路逼向金星地表，直至巨大的气压把船压扁。新加州空军舰队一旦试图大举出动，海盗就会消失在浓厚的大气里。商人们为了保命而谈判时，通信屏幕上只有一朵带刺的玫瑰，自称“荆棘玫瑰”。除此之外，没人知道荆棘玫瑰的真实身份。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaire",
+    "field": "strTitle",
+    "en": "Voltaire, Deimos, moon of Mars",
+    "zh": "伏尔泰（火星系·火卫二）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaire",
+    "field": "strDesc",
+    "en": "Voltaire is a network of research facilities on Mars' moon Deimos, which is owned and run by Chinese technology corporation Brave New World, LLC. Besides maintaining the facilities and conducting its own research, BNW rents research spaces, services them for other technology giants including Renbao and Zhuangzi, manufactures high-tech electronic components, and supports the private university, the Voltaire University of Science and Technology.",
+    "zh": "伏尔泰是火卫二上的一系列科研设施，由中国科技企业刚劲新世界有限责任公司（BNW）拥有并运营。除了维护设施、开展自有研究，BNW 还向仁宝、庄子等科技巨头出租实验场地并提供配套服务。它也生产高端电子元件，并资助私立的伏尔泰科技大学。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireStats",
+    "field": "strTitle",
+    "en": "Voltaire Statistics",
+    "zh": "伏尔泰概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Corporate republic\n<b>Head of state:</b> Academician Parker Hsu\n<b>Sovereignty:</b> Independent (owned by Brave New World, Gāngjìng xīn shìjiè, 刚劲新世界)\n<b>Location:</b> Voltaire crater, Deimos\n<b>Established:</b> 2033\n<b>Major ports:</b> Upsilon (Xilong, 西隆)\n<b>Industries:</b> Scientific research, higher education, advanced manufacturing\n<b>Currency:</b> CNY\n<b>Population estimate:</b> 300,000\n<b>Languages:</b> Mandarin, English, Arabic\n<b>Religions:</b> Buddhism",
+    "zh": "<b>政体：</b>公司共和国\n<b>国家元首：</b>帕克·许院士（Parker Hsu）\n<b>主权：</b>独立（归刚劲新世界公司所有，英文名 Brave New World）\n<b>位置：</b>火卫二伏尔泰陨石坑\n<b>建立时间：</b>2033 年\n<b>主要港口：</b>西隆港（Upsilon，Xilong）\n<b>产业：</b>科学研究、高等教育、先进制造业\n<b>货币：</b>CNY\n<b>估计人口：</b>300,000\n<b>语言：</b>普通话、英语、阿拉伯语\n<b>宗教：</b>佛教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireHistory",
+    "field": "strTitle",
+    "en": "Voltaire History",
+    "zh": "伏尔泰历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireHistory",
+    "field": "strDesc",
+    "en": "In 2033, Brave New World built the first settlement on Voltaire, Alpha Station, to accommodate experimental weapons testing. Notably, two prototype fusion warheads were detonated in Robinson crater, which added a new layer to Deimos' orbital debris; however without an atmospheric shockwave, the effects were relatively minor.\n\nOther multinational tech companies were drawn to BNW's research park by the quality of the facilities and the lack of local ethical oversight. They began research into fields such as rocketry, advanced metallurgy, automation, high-energy physics, group psychology & game theory, cloning, metabiology, and information science. Early phase human experimentation became commonplace after it became clear BNW would not micromanage other corporations. Persuasive advertisements played offworld, like the Human Of The Future campaign run in Tharsis and the Belt, which unsubtly implied that willing test subjects might be the recipient of fantastic powers. In reality, the majority of test subjects received no such powers; as many as twelve percent suffered outlandish punishments, such as contracting strange diseases, or were injured, even killed in prototype weapons tests or physics experiments. The modern day percentage has lessened, though is still comparable.",
+    "zh": "2033 年，刚劲新世界在伏尔泰建起了第一座聚居地阿尔法站，用于试验新型武器。其中最引人注目的是在鲁滨逊陨石坑引爆的两枚原型聚变弹头。这次试验给火卫二的轨道又添了一层碎片，不过当地没有大气传播冲击波，实际影响相对较小。\n\nBNW 科研园区的设施优良，当地又缺乏伦理监管，吸引了其他跨国科技公司进驻。它们在这里研究火箭技术、先进冶金、自动化、高能物理、群体心理学与博弈论、克隆、元生物学和信息科学等。各公司摸清 BNW 不会事事过问之后，在研究早期就开展人体试验渐渐成了常态。招募广告在其他星球大肆播出，极具诱惑力。比如塔尔西斯和小行星带投放的“未来人类”系列广告，几乎明说志愿受试者有机会获得奇妙的超能力。实际上，绝大多数受试者都没得到什么超能力。多达百分之十二的人反倒吃尽了各种离奇的苦头，有的染上怪病，有的在原型武器试验或物理实验中受伤，甚至丧命。如今这一比例已有所下降，幅度却很有限。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireLayout",
+    "field": "strTitle",
+    "en": "Voltaire Layout",
+    "zh": "伏尔泰的布局"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireLayout",
+    "field": "strDesc",
+    "en": "Bases in the BNW network are named for the Greek alphabet. This list, though incomplete, succinctly characterises the nature of the BNW network:\n\n<b>Alpha:</b> Originally a weapons test range, now the core administrative hub of BNW.\n<b>Beta:</b> Informatics and biology.\n<b>Delta:</b> Medical science and major hospital, as well as a teaching hospital.\n<b>Lambda:</b> High-energy physics.\n<b>Mu:</b> Metallurgy and manufacturing.\n<b>Rho:</b> Rocketry & aerospace design.\n<b>Sigma:</b> Psychology and social sciences.\n<b>Tau:</b> Private facility, paradoxically notorious for its secrecy.\n<b>Upsilon:</b> Voltaire's main launch facility and port.\n<b>Phi:</b> Site of Voltaire University. Close proximity to Upsilon.\n<b>Omega:</b> Located in Robinson Crater, site of heavy payload weapons experiments",
+    "zh": "BNW 旗下各基地均以希腊字母命名。以下只列出部分基地，足以勾勒出这片科研网络的大致面貌。\n\n<b>阿尔法（Alpha）：</b>原为武器试验场，现为 BNW 的行政中枢。\n<b>贝塔（Beta）：</b>信息学与生物学。\n<b>德尔塔（Delta）：</b>医学研究，设有大型医院，兼作教学医院。\n<b>拉姆达（Lambda）：</b>高能物理。\n<b>缪（Mu）：</b>冶金与制造。\n<b>柔（Rho）：</b>火箭技术与航空航天设计。\n<b>西格玛（Sigma）：</b>心理学与社会科学。\n<b>陶（Tau）：</b>私有设施，越是严守秘密，反倒越是出了名。\n<b>西隆（Upsilon）：</b>伏尔泰的主要发射场和港口。\n<b>斐（Phi）：</b>伏尔泰大学所在地，紧邻西隆。\n<b>欧米伽（Omega）：</b>位于鲁滨逊陨石坑，开展重载荷武器试验。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireTauComplex",
+    "field": "strTitle",
+    "en": "Voltaire: Tau Complex",
+    "zh": "伏尔泰：陶研究中心（Tau）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireTauComplex",
+    "field": "strDesc",
+    "en": "Voltaire's Tau complex has somewhat of a reputation in The System. Tau is the largest restricted zone on Deimos, and only allows entry to BNW-approved VIPs, though it is speculated that BNW does not actually run it. Tau has its own launch facilities, where constant STO activity is clearly visible.\n\nA notable incident occurred on March 16th 2062, when a bright light originating from Tau's aboveground domes illuminated the rest of the colony so powerfully that platforms fifty kilometres away were imprinted with radiation shadows. No explanation was given in, including those from other complex personnel and Voltaire's Vice Chancellor. A medical suborbital craft was observed vectoring towards Tau from Delta complex minutes after the event.\n\nDozens on Deimos were left permanently blind or with malfunctioning optic sensors; prosthetic replacement or repair was offered free of charge to the affected by Delta Medical. No damage was observed to the exterior of Tau, and its operation continued apparently unabated.\n\nNo other unexplained phenomena have been observed around Tau since then, and the scientific community has no trusted theory for its cause.",
+    "zh": "伏尔泰的陶研究中心（Tau）在太阳系里颇有些名声。这里是火卫二最大的禁区，只允许经 BNW 批准的贵宾入内。不过，有人猜测园区的实际运营方另有其人。陶研究中心自有发射设施，时常能看见飞船从这里升入轨道（STO）。\n\n2062 年三月 16 日，这里发生了一起引人注目的事件。陶研究中心地上穹顶中迸发的强光照亮了整座殖民地，连五十公里外的平台上都烙下了辐射阴影。事后无人作出解释，其他园区的工作人员和伏尔泰大学副校长也不例外。事发几分钟后，有人看见一艘亚轨道医疗飞船从德尔塔研究中心飞向陶研究中心。\n\n火卫二上有数十人因此永久失明，或是光学传感器出现故障。德尔塔医疗中心提出为受影响的人免费更换或维修义眼。陶研究中心外部看不出任何损坏，内部运转似乎也丝毫未受影响。\n\n自那以后，陶研究中心一带再未观测到其他无法解释的现象。对于那次事件的起因，科学界至今没有可信的说法。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireUniversity",
+    "field": "strTitle",
+    "en": "Voltaire University",
+    "zh": "伏尔泰大学"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVoltaireUniversity",
+    "field": "strDesc",
+    "en": "Voltaire University is a private higher education institution in the Phi complex on Deimos.\n\nAs a private university, it sources most of its entrants from business partners and its network of alumni, but it also sends envoys annually to other colonies who search for the one-in-a-million recipients of the He Xue Wei Memorial Scholarship. Global academic tests as on Old Earth are impractical, so these envoys search for candidates by local reputations and by their own intuition, hunting for remarkably gifted young people. Past recipients include Folasade Oladele, an artificial intelligence specialist who holds over three hundred Voltaire patents, and Melanie Dyonn, the kinematics engineer who invented the Ultra High Resolution Tomographer, a device for mapping the composition of asteroids and planetoids.",
+    "zh": "伏尔泰大学是火卫二斐研究中心内的一所私立高等学府。\n\n作为私立大学，伏尔泰大学的生源大多来自商业伙伴和校友网络。不过，校方每年也会派代表前往其他殖民地，为“何学伟纪念奖学金”（He Xue Wei Memorial Scholarship）寻访百万里挑一的人才。像旧地球那样在全球统一举行学业考试，眼下已不切实际。代表们便根据当地口碑，凭自己的直觉，物色天赋异禀的年轻人。历届获奖者中，有手握伏尔泰三百多项专利的人工智能专家福拉萨德·奥拉德莱，也有运动学工程师梅拉妮·迪翁。后者发明了超高分辨率断层扫描仪，能绘制小行星和微型行星的物质成分分布图。"
+  }
+]

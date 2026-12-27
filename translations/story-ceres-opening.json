@@ -1,0 +1,996 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Plot_Ceres_The_AV_Club_Watch_News",
+    "field": "strTitle",
+    "en": "View News on Strange Watch Parties",
+    "zh": "观看怪异观影聚会的新闻"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Plot_Ceres_The_AV_Club_Watch_News",
+    "field": "strDesc",
+    "en": "[us] [watches] [them] more closely and learn about a group of eccentrics who gather in secret to watch what they describe as rare and mind altering video footage. The segment B-roll shows a makeshift theater on Flotilla full of viewers with blurred faces watching the footage and smoking from large shared pipes.",
+    "zh": "[us]凑近了些，仔细看着[them]，得知有一群怪人私下聚在一起，看一些据说极为罕见、还能改变人意识的录像。新闻里插播了一段现场画面。船队的一间简易放映厅里挤满了人，脸上都打着马赛克。他们边看录像，边轮流抽着几杆大烟枪。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Plot_Ceres_The_AV_Club_Lookup_Watch_Party",
+    "field": "strTitle",
+    "en": "Look Up Watch Parties",
+    "zh": "搜索观影聚会"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Plot_Ceres_The_AV_Club_Lookup_Watch_Party",
+    "field": "strDesc",
+    "en": "[us] tries scouring local and social media sources using [them] for info about the drug fueled watch parties around OKLG.  ",
+    "zh": "[us]试着用[them]搜遍本地媒体和社交平台，打听 OKLG 一带那些边嗑药边看录像的聚会。  "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Plot_Ceres_The_AV_Club_Lookup_Watch_Party_Reply",
+    "field": "strTitle",
+    "en": "Look Up Watch Parties Reply",
+    "zh": "查看观影聚会的搜索结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Plot_Ceres_The_AV_Club_Lookup_Watch_Party_Reply",
+    "field": "strDesc",
+    "en": "[them] [uses] [them] to find a constellation of cryptic forum posts that make reference to The Flotilla, gold, something called The Black Sun, and a strange video format you have never heard of called a VHS tape.",
+    "zh": "[them]查到一串语焉不详的论坛帖子，字里行间提到了船队、黄金和一种名叫“黑日”的东西。[them]还发现帖子里提到一种你闻所未闻的奇怪影像载体，叫作 VHS 录像带。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "InspectVideotape",
+    "field": "strTitle",
+    "en": "Inspect the Videotape",
+    "zh": "检查录像带"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "InspectVideotape",
+    "field": "strDesc",
+    "en": "It's a small black obelisk, unlike anything you've ever seen before.\r\n\r\nYou wave your PDA at it and wait for the image recognition suite to resolve. It's a 'videotape', says the precis, a kind of early analogue storage medium accessed via a VHS player. It eagerly regurgitates guff about the Format Wars. You swipe it away.\r\n\r\nThe shell has two clear windows on the front. Through those there are two spools holding a reel of tape. Maybe it's like a laundry back on the station, and you can look inside the player and watch the tape running.\r\n\r\nWhat the hell was it doing out here?",
+    "zh": "一块小小的黑色方碑。你从没见过这样的东西。\n\n你举起 PDA 往它跟前晃了晃，等图像识别程序给出结果。摘要里说，这东西叫“录像带”，是早期的一种模拟存储介质，得用 VHS 录像机来播放。接着，PDA 又兴致勃勃地吐出一大堆关于格式大战的废话。你一指头把它划走了。\n\n外壳正面有两扇透明的小窗。透过窗子可以看见两个卷轴，轴上绕着一卷带子。说不定就跟站里的自助洗衣机一样，往播放器里一瞧，还能看见带子在里面转。\n\n这玩意儿怎么会跑到这种地方来？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "InspectVideotape",
+    "field": "strTooltip",
+    "en": "Give the box a closer look",
+    "zh": "凑近看看这个盒子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "TurnTapeOver",
+    "field": "strTitle",
+    "en": "Turn the tape over",
+    "zh": "把录像带翻过来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "TurnTapeOver",
+    "field": "strDesc",
+    "en": "You turn the shell over in your hands. The reverse side is covered with colourful stickers.\r\n\r\n<mark=#ffd700ff><color=\"black\">               BE KIND, REWIND :)<alpha=#00>a</alpha></color></mark>\r\n\r\n<mark=#ff0000ff><color=\"black\">               WARNING: DO NOT COPY.<alpha=#00>a</alpha></color></mark>\r\n<mark=#ff0000ff><color=\"black\">               COPYING TAPES IS A FELONY<alpha=#00>a</alpha></color></mark>\r\n\r\n<mark=#ff00ffff><color=\"green\">               NEW RELEASE! ONE NIGHT RENTAL!<alpha=#00>a</alpha></color></mark>\r\n\r\nThe PDA seems to think they are era-appropriate, which does not help you.\r\n\r\nYou notice one of the long edges has bright orange tape stuck to it. Thick block letters written with a marker pen read, <mark=#ffa600ff><color=\"black\">    \"VOID OPAL INHALANTS #3.\"     </color></mark> This one, which must be its title, makes even less sense.\r\n\r\nMaybe you need to see Inhalants 1 & 2 to get it.",
+    "zh": "你把手里的带盒翻了个面。背面贴满了五颜六色的贴纸。\n\n<mark=#ffd700ff><color=\"black\">               与人方便，看完请倒带 :)<alpha=#00>a</alpha></color></mark>\n\n<mark=#ff0000ff><color=\"black\">               警告：严禁翻录。<alpha=#00>a</alpha></color></mark>\n<mark=#ff0000ff><color=\"black\">               翻录录像带属重罪<alpha=#00>a</alpha></color></mark>\n\n<mark=#ff00ffff><color=\"green\">               新片上架！限租一晚！<alpha=#00>a</alpha></color></mark>\n\nPDA 似乎认定这些贴纸符合当年的时代特征。对你毫无帮助。\n\n你注意到带盒的一条长边上贴着一段亮橙色的胶带。有人用记号笔工工整整写了一行粗体大字，<mark=#ffa600ff><color=\"black\">    “虚空欧泊吸入剂 #3。”     </color></mark> 这想必就是片名了。看了反倒更叫人摸不着头脑。\n\n没准得先看过《吸入剂》1 和 2 才能看懂。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearch",
+    "field": "strTitle",
+    "en": "Research 'Videotapes' online",
+    "zh": "上网查查“录像带”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearch",
+    "field": "strDesc",
+    "en": "There's no use staring at the tape. The two unblinking windows in its hull aren't going to budge. You've got to ask other people about it, and it's not like you've got any friends - any who know about legacy home media, that is. Why not see what the local station net has to say?",
+    "zh": "光盯着带子看也没用。外壳上那两只一眨不眨的眼睛可不会有半点动静。得找人问问，可你又没什么朋友——懂老式家用影音设备的朋友，你是说。何不上空间站的本地网看看，大伙儿都怎么说？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearch",
+    "field": "strTooltip",
+    "en": "The internet will know what to do",
+    "zh": "网上总有人知道该怎么办"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchHub",
+    "field": "strTitle",
+    "en": "Home Screen",
+    "zh": "主屏幕"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchHub",
+    "field": "strDesc",
+    "en": "The PDA glows, ready to assist you with your search.",
+    "zh": "PDA 的屏幕亮着，随时等你输入搜索内容。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchScrollForums",
+    "field": "strTitle",
+    "en": "Hunt for any discussions of videotapes",
+    "zh": "翻找有关录像带的讨论"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchScrollForums",
+    "field": "strDesc",
+    "en": "K-LEG has three main bulletin boards: the Ayotimiwa employee forums, the K-LEG official Subreddit, and Cho-Cho-Cho, the latter of which is by far the most popular, even if most of the features don't work. It's built that way on purpose.\r\n\r\nA cursory scan of the employee forums turns up nothing, and the subreddit has only a sticky post about how it's evil to pirate media. CCC, on the other hand, has more to say.\r\n\r\nYou read several long chat threads about a 'videotape' and how excited the posters are to see it live. These actually concern an X-pop singer whose new single, <i>videotape</i>, is charting well across the inner system. But soon enough you strike gold.\r\n\r\nIt's a locked thread, and the OP's account has been deleted. What remains are the replies from another concerned user, leaving behind a one sided conversation.\r\n\r\n>>> Do you mean like box? How big\r\n\r\n> DELETED\r\n\r\n>>> Ohh, I get you. no never. But ill keep my eyes peeled.\r\n\r\n> DELETED\r\n\r\n>>> Sorry i misunderstood. Sure I can take a look at it. Im at NoodlEgg stand for another 15 if you want to meet.\r\n\r\n> DELETED\r\n\r\n>>> hello? :fish_emoji:\r\n\r\nThe timestamps are ten minutes apart between the final few posts. It's unclear if the deleted user showed up.",
+    "zh": "K-LEG 有三大论坛。一个是阿尤提米瓦员工论坛，一个是 K-LEG 官方的 Reddit 子版块，还有一个叫 Cho-Cho-Cho。最后这个人气最高，甩开另外两个好几条街，尽管里面大半功能都用不了。人家故意设计成这样的。\n\n你草草翻了翻员工论坛，一无所获。官方子版块里也只找到一条置顶帖，痛斥盗版影音有多邪恶。CCC 上倒有不少人提起这东西。\n\n你读了好几串讨论“录像带”的长帖，发帖的人个个都兴奋得不得了，说多想去现场看。闹了半天，他们聊的是一位 X-pop 歌手，最近的新单曲<i>《录像带》</i>在内太阳系各地的榜单上成绩斐然。不过没多久，你还真淘到了金子。\n\n帖子已锁，楼主的账号也删了。只剩另一个热心网友的回复，留下一场只听得见一头的对话。\n\n>>> 你说像个盒子那样？多大\n\n> 已删除\n\n>>> 噢噢，懂了。没，从没见过。不过我会帮你留意的。\n\n> 已删除\n\n>>> 抱歉刚理解错了。行啊，我可以帮你看看。想碰面的话我还会在蛋面摊待 15 分钟。\n\n> 已删除\n\n>>> 人呢？:fish_emoji:\n\n看时间戳，最后几条帖子之间隔了十分钟。那个销了号的人最后有没有赴约，就不得而知了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchMakePost",
+    "field": "strTitle",
+    "en": "Ask an Answer Board",
+    "zh": "去问答版提问"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchMakePost",
+    "field": "strDesc",
+    "en": "The K-LEG Q/A boards are awash with a Brownian motion of boredom and moderator tyranny. The top three pages are complaints about questions that have been answered a million times, shoulder to shoulder with posts asking those same evergreen questions.",
+    "zh": "K-LEG 的问答版里，无聊透顶的网友和专横跋扈的版主像做布朗运动似的乱撞。翻过前三页，满眼都是抱怨有人把回答过一百万遍的问题又问了一遍的帖子。紧挨着的，就是又来问那几个经久不衰的老问题的帖子。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchScrollForumsReturn",
+    "field": "strTitle",
+    "en": "Revisit the one-sided discussion",
+    "zh": "再看那串只剩一方发言的帖子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchScrollForumsReturn",
+    "field": "strDesc",
+    "en": "Trying to view the half-deleted thread throws 404 errors. It's as if that page never existed at all.",
+    "zh": "再点进那串删掉了一半的帖子，只会跳出 404 错误。仿佛那一页从来就没存在过。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchMakePostSurreptitious",
+    "field": "strTitle",
+    "en": "Make a cryptic reference",
+    "zh": "发帖试探，留点暗示"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchMakePostSurreptitious",
+    "field": "strDesc",
+    "en": "Maybe you need to keep it circumspect. You catch more flies with honey.\r\n\r\n\"Has anyone seen Void Inhalants #3?\" is the title and body of your post.\r\n\r\nThere's a flurry of engagement. No text, just thumbs down. You pick a fingernail as you wait, listening to the swish and hum of an A/C unit.\r\n\r\nFinally there's a hit.\r\n\r\n\"Hello! Not 3, but I've seen 2, 7, and 8,\" says the reply. The avatar is a big upside down smiling face, a match for their handle - 'Smiley'. \"Do you have 3? What's in it?\"\r\n\r\n\"I was hoping you could help me with that,\" you tap back. \"I don't know how it works.\"\r\n\r\n\"We absolutely can,\" comes an instant reply. Who's <i>we</i>, all of a sudden? \"You're K-LEG local, right? Come to Flotilla.\"\r\n\r\nSmiley attaches a string of numbers. Your PDA helpfully highlights it as a Flotilla residential address. \r\n\r\n\"Any time! Day or night.\"",
+    "zh": "也许还是含蓄点好。钓鱼嘛，总得给点香饵。\n\n“有人看过《虚空吸入剂 #3》吗？”这既是你帖子的标题，也是全部正文。\n\n一时间反响热烈。一个字也没有，清一色的踩。你抠着指甲等回音，耳边只有空调呼呼送风的嗡鸣。\n\n终于，有鱼上钩了。\n\n“你好！3 没看过，2、7 和 8 我倒是都看过。”回复来了。头像是一张倒过来的大笑脸，跟网名“笑脸”正相配。“你有 3？里头拍了什么？”\n\n“正指望你能帮我弄清楚呢。”你敲字回道，“我不知道这东西怎么用。”\n\n“我们绝对能帮上忙。”对方秒回。哪儿突然冒出来个<i>我们</i>？“你是 K-LEG 本地人吧？来船队一趟。”\n\n笑脸附了一串数字。PDA 贴心地把它高亮标了出来，认出那是船队的一处住址。 \n\n“随时都行！白天晚上都成。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchMakePostPlain",
+    "field": "strTitle",
+    "en": "Leave a plain description and request info",
+    "zh": "直说东西的模样，向大家打听"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchMakePostPlain",
+    "field": "strDesc",
+    "en": "You jot down basic specs about the video tape, the size, shape, the cursory knowledge you've gained about VHS media, and ask the gen public if they've ever come across such a thing.\r\n\r\nAll that's left to do is wait for a kind internet stranger to - \r\n\r\n- hold on.\r\n\r\nYour post vanishes before your eyes. Refreshing dumps you back to the CCC landing page. What the hell?",
+    "zh": "你简单写下录像带的基本特征，大小、形状，还有刚刚了解到的那点 VHS 常识，问问广大网友，有没有人见过这种东西。\n\n接下来只要等某位好心的陌生网友来—— \n\n——慢着。\n\n你的帖子就在眼皮底下消失了。刷新一下，页面直接跳回 CCC 首页。搞什么鬼？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchLookupManuf",
+    "field": "strTitle",
+    "en": "Search for a manufacturer",
+    "zh": "查找生产厂家"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeOnlineResearchLookupManuf",
+    "field": "strDesc",
+    "en": "You scroll through catalogues and trade publications of Renbao et al, hoping to come across a niche division or indie outfit producing century-old home media. No dice. As far as the consumer electronics market is concerned, you cannot buy a tape nor player.\r\n\r\nAn automated sales rep from Renbao opens up a message window and prattles an offer for a bespoke rush manufacturing job to make your own replica VHS device. After a brief Q/A, it admits it has no idea what you (and it) are talking about.\r\n\r\n\"Can I speak to a human?\" you type back.\r\n\r\n\"We don't have any humans here,\" it says. Apologetically, perhaps.",
+    "zh": "你翻遍了仁宝等公司的产品目录和行业刊物，指望能找到哪个冷门部门或独立小厂，还在生产百年前的家用影音设备。没戏。就消费电子市场而言，录像带和录像机一样也买不着。\n\n仁宝的自动销售代表弹出一扇聊天窗口，滔滔不绝地向你推销加急定制服务，号称能专为你复刻一台 VHS 设备。你来我往问答了几句，它承认，压根不知道你在说什么，也不知道自己在说什么。\n\n“能转人工吗？”你打字问道。\n\n“我们这儿没有人类。”它答道。语气里或许还带着点歉意。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeInspectFinish",
+    "field": "strTitle",
+    "en": "Stow the tape",
+    "zh": "收起录像带"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeInspectFinish",
+    "field": "strDesc",
+    "en": "You pocket the tape and move on.",
+    "zh": "你把录像带揣进口袋，接着赶路。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeDecideResearch",
+    "field": "strTitle",
+    "en": "Decide to find out more",
+    "zh": "决定追查下去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "VideotapeDecideResearch",
+    "field": "strDesc",
+    "en": "In the way that a steel pipe pinwheeling forever through an airless cargo bay does not, this feels important.\r\n\r\nThere has to be an expert on K-LEG who knows more about this ... 'VHS'. Certainly not anyone you know, but someone on the station must.\r\n\r\nYou could try looking it up on OKLG's local internet. Your PDA can access it, provided you're on one of its affiliate stations.",
+    "zh": "要是在抽成真空的货舱里看见一截钢管没完没了地打转，你可不会有这种感觉。这东西好像很要紧。\n\nK-LEG 上一定有哪个行家，知道更多关于这个……“VHS”的事。你认识的人肯定没一个懂，可站里总有人懂。\n\n你可以试着上 OKLG 的本地网查查。只要人在接入该网络的空间站上，用 PDA 就能上网。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Inside",
+    "field": "strTitle",
+    "en": "Follow him inside",
+    "zh": "跟他进去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Inside",
+    "field": "strDesc",
+    "en": "You push through the heavy fabric that many dorms use to segregate their HVAC.\r\n\r\nInside is a wide common room with a low ceiling. Underfoot is a haphazard array of futons and padded flooring, all oriented toward a wall screen. There's a kitchenette in back. Smiley waits for you crosslegged on a futon, halo of hair gently settling around his shoulders. You take a seat opposite him.\r\n\r\n\"Show me,\" he says.\r\n\r\nYou produce the videotape. His eyes light up. \"Hot damn!\" he whoops. You let him yank it from your hands.\r\n\r\n\"This is the real deal,\" he says, poring over it, testing a sticker's binding agent with pinched fingers. \"Like I told you, we've got a bunch of others, a 2, a 7, and a handful of 8s. Our first 3!\"\r\n\r\nYou clear your throat. He refocuses on you, eyes blinking behind his enormous glasses.\r\n\r\n\"Right, right. What is it? It's a video. What's on the video? Freaky shit, man, freaky shit. People doing some kinda ritual. Who am I? Nobody. Who are we? We are, y'know, whoever wants to watch. We get together and we watch them. Compare notes, theorise. Argue. It's like a little club. Get me?\"\r\n\r\nYou nod, considering it. \"A ritual?\"\r\n\r\nHe waves dismissively. \"I'll show you, if you want. Don't fret. This is a huge day for us. It's been ages since we've had something new. I'm entirely at your disposal.\"",
+    "zh": "你拨开厚重的布帘。许多宿舍都靠这种帘子隔开各自的暖通空调区。\n\n里面是间宽敞的公共休息室，天花板压得很低。脚下东一张西一块地铺着褥垫和软地板，全都朝着墙上的屏幕。后边还有个小厨房。笑脸盘腿坐在一张褥垫上等你，一圈光晕似的长发正轻轻落回肩头。你在他对面坐下。\n\n“给我瞧瞧。”他说。\n\n你掏出录像带。他眼睛一亮。“好家伙！”他欢呼一声。你任他一把从手里抢了过去。\n\n“这可是货真价实的老东西。”他低头细看，用两根手指捏捏一张贴纸，试试胶还黏不黏。“跟你说过吧，别的我们有好几盘。一盘 2，一盘 7，还有好几盘 8。3 可是头一回收到！”\n\n你清了清嗓子。他这才又把注意力转回你身上，隔着那副大得出奇的眼镜眨巴着眼。\n\n“对，对。这是什么？这是录像。录了什么？邪门的东西，老兄，邪门得很。一群人在搞什么仪式。我是谁？无名小卒。我们是谁？我们嘛，就是，呃，谁想看谁就来。我们凑到一起看这些带子。对对心得，做做推测。吵吵架。就跟个小社团似的。明白吧？”\n\n你若有所思地点点头。“仪式？”\n\n他随意一摆手。“想看的话，我放给你看。别拘束。今天对我们可是个大日子。好久没来新东西了。你有什么吩咐，尽管说。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Start",
+    "field": "strTitle",
+    "en": "Ask to meet Smiley",
+    "zh": "求见笑脸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Start",
+    "field": "strDesc",
+    "en": "The man has a high forehead and a receding hairline. His hair, where it's growing, is long, reaching past his shoulders. He should be old, but his unblemished skin doesn't put him past thirty. He wears large trifocal glasses, and a wide, placid smile.\r\n\r\n\"Are you Smiley?\" you ask. \"From the message thread.\"\r\n\r\n\"Namaste,\" he says, \"and jeete raho. I am he.\"\r\n\r\nYou murmur noncommittally. \"I have the videotape. Do you know what it is? What it does?\"\r\n\r\nHis smile grows wider. \"It plays videos. Or it should, but if it's like the others, it's broken.\"\r\n\r\n\"But you've watched them.\"\r\n\r\n\"I have watched them.\"\r\n\r\n\"How?\" You keep a lid on your impatience.\r\n\r\nSmiley looks up and down the accessway conspiratorially. There's the average amount of people around for a Flotilla accessway, which is to say some, and an average amount of interest in your conversation, which is to say none. \"Not here. Inside.\" Smiley vanishes into a residence.",
+    "zh": "面前这男人额头很高，发际线已经退了老远。还在长头发的地方，发丝一直垂过肩头。照说他该有把年纪了，可单看那一脸光洁的皮肤，顶多三十岁。他架着一副硕大的三焦点眼镜，脸上挂着宽厚安详的笑。\n\n“你是笑脸吗？”你问，“论坛上回帖的那个。”\n\n“合十致意，”他说，“愿你长命百岁。正是在下。”\n\n你含含糊糊地应了一声。“录像带我带来了。你知道这是什么吗？能干什么？”\n\n他的笑容更灿烂了。“能放录像。至少本来应该能。可要是跟其他几盘一样，那它就坏了。”\n\n“可你看过那些带子。”\n\n“我的确看过。”\n\n“怎么看的？”你按捺住性子问道。\n\n笑脸一脸神秘，朝通道两头张望。周围的人数在船队的通道里算是寻常水平，也就是有那么几个。大家对你们谈话的兴趣也在寻常水平，也就是半点没有。“这儿不行。进来说。”笑脸一闪身，消失在一间住舱里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Start",
+    "field": "strTooltip",
+    "en": "He's waiting where he said he would be.",
+    "zh": "他正在说好的地方等你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Tape2",
+    "field": "strTitle",
+    "en": "Ask to see another tape",
+    "zh": "请他放一盘别的带子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Tape2",
+    "field": "strDesc",
+    "en": "Smiley never really loses his trademark dopey smile, but it dims and brightens, and it brightens now. \"I was hoping you would.\"\r\n\r\nHe queues up the video on the wall screen. The playback pauses tantalisingly on the first frame, twin bars of the pause symbol blocking the view. Smiley insists on first making a batch of his special popcorn, 'like how the food carts do it but better'.\r\n\r\nWhile he hums from the kitchenette, you study the still frame.\r\n\r\nIt's a study in harsh light; the camera and subject are EVA. The top half of the frame is the dark side of an asteroid. The gentle curve of a horizon, where the black body becomes a curtain of stars, suggests it's a small rock, a hundred metres across, if that. A muted pop from behind you announces the first kernel's expansion.\r\n\r\nBeneath the asteroid, hanging motionless (the video being paused) is the harsh silhouette of a spacesuit. Their arm is outstretched, gesturing up toward the surface like Adam reaching out to God.\r\n\r\nThe picture is grainy, pockmarked by imperfection. It could be due to the ISO of whatever this was captured on, but Smiley said this, here, was taken from a cellulose tape like the one you have ... so who knows when the imperfections were introduced?\r\n\r\nSmiley suddenly reappears beside you, making you start. He waggles a bowl of popcorn. \"Ready?\" he says. \"First time through, I won't say a thing. Then if you like, we can watch again and I can give you the Extras commentary track.\" \r\n\r\nHe offers you the bowl.",
+    "zh": "笑脸那招牌式的傻笑其实从没消失过，只是时而暗淡，时而灿烂。这会儿又灿烂起来了。“就等你这句话呢。”\n\n他把录像调到墙上的屏幕里。画面偏偏停在第一帧，暂停符号的两道竖杠挡着视线，吊足了你的胃口。笑脸非要先去爆一锅他的特制爆米花不可。按他的说法，“跟小吃车上的做法一样，不过更好吃”。\n\n小厨房里传来他哼歌的声音。你趁这工夫仔细端详那幅静止的画面。\n\n整幅画面都在刻画刺目的强光。拍摄者和镜头里的人都在舱外。画面上半截是小行星的背光面。漆黑的星体与满天繁星交界处，地平线弯成一道浅弧。看这弧度，是块小石头，直径顶多一百米。身后闷闷地啪了一声，第一粒玉米爆开了。\n\n小行星下方，一身宇航服的剪影棱角分明，一动不动地悬着（录像还暂停着嘛）。那人伸直了一条胳膊，手指朝上，指向小行星表面，像亚当向上帝伸出手。\n\n画面颗粒粗糙，星星点点满是瑕疵。也许跟当初拍摄设备的 ISO 感光度有关。可笑脸说，眼前这段画面是从一盘跟你手里那盘一样的纤维素胶片上转录下来的……谁知道这些瑕疵是在哪一步添上去的？\n\n笑脸突然又出现在你身边，吓了你一跳。他晃晃手里的一碗爆米花。“准备好了吗？”他说，“第一遍我保证一声不吭。你要是乐意，咱们可以再看一遍，到时候我给你配上花絮解说音轨。” \n\n他把碗递给你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Tape3",
+    "field": "strTitle",
+    "en": "Ask to see tape 3",
+    "zh": "请他放第 3 盘带子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Tape3",
+    "field": "strDesc",
+    "en": "\"No can do,\" he says.\r\n\r\nHe indicates your tape. \"It's a dud. There's video <i>in there</i>, somewhere. But the first thing we did - this is going back - Abacho and Xavier kitbashed a working VHS player. We had to reverse engineer a head, this little needle thing to read the tape, and order it from a fab on Venus, and then we had to hound down some weirdo on Luna who insisted he had real copies of the PAL and NTSC video standards, and then he ghosted us, blah blah blah. That's kind of how the group got started.\"\r\n\r\n\"And?\"\r\n\r\n\"And, long story short, we made a working VHS player. We think. It worked with some other tape we found at auction. But our damned tape wouldn't play. Know why?\"\r\n\r\nThere's no way you could know, but he's enjoying telling the story and he doesn't wait for you to answer. \"Because it's a fake! It's not a VHS tape. It's a plastic replica holding a spool of modern, analog, cellulose film. Venus stock, where the cellulose comes from. We had never actually opened the damn thing to check.\"\r\n\r\nYou have an obvious question coming, but it's been bugging you for a while, so you just come out with it. \"Why would someone make this?\"\r\n\r\n\"We don't know! That's why it's so fascinating! We're running a pool.\" He brings up a spreadsheet on the wall screen. \"Abacho has 300 on an ARG. Molly Liu thinks it's outsider art. Molly 2 thinks it's aliens. Xavier thinks,\" he rolls his eyes, \"it's final proof that the universe is a simulation that's beginning to unravel. We don't like him very much but he put down a lot of cash, so whatever.\"",
+    "zh": "“这个办不到。”他说。\n\n他指指你带来的那盘。“这盘放不出来。录像嘛，<i>里头</i>肯定有，藏在哪儿就不知道了。不过我们头一件干的事——这可得往前说一阵了——阿巴乔和泽维尔东拼西凑，攒出了一台能用的 VHS 录像机。我们得倒推磁头的构造，就是读带子用的那个小针头似的玩意儿，再找金星上的制造厂订做。接着还得满月球找一个怪人，非说自己手里有货真价实的 PAL 和 NTSC 视频标准文档。结果他又不理我们了，诸如此类吧。我们这帮人差不多就是这么凑到一块儿的。”\n\n“然后呢？”\n\n“然后嘛，长话短说，我们造出了一台能用的 VHS 录像机。应该能用吧。拍卖会上淘来的另一盘带子就能放。可咱们自己那盘破带子偏偏放不出来。知道为什么吗？”\n\n你怎么可能知道。好在他讲得正来劲儿，根本没等你答。“因为它是假的！那压根就不是 VHS 录像带。塑料做的仿制品，里头装了一卷现代生产的模拟影像用纤维素胶片。金星货，纤维素也是那儿产的。我们居然从头到尾都没把这破玩意儿拆开看过。”\n\n你接下来想问的问题，实在是谁都想得到。可它已经困扰你好一会儿了，你干脆直接问出了口。“为什么有人要做这种东西？”\n\n“不知道啊！迷人的地方就在这儿！我们还开了个赌局呢。”他在墙上的屏幕里调出一张电子表格。“阿巴乔押了 300，赌这是个另类实境游戏（ARG）。莫莉·刘觉得是素人艺术。莫莉 2 号觉得是外星人。泽维尔觉得，”他翻了个白眼，“这下总算有铁证了，宇宙是个模拟程序，而且已经开始散架了。我们都不怎么喜欢他，不过他押了一大笔钱，随他去吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch",
+    "field": "strTitle",
+    "en": "Watch the film",
+    "zh": "观看影片"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch",
+    "field": "strDesc",
+    "en": "The video plays.\r\n\r\nThe motionless figure comes to life. At the apex of its arm's reach, a gas jet flares from its wrist. A flicker across the dark suggests a projectile fired up into the asteroid with a long trailing cable. The cable snaps taut, and the spacesuit flies up into the asteroid's penumbra. \r\n\r\nAn enormous spacesuit helmet slides in front of the camera as a second figure enters the scene, the faceplate a brilliant reflection of the starry night, evoking that silent terror unique to a spacewalk. It drifts past the camera, offering a brief thumbs up, then fires its own grapple after the first suit.\r\n\r\nAs the second spacesuit travels, up becomes down, and it's falling. The camera's POV shifts to one side, and the tape abruptly has a -\r\n\r\nCut: \r\n\r\nInserts flash past too quick to properly read. An alphanumeric string '1-400', a litany of memtest logs, the Voltaire university logo, which segues into a chintzy orientation video ripped straight from the interplanetary net. Audio snaps on, too loud after the silence, playing over Lunar students relaxing in a campus dorm. \"- over ten thousand future fellows per intake, you're bound to find a loopmate for life.\" Students play a friendly scrimmage game of Breakout in a refectory hall. \"That's how BNW is securing the future of our System, today.\"\r\n\r\nStudents pose in the iconic Voltaire quadrangle, laughing. The camera pulls back past the BNW CEO. He turns to camera, smiling. \"Are You Prepared For Tomorrow?\"\r\n\r\nIt seizes on -orrow, -orrow, -orrow, then turns dark and silent. \r\n\r\nCut: \r\n\r\nA thin stripe of light cuts across the screen, revealing a rock fissure. The torch shines briefly back to the camera, a halo eating everything. It shines away. Its wielder is inching gingerly through the gap in the rock. Judging by the motion of the camera, so is the person filming.\r\n\r\nCut:\r\n\r\nA black star. A black sun. The universe around it cast in white. Like a photo negative, or infrared. Its surface roils. Is it Sol? Can't say. Audio builds, an intermittent digital staccato repeating faster and faster until it becomes a voice, and then a cacophonous scream.\r\n\r\nCut:\r\n\r\n\"O Brave New World,\" says the CEO, reading from a teleprompter, \"that has such people in it.\" He gestures to his flock of happy undergrads.\r\n\r\n\"Cut!\" someone calls. The undergrads dissolve into a backlit white wall. The CEO wilts against the blank LED volume. \"We got it,\" another voice says reassuringly.\r\n\r\n\"Thank fucking God,\" he says, turning offscreen. \"I get to the very end - tell marketing to give me simple sentences -\"\r\n\r\nCut:\r\n\r\nTorches play over another unlit cavern of the asteroid. One of the two spacesuits comes over to the camera's POV. Arms reach out. The POV shifts and settles. Violently? No. It's framing. The spacesuit drifts away.\r\n\r\nOverhead lights snap on, bright and powerful. A small prefab room, barely more than a sealed plastic bubble expanded into the rock wall.\r\n\r\nIn the centre of the chamber, something enormous glitters. An effigy, humanoid, long. A bulbous head. Arms crossed over its torso. Detailed engravings give it the semblance of a slumbering human. An effigy? No, a sarcophagus.\r\n\r\nIt is made of perfect gold.\r\n\r\nThe media player reaches the end of the track.",
+    "zh": "录像开始播放。\n\n静止的人影活了过来。手臂伸到最远处，腕上一股气流猛地喷出。黑暗中微光一闪，像是有什么东西拖着长长的缆绳向上射去，扎进了小行星。缆绳倏地绷紧，那身宇航服腾空而起，飞进小行星的半影里。 \n\n第二个人入画时，一顶大得惊人的宇航服头盔从镜头前滑过。面罩上映出一整片璀璨星空，勾起了那种唯有太空行走时才能体会到的、无声的恐惧。那人从镜头前飘过，飞快地竖了一下拇指，也朝着第一身宇航服去的方向射出了自己的抓钩。\n\n第二身宇航服飞到半途，上下颠倒，现在那人正在坠落。镜头往旁边一偏，录像里突然来了一记——\n\n切。 \n\n几个插入镜头飞快闪过，快得看不清。一串编号“1-400”，一长串内存测试日志，伏尔泰大学的校徽，接着转入一段廉价的迎新宣传片，一看就是直接从星际网上扒下来的。声音猝然响起，在一片寂静之后显得格外刺耳。画面里，几名月球来的学生正在校园宿舍里放松休息。“——每届都有一万多名未来的同窗，你一定能找到相伴一生的结环伴侣。”学生们又在食堂大厅里打起了一场突围友谊赛。“这就是刚劲新世界（BNW）如何从今天起，为我们太阳系的明天保驾护航。”\n\n学生们在伏尔泰大学标志性的四方庭院里笑着摆好姿势。镜头往后拉，从 BNW 首席执行官身边掠过。他转身面向镜头，露出微笑。“明天，你准备好了吗？”\n\n画面卡住了。好了吗、好了吗、好了吗。随后一片漆黑，万籁俱寂。 \n\n切。 \n\n一道细长的光带横扫屏幕，照出一道岩缝。手电朝镜头晃了一下，光晕吞没了整个画面。光又移开了。拿手电的人正小心翼翼地往岩缝里挪。从镜头的晃动来看，拍摄的人也一样。\n\n切。\n\n一颗黑色的恒星。一轮黑日。周围的宇宙一片惨白。像照片底片，又像红外影像。星体表面翻滚不休。那是太阳吗？说不准。声音渐起，断断续续的电子短音一遍遍重复，越来越快，直至融成一个人声，继而化作一片刺耳的尖叫。\n\n切。\n\n“啊，好一个美丽的新世界，”首席执行官照着提词器念道，“竟有这样的人物在里头。”他伸手指向身后一群欢欣雀跃的本科生。\n\n“停！”有人喊了一声。学生们消融在一面透着背光的白墙里。首席执行官靠着空白的环形 LED 屏，整个人垮了下来。“拍到了。”另一个声音安慰道。\n\n“真他妈谢天谢地。”他转向画外。“我每次念到最后——叫市场部给我写点简单句——”\n\n切。\n\n几束手电光在小行星上另一个漆黑的洞穴里来回晃动。两个穿宇航服的人里，有一个朝镜头走来。一双手伸了过来。视野一晃，停住。动粗了？没有。是在取景。穿宇航服的人飘开了。\n\n头顶的灯啪地亮了，光线强得刺眼。一间小小的预制房间，差不多就是个嵌在岩壁里、充起气来的密封塑料泡。\n\n房间正中，有个庞然大物闪闪发光。一尊雕像，人形，身躯修长。头颅浑圆鼓胀。双臂交叠在胸前。精细的雕纹让它看起来像个沉睡的人。雕像？不，是一具人形棺。\n\n通体都是纯金。\n\n媒体播放器走到了进度条的尽头。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Tape3_Again",
+    "field": "strTitle",
+    "en": "Ask to see tape 3 ... again",
+    "zh": "再问一次……能不能看第 3 盘带子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_Smiley_Tape3_Again",
+    "field": "strDesc",
+    "en": "\"How,\" you say, accessing a well of patience you never knew you possessed, \"do we see what's on <i>my</i> tape, then?\"\r\n\r\n\"Easy,\" says Smiley. \"There's a woman here on Flotilla, she digitises them for us. Isambard Cruz. Take it to her, tell her I sent you. Or don't. I don't think she likes me very much.\"\r\n\r\n\"That sucks,\" you say neutrally.\r\n\r\n\"In any case, you'll have to call her on her intercom. You'll find it on the door, right down the hall here.\" Smiley continues. \"She, uh. Doesn't get out much.\"\r\n\r\nHe gives you the intercom door location on Flotilla, down the hall and one turn away.\r\n\r\n\"And can you promise to bring back a copy to us? Finders keepers, salvage rights, et cetera. But,\" he says apologetically, \"I've already organised a watch party, tonight. Everyone's losing their mind, dying to see a new tape. Would you come? You'd be the hero of the hour.\"\r\n\r\n\"I'll see what I can do.\"",
+    "zh": "“那么，”你开了口，连自己都不知道哪来这么大的耐心，“怎样才能看到<i>我这盘</i>带子里的东西？”\n\n“简单。”笑脸说，“船队这儿有个女的，一直是她帮我们把胶片转成数字版。伊桑巴德·克鲁兹。把带子拿给她，说是我让你去的。算了，提不提都行。我觉得她不大喜欢我。”\n\n“那可真遗憾。”你的语气不偏不倚。\n\n“总之，得用她家的对讲机叫她。就在门上，顺着外面这条走廊走。”笑脸接着说，“她，呃。不怎么出门。”\n\n他告诉你船队里那扇装着对讲机的门在哪儿。沿着走廊往下走，拐个弯就到。\n\n“还有，你能答应给我们带一份拷贝回来吗？谁捡到归谁，回收权什么的，我懂。可是，”他有点不好意思地说，“我已经张罗好一场放映会了，就在今晚。大伙儿都快疯了，想看新带子想得要命。你来吗？到时候你就是全场的大功臣。”\n\n“我尽量吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Debrief",
+    "field": "strTitle",
+    "en": "Debrief with Smiley about the tape",
+    "zh": "和笑脸聊聊刚看的录像"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Debrief",
+    "field": "strDesc",
+    "en": "You let out a pent up sigh. What to make of this? It could be anything. It could be nothing. Either way, there's no mystery how it grabbed the attention of a bunch of bored engineers.\r\n\r\nYou look at Smiley. Smiley looks at you.",
+    "zh": "你长长地吁出憋在胸口的一口气。这该怎么理解？怎么解释都有可能。也可能根本就什么都没有。无论如何，这玩意儿为什么能迷倒一群闲得发慌的工程师，倒是一点也不难理解。\n\n你看着笑脸。笑脸看着你。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Intrigued",
+    "field": "strTitle",
+    "en": "Say you're intrigued",
+    "zh": "说你很感兴趣"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Intrigued",
+    "field": "strDesc",
+    "en": "\"I have to admit,\" you tell him. \"It's pretty cool.\"\r\n\r\n\"Yes!\" he says. \"I knew you'd say that. You have good taste.\"",
+    "zh": "“我得承认，”你对他说，“挺酷的。”\n\n“对吧！”他说，“我就知道你会这么说。有品位。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Rubbish",
+    "field": "strTitle",
+    "en": "Say it's a load of rubbish",
+    "zh": "说这片子烂透了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Rubbish",
+    "field": "strDesc",
+    "en": "\"What a load of crap,\" you say flatly. \r\n\r\nSmiley nods, his smile fading to a rare grimace. \"Of course, sure,\" he says. \"It's not as if ... no, you're right, of course.\"",
+    "zh": "“什么狗屁玩意儿。”你面无表情地说。 \n\n笑脸点点头，笑意淡去，难得地露出一副苦相。“当然，没错。”他说，“又不是说……不，你说得对，当然了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Leave",
+    "field": "strTitle",
+    "en": "Find an excuse to leave",
+    "zh": "找个借口离开"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Leave",
+    "field": "strDesc",
+    "en": "You leave in search of Isambard Cruz.",
+    "zh": "你告辞出门，去找伊桑巴德·克鲁兹。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_Start",
+    "field": "strTitle",
+    "en": "Use the strange intercom",
+    "zh": "使用奇怪的对讲机"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_Start",
+    "field": "strDesc",
+    "en": "This is definitely the address Smiley gave you, a hole in a ship wall with a sturdy door bolted on. Who exactly has he sent you to meet?\r\n\r\nYou hit the buzzer. A moment's pause before a woman's voice replies: \"Yes?\" Surly, clipped, not entirely hostile.\r\n\r\n\"Smiley sent me,\" you say, \"if that's his name. I found a videotape. You've seen these before?\"\r\n\r\n\"Hold it up to the camera.\"\r\n\r\nYou angle the 'Inhalants' label toward the tiny red bulb.\r\n\r\nAnother moment as your offering is considered by the disembodied woman. The door unlocks with a loud <i>ker-chack!</i>.\r\n\r\n\"Enter.\"",
+    "zh": "地址没错，笑脸给你的就是这里。船壁上开了个洞，拿螺栓固定了一扇结实的门。他到底叫你来见什么人？\n\n你按响门铃。过了片刻，一个女人应道：“什么事？”声音生硬，语气很冲，倒也不全是敌意。\n\n“笑脸叫我来的，”你说，“如果他真叫这名字的话。我捡到一盘录像带。你以前见过这种东西吗？”\n\n“举起来，对着摄像头。”\n\n你把写有“吸入剂”的标签转向那盏小红灯。\n\n又过了一会儿。那个只闻其声的女人似乎在掂量你献上的宝贝。只听<i>咔嗒！</i>一声巨响，门锁开了。\n\n“进来。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_Start",
+    "field": "strTooltip",
+    "en": "A red light glows, the recording signal of a bespoke security system.",
+    "zh": "一盏红灯亮着，表示这套定制安保系统正在录像。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_InsideShop",
+    "field": "strTitle",
+    "en": "Go inside",
+    "zh": "进去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_InsideShop",
+    "field": "strDesc",
+    "en": "Isambard Cruz puts you in mind of a schoolteacher you had on Arithmetic Disk 2. Tall, old, a bit too thin, a speaking voice so soft as to enchant and annoy you. She turns the video tape over in her hands like a fossil. \"Yes,\" she mutters. \"I know what this is.\"\r\n\r\nWithout breaking concentration, she beckons you closer. She indicates with her pinkie finger. \"You know VHS, yes? Here, and here - fake studs. Not real, hah, reel.\" The homophones bounce off your skull. She looks up and scowls. \"Fake.\"\r\n\r\n\"Why would someone make a fake video tape?\" you ask. \r\n\r\nCruz snorts. \"Earth freaks, fetishists. They love car dice and I<3NY ballcap. They pay for it. Paid for it. Earth's the past. Market's dying.\" She sniffs again. \"Good riddance.\" She was probably old enough to have come from Earth, you guess. She doesn't miss it.\r\n\r\n\"So what's on the tape?\" You reach for it, but she turns and shuffles deeper into her shop. \"I want to play it.\" You follow her, breathing in a mix of machine oil and incense. You trip over a cat, which hisses at you before returning to its idle animation. When you catch up to her she has the shell open on a workbench. She holds up a segment of tape to a single powerful lightbulb. \r\n\r\n\"Is something,\" she mutters. \"Old eyes can't see. You look, come.\" She bids you take the film. You hold it to your face, turning it this way and that. She continues to herself. \"Real tape, magnetic.\" Chimes sound from the corner, turning in front of a desktop fan. The cat meows. \"The fakes have film. Like what you see?\"\r\n\r\nThe image resolves in a rush. A white-gold humanoid, the sarcophagus in miniature. The suggestion is so bracingly evil you lurch as if from an electric shock. Cruz laughs softly. \"Yes,\" she says sadly. \"It's never good.\"",
+    "zh": "伊桑巴德·克鲁兹让你想起《算术教学光盘 2》里的那位老师。高个子，上了年纪，瘦得有些过了头，说话轻声细语，听着既叫人着迷，又让人心烦。她把录像带捧在手里翻来覆去，像在把玩一块化石。“嗯，”她喃喃道，“我认得这东西。”\n\n她眼睛一刻也没离开带子，招手叫你靠近些，伸出小指比画起来。“VHS，你懂的吧？这里，还有这里——假凸钉。装得像真的，装的却不是磁带卷儿，哈。”她拿英语里“真货”和“卷轴”的谐音开的玩笑，从你脑门上弹了过去。她抬起头，眉头一皱。“假的。”\n\n“谁要做盘假录像带啊？”你问。 \n\n克鲁兹哼了一声。“地球迷，恋物狂。车里挂的骰子啦，印着 I<3NY 的棒球帽啦，他们爱得很。愿意花钱买。以前愿意。地球是过去的事了。市场快死了。”她又哼了一声。“死得好。”你估摸着，以她的年纪，很可能是从地球来的。她一点也不怀念那里。\n\n“那带子里有什么？”你伸手要拿，她却转过身，拖着步子朝店铺深处走去。“我想放来看看。”你跟在后面，呼吸着机油和熏香混在一起的味道。脚下绊到一只猫。猫冲你哈了一声，又恢复了待机动作。等你追上她，带盒已经在工作台上拆开了。她拈起一段带子，对着一只刺眼的灯泡。 \n\n“有东西。”她嘀咕着，“眼老了，看不清。来，你看。”她示意你接过胶片。你把它举到眼前，翻来覆去地看。她还在自言自语。“真带子，磁性的。”屋角风铃在台扇前旋转，叮当作响。猫叫了一声。“假的才装胶片。看见的东西，喜欢吗？”\n\n影像忽然清晰起来。白金色的人形。那具人形棺的缩影。画面透出的邪气如此凛冽，你像触了电似的猛一哆嗦。克鲁兹轻轻笑了。“是啊，”她伤感地说，“从来没什么好东西。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_InsideShop_1",
+    "field": "strTitle",
+    "en": "Watch her work",
+    "zh": "看她操作"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "Isambard_InsideShop_1",
+    "field": "strDesc",
+    "en": "She collects the offending strip of tape from you and shuffles over to another machine. She click-clacks on its oversized keypad. The machine, a gunmetal gray box with an LED readout canted toward her, whines to life.\r\n\r\nShe holds up one end of the length of tape to you, as if you have any idea of what she's doing and are keen to follow along, and inserts it into an aperture at the top of the machine. The machine's whine crescendos, and a deeper grinding thrums through the floor. Is she ... destroying it?\r\n\r\nShe senses your distress. \"Digitisation,\" she says happily, stumbling a little over the English word. With one hand she feeds in the tape, the sound oscillating back and forth. \"Cameras, inside,\" she says, running a pinkie along one edge. \"And blades. Film, goes chop-chop-chop-chop poof! All the little pieces, tracked by little lasers. We get perfect copy at the end.\"\r\n\r\n\"You can't just photograph it?\"\r\n\r\nThe machine screams. Isambard shakes her head. \"That way is not perfect. This way it will live forever in the cloud.\"\r\n\r\nIt only takes a minute to digitise the rest. You hold a hand out to the Petware cat. She regards it dutifully. \"How old is she?\"\r\n\r\n\"Six months past warranty,\" says Isambard. \"Like me!\" And she laughs herself silly.\r\n\r\nThe machine sounds cease. Just as quickly she's handing you a data card, and inexorably chivvying you out the way you came in.\r\n\r\n\"Don't you want to see what's on it?\" you ask.\r\n\r\n\"God in Heaven, no,\" she replies, and shuts the door in your face.",
+    "zh": "她从你手里收走那截吓人的胶片，拖着脚步挪到另一台机器旁。她在大得出奇的键盘上咔嗒咔嗒敲了几下。那是个枪灰色的箱子，一块 LED 显示屏斜朝着她。伴着一阵尖细的嗡鸣，机器启动了。\n\n她把带子的一头举给你看，仿佛你知道她在做什么，也巴不得跟着学上一手。接着，她把这一头塞进机器顶上的小口。嗡鸣声越来越响，脚下的地板也传来一阵更低沉的碾磨声。她这是在……把带子毁掉？\n\n她看出了你的不安。“数字化。”她高高兴兴地说，这个英语单词念得有点磕巴。她一只手往里送着带子，机器的声音忽高忽低。“摄像头，在里头。”她伸出小指沿着一条边划过。“还有刀片。胶片，嚓嚓嚓嚓，噗！小碎片，全有小激光跟着。最后出来，一份完美的拷贝。”\n\n“不能直接拍下来吗？”\n\n机器发出尖啸。伊桑巴德摇了摇头。“那样不完美。这样，它就能永远活在云端。”\n\n剩下的部分只花了一分钟就转录完了。你朝那只 Petware 猫伸出手。她尽职尽责地端详起你的手来。“她多大了？”\n\n“过保半年了。”伊桑巴德说，“跟我一样！”说完自己就笑得前仰后合。\n\n机器声停了。转眼间，一张数据卡塞进了你手里，她不由分说地一路催着你原路返回。\n\n“你不想看看上面录了什么？”你问。\n\n“老天爷呀，才不想。”她说完，当着你的面把门关上了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return",
+    "field": "strTitle",
+    "en": "Deliver digitised tape",
+    "zh": "送去数字版录像"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return",
+    "field": "strDesc",
+    "en": "Smiley flags you down eagerly. \"Come in, come in!\" he says. \"The gang's all here.\" \r\n\r\nHe ushers you inside.",
+    "zh": "笑脸急切地招手拦住你。“进来，快进来！”他说，“人都到齐了。” \n\n他把你让进屋里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return",
+    "field": "strTooltip",
+    "en": "He's still here. Doesn't he have a job?",
+    "zh": "他居然还在这儿。都不用上班的吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_2",
+    "field": "strTitle",
+    "en": "Follow him inside",
+    "zh": "跟他进去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_2",
+    "field": "strDesc",
+    "en": "The dorm is full of an electric heat; the AC is cracking along in double time trying to keep up with a dozen warm bodies. You're crowded the moment you enter by fans eager to see the tape. \"Holy shit, it's the newbie! / Do you have it? / What's on it?\"\r\n\r\nSmiley cuts through the crowd and drags you centre stage. \"Back off! This is the [us-custom-characterGenderCond|man|woman|hero] of the hour. Let'em breathe.\"\r\n\r\nThe simple act of passing off the drive with the video on it takes on an unavoidable degree of ceremony. A satisfied hush sweeps through the club as Smiley slots the drive into his PDA. He navigates to the file and hovers on its selection. \"Before we begin,\" he says, \"libations.\"\r\n\r\nYou'd noticed that most of the group have e-cigs or hand rolled cigarettes close by. Now they all have one or the other in hand, and are eagerly smoking away. A tall man you'd hazard a guess is Abacho hands you a little black weed pen. \"Trust me,\" he says, \"this is once in a lifetime.\"\r\n\r\n\"What's in it?\" you ask.\r\n\r\n\"Marijuana,\" he says, and winks.",
+    "zh": "宿舍里热烘烘的，空气里像过着电。为了应付十来个人散出的热量，空调加倍卖力，咔咔直响。你前脚进门，等不及看录像的影迷们后脚就围了上来。“我靠，新人来了！／带来了吗？／里头拍的什么？”\n\n笑脸挤开人群，把你拽到正中央。“都让让！这位可是今晚的[us-custom-characterGenderCond|大功臣|大功臣|大功臣]。让人家喘口气。”\n\n不过是把存着录像的存储卡递过去，这么简单的动作也免不了多了几分仪式感。笑脸把卡插进 PDA 时，整个影音社心满意足地静了下来。他找到文件，手指悬在上面。“开始之前，”他说，“先敬一杯。”\n\n你早就注意到，大多数人手边都搁着电子烟或是手卷烟。这会儿人人手里都拿起了一种，迫不及待地抽了起来。一个高个子男人递给你一支黑色的小巧大麻烟笔。你猜他就是阿巴乔。“相信我，”他说，“一辈子就这么一回。”\n\n“里面装的什么？”你问。\n\n“大麻。”他说着冲你眨了眨眼。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Smoke",
+    "field": "strTitle",
+    "en": "Take a hit",
+    "zh": "吸一口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Smoke",
+    "field": "strDesc",
+    "en": "You shrug and take hit on the pen. You expect to cough, but it's incredibly smooth, and the taste is sweet, nothing like the harsh green bite of MJ.\r\n\r\nYou cough anyway as an experiment, look between the pen and Abacho. \"There's no way in hell this is weed. What is it really?\"\r\n\r\n\"It's home grown,\" he insists. \"It tastes better, doesn't it?\"\r\n\r\nYou flick the pen back. It oscillates over to him. \"It should taste like weed, if that's what it is. Stay away from me, man.\"",
+    "zh": "你耸耸肩，拿起烟笔吸了一口。本以为得呛着，没想到顺滑得出奇，味道还甜丝丝的，半点没有大麻那股辛辣呛人的青草味。\n\n你还是试着咳了一声，看看烟笔，又看看阿巴乔。“这他妈绝对不是大麻。到底是什么？”\n\n“自家种的。”他坚持道，“味道更好，对吧？”\n\n你屈指把烟笔弹了回去。烟笔打着转飘向他。“真是大麻就该有大麻味儿。离我远点，老兄。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_DontSmoke",
+    "field": "strTitle",
+    "en": "Reject the pen",
+    "zh": "谢绝烟笔"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_DontSmoke",
+    "field": "strDesc",
+    "en": "\"Thanks, but no,\" you say. \"That's what the party actually's about? Just getting high? No offence, but that's like every third dorm on K-LEG.\"\r\n\r\nAbacho tries to look offended while trying not to burn his fingers on the roach. \"We're all about the kino. You'll see.\"",
+    "zh": "“谢了，我不抽。”你说，“搞半天，你们这聚会就为了这个？凑一块儿嗨一把？无意冒犯啊，K-LEG 每三间宿舍里就有一间这么玩。”\n\n阿巴乔努力摆出一副受了冒犯的样子，同时还得小心别让烟屁股烫着手指。“我们追求的是电影艺术。等着瞧吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Watch",
+    "field": "strTitle",
+    "en": "Watch the tape",
+    "zh": "观看录像带"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Watch",
+    "field": "strDesc",
+    "en": "The player begins. Nothing, at first, happens.\r\n\r\nSmiley looks at you, unaccountably nervous, as if you've messed something up.\r\n\r\n\"Come to me,\" says a voice. The room jumps. Someone yelps, and another laughs at their fright.\r\n\r\n\"Who said that?\" says one of the Mollys, and everyone shushes her.\r\n\r\n\"Come to me,\" says the voice. Androgynous, toneless, soft but resonant in this small space. At the corners of the image, arcs of white appear. You're looking into the black sun as you drift away.\r\n\r\n\"Come to me,\" it says.\r\n\r\n\"Rule of threes,\" says someone knowingly. \"Yeah, I'll be right there!\" says another.\r\n\r\nThe player pauses. Everyone yells at Smiley, his hand on the PDA. He raises a hand for calm. \"No more talking! This is a first watch! No talking!\"\r\n\r\nThe room calms. Molly Liu looks as if she's seen a ghost. Abacho struggles to keep his eyes open as he hits the pen for the umpteenth time. Smiley presses play.",
+    "zh": "播放器启动了。开头什么动静也没有。\n\n笑脸望向你，不知为什么一脸紧张，仿佛是你搞砸了什么。\n\n“到我这里来。”一个声音说道。满屋子的人都吓得一跳。有人惊叫，有人笑那人胆小。\n\n“谁说的？”两个莫莉里的一个问，所有人都嘘她。\n\n“到我这里来。”那个声音又说。听不出是男是女，也没有起伏。声音很轻，却在这个狭小的空间里久久回荡。画面四角浮出几道白弧。你正直视着那轮黑日，慢慢向后飘远。\n\n“到我这里来。”它说。\n\n“事不过三嘛。”有人一副很懂行的口气。“好嘞，这就来！”另一个人接话。\n\n播放暂停了。所有人都冲笑脸嚷了起来，他的手还按在 PDA 上。他举起一只手，示意大家安静。“都别说话了！这是头一遍看！不许说话！”\n\n屋子里静了下来。莫莉·刘脸上一副见了鬼的神情。阿巴乔又吸了一口烟笔，这都不知道是第几口了，眼睛都快睁不开了。笑脸按下播放键。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Watch_1",
+    "field": "strTitle",
+    "en": "Keep watching",
+    "zh": "继续看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Watch_1",
+    "field": "strDesc",
+    "en": "\"<i>- for many peoples, these were the first gods. And the greatest of the deities, the king of all gods, Jupiter.</i>\"\r\n\r\nThe footage is being filmed surreptitiously from a desk, looking down on an amphitheatre to a lecturer in mid-ramble.\r\n\r\nCut:\r\n\r\nA garland, white flowers linked with gold lace, is laid upon a dark haired youth. An unseen voice asks a question, and the youth replies. Blocky yellow subtitles translate it from Russian, or a similar Slavic tongue.\r\n\r\nSubtitles: \"How're you feeling?\" / \"I'm okay.\"\r\n\r\nThe youth smiles. Her eyes are bright gold.\r\n\r\nCut:\r\n\r\n\"What about the Vestal Virgins? They were sacrificed.\" A student close by lowers his hand, looking smug.\r\n\r\n<i>\"They were killed for a crime. Capital punishment. Very common, still practised today. Human sacrifice is a colonial invention,\"</i> says the lecturer, <i>\"libel by Conquistadors to justify the invasion. You can do anything to someone you believe is demonic.\"</i>\r\n\r\nCut:\r\n\r\nA low voice drones. The garlanded youth floats down a steel accessway, white tassels streaming behind her. Men and women in conventional pressure suits follow and precede her, some kind of honour guard. The suits are adorned with colourful patchwork heraldry, strong reds and blues.\r\n\r\nA second voice, then a third, joins the droning in perfect fifths. More voices begin a contrapuntal melody. The melody is full of vibrato, verging on quarter tones. It must be a folk tradition, though one you've not heard.\r\n\r\nThey pass through a bulkhead into a wide cargo hold. The youth dives into it. The honour guard fans around her, singing.\r\n\r\nOn the other side of the hold, the sarcophagus.\r\n\r\nCut:\r\n\r\nThe dialogue continues. \"But wasn't human sacrifice witnessed by the colonists? How is it libel if it actually happened?\"\r\n\r\n<i>\"The scholarship is shockingly poor on the subject.\"</i> The lecturer is replaced by an upside down view of the documentarian's face, right up his nostrils. He's a young Xinhuan or Malaysian man, and he scratches his nose, bored. <i>\"I think it's more likely they witnessed cultural practices alien to them, which they misinterpreted in a way convenient to them.\"</i> \r\n\r\nCut:\r\n\r\nThe singing has stopped, save for one voice, which carries the melody as the youth floats into the open sarcophagus. She climbs inside, a solemn expression on her face. The singer closes the lid.\r\n\r\nSurrounding the sarcophagus is a network of coiled tubing and steel cylinders. The honour guard gathers at a central console, all except the singer, who kneels at the side of the sarcophagus. \r\n\r\nPneumatic hissing from the cylinders. The singer halts his song, and taps twice on the lid. A singular dull thud comes from inside. The singer flashes the thumbs up to those at the console. In unison, they break back into song.\r\n\r\nOnce again, the playback pauses, cutting the singing short. The uproar from the club is even more venomous but once again Smiley calls for quiet, waving urgently.\r\n\r\n\"Listen! Can you hear that?\"",
+    "zh": "“<i>——对许多民族而言，这些便是最早的神祇。而诸神中最伟大的，众神之王，便是朱庇特。</i>”\n\n这段影像是从一张课桌上偷拍的。镜头俯瞰着阶梯讲堂，下面一位讲师正滔滔不绝，话已讲到半截。\n\n切。\n\n一串用金色花边穿起白花做成的花环，戴在了一个黑发年轻人身上。画外有人提问，年轻人作答。粗方的黄色字幕翻译着两人的对话。听着像俄语，或是某种相近的斯拉夫语言。\n\n字幕：“感觉怎么样？”／“我没事。”\n\n年轻人笑了。她的眼睛是明亮的金色。\n\n切。\n\n“那维斯塔贞女呢？她们就被当成了祭品。”附近的一个学生放下手，满脸得意。\n\n<i>“她们是因犯罪被处死的。死刑。很常见，时至今日仍在执行。活人献祭是殖民者编造出来的说法，”</i>讲师说，<i>“是征服者为了给入侵找个正当理由，炮制出来的诽谤。只要你认定对方是恶魔，就能对他们做出任何事。”</i>\n\n切。\n\n一个低沉的声音在持续吟唱。戴着花环的年轻女子飘过一条钢制通道，白色流苏在身后飘扬。她前后跟着一群身着常规加压服的男男女女，像是某种仪仗队。加压服上缀着用各色布块拼成的纹章，红与蓝格外浓烈。\n\n第二个声音加入吟唱，接着是第三个，彼此相隔纯五度。又有几个人声唱起了与之呼应的另一支旋律。曲调里满是颤音，音程细微处近乎四分之一音。想必是某种民间传统，只是你从没听过。\n\n他们穿过一道隔舱门，进入宽阔的货舱。年轻女子一头俯冲进去。仪仗队唱着歌，在她身边呈扇形散开。\n\n货舱的另一端，是那具人形棺。\n\n切。\n\n课堂上的对话还在继续。“可是殖民者不是亲眼见过活人献祭吗？真发生过的事怎么能叫诽谤呢？”\n\n<i>“这个问题上的学术研究，水平低劣得令人震惊。”</i>讲师从画面里消失了，换成一张上下颠倒的脸。拍摄者把镜头正对着自己的鼻孔。他是个来自新华或马来西亚的年轻男子，正无聊地挠着鼻子。<i>“我认为，更有可能的情况是，他们目睹了自己全然陌生的文化习俗，随后又以一种对自己有利的方式曲解了它。”</i> \n\n切。\n\n歌声已经停了，只剩一人还在唱着那支曲子。年轻女子随歌声飘向敞开的人形棺，神色庄重地爬了进去。歌者合上棺盖。\n\n人形棺四周，盘曲的管路和钢瓶连成一片。仪仗队聚到中央控制台前，唯独歌者跪在棺旁。 \n\n钢瓶传出气体流动的嘶嘶声。歌者停下来，在棺盖上敲了两下。里面传出一声沉闷的咚响。歌者朝控制台前的人竖起拇指。众人齐声再度唱了起来。\n\n录像又一次暂停，歌声戛然而止。影音社众人骂得比刚才还凶。笑脸却急急地挥手，再次叫大伙儿安静。\n\n“听！你们听见了吗？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Listen",
+    "field": "strTitle",
+    "en": "Listen",
+    "zh": "仔细听"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Listen",
+    "field": "strDesc",
+    "en": "Far in the distance, a plaintive voice cries: <i>\"Zhou? Where are you? Zhou?\"</i>\r\n\r\nIt's a cry well known on K-LEG. Less common, maybe, on the Flotilla. AyoSec are inbound. \r\n\r\n\"It's a sweep!\" The room explodes into chaos. A handful run for the door. Whether or not they're coming for this group, it's best not to stick around to find out.\r\n\r\nYou've got maybe thirty seconds to act.",
+    "zh": "远处传来一声哀切的呼喊。<i>“周？你在哪儿？周？”</i>\n\n这喊声在 K-LEG 人人都懂。在船队，或许没那么常听见。阿尤提米瓦安保的人来了。 \n\n“大搜捕！”屋里一下子炸开了锅。几个人拔腿就往门口跑。不管安保是不是冲着这帮人来的，最好都别留下来等个明白。\n\n你大概有三十秒钟可以行动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak",
+    "field": "strTitle",
+    "en": "Make a break for it with the crowd",
+    "zh": "跟着人群往外冲"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak",
+    "field": "strDesc",
+    "en": "Whatever's on that tape isn't worth tangling with the law. You bolt for the exit, reaching it just ahead of the others.\r\n\r\nSeconds later, you're outside, into the passageway. You have to throw yourself to one side to avoid an old spacer hurtling toward you.\r\n\r\nA steady human tide racing helter-skelter pulls you away from the main access routes.",
+    "zh": "不管带子上录了什么，都不值得为此惹上官司。你直奔出口，抢在其他人前头冲到了门边。\n\n几秒钟后，你冲出门外，钻进通道。一个上了年纪的太空人迎面飞扑过来，你猛地朝旁边一闪才没撞上。\n\n慌不择路的人潮一波接一波，裹着你冲离了主通道。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_RunAway",
+    "field": "strTitle",
+    "en": "Run with the crowd",
+    "zh": "顺着人潮跑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_RunAway",
+    "field": "strDesc",
+    "en": "You defer to the wisdom of crowds.\r\n\r\nFlotilla is a maze, and not one you're familiar with. If anyone has a destination in mind, they don't stop to tell you. You join the mad scramble, pausing occasionally to listen out for the sounds of Ayosec behind you, and at one confusing juncture, in front of you.\r\n\r\nThe congealed ships echo with gunfire and screams. It's unusual for AyoSec to operate beyond their stomping grounds around Ganymed, but as the well-armed Flotillans know, not unprecedented. You can hear when Ayo hit a pocket of resistance: the fire tempo spikes and the timbre of answering munitions takes on a distinctly illegal tone.\r\n\r\nAfter gaining some distance on the advancing corporate forces, the crowds slow down, and the tone shifts from panicked to wary. People form slower-moving knots, coordinating and keeping lookout and trying desperately to access the wireless mesh.",
+    "zh": "你决定相信群众的智慧。\n\n船队是座迷宫，偏偏你对这里还不熟。就算有人知道该往哪儿去，也没人肯停下来告诉你。你跟着大伙儿拼命钻来挤去，偶尔停下来听听身后阿尤提米瓦安保的动静。有个岔路口实在把人绕晕了，动静竟是从前面传来的。\n\n一艘艘黏成一团的飞船里回荡着枪声和惨叫。阿尤提米瓦安保很少离开伽倪墨得周边的老地盘来办事。不过，武装到牙齿的船队居民都知道，以前也有过。光听声音就知道安保的人在哪儿碰上了抵抗。枪声骤然密集起来，还击的弹药听着更是透出一股明显的违禁味儿。\n\n跟步步逼近的公司武装拉开一段距离后，人群慢了下来，恐慌转为戒备。人们三五成群地放慢脚步，彼此协调、轮流放哨，拼了命地想连上无线网状网络。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_RunAgainst",
+    "field": "strTitle",
+    "en": "Run against the crowd",
+    "zh": "逆着人潮跑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_RunAgainst",
+    "field": "strDesc",
+    "en": "Trying to slip through the panicky human tide is difficult going. Nobody's prepared for some damn fool running into them, as you are. The next few minutes is kinetic chaos as you alternate between squeaking by on the periphery and shoulder-checking two, three people whenever you need to cross the passage.\r\n\r\nThe flow against you ceases without warning. Rounding a corner, you face an AyoSec compliance team.",
+    "zh": "想从惊慌失措的人潮里逆行穿过，实在不容易。谁也没料到竟有个像你这样的傻子迎面往人身上撞。接下来几分钟里，尽是乱成一团的推挤碰撞。有时你勉强从边上挤过去，有时非得横穿通道，就得拿肩膀撞开两三个人。\n\n迎面涌来的人潮毫无征兆地断了。你拐过一个弯，跟阿尤提米瓦安保的一支执法小队打了个照面。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_FinishTape",
+    "field": "strTitle",
+    "en": "Finish the tape",
+    "zh": "把录像看完"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_FinishTape",
+    "field": "strDesc",
+    "en": "Smiley's gone from his customary position at the PDA. You hit play, heedless of the confusion around you.\r\n\r\nThe singing returns in full force, a warm counterpoint to the impending threat. The timeline preview shows the honour guard milling around without change, so you track forward a couple of times, looking for anything that stands out. The singing cuts and chops sharply.\r\n\r\nThere! A flicker. You scrub back. The audio is overwhelmed with static, and in a heartbeat, the sarcophagus goes from inert to brighter than the sun, whiting out the screen.\r\n\r\n\"What the fuck!\" says someone in the room, either following the video or unprepared for the blinding light, or at a burst of gunfire. \r\n\r\n\"This is Ayotimiwa Security,\" says an amplified voice outside. \"This is a routine zoning compliance sweep. Present your identity papers and residential licence. Show us empty hands or be shot on sight.\"\r\n\r\nYou scrub to the end of the video. The honour guard cheer, hug each other, weeping for joy.\r\n\r\nThe sarcophagus is open, and the youth is nowhere to be seen.",
+    "zh": "笑脸不在了，他平时总守在 PDA 旁边。你顾不上周围乱成一团，按下了播放键。\n\n歌声再度饱满地响起，暖意融融，和步步逼近的威胁交织在一起。从进度条的预览画面看，仪仗队一直在原地转悠，没什么变化。你把进度往前拖了几次，想看看有没有什么扎眼的地方。歌声被切成了一截截突兀的断音。\n\n有了！一道闪光。你往回拖。声音被杂音彻底淹没。就在一眨眼间，原本毫无动静的人形棺骤然亮了起来，亮过太阳，整块屏幕白茫茫一片。\n\n“我操！”屋里有人喊了一声。不知是也在看录像，还是被强光晃了个措手不及，又或者是因为突然响起的一阵枪声。 \n\n“这里是阿尤提米瓦安保。”外面传来扩音器的声音。“现例行检查本区居住合规情况。出示身份证件和居住许可证。摊开双手，手上不许拿东西，否则当场击毙。”\n\n你把进度条拖到录像末尾。仪仗队的人欢呼着，彼此拥抱，喜极而泣。\n\n人形棺敞开着。年轻女子已经不见踪影。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape",
+    "field": "strTitle",
+    "en": "Look for another escape route",
+    "zh": "另找逃生路线"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape",
+    "field": "strDesc",
+    "en": "The Flotilla has been the victim of idiosyncratic retrofitting since day one. There's bound to be another way out.\r\n\r\nTaking stock of the room, Smiley is nowhere to be found. There's a press at the door as several try to exit at once. Abacho stands nervously against one wall, by one of the interior doors. He waves at you.\r\n\r\nYou bound across the low common area, almost colliding with Molly Liu as she emerges from the kitchenette with a sawn-off flechette gun. You give her a wide berth. She cocks the gun, mouth set, and heads for the exit too.\r\n\r\nYou reach Abacho at speed, bouncing off the wall. He catches you. \"In here, in here!\" he says.",
+    "zh": "船队从建成的第一天起，就饱受各种异想天开的改装之苦。肯定还有别的路能出去。\n\n你环顾屋里，哪儿都找不到笑脸。好几个人同时往外冲，把门口堵得水泄不通。阿巴乔紧张地靠墙站在一扇内门旁边。他冲你招手。\n\n你纵身跃过低矮的公共休息区，险些撞上刚从小厨房里钻出来的莫莉·刘。她提着一把锯短了枪管的箭形弹枪。你远远绕开了她。她绷紧嘴角，咔嗒一声把枪上了膛，也朝出口去了。\n\n你冲到阿巴乔身边，来势太猛，撞上墙又弹了回来。他一把接住你。“这边，快进来！”他说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape_GoInside",
+    "field": "strTitle",
+    "en": "Go inside",
+    "zh": "进去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape_GoInside",
+    "field": "strDesc",
+    "en": "It's a bunkroom, where three others from the club are waiting nervously.\r\n\r\nTwo walls of the cramped bunkroom are inset bunks, stacked four high. The far wall is festooned in foldout storage blocks, all closed. One is covered by a \"Hang In There!\" poster, showing a muscly Petware cat doing pullups on an iron bar.\r\n\r\nAbacho rips it down to reveal an exposed vent shaft. \"There's a safehouse. Go one left, fifty metres. Two rights, then one left. Got that?\" There's a harried chorus of assent. \"Good enough. Get in!\"\r\n\r\nThe remnants of the AV Club wedge themselves into the vent. When it's your turn, Abacho steps between you and the hole. \"One moment. This is important.\"",
+    "zh": "里面是间卧舱，影音社另外三个人正紧张地等在这里。\n\n卧舱狭窄，两面墙里都嵌着铺位，摞了四层高。对面的墙上挂满了折叠式储物箱，全都关着。有个箱子上贴了张“挺住！”的海报，画着一只肌肉发达的 Petware 猫，正吊在铁杠上做引体向上。\n\n阿巴乔一把扯掉海报，露出后面敞开的通风管道。“有个安全屋。往左拐，走五十米。右拐两次，再左拐一次。记住了？”众人七嘴八舌地匆忙应声。“行了。快进去！”\n\n影音社剩下的几个人，一个个挤进通风管道。轮到你的时候，阿巴乔往前一步，挡在你和洞口之间。“等一下。这事很重要。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape_Smoked",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape_Smoked",
+    "field": "strDesc",
+    "en": "He searches your eyes. Unbidden, you stare back into his. Is it your imagination, or are they tinged with flecks of gold?\r\n\r\nHe nods, satisfied. \"I had to know. Smiley vouched for you, but he's gone. He might be a rat, I don't know. But you're good.\"\r\n\r\n\"Ayosec is coming for you?\"\r\n\r\nHe shrugs. \"It doesn't matter. Sooner or later, something was coming.\" He lays down on the floor, hands over his head. \"Get out of here. I'm the legal resident. They might just let me live.\"\r\n\r\nWith one last look at the prostrated man, you climb into the vent.",
+    "zh": "他仔细端详你的眼睛。你不由自主地也望进他的眼睛里。是你的错觉，还是他眼里真的泛着点点金光？\n\n他满意地点点头。“我得亲眼确认。笑脸给你担了保，可他人没影了。没准他就是告密的，我不知道。但你没问题。”\n\n“阿尤提米瓦安保是冲你来的？”\n\n他耸耸肩。“无所谓了。早晚有一天会出事。”他趴到地上，双手抱头。“快走吧。我是合法住户。他们没准会留我一命。”\n\n你最后看了一眼趴在地上的男人，爬进了通风管。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape_DidNotSmoke",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_LookEscape_DidNotSmoke",
+    "field": "strDesc",
+    "en": "Abacho produces the weed pen you rejected earlier.\r\n\r\n\"We have zero time here, so I'm going to be very clear. Smoke this, right now. Or take your chances outside.\"\r\n\r\nEvery ounce of confusion and outrage condenses into a single word: \"What?!\" But Abacho is unimpressed.\r\n\r\n\"Smoke it now,\" he repeats testily. \"3, 2, 1, smoke.\"",
+    "zh": "阿巴乔掏出了刚才你没接的那支大麻烟笔。\n\n“咱们一秒钟都耽误不起，我就把话挑明了。抽一口，现在就抽。要不就出去碰运气。”\n\n满腔的困惑和愤怒凝成了两个字：“什么？！”阿巴乔却无动于衷。\n\n“现在就抽。”他不耐烦地又说了一遍。“3、2、1，抽。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape",
+    "field": "strTitle",
+    "en": "Climb through the vents",
+    "zh": "爬过通风管道"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape",
+    "field": "strDesc",
+    "en": "It's slow going. The vent network is almost inhumanly tight, and everyone grows familiar with accidental kicks to the face. Abacho's directions are superfluous, as his route is also the only one you're able to fit through.\r\n\r\nIn the meantime, you have plenty to listen to. The metal underneath resonates with boots tromping, screams, and sporadic gunfire. Your fingers slip on the surface as your sweat forms a greasy layer across your upper body.\r\n\r\nEveryone freezes as you crawl past a dorm room being invaded by Security. You watch the scene unfold through the a vent grille. The officers storm the room, round up the residents, and cable tie their hands. There's little you can do besides wait, desperately afraid to make a sound. One of the younger, sprier captives tries to make a break for it when he sees an opening, but a round catches him in the spine before he makes it to the door. Less-lethal or not, he stops moving.\r\n\r\nThen there's a rigamarole of theatre as the individuals have their IDs scanned, which are invariably found wanting, and are packed into cubes aboard the skiff idling in the passageway.",
+    "zh": "爬得很慢。通风管网窄得简直不是给人过的。没过多久，大伙儿都习惯了时不时挨前面的人一脚，正中面门。阿巴乔的指路其实是多余的。他说的那条路，也是唯一能容你们挤过去的一条。\n\n倒是不愁没动静听。身下的金属板随着靴子踏地的重响、尖叫和零星枪声一同震颤。上半身出了一层油腻腻的汗，手指在金属板上直打滑。\n\n爬过一间正被安保人员闯入的宿舍时，所有人都僵住了。你透过通风格栅看着这一切。警员冲进屋里，把住户赶到一处，用扎带捆住他们的双手。你能做的只有等，生怕弄出半点声响。一个年轻灵活些的俘虏瞅准空当，想趁机逃走。可还没跑到门口，就有一发子弹击中了他的脊柱。不管用的是不是低致命性弹药，他都不动了。\n\n接下来，又是一套繁琐的过场。挨个扫描身份证件，每个人的证件都照例查出了毛病。最后，他们被一个个塞进通道里那艘怠速等候的小艇上的方格舱中。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape2",
+    "field": "strTitle",
+    "en": "Keep on toward the safehouse",
+    "zh": "继续爬向安全屋"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape2",
+    "field": "strDesc",
+    "en": "After an indeterminate length of crawling, you hear a dreaded noise that wakes you from the monotony.\r\n\r\nDown the length of shaft behind you, a horrible whining. \"Wasps,\" you mutter, nonplussed. \"Wasps!\" you yell again to those ahead of you, and you push heavily on their boots.\r\n\r\n\"Wasps, wasps!\" shout those in front, taking up the cry, and suddenly silence is forgotten, you're racing hand over hand as fast as you can.\r\n\r\nThere's little use. The first bogey zips past you, seeking the head of your formation. You catch a glimpse of it, an evil little bug with a needle-fine proboscis. The latest in AyoSec's compliance toolkit.\r\n\r\nThe air wing descends upon you, an uncountable number in the swarm. You writhe, desperately shucking off the needles burrowing into your clothes and skin. The first needle to find purchase slides into your left shoulder blade. A horrible pinprick of pain; an ocean of blissful numbing calm overwhelms your body. The wasp falls from your back, dead, its payload delivered.\r\n\r\nIn eerie unison the swarm moves past you, seeking their next victim, but it's a bad stick, too close to the bone. You can still move. Groggy, you watch as the woman in front of you is stung, and goes limp.",
+    "zh": "不知爬了多久，一种你最怕听见的声音把你从单调的重复动作中惊醒。\n\n身后的长管道里传来一阵可怕的尖鸣。“黄蜂。”你愕然喃喃道。“黄蜂！”你又朝前面的人大喊一声，狠狠推了一把他们的靴子。\n\n“黄蜂，黄蜂！”前面的人接力喊了下去。谁也顾不上噤声了，你两手交替往前扒，使出了吃奶的劲儿。\n\n没多大用。头一只已经嗖地掠过你身边，直奔队伍最前头去了。你瞥见了它，一只恶毒的小虫子，口器细如针尖。阿尤提米瓦安保强制执法装备里的最新产品。\n\n整支空中编队朝你扑来，蜂群密密麻麻，根本数不清。你拼命扭动身子，想甩掉那些正往衣服和皮肉里钻的细针。第一根扎稳的针滑进了你的左肩胛。可怕的刺痛只一下，紧接着，令人陶醉的麻木和宁静如海潮般淹没全身。药剂注射完毕，那只黄蜂从你背上掉落，死了。\n\n蜂群步调一致地越过你，去找下一个受害者，整齐得让人发毛。不过刚才那针没扎好，离骨头太近。你还能动。昏昏沉沉中，你看着前面的女人挨了一蜇，浑身一软，瘫了下去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape_Help",
+    "field": "strTitle",
+    "en": "Drag her with you",
+    "zh": "拖着她一起走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape_Help",
+    "field": "strDesc",
+    "en": "The simplicity of your objectives has you locked in. Each step arrives to you as a lucid, concrete action, activating a survival routine your mushy consciousness never fully knows. Push feet aside. Wriggle until parallel. Hook arm under arm. Use other arm to pull. Use pulling arm to try to prevent crash. Crash anyway. Recover, barely. Repeat.\r\n\r\nMemory ceases recording. The body remains in motion. A kaleidoscope of vents and fans and bodies splits and reforms.\r\n\r\nThe blackwhite orb from Videotape 3 takes up residence inside your eyelids, surfing along novel circuitries of serotonin. \"Come to me,\" it says. The girl goes inside the sarcophagus. Voices join in sweet harmony. \"Come to me.\"\r\n\r\n\"I said I would,\" you mutter. You feel your hands waving, trying to swim. \"You don't have to repeat it.\"\r\n\r\n\"I'll see you soon,\" it says.",
+    "zh": "目标简单明了，你反倒能一心一意。每一步都化成了清晰具体的动作，唤醒一套求生本能，连你那糊成一团的意识都不知道自己还会这一手。把脚推到一边。扭动身子，挪到和她并排。一条胳膊从她腋下勾过去。另一条胳膊使劲拉。腾出拉人的那只手，试着撑住，别撞上去。还是撞上了。勉强稳住。再来一遍。\n\n记忆停止了记录。身体还在动。通风口、风扇和人体，像万花筒里的图案一样，碎开，又重新聚拢。\n\n第 3 盘录像带里那颗黑白相间的球体住进了你的眼皮底下，顺着血清素新开的回路踏浪而行。“到我这里来。”它说。姑娘爬进了人形棺。众人的声音融成甜美的和声。“到我这里来。”\n\n“我说了会去的。”你嘟囔着。你感觉到双手在挥动，像是想游过去。“不用老说。”\n\n“我们很快就会见面。”它说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape_Squeeze",
+    "field": "strTitle",
+    "en": "Squeeze past her",
+    "zh": "从她身旁挤过去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_VentEscape_Leave",
+    "field": "strTitle",
+    "en": "Find an exit",
+    "zh": "找个出口"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_WakeUpSafehouse",
+    "field": "strTitle",
+    "en": "Wake up",
+    "zh": "醒来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_WakeUpSafehouse",
+    "field": "strDesc",
+    "en": "\"I can't move,\" you say. Your eyes are closed.\r\n\r\n\"You're strapped to the wall,\" says a man's voice, \"because you're still asleep.\"\r\n\r\nWith effort, you open your eyes.\r\n\r\nYou're in a sleeping strap on the wall of a hard plastic blister. Half a dozen people are with you in the tiny space, trying to stick to its surfaces; to either side, sleepers are strapped against the wall - including the woman you saved. You rest your head. Your heart swells.",
+    "zh": "“我动不了。”你说。眼睛还闭着。\n\n“你被绑在墙上了，”一个男人的声音说，“因为你还睡着呢。”\n\n你费了好大劲才睁开眼。\n\n你在一间硬塑料泡舱里，身子套在墙上的睡眠固定带中。小得可怜的地方挤着五六个人，个个都在想方设法贴紧舱壁。你两边还绑着几个熟睡的人，其中就有你救下来的那个女人。你把头靠了回去。胸口被一股暖意填得满满的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_WakeUpSafehouse_Leave",
+    "field": "strTitle",
+    "en": "Wait until it's safe",
+    "zh": "等到外头安全"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_WakeUpSafehouse_Leave",
+    "field": "strDesc",
+    "en": "You pass in and out of sleep. The other occupants of the safehouse are less agitated each time you wake, and the sounds from the rest of Flotilla less distressing. In time, you regain most of your motor functions. Soon enough, you're able to leave the safehouse in ones and twos.\r\n\r\nYou leave with the woman you saved - Molly Oladele, whom the AV Club had dubbed Molly Two. You rejoin the flow of foot traffic on Flotilla. It's depressed, deflated; emergency crews are at work on every other bulkhead, and battered-looking people wander aimlessly or weep in the corridors.\r\n\r\nThe time comes for you to part ways, you to your ship, she to a shift on station. An uncomfortable frisson passes between you. \"Thank you,\" she says at last, \"for what you did.\"\r\n\r\nYou demur as best you can. She ignores your words. \"I've been having dreams. All this will come to an end.\"\r\n\r\nShe looks in your eyes, suddenly intense. \"Spend your final days wisely. Make them count.\"\r\n\r\nYou have to bite your tongue as she, having said this, leaves for work.",
+    "zh": "你时睡时醒。每次睁眼，安全屋里的其他人都比上次安定些，船队别处传来的动静也没那么揪心了。过了一阵，你的手脚大半又能听使唤了。再过不久，大伙儿便能一个两个地离开安全屋了。\n\n你和救下的那个女人一同出来。她叫莫莉·奥拉德莱，影音社的人管她叫莫莉二号。你们重新汇入船队的行人之中。人群死气沉沉，像被抽空了力气。几乎每隔一道舱壁就有人在抢修。伤痕累累的人在走廊里漫无目的地游荡，或是掩面哭泣。\n\n到了分头走的时候了。你回自己的船，她去站里上班。你们之间掠过一丝令人局促的悸动。“谢谢你，”她终于开口，“谢谢你做的那些事。”\n\n你尽力推辞了几句。她没理会。“我最近总在做梦。这一切都要结束了。”\n\n她直视你的眼睛，目光突然变得灼人。“好好过完最后这几天。别白活。”\n\n她说完就上班去了。你得死死咬住舌头，才把到了嘴边的话咽回去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Extras",
+    "field": "strTitle",
+    "en": "Ask to hear Smiley's Extras commentary",
+    "zh": "请笑脸讲讲花絮"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Extras",
+    "field": "strDesc",
+    "en": "Smiley eagerly runs the video back and begins pointing out every detail to his knowledge, along with a few guesses masquerading as knowledge.\r\n\r\n\"We've tried tracking down where we are, to start with,\" he says, gesturing to the asteroid and its starfield. \"Molly 2 spent weeks trying to triangulate the co-ordinates from the constellations and the angle of the sun. I think it drove her a little bit mad.\"\r\n\r\n\"What did she learn?\"\r\n\r\nSmiley snorts. \"That it was somewhere in the Belt,\" he says. \"Fat lot of good that did us. We had better luck with the grapple rigs. They're rare enough that there's only a couple of Belter communities that use them, in a couple of asteroid groups, since their heyday in the colony rush. Of course, if it was filmed then, which we don't know, then we're back to square one.\"\r\n\r\n\"What will you do if you find it?\" you ask. \"Go there?\"\r\n\r\nSmiley laughs, but the mirth fades quickly. \"Nah. We're stuck here.\"",
+    "zh": "笑脸兴冲冲地把录像倒了回去，开始逐一指出他知道的每个细节，顺便把几条猜测也当成了确凿的事实。\n\n“头一件事，我们试过查清楚拍摄地点。”他指着小行星和背后那片星空说，“莫莉 2 号花了几个星期，想根据星座和太阳的角度，用三角测量算出坐标。我看她都快让这事逼疯了。”\n\n“有什么发现？”\n\n笑脸哼了一声。“小行星带里的某个地方。”他说，“可真帮了大忙啊。抓钩装置那边运气倒好点。殖民潮那会儿，这东西风靡过一阵，后来就少见了。现在小行星带里只有那么几个聚居区还在用，分布在几个小行星群里。当然，要是录像恰好就是那年头拍的——这点谁也不知道——咱们就又回到原点了。”\n\n“找着以后，你们打算怎么办？”你问，“去一趟？”\n\n笑脸笑了，可那点笑意很快就散了。“算啦。咱们困在这儿，走不了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Extras_FF",
+    "field": "strTitle",
+    "en": "Let Smiley fast forward",
+    "zh": "让笑脸快进"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Extras_FF",
+    "field": "strDesc",
+    "en": "Smiley skips through until the university advertisement. \"Okay, now this, this is Voltaire University, right? On Luna. That's Earth up there,\" he says.\r\n\r\n\"There it is,\" you agree.\r\n\r\n\"So with this part, what's crazy is, there is no such ad, officially,\" he says. \"I did the legwork myself. Kinda went nuts calling around everyone I could who'd answer a message on Luna, asking to dig through archives and so on. I watched a lot of ads, looking for this.\" Something in his tone tells you, it was hundreds and hundreds of hours of media.\r\n\r\n\"So it's a fake ad?\"\r\n\r\nSmiley chews some popcorn thoughtfully. \"Dunno. There's a small holy war in the club over whether this part's AI or not. It's an offshoot from the main war over whether all the tapes are AI or not.\"\r\n\r\nA total quagmire, then. You study the CEO's frozen smile, and compare it with Smiley's. Perhaps there's kinship there. \"You seem to have an opinion on it,\" you say.\r\n\r\n\"Oh yeah,\" he says readily. \"I know it's not AI, because it's not trying to sell me something.\"",
+    "zh": "笑脸一路跳到那段大学广告。“好，看这儿，这是伏尔泰大学，对吧？在月球上。上头那颗是地球。”他说。\n\n“是，在那儿呢。”你附和道。\n\n“这一段最离谱的地方在于，官方压根就没有这么一条广告。”他说，“我亲自去查的。那阵子我都有点魔怔了。月球上凡是肯回我消息的人，我挨个儿联系过去，请他们帮忙翻档案什么的。为了找它，我看了好多广告。”听他那语气，你觉得他看过的影像加起来，怕是几百个小时都不止。\n\n“这么说，广告是伪造的？”\n\n笑脸若有所思地嚼了点爆米花。“不知道。为了这段到底是不是 AI 做的，社里都快打起小规模圣战了。大战吵的是这些带子是不是全都出自 AI，这边只是分出来的一条战线。”\n\n看来是深陷泥潭了。你端详着首席执行官定格在屏幕上的笑容，又拿它和笑脸的笑容比了比。说不定这两人还沾点亲。“听起来，你对这事有自己的看法。”你说。\n\n“那当然。”他答得干脆，“我知道这不是 AI 做的，因为它没想卖我东西。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Extras_FF2",
+    "field": "strTitle",
+    "en": "Let Smiley fast forward more",
+    "zh": "让笑脸再往前快进一点"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_FirstWatch_Extras_FF2",
+    "field": "strDesc",
+    "en": "He fast forwards again, throwing out a comment here and there, and holds it on the sarcophagus.\r\n\r\nYou take a good minute and study it in closer detail, as close as the resolution and uneven lighting will allow.\r\n\r\n\"Now,\" you say, \"what's ... going on, here?\"\r\n\r\n\"That is the million dollar question,\" he says soberly. \"We don't know.\"\r\n\r\n\"That's all you have to say? You don't know?\"\r\n\r\nHis smile dims a little. \"That's the long story short. The short story, um, medium, is that the sarcophagus comes up here, in #2, and again in #8. The numbers are meaningless.\" He corrects himself. \"Not meaningless, but not chronological either.\"\r\n\r\n\"What <i>is</i> it?\"\r\n\r\n\"A big gold human effigy,\" he says. \"I don't know. They - the people in the videos - seem to revere it. They worship it. In the other video they put all kinds of science gizmos around it and talk to it or pray to it, but there's no audio. It's like a gnostic, new age, high tech religion. If only the Ancient Egyptians could see us now.\"\r\n\r\n\"There must be a reason,\" you say. \"People don't worship things for no reason.\"\r\n\r\nSmiley mulls over that idea. \"I suspect,\" he says, \"people worship what they're told to.\"",
+    "zh": "他又快进了一段，间或抛出一两句点评，最后停在了人形棺的画面上。\n\n你足足看了一分钟。碍于分辨率和忽明忽暗的光线，能看清的细节你都尽量看了个遍。\n\n“那么，”你开口问道，“这里……到底是怎么回事？”\n\n“这就是那个价值百万美元的问题。”他郑重地说，“我们不知道。”\n\n“这就说完了？不知道？”\n\n他的笑容暗了几分。“这是长话短说。短话稍微，呃，说长一点呢，这具人形棺在这里出现过，也就是 #2，然后在 #8 里又出现了一次。编号没什么意义。”他纠正自己，“也不是没意义，只是不按时间顺序排。”\n\n“它<i>到底</i>是什么？”\n\n“一尊很大的金人像。”他说，“我不知道。他们——录像里的人——好像对它很敬畏。他们崇拜它。另一盘录像里，他们围着它摆了各种科学仪器，跟它说话，或者说向它祈祷，不过那段没声音。就像一种把诺斯替主义、新纪元思潮和高科技揉在一起的宗教。真想让古埃及人看看咱们现在的样子。”\n\n“总得有个理由吧。”你说，“人不会无缘无故崇拜什么东西。”\n\n笑脸琢磨了一阵。“我倒觉得，”他说，“别人叫人崇拜什么，人就崇拜什么。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_Keepgoing",
+    "field": "strTitle",
+    "en": "Keep following the crowd",
+    "zh": "继续跟着人群走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_Keepgoing",
+    "field": "strDesc",
+    "en": "The crowd steadily funnels into a disused cargo bay on a mining ship once known as the <i>Primary Consumer</i>.\r\n\r\nThe Flotilla community has set up a makeshift aid station. Displaced residents float to and fro, calling or texting or intensely questioning one another. An awkward contingent of Ayosec goons are here, too, temporarily on their best behaviour, while their lieutenants liaise with harried and haggard community leaders.\r\n\r\nYou grab a patch of wall and make yourself scarce. The show is over, even if it's outstayed its welcome as particularly bad shows do. You listen to the churn of the rumour mill. Nobody knows what's going on, except that Ayo's strike has run out of steam, and they seem to be losing interest in the whole affair.\r\n\r\nWith nothing to do but wait, you ruminate. The timing of the sweep seems far from coincidental. Was this about the videotape? Smiley's club? Could this be, even, about you? Ayotimiwa's bottom line would be impacted by this; a vast expense carried out for what are, as far as you can tell, intangible returns.\r\n\r\nSurely it's not to do with the contents of the tape, part of you insists. A glitchy soi-disant ARG can't be worth killing for ... unless it can. Does that possibility recontextualise the tapes? What part of them was important?\r\n\r\nYour thoughts chase themselves in circles, so that you barely notice when an Ayo drone scans your ID and instructs you to return to your ship of origin.",
+    "zh": "人群逐渐汇成一股，涌进一艘采矿船废弃的货舱。这艘船曾叫<i>“初级消费者号”</i>。\n\n船队的居民在这里搭了个临时救助站。无家可归的住户飘来飘去，打电话的打电话，发消息的发消息，还有人抓着彼此问个不停。这里也有一小队阿尤提米瓦安保的打手，处境颇为尴尬。他们的上尉正和忙得焦头烂额、满脸憔悴的社区领头人接洽，这帮人暂且表现得规矩极了。\n\n你找了块不起眼的舱壁攀住，尽量不引人注目。戏总算散场了。跟那些烂得出奇的戏一样，早该散场的时候它偏不肯散。你听着流言四起。没人知道到底发生了什么，只知道阿尤提米瓦这波攻势已经泄了劲，似乎连他们自己都对整件事失去了兴趣。\n\n除了等，没别的事可干，你便反复琢磨起来。这次搜捕的时机选得太巧了。是冲着录像带来的？还是冲着笑脸的影音社？甚至，会不会是冲着你来的？阿尤提米瓦的账面利润可要受影响了。花这么大一笔钱，至少在你看来，半点实实在在的回报也看不到。\n\n你心里有个声音坚持说，肯定跟带子里的内容没关系。一个满是故障、号称是另类实境游戏的东西，哪值得为它杀人……可要是值得呢？这样一想，那些带子是不是就得换个角度看了？究竟是哪一段要紧？\n\n这些念头在脑子里绕着圈子互相追逐。阿尤提米瓦的一架无人机扫了你的身份证，叫你回到来时乘坐的船上，你几乎都没留意到。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_MakeBreak_TryTalk",
+    "field": "strTitle",
+    "en": "Try to talk to someone",
+    "zh": "试着找个人聊聊"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_Slipthrough",
+    "field": "strTitle",
+    "en": "Try to slip through Ayosec's lines",
+    "zh": "试着溜过阿尤提米瓦安保的封锁线"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_Cops_Slipthrough",
+    "field": "strDesc",
+    "en": "Doubling back, you move oblique to the danger, searching for an uncovered exit, a gap in the dragnet.\r\n\r\nUnfortunately for you, AyoSec know this particular warren better than you do. Whenever you get on to a promising route, you wind up face to face with fast-setting foam barriers set from the other side, totally impenetrable with the time available to you. Reversing course, your options narrow, and narrow again, until eventually your luck runs out.",
+    "zh": "你折回头，斜着绕开危险的方向，想找个没人把守的出口，在这张大网里寻一处漏眼。\n\n可惜，眼前这迷宫似的地方，阿尤提米瓦安保比你熟。每次走上一条看似有希望的路，等着你的都是从另一边喷过来的速凝泡沫路障。就凭你剩下的这点时间，根本没法穿过去。你一次次掉头，可走的路越剩越少，终于，运气也用光了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_ShieldWall",
+    "field": "strTitle",
+    "en": "Survey the opposition",
+    "zh": "观察对方的阵势"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_ShieldWall",
+    "field": "strDesc",
+    "en": "The men and women on the front line brace behind an row of interleaved ballistic glass shields. They themselves are kitted out in Testudo hardsuits, the helmets bristling with bugeyed imaging tech, and their snub-nosed weapons peek out of eyelets in the shield wall. Further down the passageway you glimpse the bulk of the skiff, the oddly boxy boarding craft Ayo uses for infantry support.\r\n\r\nA voice crackles over the loudspeaker, sharp and accustomed to command. \"<i>Advance!</i>\" A thin, reedy whistle sounds out, blown by someone safely behind the front line. The shields ripple, suit thrusters hiss. The wall advances slowly, inexorably, toward you.",
+    "zh": "最前排的男男女女稳稳抵住一列交叠相扣的防弹玻璃盾牌。他们穿着特斯图多硬壳宇航服，头盔上密密麻麻全是复眼般凸出的成像装置，短粗的枪口从盾墙的小孔里探了出来。透过人缝，你瞥见通道深处那艘小艇的轮廓。那是阿尤提米瓦用来支援步兵的登船艇，模样方得出奇。\n\n扩音器里噼啪一响，传来一个尖厉的声音，一听就是发号施令惯了的。“<i>前进！</i>”一声尖细的哨音响起。吹哨的人安全地躲在第一排身后。盾牌如波浪般起伏，宇航服推进器嘶嘶作响。整面墙缓缓向你压来，无可阻挡。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_ShieldWallSurrender",
+    "field": "strTitle",
+    "en": "Surrender",
+    "zh": "投降"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_ShieldWallSurrender",
+    "field": "strDesc",
+    "en": "You lay down sharply, hands behind your head. \"Citizen!\" you yell into the floor, spittle bouncing back into your face. \"Azikiwe citizen!\"\r\n\r\n<i>\"Advance,\"</i> booms the officer's amplified voice again, somehow terse while also verging on bored. <i>\"Drop anyone moving.\"</i>\r\n\r\nThey open fire: a series of sharp cracks followed by the eerie whistle of subsonic rounds zipping by your head.\r\n\r\nRough stippled gloves, and a boot to the head, transfer you behind the line as the shields float above you.\r\n\r\n\"<i>Subdue, restrain, verify,</i>\" says the officer's voice. You're turned around to face your captors, slammed back against the wall in the process, your skull ringing like a bell.\r\n\r\nOnce your ID is processed, you're fed head-first into a human storage cube, where you have plenty of time to think, and not a lot to do.",
+    "zh": "你立刻趴下，双手抱住后脑。“公民！”你冲着地板大喊，唾沫星子都弹回了脸上。“我是阿齐基韦公民！”\n\n<i>“前进。”</i>那名军官的声音再次从扩音器里轰然响起。口令干脆利落，听着又近乎百无聊赖。<i>“谁动就撂倒谁。”</i>\n\n他们开了火。一阵清脆的爆响，紧接着是亚音速弹擦着你脑袋飞过的诡异啸声。\n\n盾牌从你头顶飘过。几只布满粗糙凸点的手套，再加上朝脑袋踹来的一脚，把你送到了队伍后面。\n\n“<i>制服，拘束，核验。</i>”军官的声音响起。你被扳过身，面对抓住你的人，后脑勺顺势重重撞上了舱壁，整个脑袋响得像口钟。\n\n身份核验完毕，你被大头朝里塞进了一个装人的方格舱。里面没什么事可干，倒是有大把时间供你思考。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_ShieldWallSurrenderProcessed",
+    "field": "strTitle",
+    "en": "Wait",
+    "zh": "等待"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_ShieldWallSurrenderProcessed",
+    "field": "strDesc",
+    "en": "An unknown amount of time passes in the cube. There's just enough space and ambient motion that you are constantly, literally, bouncing off the walls.\r\n\r\nAt the end of the unknown time period, which couldn't be more than half an hour, the viewing port slides up. An Ayo street Judge peers in. She reviews your case in twenty-three seconds flat. You're found noncompliant with eight of Ayotimiwa's core values in key growth areas of time management, interpersonal communication, and respect for authority. \"What does that mean?\" you ask. She taps the screen of her PDA, where your appointed HR rep is idling in a voice chat.\r\n\r\n\"Roughly, it means, wrong place, wrong time,\" says your HR rep, his audio icon jiggling with each word. \"All told, you'll be out of pocket $523.\"\r\n\r\n\"Five hundred dollars?!\"\r\n\r\n\"And twenty-three,\" he says smoothly. \"If you want we can try and bargain them down, but as your representative, I'd advise you to take the rap and pick up some extra shifts.\"\r\n\r\nYou grit your teeth. It's difficult to bargain when you're crammed into a cube like a dehydrated mushroom. \"Guilty as charged.\" The Judge nods, and the viewing port slides down.\r\n\r\nAfter another four minutes, you're released to the tram station.",
+    "zh": "在方格舱里不知过了多久。里面的空隙和周围的晃动配合得恰到好处，你不停地四处碰壁，真的是撞在墙上再弹回来。\n\n这段长短不明的时间过去后——顶多也就半个钟头——观察窗向上滑开。阿尤提米瓦的一名巡街法官探头往里看。她审完你的案子，正好花了二十三秒。判定结果是，你在时间管理、人际沟通和尊重权威这几个重点成长领域里，违反了阿尤提米瓦的八项核心价值观。“这是什么意思？”你问。她点了点 PDA 的屏幕。给你指派的人力资源代表正在语音通话里挂着，等着发言。\n\n“大致意思就是，在错误的时间出现在了错误的地点。”你的人力资源代表说。他每说一个字，语音图标就跟着跳一下。“算下来，你得掏 $523。”\n\n“五百美元？！”\n\n“还得再加二十三。”他接得很顺。“你要是愿意，咱们也可以试着砍砍价。不过作为你的代表，我建议你认罚，多加几个班。”\n\n你咬紧了牙。像朵脱水蘑菇一样被塞在方格舱里，实在不好讨价还价。“我认罪。”法官点点头，观察窗滑了下去。\n\n又过了四分钟，你在电车站获释。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_ReturnRefuseSmoke",
+    "field": "strTitle",
+    "en": "Refuse",
+    "zh": "拒绝"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_ReturnRefuseSmoke",
+    "field": "strDesc",
+    "en": "\"Hell no,\" you say. \"I'm not smoking your shit.\"\r\n\r\nHe flicks it at you dismissively. It glances off your temple just hard enough to sting. \"Have a good evening, officer.\"\r\n\r\n\"I'm not a cop,\" you protest, aware it's falling on deaf ears. \"I just don't want to smoke weed right now!\"\r\n\r\nAbacho lays down, hands behind his head, preparing to be arrested. \"It's not weed,\" he says. \"But I think you know that.\"\r\n\r\n\"<i>I didn't know that!\"</i>\r\n\r\nHe keeps his face to the floor, pointedly. \"Then if I were you, I would start running.\"",
+    "zh": "“想都别想。”你说，“我才不抽你这鬼东西。”\n\n他随手把烟笔朝你一弹。烟笔擦过你的太阳穴，力道刚好够你疼一下。“祝您今晚过得愉快，警官。”\n\n“我不是警察。”你明知道他根本听不进去，还是分辩道，“我只不过这会儿不想抽大麻！”\n\n阿巴乔趴倒在地，双手抱头，准备被捕。“那不是大麻。”他说，“不过这点你心里有数吧。”\n\n“<i>我根本不知道！”</i>\n\n他故意一直脸朝着地板。“那我要是你，就该拔腿跑了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_ReturnRefuseSmokeBack",
+    "field": "strTitle",
+    "en": "Leave",
+    "zh": "离开"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_ReturnRefuseSmokeBack",
+    "field": "strDesc",
+    "en": "Back in the common room, the party's over. The futons are scattered, popcorn floating through the air like confetti. \r\n\r\nThe riot police outside sound awfully close. With no other avenue available, you go outside to meet them.",
+    "zh": "回到公共休息室，聚会已经散了。褥垫东一张西一张，爆米花像彩纸屑一样漫天飘。 \n\n听动静，外面的防暴警察已经近得吓人了。没别的路可走，你只好出去迎接他们。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_FindSmiley",
+    "field": "strTitle",
+    "en": "Look for Smiley",
+    "zh": "寻找笑脸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_Return_FindSmiley",
+    "field": "strDesc",
+    "en": "Where the hell did Smiley go? He was standing right there, not a moment ago.\r\n\r\n\"Smiley? Smiley!\" you yell into the furor. It occurs to you that that was a forum handle. What was his real name? He introduced himself at one point.\r\n\r\nYou grab someone's shoulder in passing, knocking them off their axis. \"What?!\" they say. It's Xavier, the club's resident simulation theorist. \r\n\r\n\"What happened to Smiley? Where'd he go?\"\r\n\r\n\"Get the fuck off me!\" says Xavier, righting himself, before he hurries after the rest.\r\n\r\nSomething bumps your shoulder: the light kiss of objects in space. It's Smiley's enormous glasses. You snag them on the rebound. Yep, it's the same pair, alright. Did they get knocked off?\r\n\r\nLooking around, you spy another odd accoutrement, peeking out from underneath a futon. Something sleek, on bulbous fabric. You tug on one end.\r\n\r\nThe curio comes loose. It's a prosthetic bald cap, attached to a distinctive hairpiece with a receding hairline.\r\n\r\nIn either hand, you hold the two most recognisable features of the man you knew as Smiley.",
+    "zh": "笑脸到底跑哪儿去了？前一刻他还站在那儿呢。\n\n“笑脸？笑脸！”你冲着乱哄哄的人群大喊。这时你才想起来，那是他的论坛网名。他本名叫什么来着？他有一次做过自我介绍。\n\n你顺手抓住一个路过的人的肩膀，把那人扯得整个人一歪。“干吗？！”对方嚷道。是泽维尔，影音社里那位坚信世界是模拟出来的常驻理论家。 \n\n“笑脸怎么回事？他去哪儿了？”\n\n“他妈的放开我！”泽维尔扶正身子，急忙追着大伙儿去了。\n\n有什么东西碰了一下你的肩膀。太空里，物件相遇时总是这样轻轻一吻。是笑脸那副硕大的眼镜。眼镜刚弹开，你就一把捞住了它。没错，确实是那副。给人碰掉了？\n\n你环顾四周，又发现一件怪异的行头，从一张褥垫底下露出了一角。鼓鼓的布料上覆着一层光滑的东西。你攥住一头扯了扯。\n\n怪东西松脱出来了。那是一顶化装用的假秃头套，上头连着一片极有辨识度的假发，发际线退了老远。\n\n那个你只知道叫笑脸的男人，身上最让人过目难忘的两处特征，此刻就握在你手里，一手一样。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_ReturnAcceptSmoke",
+    "field": "strTitle",
+    "en": "Accept",
+    "zh": "接受"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p1.json",
+    "id": "AVClub_The_ReturnAcceptSmoke",
+    "field": "strDesc",
+    "en": "The man is dead serious. You must smoke this drug or else.\r\n\r\n\"Fine,\" you say, biting the word. \"Fine! Give it.\"\r\n\r\nYou inhale on the pen. <i>One Tharsis City, Two Tharsis City, Three</i> ... you glance at Abacho. He motions keep going. You glare at him, and keep inhaling.\r\n\r\nEventually it is enough. You hand the pen back.\r\n\r\n\"That wasn't weed,\" you say. Do the corners of your vision blur a little? No. \"What is it?\"\r\n\r\nAbacho shrugs. He stands aside from the vent shaft. \"Left, two rights, left. Remember. Get going while there's time.\"",
+    "zh": "这男人是认真的。你非得吸一口这药，没得商量。\n\n“行。”你从牙缝里挤出这个字。“行！拿来。”\n\n你咬住烟笔吸了起来。<i>一个塔尔西斯城，两个塔尔西斯城，三个</i>……你瞥了阿巴乔一眼。他打手势让你继续。你瞪着他，接着吸。\n\n总算够了。你把烟笔还给他。\n\n“这不是大麻。”你说。视野边缘是不是有点模糊？没有。“这是什么？”\n\n阿巴乔耸了耸肩，从通风管口让开。“左，两次右，再左。记住了。趁还来得及，快走。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_StartTrigger1_Isambard",
+    "field": "strTitle",
+    "en": "Trigger for the Ceres Plot Start Beat for Isambard Creation",
+    "zh": "谷神星 · 伊桑巴德登场"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_StartTrigger1_Isambard",
+    "field": "strDesc",
+    "en": "[us-contractIs] overcome with nostalgia for a past [us-subj] never experienced.",
+    "zh": "[us-subj]突然无比怀念那段[us-subj]从未亲历的过去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_The_AV_Club_Trigger",
+    "field": "strTitle",
+    "en": "Trigger for Advancing the Ceres Plot AV Club Beat",
+    "zh": "谷神星 · 影音社"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_The_AV_Club_Trigger",
+    "field": "strDesc",
+    "en": "[us] [has] entered the wilderness of mirrors.",
+    "zh": "[us]已经踏入镜影迷阵。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_The_Scholar_Trigger",
+    "field": "strTitle",
+    "en": "Trigger for Advancing The Scholar",
+    "zh": "谷神星 · 学者失踪"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_The_Scholar_Trigger",
+    "field": "strDesc",
+    "en": "The scholar is missing. The only leads [us] [has] left to follow were his.",
+    "zh": "学者失踪了。[us]手头仅剩的线索，全都是他留下的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Trigger",
+    "field": "strTitle",
+    "en": "Trigger for Advancing Clandestine Interactions",
+    "zh": "谷神星 · 秘密接触"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Trigger",
+    "field": "strDesc",
+    "en": "[us] [has] declared for a side, one way or the other.",
+    "zh": "无论如何，[us]已经表明了自己的立场。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Our_System_For_Whom_Trigger",
+    "field": "strTitle",
+    "en": "Trigger for Advancing the Ceres Plot Our System For Whom Beat",
+    "zh": "谷神星 · 太阳系属于谁"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Our_System_For_Whom_Trigger",
+    "field": "strDesc",
+    "en": "[us] [has] begun material support and sabotage within the Ceres Proxy War.",
+    "zh": "[us]已开始为谷神星的代理人战争提供物资支援，并参与破坏行动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Valkyrie_Trigger",
+    "field": "strTitle",
+    "en": "Trigger for Advancing the Ceres Plot Valkyrie Beat",
+    "zh": "谷神星 · 瓦尔基里"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Valkyrie_Trigger",
+    "field": "strDesc",
+    "en": "[us] [sees] a vision of the world, and all the wonder that was lost.",
+    "zh": "[us]眼前浮现出世界的幻景，以及那些已然消逝的万般奇迹。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Our_Strange_Denouement_Trigger",
+    "field": "strTitle",
+    "en": "Trigger for Advancing the Ceres Plot Our Strange Denouement Beat",
+    "zh": "谷神星 · 离奇终局"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_triggers.json",
+    "id": "PLOT_Ceres_Our_Strange_Denouement_Trigger",
+    "field": "strDesc",
+    "en": "[us] [has] used a powerful technology and must decide who it belongs to in order to change the fate of Ceres and The System at large.",
+    "zh": "[us]已经动用了一项强大的技术。如今，若想改变谷神星乃至整个太阳系的命运，就必须决定这项技术该归谁所有。"
+  }
+]

@@ -1,0 +1,1164 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCPoliceBoard",
+    "field": "strTitle",
+    "en": "Police Boarding Party",
+    "zh": "警方登船"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCPoliceBoard",
+    "field": "strDesc",
+    "en": "The call comes through the tinny speakers. \"This is Utopia Risk Management,\" says a bored voice on the other side of the airlock. \"We are legally boarding you under section 27-2 of the Ayotimiwa Operational License Agreement. Have one of your crew report to the airlock and stand well back with your personal devices set to I.D. display.\"",
+    "zh": "小喇叭里传来气闸另一头的人声，尖细失真，语气懒洋洋的。“这里是乌托邦风险管理公司。根据《阿尤提米瓦运营许可协议》第 27-2 条，我们将依法登船检查。请派一名船员到气闸报到。其他人退后，留出足够的空间。请各位用个人终端出示身份证件。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCPurpleSuit",
+    "field": "strTitle",
+    "en": "The Purple Jumpsuit of The Mariner",
+    "zh": "“水手”的紫色连体服"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCPurpleSuit",
+    "field": "strDesc",
+    "en": "People can't stop staring. You walk into a room and the chatter dies down as all eyes are drawn to your body sheathed in radiant periwinkle. It's as if you were The Mariner herself.\n\nIt's hard to say where the superstitions about The Mariner and the color purple began. It could be as simple as a last name. Before she was The Mariner, the first person to be murdered in space was Olivia Violet Highsmith. She was by all accounts a cheerful NASA engineer hailing from rural Michigan. It's possible that after her infamous and violent passing, someone clever latched on to that middle name and never let go.\n\nBut that doesn't explain what The Mariner is said to look like. It doesn't explain the lavender haze that pumps from the severed O2 tube trailing her body. Nor does it describe the attraction. Mariner Seekers insist, and insist they can prove, that purple increases the likelihood of meeting the ancient specter by tenfold.\n\nDoesn't matter now. The belief has stuck and your lavender jumpsuit proves it. The suit came from a merchandising gimmick sponsored by Damask Rose as part of the marketing campaign for their \"Purple Curse\" strain. That is, until a series of accidents befell customers wearing them, fueling rumors that Damask had angered the ghost by being so cavalier about her passing.\n\nSo what you've got on your hands is a collectors item. Just don't expect anyone to buy you any drinks.",
+    "zh": "人人都忍不住盯着你看。你往屋里一走，谈笑声就渐渐停了，所有目光都落在你那身亮得晃眼的蓝紫色连体服上。活像是“水手”本人来了。\n\n关于“水手”和紫色的迷信，谁也说不准是从哪儿传开的。兴许说到底，不过是个名字。还没成为“水手”以前，太空中第一个遭人谋杀的死者名叫奥利维娅·维奥莱特·海史密斯。据认识她的人说，她来自密歇根乡下，在 NASA 当工程师，性格很开朗。也许就在那桩轰动一时的惨案之后，哪个聪明人盯上了她那个意为“紫罗兰”的中间名，从此再没撒手。\n\n可要是这样，传说中“水手”的模样又该怎么解释？她身后拖着一根断裂的 O2 管，管口一股股喷出淡紫色的雾。还有那股把她引来的力量，又怎么说？那些一心想找到“水手”的人坚称，穿紫色能让人撞见这位古老幽灵的机会增至十倍。他们还坚称，手里有证据。\n\n如今倒也无所谓了。反正大伙儿信了，你身上这套淡紫色连体服就是明证。大马士革玫瑰推广旗下的“紫色诅咒”品种时，拿这套衣服当过促销噱头。直到穿它的顾客接二连三出事，传言也越传越凶，说大马士革玫瑰拿人家的死当儿戏，惹恼了那位幽灵。\n\n所以，你手里这可算是件收藏品了。就是别指望会有人请你喝酒。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumb",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of the Dumbest Thing You've Ever Said",
+    "zh": "猝然想起：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumb",
+    "field": "strDesc",
+    "en": "It arrives without warning: a memory from long ago so embarrassing, so superheated by shame, that it feels like molten metal poured down the center of your back. \n\nWhy did you say that? The question haunts you. You could have said anything, quite literally, and instead you said ... that. You see their face, their eyes, their pained wince.\n\nYour rational mind assures you that they've forgotten by now. Surely they've lost track of that catastrophically stupid thing you said. But the soul is not rational, and memory is not fair, so here it sits: The Dumbest Thing You've Ever Said, the moment as fresh now, years later, as it has ever been.\n\nWow. It's going to take a couple hours to shake that one off.",
+    "zh": "毫无征兆，多年前的一桩糗事猛地涌上心头。羞耻烫得要命，像有人把一勺熔化的金属顺着你的脊梁浇了下去。 \n\n你当时为什么要说那句话？这念头缠着你不放。你说什么不好，真的，随便说什么都行，可你偏偏说了……那句。你又看见了那张脸，那双眼，还有对方苦得皱起来的眉头。\n\n理智向你保证，人家早就忘了。那么蠢、蠢得简直是一场灾难的一句话，人家一定早就不记得了。可心不讲道理，记忆也从不讲公平。于是它还在这里，你这辈子说过的最蠢的一句话。过去了这么多年，那一刻仍然鲜活如初。\n\n哎哟。这下得花上好几个小时才能缓过来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of the Dumbest Thing You've Ever Said",
+    "zh": "直面往事：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of the Dumbest Thing You've Ever Said",
+    "zh": "回忆重现：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of the Dumbest Thing You've Ever Said",
+    "zh": "再次面对：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbFinal",
+    "field": "strTitle",
+    "en": "Final Memory of the Dumbest Thing You've Ever Said",
+    "zh": "最后一次回想：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of the Dumbest Thing You've Ever Said",
+    "zh": "解开心结：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDumbDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressDumb",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Dumbest Thing You've Ever Said",
+    "zh": "压下回忆：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressDumb",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressDumb",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Dumbest Thing You've Ever Said Again",
+    "zh": "再次压下回忆：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressDumb",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressDumb",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Dumbest Thing You've Ever Said Yet Again",
+    "zh": "第三次压下回忆：这辈子说过的最蠢的话"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressDumb",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLove",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of a Love Now Lost",
+    "zh": "猝然想起：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLove",
+    "field": "strDesc",
+    "en": "You find yourself mulling over their memory again, stretching it out like an aching muscle, returning to a pain you've grown fond of because it is, at the very least, familiar.\n\nIt was one of your shortest relationships. Perhaps for that very reason it is the one that endures, the one you miss in the quiet moments.\n\nIt's the sense memories that remain, mostly. The sound of their laugh. The softness of their forearm felt beneath your thumb. The scent of them between the ear and the nape of the neck.\n\nIt's better to have loved and lost, they say. And in moments like this, when you're adrift and otherwise alone in the cold eternity of space, you believe it to be true.",
+    "zh": "你又在心里反复咀嚼着那个人的点点滴滴。像拉伸一块酸疼的肌肉，一遍遍回到那阵你竟已有些眷恋的痛楚里。至少，这疼你熟悉。\n\n在你谈过的几场恋爱里，那一场算得上最短了。也许正因为短，它才留得那么久，才会在四下无声的时候，叫你一再想起。\n\n留下来的多半是身体记得的事。那个人笑起来的声音。拇指抚过小臂时，指腹下的柔软。耳后到颈窝之间，那一小片肌肤的气息。\n\n人们说，爱过又失去，总好过从未爱过。像此刻这样，独自漂在太空永恒的寒冷里，身边再没有旁人，你信这话是真的。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of a Love Now Lost",
+    "zh": "直面往事：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of a Love Now Lost",
+    "zh": "回忆重现：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of a Love Now Lost",
+    "zh": "再次面对：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveFinal",
+    "field": "strTitle",
+    "en": "Final Memory of a Love Now Lost",
+    "zh": "最后一次回想：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of a Love Now Lost",
+    "zh": "解开心结：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryLoveDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressLove",
+    "field": "strTitle",
+    "en": "Suppress Memory of a Love Now Lost",
+    "zh": "压下回忆：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressLove",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressLove",
+    "field": "strTitle",
+    "en": "Suppress Memory of a Love Now Lost Again",
+    "zh": "再次压下回忆：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressLove",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressLove",
+    "field": "strTitle",
+    "en": "Suppress Memory of a Love Now Lost Yet Again",
+    "zh": "第三次压下回忆：逝去的恋情"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressLove",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliage",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of Foliage",
+    "zh": "猝然想起：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliage",
+    "field": "strDesc",
+    "en": "An image of green flora, real flora, arrives to you from your past without warning. The plant was slick and glistening with dew, bedded in rich black soil, and home to more darting life in the form of gnats, mosquitos, and tiny spiders whose nearly invisible webs made them appear as if they were frozen in midair.\n\nMerely a generation ago such a sight would mean almost nothing. One image among thousands collected during the course of normal living. But here, in the cold dead reaches of space, where the monotony of black nothing is broken only steel and plastic, the memory is as freighted with loss as it is enchanted by promise.\n\nYou find yourself wondering, quite earnestly, if you'll ever see such a thing again. Yes, there are places in The System where things still grow. But now that Earth is nothing but a broken promise, these places exist in an income bracket so far beyond your own that they are almost unheard of.\n\nBut they remain imaginable. And if there's one thing the corps can't kill, it is your spirit. So here you sit, imagining.",
+    "zh": "一抹绿毫无预兆地从记忆深处浮现出来。是植物，真正的植物。叶片沾着露水，湿润光亮，根扎在肥沃的黑土里。还有许多小生命穿梭其间。蠓虫，蚊子，还有小小的蜘蛛。蛛网细得几乎看不见，衬得蜘蛛像是凝在了半空中。\n\n才往前一代人，这种景象根本算不上什么。过着寻常日子，眼里收下千千万万个画面，这不过是其中一个。可在这片冰冷死寂的太空里，望不到头的漆黑虚无，只有钢铁和塑料偶尔将它隔断。在这里，这段回忆承载着多沉的失落，就许下了多动人的盼头。\n\n你不由得十分认真地想，这辈子还有机会再见到这样的景象吗？是，太阳系里还有些地方长得出东西。可自从地球成了一个落空的承诺，去得起那些地方的人，收入早就高出了你不知多少个层次，高到你几乎连听都听不到那些地方的消息。\n\n不过，想总还是能想的。要说公司有什么东西扼杀不了，那就是你心里这股劲儿。于是你坐在这里，想象着。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of Foliage",
+    "zh": "直面往事：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of Foliage",
+    "zh": "回忆重现：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of Your Memory of Foliage",
+    "zh": "再次面对：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageFinal",
+    "field": "strTitle",
+    "en": "Final Memory of Foliage",
+    "zh": "最后一次回想：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of Foliage",
+    "zh": "解开心结：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFoliageDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressFoliage",
+    "field": "strTitle",
+    "en": "Suppress Memory of Foliage",
+    "zh": "压下回忆：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressFoliage",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressFoliage",
+    "field": "strTitle",
+    "en": "Suppress Memory of Foliage Again",
+    "zh": "再次压下回忆：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressFoliage",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressFoliage",
+    "field": "strTitle",
+    "en": "Suppress Memory of Foliage Yet Again",
+    "zh": "第三次压下回忆：绿叶"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressFoliage",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriend",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of a Friend who Passed",
+    "zh": "猝然想起：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriend",
+    "field": "strDesc",
+    "en": "They say that grief is like a stone in your pocket. But now, as the memory of your dead friend comes rushing back, it feels more like a millstone around your neck.\n\nWhen you were together it was easy. Your wavelengths were fully aligned. There was no need for performance or defense or flights away from conversation in search of privacy. A vid stream of nearly nothing could occupy you for hours because of the shared jokes and criticisms you'd develop. The creek trickle of your shallow chats would flow to the deep waters of meaningful conversation so naturally that you'd miss the point at which one became the next.\n\nAnd now what? You're left with only their defunct RinRin profile as a reminder. And you've watched the vids on there so many times that they have started to feel like scenes from a documentary about a stranger.\n\nStanding here now, in this moment, you're left wondering: can such a thing ever be recuperated? Replaced? And with cold certainty you realize that it cannot.",
+    "zh": "人们说，悲伤就像口袋里的一块石头。可此刻，逝去的朋友一下子涌回你的记忆，那重量倒像脖子上拴了盘石磨。\n\n你们在一起时，一切都很轻松。两个人总能想到一块儿去。不用装样子，不用提防，也不用为了独处片刻，想方设法从谈话里抽身。哪怕看一场几乎什么都没发生的直播，光是一起编段子、挑毛病，就够你们乐上好几个小时。闲聊原本像一脉浅浅的溪水，说着说着就流进了交心的深潭，自然得让人察觉不到是从哪一句开始的。\n\n如今呢？只剩 RinRin 上那个再也不会更新的个人主页，提醒你曾有过这么一个人。上面的视频你看了太多遍，渐渐地，那些画面倒像是从一部讲述陌生人生平的纪录片里剪出来的。\n\n此时此刻，站在这里，你不禁想，那样的情谊还能找回来吗？还能有谁替得了吗？答案冷得透骨，你心里很清楚。不能。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of Friend Who Passed",
+    "zh": "直面往事：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendDeeperClobber",
+    "field": "strDesc",
+    "en": "For the first time you let the certainty of your loss descend upon you. You watch as all your denials, all your angers, all your bitter negotiations fall away like autumn leaves, leaving behind only the barren tree of your loneliness.\n\nWhat you long for now, in this moment, is not love or meaning or even joy. It is the simple presence of someone you cared for. It is the reminder that the system is not merely a complex hallucination of a deranged mind, but instead a world with others in it, others not so different than yourself.\n\nThis newfound certainty that your friend is never coming back is a pain you can hardly bear. But it is the kind of pain that accompanies growth. And in the depths of your mind you know that, with enough time, it is a growth you will be grateful for.",
+    "zh": "你头一回任由那个无可挽回的事实沉甸甸地落在身上。你看着自己所有的否认，所有的愤怒，所有苦苦的讨价还价，像秋叶一样纷纷落尽。到头来只剩一棵光秃秃的树，孤零零地立在那里。\n\n此时此刻，爱也好，意义也好，甚至连快乐，你都无心去求。你只想让一个自己在乎的人，简简单单地待在身旁。好提醒你，这整个太阳系并非一颗发了疯的脑袋凭空织出的繁复幻觉。这世上还有旁人，还有跟你差不了多少的人。\n\n如今你终于确信，朋友再也回不来了。这份痛楚几乎叫你承受不住。可成长总伴着这样的疼。在内心深处，你知道，只要假以时日，你终究会庆幸自己有过这番成长。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of a Friend Who Passed",
+    "zh": "回忆重现：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendRevisit",
+    "field": "strDesc",
+    "en": "The truth of your loss returns to you suddenly. You see it again: the barren tree of grief, once lush with foliage, now stark and grim. On the horizon behind, you see dark clouds flickering white with lightning, as if the circuitry powering them is overloaded and failing.\n\nYou've already determined that this loss is permanent. And you've resolved yourself not to deny such a powerful truth. But the pain of being alone is still there, and judging by those clouds it will get worse before it gets better. What will you do with it?",
+    "zh": "失去挚友的事实忽然又撞进心里。你再次看见了那棵悲伤的树，曾经枝繁叶茂，如今光秃秃的，冷峻而萧索。树后的地平线上，乌云间不时闪出惨白的电光，仿佛给云层供电的线路不堪重负，眼看就要烧断。\n\n你已经认定，失去的永远也回不来了。你也下了决心，不再否认这沉甸甸的事实。可独自一人的痛楚还在。看那片云的架势，在好转之前，只怕还有一阵更难熬的日子。你打算怎么办？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of Your Memory of a Friend Who Passed",
+    "zh": "再次面对：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendDeeperRevisit",
+    "field": "strDesc",
+    "en": "You stand staring at the tree as the clouds approach and gather. Somehow the rain arrives before the clouds are even overhead, long ropes of it lashing at the ground and branches, each one snapping up clouds of dust that soon settle into thick black mud at your feet.\n\nYour animal mind screams for relief as you're pounded with the reality of your loss. How could your friend leave you here, all alone in such a cruel and uncaring world? In your mind's eye you see shelter: a cave, a hovel really. You know that if you're willing to scrabble through the mud it is a place you could go to escape the storm.\n\nBut you don't. Somehow, through all this, you've gathered enough wisdom to know that there is no hiding from it. So you stand and let the rain lash. You watch the dark clouds as they shout and flash.\n\nAnd, before long, you see it: the sun. Just there, behind the havoc of the storm's tantrum. If you had fled to the cave, you never would have found it.",
+    "zh": "你站着望向那棵树，乌云渐近，越聚越浓。不知怎么，云还没到头顶，雨倒先来了。一道道长鞭似的雨抽打着地面和树枝，每一鞭都激起一蓬尘土，不一会儿，就在你脚边沉成了黏稠的黑泥。\n\n挚友已逝的事实一下下砸在身上，你浑身的本能都在嘶喊，求这一切快点停下。朋友怎么能把你一个人丢在这儿，丢在这样一个残酷又冷漠的世界里？恍惚间，你看见一处避雨的地方。是个山洞，说是个陋窝还差不多。你知道，只要肯在泥地里连滚带爬地过去，就能躲开这场暴风雨。\n\n可你没去。一路走到这里，不知不觉间，你已经多少懂得了一个道理。这场雨躲不过去。于是你站着，任雨鞭打，看乌云咆哮，看电光明灭。\n\n没过多久，你就看见了它。太阳。原来就在那场暴风雨撒泼打滚的乱象背后。要是逃进了山洞，你永远也不会发现它。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendFinal",
+    "field": "strTitle",
+    "en": "Final Memory of a Friend Who Passed",
+    "zh": "最后一次回想：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendFinal",
+    "field": "strDesc",
+    "en": "There it is again: the grief, the proverbial stone in your pocket. You run your fingers along the sharp edges, trace them to where they grow curved and soft.\n\nLast time you were here it was a storm of sadness you just barely survived. You know you could go there again, provided you're strong enough to weather it. What will you do?",
+    "zh": "它又来了。悲伤，人们常说的那块揣在口袋里的石头。你用指尖沿着锐利的棱角摸索，一路摸到它渐渐变得圆润平滑的地方。\n\n上一次走到这里，你几乎没能熬过那场悲恸的风暴。你知道，只要还有足够的力气挺过去，你就能再回到那里。你打算怎么做？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of a Friend Who Passed",
+    "zh": "解开心结：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryDeadFriendDeeperFinal",
+    "field": "strDesc",
+    "en": "When humanity flung itself from Earth just a few generations ago, the gesture was powered by a force of optimism that once free from our home we might expand the species beyond our basest needs.\n\nBut now, standing at the tree of your grief, staring at the sun as it burns the rain away into a soft mist that climbs into the sky above you, you finally understand that can never be true.\n\nThe need to eat. The need to sleep. And our deepest need, the need to be close to another with their own needs; these are grasping desires we can never, should never, fully shed.\n\nYour friend is gone now, lifted into the mist of the next, if there is such a place. But the force of your desire to be with them again, once an impossible pain, feels now like an upwards tug at the heart, a gentle squeeze of your empty hand. It is a reminder: once you have been loved, you can never truly be alone.\n\nYou've managed with long internal struggle to fully process your memory of your friend's death. Through this, you've gained a new and rare sense of patience. It will serve you well in the future.",
+    "zh": "就在几代人以前，人类纵身跃离地球。推着我们向前的，是一种满怀希望的信念。只要离开家园，人类或许就能越过那些最原始的需求，走得更远。\n\n可如今，你站在这棵悲伤的树前，望着太阳把雨水蒸成一层轻柔的雾，袅袅升上头顶的天空。你终于明白了，那一天永远不会来。\n\n人得吃饭，得睡觉。还有心底最深处的那个愿望，想靠近另一个也有自己种种需要的人。这些渴望紧攥着我们，永远也甩不干净。也永远不该甩干净。\n\n朋友已经走了，升入另一个世界的雾里，如果真有那么个地方的话。曾几何时，想再见一面的念头强烈得叫人痛不欲生。如今，这股力道却像是轻轻把你的心往上一提，又在你空着的手上轻轻握了一下。它提醒你，只要曾经有人爱过你，你就永远不会真正孤身一人。\n\n经过漫长的内心挣扎，你终于彻底理清了朋友离世的这段记忆。从中，你获得了一份以往不曾有过的、难能可贵的耐心。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressDeadFriend",
+    "field": "strTitle",
+    "en": "Suppress Memory of a Friend who Passed",
+    "zh": "压下回忆：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressDeadFriend",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressDeadFriend",
+    "field": "strTitle",
+    "en": "Suppress Memory of a Friend who Passed Again",
+    "zh": "再次压下回忆：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressDeadFriend",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressDeadFriend",
+    "field": "strTitle",
+    "en": "Suppress Memory of a Friend who Passed Yet Again",
+    "zh": "第三次压下回忆：逝去的挚友"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressDeadFriend",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProject",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of The Project You'll Never Finish",
+    "zh": "猝然想起：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProject",
+    "field": "strDesc",
+    "en": "Later. Soonish. You'll get to it tomorrow, you tell yourself, when things slow down a little. When life stops happening to you and suddenly decides, for some reason you can't even imagine, to start respecting your to-do list.\n\nMeanwhile your Big Project molders like a gargantuan river rock, wholly indifferent to the rushing currents of time splashing at its base. Every day of neglect creates new projects, new problems grown up from ignoring the first, each a creeping ivy, the mess so thick now that the initial rock is hardly visible.\n\nYou've lost track of the number of promises you've broken with yourself. At this point, you don't even have the energy to make another.\n\nNow, in a moment of clarity borne on a wave of self disdain, you start to wonder if you're just not fit for the job.",
+    "zh": "回头吧。再过一阵。你告诉自己，明天一定动手，等手上的事稍微少点。等日子不再一个劲儿地给你出难题，忽然出于某种连你自己都想不出的理由，决定尊重一下你的待办清单。\n\n与此同时，你那项大工程就这么搁着，像一块卧在河里的巨石，任由时光的急流在脚下激起水花，纹丝不动。每多搁一天，就会生出新的工程。头一个问题迟迟不管，长出来的新麻烦便如一根根攀援的常春藤。如今枝蔓纠缠，密得连最初那块石头都快看不见了。\n\n你已经记不清自己对自己食言了多少次。到了这份上，连再许一次诺的力气都没有了。\n\n一阵对自己的鄙夷涌上来，倒叫你有了片刻清醒。你开始怀疑，自己是不是压根儿就不是干这事的料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of The Project You'll Never Finish",
+    "zh": "直面往事：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of The Project You'll Never Finish",
+    "zh": "回忆重现：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of Your Memory of The Project You'll Never Finish",
+    "zh": "再次面对：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectFinal",
+    "field": "strTitle",
+    "en": "Final Memory of The Project You'll Never Finish",
+    "zh": "最后一次回想：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of The Project You'll Never Finish",
+    "zh": "解开心结：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryProjectDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressProject",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Project You'll Never Finish",
+    "zh": "压下回忆：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressProject",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressProject",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Project You'll Never Finish Again",
+    "zh": "再次压下回忆：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressProject",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressProject",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Project You'll Never Finish Yet Again",
+    "zh": "第三次压下回忆：永远做不完的工程"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressProject",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayal",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of Someone You Betrayed",
+    "zh": "猝然想起：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayal",
+    "field": "strDesc",
+    "en": "At the time it felt so easy. Like seeing an open door and merely walking through it.\n\nIt took just five or six words. Flimsy little things on their own, words. But when bolstered by the right facial expression, a wry little smile you dug deep to find, the sentiment was suddenly ironclad: \"Hey. Would I lie to you?\"\n\nBut lie you did. And down your friend went, down and down a darkened path you laid that led to their certain ruin.\n\nAnd the worst part is? They still don't know it was you who sold them down the river. Poor thing.\n\nNo, that's not the worst part. The worst part is that standing here, as the memory returns, you know that you're capable of doing it all again.",
+    "zh": "当时做起来那么容易。就好像看见一扇开着的门，顺脚走了进去。\n\n总共也就五六个字。话这东西，单拎出来轻飘飘的。可只要配上恰到好处的表情，配上你费尽心思才挤出来的那一点苦笑，话就突然变得铁板钉钉：“嗨，我能骗你吗？”\n\n可你就是骗了。你的朋友就这样顺着你铺好的那条黑路，一步步往下走，一直走向注定的毁灭。\n\n最糟的是什么？直到今天，那个人也不知道当初把自己卖了的是你。可怜的人。\n\n不，那还算不上最糟。最糟的是，此刻站在这里，往事再度涌上心头，你清楚自己还做得出第二次。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of Someone You Betrayed",
+    "zh": "直面往事：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of Someone You Betrayed",
+    "zh": "回忆重现：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of Someone You Betrayed",
+    "zh": "再次面对：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalFinal",
+    "field": "strTitle",
+    "en": "Final Memory of Someone You Betrayed",
+    "zh": "最后一次回想：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of Someone You Betrayed",
+    "zh": "解开心结：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryBetrayalDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressBetrayal",
+    "field": "strTitle",
+    "en": "Suppress Memory of Someone You Betrayed",
+    "zh": "压下回忆：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressBetrayal",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressBetrayal",
+    "field": "strTitle",
+    "en": "Suppress Memory of Someone You Betrayed Again",
+    "zh": "再次压下回忆：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressBetrayal",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressBetrayal",
+    "field": "strTitle",
+    "en": "Suppress Memory of Someone You Betrayed Yet Again",
+    "zh": "第三次压下回忆：你曾背叛的人"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressBetrayal",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMasses",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of The Masses",
+    "zh": "猝然想起：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMasses",
+    "field": "strDesc",
+    "en": "You're reminded, suddenly, of being trapped among bodies. Dozens, hundreds of them, all fleeing a single source of danger, or supposed danger, as the inciting incident happened outside your sightline and became irrelevant the instant you were swept up in the stampede.\n\nWhat mattered in the moment is that you were stuck, forced, kettled by wild-eyed LEO thugs barking about how non-lethal rounds will still ruin your day.\n\nWhat you recall now is being just one in a sea of heads, bodies pressed and jostling, pushed forward because it was the only place anyone could go. You felt heat, smelled sweat, waded through a potpourri of pheromones so thick you could taste them on the back of your tongue.\n\nThe crowd moved with such inevitable momentum that you could lift your feet and travel with it beyond your input. Never had you felt more like an atom, a mere component of solid matter, significant only in theory, discernable only in grouping.\n\nSteeping in that memory now, you begin to wonder if you have any individuality at all. If you aren't just surrendering at every moment to stronger forces, be they corporate, capitalist, social or cosmic.",
+    "zh": "你忽然想起被困在人群里的感觉。几十个人，几百个人，都在逃离同一个险境。或者说，自以为有危险。到底出了什么事，你站的地方看不见，等你被卷进狂奔的人潮里，那也已经无关紧要了。\n\n要紧的是，你困住了。那群目露凶光、披着执法人员外衣的暴徒一路逼着你们，把人堵在一处，还大声吼着，说是非致命弹，挨上一发照样有你们受的。\n\n如今你记得的，是自己成了茫茫人头里的一颗。身体挨着身体，挤着，搡着，推着你往前走，因为所有人都只剩前头这一条路。你感到闷热，闻到汗味，在混杂的体味和信息素中跋涉。那气味浓得连舌根都尝得出来。\n\n人潮自有一股无可阻挡的势头。你把双脚抬起来，什么也不用做，照样会被带着走。你从未觉得自己这么像一颗原子，固体里微不足道的一份子，只有在理论上才举足轻重，只有聚在一起才看得见。\n\n此刻，浸在这段记忆里，你开始怀疑自己究竟有没有一点独立的意志。会不会每时每刻，你都只是在向更强大的力量屈服，向公司，向资本，向社会，或是向宇宙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of the Masses",
+    "zh": "直面往事：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of the Masses",
+    "zh": "回忆重现：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of the Masses",
+    "zh": "再次面对：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesFinal",
+    "field": "strTitle",
+    "en": "Final Memory of the Masses",
+    "zh": "最后一次回想：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of the Masses",
+    "zh": "解开心结：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryMassesDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressMasses",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Masses",
+    "zh": "压下回忆：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressMasses",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressMasses",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Masses Again",
+    "zh": "再次压下回忆：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressMasses",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressMasses",
+    "field": "strTitle",
+    "en": "Suppress Memory of The Masses Yet Again",
+    "zh": "第三次压下回忆：拥挤的人潮"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressMasses",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhood",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of Childhood",
+    "zh": "猝然想起：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhood",
+    "field": "strDesc",
+    "en": "The memory of being a kid again arrives to you without warning, and it comes as quite a shock. After all this time fending for yourself, squeezing every dollar you can out of the corporate grind, you had almost forgotten there was a time when you needed someone else to survive.\n\nBut you did. Everyone around here did. That's why the corps built the work houses, the group homes, the gymnasium-sized neonatal intensive care units. And with every new such gesture they demand gratitude, despite the fact that everyone knows exactly what they are doing: protecting their assets.\n\nThe person you remember now was the last to protect you, to show you real kindness, to look at you as if you weren't an investment but a person, with hopes and dreams and fears about tomorrow.\n\nStanding at their funeral you had a sinking feeling that nothing would ever be the same. After a few words their body was summarily spirited away for processing, yet another asset for the corp, and you were left alone.\n\nYou've been fending for yourself ever since.",
+    "zh": "孩童时代的记忆毫无征兆地回来了，着实让你吃了一惊。这么多年，你一个人讨生活，给公司做牛做马，想尽办法多挣一块钱。你几乎忘了，曾经有那么一段日子，得靠别人你才能活下来。\n\n可你确实靠过别人。这里人人都靠过。所以公司才会建那些济贫工场、集体收容所，还有体育馆那么大的新生儿重症监护室。每添一处设施，他们都要求你感恩。明明谁都知道他们在干什么。保护自家资产。\n\n此刻你想起的那个人，是最后一个护着你的人。最后一个真心待你好的人。在那双眼睛里，你是个有盼头、会做梦、也会为明天害怕的活人。至于那笔投资，根本不在那个人眼里。\n\n站在那个人的葬礼上，你心里一沉，隐约知道，一切都要变了。寥寥几句悼词之后，遗体就匆匆被运走处理了。公司又多了一笔资产。你被独自留了下来。\n\n从那以后，你就一直靠自己活着。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of Childhood",
+    "zh": "直面往事：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodDeeperClobber",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of Childhood",
+    "zh": "回忆重现：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodRevisit",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of Your Memory of Childhood",
+    "zh": "再次面对：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodDeeperRevisit",
+    "field": "strDesc",
+    "en": "You do the difficult work of processing the harsh memory. While it causes you immediate emotional pain, it moves you closer to resolving the memory and its attendant traumas permanently. This kind of work, you're certain, will eventually yield deep emotional rewards.",
+    "zh": "你逼自己把这段往事从头到尾想了一遍。旧伤又疼了起来，可这一次，你离解开心结又近了一步。你相信，只要坚持下去，总有一天能真正释怀。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodFinal",
+    "field": "strTitle",
+    "en": "Final Memory of Childhood",
+    "zh": "最后一次回想：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodFinal",
+    "field": "strDesc",
+    "en": "The difficult memory returns to you again uninvited. You can choose to suppress it, gaining a momentary respite from the fear it generates. Or you can do the difficult work of processing it, stirring up hard emotions in the present with the hope it might lead to permanent growth in the future.",
+    "zh": "那段记忆又冒了出来。把它压回心底，恐惧就能暂时消退。你也可以试着直面往事。眼下会很难受，但或许能让你真正走出过去的阴影。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of Childhood",
+    "zh": "解开心结：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryChildhoodDeeperFinal",
+    "field": "strDesc",
+    "en": "After a long internal struggle, you've managed to work through this particular harsh memory and its trauma. Having done so, you've grown deeply as a person, and gained a valuable trait. It will serve you well in the future.",
+    "zh": "经过漫长的内心挣扎，你终于理清了这段痛苦的回忆，也抚平了它留下的创伤。这段经历让你成长了许多，还让你获得了一项宝贵的特质。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressChildhood",
+    "field": "strTitle",
+    "en": "Suppress Memory of Childhood",
+    "zh": "压下回忆：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressChildhood",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressChildhood",
+    "field": "strTitle",
+    "en": "Suppress Memory of Childhood Again",
+    "zh": "再次压下回忆：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressChildhood",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressChildhood",
+    "field": "strTitle",
+    "en": "Suppress Memory of Childhood Yet Again",
+    "zh": "第三次压下回忆：童年"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressChildhood",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolence",
+    "field": "strTitle",
+    "en": "Clobbered by a Memory of Witnessing Violence",
+    "zh": "猝然想起：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolence",
+    "field": "strDesc",
+    "en": "The memory, if it can even be called that, appears as a gap, a vacuum, a lacuna of remembering that flashes sights and sounds disconnected from any sense of narrative. Here is the blood, then nothing. There is the severing, the smell of metal and salt, then nothing again. Accompanying each flash are the noises: the screams, the guttural moans, the mewling pleas for help that will never arrive.\n\nThe terror that grips you now grows from a particular certainty: the body is fragile, leaking, stuffed with vital machines that can fail in a mere moment. It is not the thought of death that scares you. That is an inevitability you faced long ago.\n\nIt is the pondering of how you will die that frightens you. In what manner will you go?\n\nThere is a cause of death in your future, and you're paralyzed by the question of what that cause will be.",
+    "zh": "那段记忆，姑且叫它记忆吧，浮现时却是一片空白，一处真空，回忆里缺失的一块。其间闪过一些画面，一些声响，彼此毫无关联，拼不成故事。先是血，然后什么都没有。接着是什么东西断开了，一股金属味和咸腥味，随后又是一片空白。每次闪回都伴着声音。尖叫，喉咙深处的呻吟，细弱如幼兽哀鸣的呼救。救援永远也不会来。\n\n此刻攫住你的恐惧，源于一件你再确信不过的事。肉身脆弱，处处会漏，里面塞满了维系生命的机器，哪一台都可能在一瞬间停摆。死亡本身吓不着你。人终有一死，这点你早就认了。\n\n叫你害怕的是，一想到自己会怎么死。你会以怎样的方式离开？\n\n未来的某一天，你会有一个死因。究竟会是什么？光是这个问句就叫你动弹不得。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceDeeperClobber",
+    "field": "strTitle",
+    "en": "Process the Memory of Witnessing Violence",
+    "zh": "直面往事：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceDeeperClobber",
+    "field": "strDesc",
+    "en": "As hard as it is to remember now, you're certain something <i>did</i>  happen that day. The images of violence are too specific, too repeated, too stable to be mere flights of your imagination. The contorted faces especially give you pause: they are blurred, but somehow still familiar.\n\nIt strikes you that looking back at the memory now feels like casting a line into a mist covered pond. Your lure arcs out and disappears into fog, leaving you to wonder if it ever struck the surface at all.\n\nBut as you wait you get nibbles. Little jerks on the rod, each one bringing the memory into greater focus. The blood, once filling the entire frame of your vision, now gathers and pools near the bodies. The screams, each once indistinguishable from the next, find timbre and pitch. The blurred faces, gradually, find form.\n\nSo here you wait, slowly remembering, hoping the nibble might eventually become a bite. And while you know it will take time, there is cold comfort in the fact that this moment from your past is, while horrible, very real.",
+    "zh": "如今再难想起，你也能肯定那天<i>确实</i>发生过什么。那些暴力的画面太具体，重复过太多次，每次又都一模一样，绝非一时的胡思乱想。尤其叫你迟疑的，是那一张张扭曲的脸。看不清，却又莫名熟悉。\n\n你忽然觉得，此刻回望那段记忆，就像往一口雾气笼罩的池塘里抛竿。鱼饵划出一道弧线，消失在雾中。你甚至不知道它究竟有没有落到水面上。\n\n可等着等着，有鱼试探着来啄饵了。竿尖轻轻一颤，再一颤。每颤一下，记忆就清晰几分。曾经漫过整个视野的血，如今在躯体旁边汇成一汪又一汪。先前混作一团的尖叫，渐渐分得出音色，辨得清高低。模糊的面孔也一点点有了轮廓。\n\n于是你守在这里，慢慢回想，盼那试探的轻啄终会变成一次咬钩。你知道这需要时间。至于往昔那恐怖的一刻，至少它确确实实发生过。也算是点聊胜于无的安慰。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceRevisit",
+    "field": "strTitle",
+    "en": "Revisited by the Memory of Witnessing Violence",
+    "zh": "回忆重现：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceRevisit",
+    "field": "strDesc",
+    "en": "The catastrophic scene of violence returns to you. The blood, the howls, the stench of death. All the details appear as before in the same precise resolution.\n\nBut this time the memory arrives not as a havoc of images with no context but instead as a story. A sequence of events with cause and effect. A grim tale, no doubt, but one with a beginning, a middle, a terrible end.\n\nThey were alive, able bodied, intact. Then the violence fell, and their bodies were mangled. Then they lay bleeding. Some found their end.\n\nAnd while you were lucky that day, you know one day that you'll find yours. It's an end you can flee from, or it is one you can ponder.\n\nIn either case that end will remain, a cause lurking in the dark corridor of your future, crouched like a predator ready to pounce. Whether the end is distant or near at hand is something you'll never know.",
+    "zh": "那场惨烈的暴行又一次浮现在眼前。鲜血，号叫，死亡的恶臭。所有细节一如往昔，分毫毕现。\n\n这一次，纷乱的画面终于有了来龙去脉，串成了一个有因有果的故事。无疑是个阴惨的故事，却有开头，有经过，也有个可怕的结尾。\n\n那些人原本活着，四肢健全，身体完好。接着暴力降临，躯体被毁得不成样子。他们倒在地上流血。有些人就此走到了尽头。\n\n那天你是幸运的。可你也知道，总有一天你会走到自己的尽头。你可以扭头就逃，也可以停下来想想那个结局。\n\n无论你怎么选，结局都还在那里。那个致你于死地的缘由，潜伏在通往未来的漆黑走廊里，像伏低了身子准备扑上来的猛兽。它还远在天边，还是已近在咫尺？你永远无从知晓。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceDeeperRevisit",
+    "field": "strTitle",
+    "en": "Process the Revisitation of Your Memory of Witnessing Violence",
+    "zh": "再次面对：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceDeeperRevisit",
+    "field": "strDesc",
+    "en": "You stare down the corridor ahead, squint into its blackness. Every moment is a step ahead. There is no turning back. Time only moves in one direction, after all.\n\nIt strikes you now that while each moment brings you closer to your end, each also presents within it a choice. And from that choice branches others, each then splitting into more choices, more moments, on and on in an infinite fractal of possible futures.\n\nTime is not a corridor, then, merely because it leads to death. It is an ever stretching horizon, an endless flashing desert of moments, all of which feature a version of you within them.\n\nYes, you will die. But before that, you will live. What will you do in this moment? The only moment you are, at least in the very present, guaranteed?",
+    "zh": "你望着前方的走廊，眯起眼睛，想看穿那片黑。每过一刻，你就向前走了一步。没有回头路。毕竟，时间只朝一个方向流。\n\n你忽然想到，每一刻固然都让你离终点更近一步，可每一刻也都藏着一次选择。从这次选择里又分出别的选择，每一条岔路再分出更多选择，更多时刻。无穷无尽，构成一幅由种种可能的未来织成的分形图。\n\n这么说来，不能只因时间通向死亡，就把它看成一条走廊。它是一道不断向远处延伸的地平线，是无数时刻闪闪发光、铺成的无垠沙漠。每一刻里，都有一个你。\n\n是的，你会死。可在那之前，你会活着。这一刻，你打算做什么？至少眼下，这是唯一能确定属于你的一刻。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceFinal",
+    "field": "strTitle",
+    "en": "Final Memory of Witnessing Violence",
+    "zh": "最后一次回想：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceFinal",
+    "field": "strDesc",
+    "en": "Your memory of that violent day arrives to you again, now transformed. It appears neither as an unrecognizable sequence of images nor as an inevitable consequence of fate.\n\nInstead, you see it in full clarity: a catastrophic moment that changed you, but does not have to define you. It is neither a zero, nor an open wound, but a scar.\n\nAnd what now of your future? How will you move forward, scarred as you are by the trauma of being so intimate with death?",
+    "zh": "关于那场暴行的记忆又来了，这次已经变了模样。拼不出意义的破碎画面消失了，那种命中注定、无可逃避的感觉也消失了。\n\n你终于看清了它。那是改变了你的一场灾难，却未必能决定你是个怎样的人。曾经的空白，如今长成了一道疤。伤口已经合拢。\n\n那么，你的未来呢？曾与死亡靠得那样近，留下了这样的伤疤，今后你要怎样往前走？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceDeeperFinal",
+    "field": "strTitle",
+    "en": "Resolve Your Memory of Witnessing Violence",
+    "zh": "解开心结：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryViolenceDeeperFinal",
+    "field": "strDesc",
+    "en": "On the Venusian aerostat of Encantado, a small culture of artisans have dedicated their life to preserving the ancient Japanese and Brazilian craftwork of their former homes.\n\nOne such craft is Kintsugi, the restoration of cracked and damaged ceramics using gold leaf not to hide the flaws of a broken object but instead to highlight them, to render the object complete once again, now with the history of its former trauma legible on its surface.\n\nIt strikes you now that you are one such vessel. Instead of cowering in fear of this violent moment from your past, you've embraced it. Rather than hiding the scars of that day you have resolved to gild them, to integrate them fully, and beautifully, with your present self.\n\nWith every passing moment we accrue the physical artifacts of time. Dust. Scars. Wrinkles near our eyes, eyes which eventually cloud over and one day close forever.\n\nBut these artifacts are the stuff living. The patina of life, now a protest against death. A physical testament to your past and your presence, however brief, in this System.\n\nYou've managed with long internal struggle to fully process your memory of violence. Through this, you've gained a new and rare optimism. It will serve you well in the future.",
+    "zh": "金星的浮空城恩坎塔多，有一小群手艺人，一辈子都在守护从故乡带来的日本和巴西传统工艺。\n\n其中有一门叫金缮。匠人用金箔修补开裂破损的陶瓷，让裂纹一道道亮起来。器物重新完整了，往日受创的经历却清清楚楚写在了表面。\n\n你忽然明白，自己也是这样一件器物。往昔那场暴行曾吓得你瑟缩不前，如今你已将那一刻拥入怀中。你决定给那天留下的伤疤描上金，让它们堂堂正正、漂漂亮亮地成为今天的你的一部分。\n\n每过一刻，时间都在我们身上留下一点看得见、摸得着的东西。尘埃。疤痕。眼角的皱纹。那双眼睛终会渐渐浑浊，终有一天会永远闭上。\n\n可这些痕迹正是活着的质地。岁月磨出的一层光泽，此刻也成了对死亡的抗议。它们替你的过往作证，证明你曾在这个太阳系里真切地存在过，哪怕只是短短一瞬。\n\n经过漫长的内心挣扎，你终于彻底理清了这段目睹暴行的记忆。从中，你获得了一份以往不曾有过的、难能可贵的乐观。往后的日子里，它会帮上你的忙。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressViolence",
+    "field": "strTitle",
+    "en": "Suppress Memory of Witnessing Violence",
+    "zh": "压下回忆：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryFirstSuppressViolence",
+    "field": "strDesc",
+    "en": "You suppress this memory in the hopes it will go away for a while.\n\nYou find a temporary peace in this, even a mild boost to your mood.\n\nWho needs introspection, after all?",
+    "zh": "你把这段回忆压下去，盼它能消停一阵。\n\n你得到了片刻安宁，心情甚至还好了一点。\n\n说到底，谁需要反省自己呢？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressViolence",
+    "field": "strTitle",
+    "en": "Suppress Memory of Witnessing Violence Again",
+    "zh": "再次压下回忆：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemorySecondSuppressViolence",
+    "field": "strDesc",
+    "en": "You once again suppress this memory, knowing it will give a boost of mood in the present.\n\nIt doesn't bring you as much peace as before to flee from this memory, but it still feels safer than processing such an ugly moment.\n\nSurely you can do this forever. Right?",
+    "zh": "你又一次把回忆压了下去。你知道，眼下这么做能让心情好一点。\n\n躲开这段回忆，已经没法让你像上回那么安心了。可总比重新面对那难堪的一刻来得踏实。\n\n你肯定能一直这么躲下去的。对吧？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressViolence",
+    "field": "strTitle",
+    "en": "Suppress Memory of Witnessing Violence Yet Again",
+    "zh": "第三次压下回忆：目睹的暴行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMemoryThirdSuppressViolence",
+    "field": "strDesc",
+    "en": "For the third time you suppress this memory, knowing you'll escape it for a while. But after all this running from your past, you no longer feel a sense of peace in flight.\n\nIn fact, dodging the memory has changed you, perhaps irrevocably.\n\nThere's a lesson here, if you choose to see it.",
+    "zh": "你第三次把这段回忆压了下去。你知道又能躲开它一阵子了。可逃避了这么久，如今再逃，也换不来半分安宁了。\n\n一次次逃避，已经让你变了。也许再也变不回去了。\n\n你能从中学到点什么，就看你愿不愿意正视这一切了。"
+  }
+]

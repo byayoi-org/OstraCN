@@ -1,0 +1,20 @@
+[
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetPointOfReferenceUI","en":"Point of Ref:","zh":"参考点："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsStellarObject","en":"I: ","zh":"目标："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsStellarObject","en":"F: ","zh":"阵营："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsStellarObject","en":"Claimed by: ","zh":"归属："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsStellarObject","en":"F: Unclaimed","zh":"阵营：无归属"},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsVisibleShip","en":"<color=orange>I: ","zh":"<color=orange>编号："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsVisibleShip","en":"<color=orange>N: ","zh":"<color=orange>名称："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsVisibleShip","en":"<color=orange>C: ","zh":"<color=orange>类别："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsVisibleShip","en":"<color=orange>M: ","zh":"<color=orange>型号："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsVisibleShip","en":"<color=orange>D: ","zh":"<color=orange>尺寸："},
+  {"type":"Ostranauts.ShipGUIs.NavStation.NavModTargetData","method":"SetStringsVisibleShip","en":"<color=orange>F: ","zh":"<color=orange>阵营："},
+  {"type":"GUIOrbitDraw","method":"UpdateUIs","en":"ZOOM RANGE: ","zh":"缩放范围："},
+  {"type":"GUIFFWD","method":"GetCollisionInfo","en":" DANGER: ","zh":" 危险！"},
+  {"type":"GUIFFWD","method":"GetCollisionInfo","en":" DANGER: Atmospheric Entry with ","zh":" 危险！将在{time}后进入{body}大气层。"},
+  {"type":"GUIFFWD","method":"GetCollisionInfo","en":" DANGER: Collision predicted with ","zh":" 危险！预计将在{time}后与{body}相撞。"},
+  {"type":"GUIFFWD","method":"GetCollisionInfo","en":") will collide with ","zh":") 将在{time}后与{body}相撞。"},
+  {"type":"GUIFFWD","method":"GetCollisionInfo","en":"ALL CLEAR: Closest approach to ","zh":"航线安全。距{body}最近时为 {dist}。"},
+  {"type":"GUIFFWD","method":"GetPathPrediction","en":"Distance to plotted destination: ","zh":"距规划目的地："}
+]

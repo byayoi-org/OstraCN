@@ -1,0 +1,338 @@
+[
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation",
+    "field": "strArticleBody",
+    "en": "The NAV station, along with most of your starting ship, is a bit worse for wear.\n\nYou don't <i>actually</i> need to fix anything yet, it's worn but functional. And you certainly don't need to restore everything all the way up, which might take a while.\n\nRest assured that if you undock immediately, your ship will get you to a derelict or two before it needs any maintenance.",
+    "zh": "导航台（NAV）和你这艘初始飞船上的大多数设备一样，都有些磨损了。\n\n<i>其实</i>你现在什么都不用修。设备虽旧，还能用。更没必要把每件设备都翻新到完好如初，那可得花上好一阵子。\n\n放心吧，哪怕现在就脱离对接，这艘船也能带你去探上一两艘废弃飞船，之后再做保养也不迟。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation2",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation2",
+    "field": "strArticleBody",
+    "en": "␞RightClick␞ on the NAV station will bring up the QAB.\n\n␞Click␞ on Restore, or pressing Restore's hotkey, begins restoring the object to like new.\n\nSit back and let your captain work. Better them than you, right?",
+    "zh": "用 ␞RightClick␞ 点击导航台，打开快捷操作栏（QAB）。\n\n用 ␞Click␞ 点击“翻新”（Restore），或按对应的快捷键，角色就会开始动手，把这件东西修得跟新的一样。\n\n坐下来歇会儿，让船长干活吧。总比你亲自动手强，对吧？"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation3",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation3",
+    "field": "strArticleBody",
+    "en": "You've probably noticed these two bars, and maybe that little number. You're very observant, it's something we see and love about you.\n\nRestoring is an extended action. Each individual restore cycle, represented by the top bar, contributes a little bit to the overall progress, represented by the bottom bar. It might take a few minutes, even a few hours, to complete.\n\nThe number is the multiplier granted by your character's skill level in that task, combined with the quality of the tool you're using. A higher number means a faster application of that skill.",
+    "zh": "你大概已经注意到这两条进度条了，说不定还看到了旁边那个小小的数字。观察得真仔细，我们就喜欢你这一点。\n\n翻新得分好几轮才能完成。上面的进度条显示这一轮的进度，每完成一轮，下面的总进度条就会往前走一点。整个过程可能只要几分钟，也可能得花上几个小时。\n\n那个数字表示操作速度的倍率，取决于角色的相关技能等级和所用工具的品质。倍率越高，干起这活儿就越快。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation4",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation4",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Restore Nav Station",
+    "zh": "教程：翻新导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRestoreNavStation4",
+    "field": "strArticleBody",
+    "en": "Use the PDA Vizor app to toggle the overlay off again.\n\nThis step might seem redundant. You've probably already done it, maybe even several times.\n\nBut the last thing we want is someone stuck with it on, walking around in a pink and red miasma.",
+    "zh": "回到 PDA 的 Vizor 应用，关闭叠加视图。\n\n这一步可能有点多余。你大概早就关过了，没准还关过好几次。\n\n不过，我们可不希望有人因为关不掉叠加视图，整天在一片粉红和鲜红交织的迷雾里打转。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Using The Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation1",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Use Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation1",
+    "field": "strArticleBody",
+    "en": "<i>Captain on deck.</i>\n\nTo pilot your spaceship, ␞RightClick␞ on the NAV console and select 'Use'.\n\n(Note: You may have to ␞Click␞ 'Cancel Action' if you don't wish to wait for your character to finish their current action. E.g. restoring the NAV.)",
+    "zh": "<i>船长登舰！</i>\n\n要驾驶飞船，请用 ␞RightClick␞ 点击导航台（NAV），选择“使用”（Use）。\n\n（提示：如果不想等角色忙完手头的事，比如翻新导航台，可能得先用 ␞Click␞ 点击“取消操作”（Cancel Action）。）"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Using The Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Use Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2",
+    "field": "strArticleBody",
+    "en": "I hope you like knobs, because the NAV UI has a lot of them.\n\nOur ship is still docked with K-LEG, and can't go anywhere yet, not without destroying the docking arm and most of the station.\n\nAlong the right edge of the NAV UI is a bar pointing to the COMMS controls. That's where you'll need to go to undock.",
+    "zh": "希望你喜欢拧旋钮，因为导航面板（NAV）上到处都是。\n\n飞船还和 K-LEG 空间站对接着。除非你打算把对接臂连同大半座空间站一起拆了，否则我们哪儿也去不了。\n\n要脱离对接，先点击导航面板右侧的长条按钮“切换到通信面板”（COMMS）。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Using The Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Use Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3",
+    "field": "strArticleBody",
+    "en": "Visually the COMMS screen is a little less overwhelming, but it presents a risk of social interaction, and is frightening for that reason.\n\nFind K-LEG in the menus. Its ID code is OKLG. You can request undocking permissions through there. \n\nClicking the CLAMPS button when the icon next to it is lit green will detach your ship from the station.",
+    "zh": "通信面板（COMMS）看着没那么眼花缭乱，倒有件事挺吓人。你可能得跟人打交道。\n\n选择“呼叫飞船”，在列表里找到 K-LEG，识别码是 OKLG。选中它，再选“申请离港”。\n\n等“对接夹”（CLAMPS）按钮旁的绿灯亮起，按下按钮，飞船就会与空间站分离。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3.5",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Using The Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3.5",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Use Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3.5",
+    "field": "strArticleBody",
+    "en": "We're undocked! We're floating in space!\n\nTime to get underway. The long button along the left side of the COMMS UI switches back to the NAV screen.",
+    "zh": "脱离对接了！我们飘在太空里了！\n\n该出发了。点击通信面板（COMMS）左侧的长条按钮“切换到导航面板”，回到导航界面（NAV）。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3.75",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Using The Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3.75",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Use Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation3.75",
+    "field": "strArticleBody",
+    "en": "Once upon a time, a cheerily penned note was all a player had to pilot a hundred ton space vessel. Now, in the enlightened age of a dedicated tutorial, those poor souls who went before us are Laika to our Gagarin.\n\nIf you choose not to read it, bear in mind you're skipping one of the rare unique art assets our independent game studio can afford.",
+    "zh": "从前，玩家要驾驶一艘上百吨的飞船，全靠一张语气轻快的手写便签指点。如今我们好歹有了专门的教程。要说咱们是加加林，那些苦命的先行者就是太空犬莱卡。\n\n当然，你也可以不读。只是别忘了，咱们这家独立工作室能负担得起的原创插画屈指可数，你就这么跳过了其中一张。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation4",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Using The Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation4",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Use Nav Station",
+    "zh": "教程：使用导航台"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation4",
+    "field": "strArticleBody",
+    "en": "You can target K-LEG station on the map by ␞Click␞ its icon. Targeting the station will read out a list of physical properties, like your relative and cross velocity.\n\nYou might notice that if you ␞Click␞ into empty space while the game is unpaused, the map target abruptly shoots offscreen. This is because it targets a fixed point in space, and we (and the station, and everything in The System) are orbiting Sol at what physicists call 'very fast' speeds.\n\nAll ships and orbital bodies in the game are subject to these same Newtonian mechanics.",
+    "zh": "用 ␞Click␞ 点击地图上的 K-LEG 空间站图标，即可将它设为目标。选中后，面板会列出一系列数据，包括你与空间站之间的相对速度和横向速度。\n\n如果游戏没有暂停，试着用 ␞Click␞ 点击地图上的空白处。你会发现目标点嗖的一下就飞出了屏幕。这是因为你选中了太空中的一个固定点，而我们、空间站乃至整个太阳系里的天体都在绕太阳公转。用物理学家的专业术语来说，速度“快得很”。\n\n游戏中所有飞船和沿轨道运行的天体都遵循同样的牛顿力学定律。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel1",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel1",
+    "field": "strArticleBody",
+    "en": "Let's get to grips with the Reaction Control System (RCS). That's jargon for all the thrusters, intake regulators, and other bits of plumbing that make your ship go.\n\nPressing ␞Turn CCW␞ will fire the yaw Attitude Control counterclockwise, or - follow me here - turn your ship to its left. Take it out for a spin.\n\nPressing ␞Turn CW␞ will rotate clockwise, back in the other direction.",
+    "zh": "来认识一下姿态控制系统（RCS）。听起来挺唬人，其实就是让飞船动起来的那套推进器、进气调节器和各种管路。\n\n按 ␞Turn CCW␞，控制偏航的姿态推进器就会点火，让飞船逆时针旋转。说得再明白点——可听好了——就是向左转。来，转一圈试试。\n\n按 ␞Turn CW␞ 则会让飞船向相反方向转，也就是顺时针旋转。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel2",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel2",
+    "field": "strArticleBody",
+    "en": "To stop all rotation, press ␞Attitude␞.\n\nThis can be useful if you're ever in an uncontrolled spin and need to slow down.",
+    "zh": "要让飞船完全停止旋转，按 ␞Attitude␞。\n\n万一飞船失控打转，想让它慢下来，这招就派上用场了。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2a",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2a",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2a",
+    "field": "strArticleBody",
+    "en": "The top of the TARGET DATA panel shows the most significant gravity well affecting your ship. Below that are these properties:\n\nVREL: Velocity: Relative, or how fast the target is moving compared with you. When you thrust toward it, the number increases. When they thrust toward you, the number increases. It decreases when either of you decelerate.\n\nRNG: Range. How far you are from the target. When you thrust toward it, the number decreases.\n\nVCRS: Velocity: Cross, or how fast the target is moving 'sideways' when compared to an imaginary line between you and your target.\n\nBRG: Bearing, or the angle in degrees between your forward orientation and the target. As the note says, zero is dead on.\n\nETA: Estimated Time of Arrival, an Americanism for 'are we there yet?'\n\nFUEL: Fungible Units of Energetic Liquid, such as petroleum.\n\nDELTA V: Delta-V is a tricky one. In our spacefaring context, it's a measure of how much your remaining fuel can change your current velocity. Many pilots use it to keep track of how many speed changes they can make before running out of fuel.",
+    "zh": "目标数据（TARGET DATA）面板最上方显示当前对飞船影响最大的引力井。下方列出了这些数据：\n\nVREL：相对速度，即目标相对于你运动的速度。你朝目标加速，数值会增大。目标朝你加速，数值也会增大。任何一方减速，数值都会减小。\n\nRNG：距离，即你与目标相隔多远。朝目标推进时，距离会缩短。\n\nVCRS：横向速度。想象你和目标之间有一条直线，这个数值表示目标沿着垂直于这条线的方向移动得有多快。\n\nBRG：方位角，即船头朝向与目标方向的夹角，以度为单位。就像便签上写的，零度表示船头正对目标。\n\nETA：预计抵达时间。美国人问“到了没？”时就爱用这个说法。\n\nFUEL：燃料。全称是“可互换的含能液体单位”（Fungible Units of Energetic Liquid）。石油就是一种这样的液体。\n\nDELTA V：速度增量（Δv）。这个概念有点绕。在太空航行中，它表示剩余燃料还能让你的速度改变多少。许多飞行员靠它估算燃料耗尽前还能做几次变速机动。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2b",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2b",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialUseNavStation2b",
+    "field": "strArticleBody",
+    "en": "One other module to keep in mind is the RESERVES panel, just above the main NAV MAP. This panel shows useful info on remaining ship resources.\n\nFUEL: Fungible Units of Energetic Liquid, such as petroleum.\n\nDELTA V: Delta-V is a tricky one. In our spacefaring context, it's a measure of how much your remaining fuel can change your current velocity. Many pilots use it to keep track of how many speed changes they can make before running out of fuel.",
+    "zh": "还有一块值得留意的面板，叫作“储备”（RESERVES），就在导航主地图（NAV MAP）的正上方。你可以在这里查看飞船还剩多少资源。\n\nFUEL：燃料。全称是“可互换的含能液体单位”（Fungible Units of Energetic Liquid）。石油就是一种这样的液体。\n\nDELTA V：速度增量（Δv）。这个概念有点绕。在太空航行中，它表示剩余燃料还能让你的速度改变多少。许多飞行员靠它估算燃料耗尽前还能做几次变速机动。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel3",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel3",
+    "field": "strArticleBody",
+    "en": "Once you're pointing toward K-LEG, it's time for pushback.\n\nPressing ␞Thrust Down␞ fires your bow-facing thrusters, putting much-needed distance between you and the station.",
+    "zh": "船头对准 K-LEG 后，就该倒着离站了。\n\n按 ␞Thrust Down␞，朝船头方向喷气的推进器就会点火，让飞船后退，和空间站拉开足够的距离。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel4",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel4",
+    "field": "strArticleTitle",
+    "en": "Tutorial: Spaceship Spin Controls",
+    "zh": "教程：控制飞船旋转"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialSpaceTravel4",
+    "field": "strArticleBody",
+    "en": "Spaceship hotkeys\nMain thruster: ␞Thrust Up␞\nLeft thruster: ␞Thrust Left␞ \nRight thruster: ␞Thrust Right␞ \nBow thruster : ␞Thrust Down␞ \nAttitude control counterclockwise: ␞Turn CCW␞ \nAttitude control \nclockwise: ␞Turn CW␞ \nMatch velocity: ␞Toggle station keeping␞ \nStop Rotation: ␞Attitude␞ ",
+    "zh": "飞船快捷键\n主推进器：␞Thrust Up␞\n左推进器：␞Thrust Left␞\n右推进器：␞Thrust Right␞\n船首推进器：␞Thrust Down␞\n姿态控制（逆时针）：␞Turn CCW␞\n姿态控制\n（顺时针）：␞Turn CW␞\n匹配速度：␞Toggle station keeping␞\n停止旋转：␞Attitude␞"
+  }
+]

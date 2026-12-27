@@ -1,0 +1,12 @@
+[
+  {"file":"installables/installables.json","id":"FloorGrate01Install","field":"strTooltip","en":"Installs item.","zh":"安装这件物品。"},
+  {"file":"installables/installables.json","id":"FloorGrate01Uninstall","field":"strTooltip","en":"Uninstalls item.","zh":"拆下这件物品。"},
+  {"file":"installables/installables.json","id":"FloorGrate01DmgScrap","field":"strTooltip","en":"Breaks down item into scrap.","zh":"把这件物品拆成废料。"},
+  {"file":"installables/installables_dismantle.json","id":"AeroParts3x301Dismantle","field":"strTooltip","en":"Carefully deconstructs item into component parts (Non-reversible).","zh":"小心拆解这件物品，回收组成零件。此操作不可撤销。"},
+  {"file":"installables/installables_legacy.json","id":"OutfitEVA01OffDismantle","field":"strTooltip","en":"Carefully deconstructs item into component parts (Non-reversible).","zh":"小心拆解这件物品，回收组成零件。此操作不可撤销。"},
+  {"file":"installables/installables_legacy.json","id":"OutfitEVA01DmgRepair","field":"strTooltip","en":"Repairs item to a functional state.","zh":"修复这件物品，使其恢复正常运作。"},
+  {"file":"installables/installables_legacy.json","id":"OutfitEVA01Undamage","field":"strTooltip","en":"Reduces item's wear and tear to prevent damage.","zh":"保养这件物品，减轻磨损，防止损坏。"},
+  {"file":"installables/installables_repair.json","id":"AICargo01DmgRepair","field":"strTooltip","en":"Repairs item to a functional state.","zh":"修复这件物品，使其恢复正常运作。"},
+  {"file":"installables/installables_undamage.json","id":"AeroParts3x301Undamage","field":"strTooltip","en":"Reduces item's wear and tear to prevent damage.","zh":"保养这件物品，减轻磨损，防止损坏。"},
+  {"file":"installables/installables_undamage.json","id":"FusionReactorCore01UndamageABL","field":"strTooltip","en":"Replaces item's ABL core liner to avoid X-Ray leaks and meltdown.","zh":"更换 ABL 堆芯内衬，防止 X 射线泄漏和堆芯熔毁。"}
+]

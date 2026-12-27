@@ -1,0 +1,1010 @@
+[
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedMen",
+    "field": "strNameFriendly",
+    "en": "Attracted to Men",
+    "zh": "喜欢男性"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedNB",
+    "field": "strNameFriendly",
+    "en": "Attracted to Non-binary People",
+    "zh": "喜欢非二元性别者"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedWomen",
+    "field": "strNameFriendly",
+    "en": "Attracted to Women",
+    "zh": "喜欢女性"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedNone",
+    "field": "strNameFriendly",
+    "en": "Attracted to No One",
+    "zh": "不受任何人吸引"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedMono",
+    "field": "strNameFriendly",
+    "en": "Monogamous",
+    "zh": "单一伴侣"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedPoly",
+    "field": "strNameFriendly",
+    "en": "Polyamorous",
+    "zh": "多重伴侣"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritterStartedThem",
+    "field": "strNameFriendly",
+    "en": "Periodically Shaking",
+    "zh": "不时震动"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter01Them",
+    "field": "strNameFriendly",
+    "en": "Scratched and Messy",
+    "zh": "脏乱不堪，满是抓痕"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Dog",
+    "field": "strNameFriendly",
+    "en": "Vent Pup",
+    "zh": "通风口里的小狗"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Cat",
+    "field": "strNameFriendly",
+    "en": "Vent Cat",
+    "zh": "通风口里的小猫"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Rat",
+    "field": "strNameFriendly",
+    "en": "Vent Rat",
+    "zh": "通风口里的老鼠"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Dragon",
+    "field": "strNameFriendly",
+    "en": "Vent Dragon",
+    "zh": "通风口里的鬃狮蜥"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter05Hungry",
+    "field": "strNameFriendly",
+    "en": "Hungry Critter",
+    "zh": "饥饿的小动物"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound00",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 0",
+    "zh": "已发现线索：0"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound01",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 1",
+    "zh": "已发现线索：1"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound02",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 2",
+    "zh": "已发现线索：2"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound03",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 3",
+    "zh": "已发现线索：3"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound04",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 4",
+    "zh": "已发现线索：4"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound05",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 5",
+    "zh": "已发现线索：5"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound06",
+    "field": "strNameFriendly",
+    "en": "Clues Found: 6+",
+    "zh": "已发现线索：6+"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_CollectedBlood",
+    "field": "strNameFriendly",
+    "en": "Collected Blood from Murder Scene",
+    "zh": "已采集凶案现场血样"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AnalyzedBlood",
+    "field": "strNameFriendly",
+    "en": "Analyzed Blood from Murder Scene",
+    "zh": "已分析凶案现场血样"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_CollectedDNA",
+    "field": "strNameFriendly",
+    "en": "Collected DNA from Murder Scene",
+    "zh": "已采集凶案现场 DNA 样本"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AnalyzedDNA",
+    "field": "strNameFriendly",
+    "en": "Analyzed DNA from Murder Scene",
+    "zh": "已分析凶案现场 DNA 样本"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Shipbreaker",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Shipbreaker",
+    "zh": "凶手线索：拆船人"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Criminal",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Criminal",
+    "zh": "凶手线索：罪犯"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Manager",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Manager",
+    "zh": "凶手线索：管理人员"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_LEO",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: LEO",
+    "zh": "凶手线索：执法人员"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Pirate",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Pirate",
+    "zh": "凶手线索：海盗"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Other",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: No Typical Career",
+    "zh": "凶手线索：非常规职业"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Male",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Male",
+    "zh": "凶手线索：男性"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_NB",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: NB",
+    "zh": "凶手线索：非二元性别"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Female",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Female",
+    "zh": "凶手线索：女性"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldMercury",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Mercury Born",
+    "zh": "凶手线索：水星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldVenus",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Venus Born",
+    "zh": "凶手线索：金星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldEarth",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Earth Born",
+    "zh": "凶手线索：地球"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldLuna",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Luna Born",
+    "zh": "凶手线索：月球"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldMars",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Mars Born",
+    "zh": "凶手线索：火星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeCCRE",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: CCRE Born",
+    "zh": "凶手线索：CCRE 辖区"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldJupiter",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Jupiter Born",
+    "zh": "凶手线索：木星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldSaturn",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Saturn Born",
+    "zh": "凶手线索：土星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeOKLG",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: K-Leg Born",
+    "zh": "凶手线索：K-Leg 站"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeAtlantis",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Atlantis Born",
+    "zh": "凶手线索：亚特兰蒂斯"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeFortSimpson",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Fort Simpson Born",
+    "zh": "凶手线索：辛普森堡"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeCalicoCity",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Calico City Born",
+    "zh": "凶手线索：卡利科城"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeRingStation",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Ring Station Born",
+    "zh": "凶手线索：圈站"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeVoltaire",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Voltaire Born",
+    "zh": "凶手线索：伏尔泰"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeHangzhou",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Hangzhou Born",
+    "zh": "凶手线索：杭州宫"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeSuzhou",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Suzhou Born",
+    "zh": "凶手线索：苏州宫"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeTharsis",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Tharsis Born",
+    "zh": "凶手线索：塔寺津"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeLabyrinth",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Labyrinth Born",
+    "zh": "凶手线索：迷宫区"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeJadeRabbit",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Jade Rabbit Born",
+    "zh": "凶手线索：玉兔"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeNewcal",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Newcal Born",
+    "zh": "凶手线索：新加州"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeCloudbreak",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Cloudbreak Born",
+    "zh": "凶手线索：破云城"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeEncantado",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Encantado Born",
+    "zh": "凶手线索：恩坎塔多"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomePortoNuevo",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Porto Nuevo Born",
+    "zh": "凶手线索：新港站"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeQincheng",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Qincheng Born",
+    "zh": "凶手线索：秦城站"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeVirginia",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Virginia Born",
+    "zh": "凶手线索：弗吉尼亚市"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeVessel",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Vessel Born",
+    "zh": "凶手线索：船上长大"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BODragons",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: New Xian Dragons Fan",
+    "zh": "凶手线索：新西安龙队球迷"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOGods",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Gods of Olympus Fan",
+    "zh": "凶手线索：奥林匹斯众神队球迷"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BORioters",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Ceres Rioters Fan",
+    "zh": "凶手线索：谷神星暴徒队球迷"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOShooters",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Ceres Shooters Fan",
+    "zh": "凶手线索：谷神星射手队球迷"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOTimberwolves",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Tharsis Timber Wolves Fan",
+    "zh": "凶手线索：塔尔西斯森林狼队球迷"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOWarriors",
+    "field": "strNameFriendly",
+    "en": "Killer Clue: Ganymede Warriors Fan",
+    "zh": "凶手线索：木卫三勇士队球迷"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_CluesFoundConfession",
+    "field": "strNameFriendly",
+    "en": "Confession Collected",
+    "zh": "已取得口供"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyRemorseAccident",
+    "field": "strNameFriendly",
+    "en": "Motive: Accident",
+    "zh": "动机：意外"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyRemorse",
+    "field": "strNameFriendly",
+    "en": "Motive: Passion",
+    "zh": "动机：一时冲动"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplySelfDefense",
+    "field": "strNameFriendly",
+    "en": "Motive: Self Defense",
+    "zh": "动机：正当防卫"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyVengeance",
+    "field": "strNameFriendly",
+    "en": "Motive: Vengeance",
+    "zh": "动机：复仇"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyVigilante",
+    "field": "strNameFriendly",
+    "en": "Motive: Vigilante Justice",
+    "zh": "动机：替天行道"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlotLonesome02",
+    "field": "strNameFriendly",
+    "en": "Needy",
+    "zh": "渴望亲近"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlotLonesome03",
+    "field": "strNameFriendly",
+    "en": "Lonesome",
+    "zh": "形单影只"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlotLonesome04",
+    "field": "strNameFriendly",
+    "en": "Desperate",
+    "zh": "孤独难耐"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsDecoratedAmorously",
+    "field": "strNameFriendly",
+    "en": "Decorated Amorously",
+    "zh": "香艳装饰"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "ReplyLoverCooldown",
+    "field": "strNameFriendly",
+    "en": "Talked about as a Lover Recently",
+    "zh": "刚聊过恋人话题"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistFishersOfMen",
+    "field": "strNameFriendly",
+    "en": "Fishers of Men Member",
+    "zh": "得人渔夫成员"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistMeat",
+    "field": "strNameFriendly",
+    "en": "Adherent of the Oblique Eye",
+    "zh": "斜瞳信徒"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistPsychic",
+    "field": "strNameFriendly",
+    "en": "Disciple of Phillip Barry",
+    "zh": "菲利普·巴里的门徒"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistMariner",
+    "field": "strNameFriendly",
+    "en": "Violet Seeker",
+    "zh": "紫影追寻者"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsMeatModerate",
+    "field": "strNameFriendly",
+    "en": "Eco-Pragmatist",
+    "zh": "生态务实派"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsMeatMutated",
+    "field": "strNameFriendly",
+    "en": "Gifted by the Goat Without End",
+    "zh": "获无终之羊赐福"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcAntiMeat01",
+    "field": "strNameFriendly",
+    "en": "Viral Doses: 1",
+    "zh": "病毒剂量：1"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcAntiMeat02",
+    "field": "strNameFriendly",
+    "en": "Viral Doses: 2",
+    "zh": "病毒剂量：2"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcAntiMeat03",
+    "field": "strNameFriendly",
+    "en": "Viral Doses: 3",
+    "zh": "病毒剂量：3"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsLeadDetective",
+    "field": "strNameFriendly",
+    "en": "Lead_Detective",
+    "zh": "主办警探"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsSuperfan",
+    "field": "strNameFriendly",
+    "en": "Superfan",
+    "zh": "狂热粉丝"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsMogul",
+    "field": "strNameFriendly",
+    "en": "Mogul",
+    "zh": "商界巨头"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsJournalist",
+    "field": "strNameFriendly",
+    "en": "Tabloid Journalist",
+    "zh": "小报记者"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsRacingIcon",
+    "field": "strNameFriendly",
+    "en": "Racing Icon",
+    "zh": "赛艇巨星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltLeadDetective",
+    "field": "strNameFriendly",
+    "en": "Guilt_Lead_Detective",
+    "zh": "嫌疑加重：主办警探"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltSuperfan",
+    "field": "strNameFriendly",
+    "en": "Guilt_Superfan",
+    "zh": "嫌疑加重：狂热粉丝"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltMogul",
+    "field": "strNameFriendly",
+    "en": "Guilt_Mogul",
+    "zh": "嫌疑加重：商界巨头"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltJournalist",
+    "field": "strNameFriendly",
+    "en": "Guilt_Tabloid_Journalist",
+    "zh": "嫌疑加重：小报记者"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltMiddlemist",
+    "field": "strNameFriendly",
+    "en": "Guilt_Middlemist",
+    "zh": "嫌疑加重：米德尔米斯特"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltRacingIcon",
+    "field": "strNameFriendly",
+    "en": "Guilt_Racing_Icon",
+    "zh": "嫌疑加重：赛艇巨星"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltTanner",
+    "field": "strNameFriendly",
+    "en": "Guilt_Tanner",
+    "zh": "嫌疑加重：坦纳"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DeathHandprint",
+    "field": "strNameFriendly",
+    "en": "Necrotized Handprint",
+    "zh": "坏死手印"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_ScavFetch_OKLGCollector",
+    "field": "strNameFriendly",
+    "en": "Engineering Research Collector",
+    "zh": "工程研究零件收集员"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_VLAFetch_Collector",
+    "field": "strNameFriendly",
+    "en": "Aerostat Parts Collector",
+    "zh": "浮空城零件收集员"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsTitanAgent",
+    "field": "strNameFriendly",
+    "en": "Agent of GalCon",
+    "zh": "伽利略邦联特工"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsXinhuaAgent",
+    "field": "strNameFriendly",
+    "en": "Agent of Xinhua",
+    "zh": "新华特工"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsSuspiciousLocal_Titan",
+    "field": "strNameFriendly",
+    "en": "Suspicious Agent on GalCon",
+    "zh": "伽利略邦联境内的可疑特工"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsSuspiciousLocal_Xinhua",
+    "field": "strNameFriendly",
+    "en": "Suspicious Agent on Xinhua",
+    "zh": "新华境内的可疑特工"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRArrest",
+    "field": "strNameFriendly",
+    "en": "SVIR Arrest Warrant",
+    "zh": "SVIR 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRThreat",
+    "field": "strNameFriendly",
+    "en": "SVIR Public Enemy",
+    "zh": "SVIR 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRStolenShip",
+    "field": "strNameFriendly",
+    "en": "SVIR Arrest Warrant for Stolen Ship",
+    "zh": "SVIR 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRNoUndock",
+    "field": "strNameFriendly",
+    "en": "SVIR Arrest Warrant for Failure to Undock",
+    "zh": "SVIR 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLArrest",
+    "field": "strNameFriendly",
+    "en": "MVOL Arrest Warrant",
+    "zh": "MVOL 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLThreat",
+    "field": "strNameFriendly",
+    "en": "MVOL Public Enemy",
+    "zh": "MVOL 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLStolenShip",
+    "field": "strNameFriendly",
+    "en": "MVOL Arrest Warrant for Stolen Ship",
+    "zh": "MVOL 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLNoUndock",
+    "field": "strNameFriendly",
+    "en": "MVOL Arrest Warrant for Failure to Undock",
+    "zh": "MVOL 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSArrest",
+    "field": "strNameFriendly",
+    "en": "MTRS Arrest Warrant",
+    "zh": "MTRS 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSThreat",
+    "field": "strNameFriendly",
+    "en": "MTRS Public Enemy",
+    "zh": "MTRS 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSStolenShip",
+    "field": "strNameFriendly",
+    "en": "MTRS Arrest Warrant for Stolen Ship",
+    "zh": "MTRS 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSNoUndock",
+    "field": "strNameFriendly",
+    "en": "MTRS Arrest Warrant for Failure to Undock",
+    "zh": "MTRS 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZArrest",
+    "field": "strNameFriendly",
+    "en": "MSUZ Arrest Warrant",
+    "zh": "MSUZ 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZThreat",
+    "field": "strNameFriendly",
+    "en": "MSUZ Public Enemy",
+    "zh": "MSUZ 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZStolenShip",
+    "field": "strNameFriendly",
+    "en": "MSUZ Arrest Warrant for Stolen Ship",
+    "zh": "MSUZ 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZNoUndock",
+    "field": "strNameFriendly",
+    "en": "MSUZ Arrest Warrant for Failure to Undock",
+    "zh": "MSUZ 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGArrest",
+    "field": "strNameFriendly",
+    "en": "MHNG Arrest Warrant",
+    "zh": "MHNG 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGThreat",
+    "field": "strNameFriendly",
+    "en": "MHNG Public Enemy",
+    "zh": "MHNG 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGStolenShip",
+    "field": "strNameFriendly",
+    "en": "MHNG Arrest Warrant for Stolen Ship",
+    "zh": "MHNG 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGNoUndock",
+    "field": "strNameFriendly",
+    "en": "MHNG Arrest Warrant for Failure to Undock",
+    "zh": "MHNG 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSArrest",
+    "field": "strNameFriendly",
+    "en": "JFTS Arrest Warrant",
+    "zh": "JFTS 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSThreat",
+    "field": "strNameFriendly",
+    "en": "JFTS Public Enemy",
+    "zh": "JFTS 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSStolenShip",
+    "field": "strNameFriendly",
+    "en": "JFTS Arrest Warrant for Stolen Ship",
+    "zh": "JFTS 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSNoUndock",
+    "field": "strNameFriendly",
+    "en": "JFTS Arrest Warrant for Failure to Undock",
+    "zh": "JFTS 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLArrest",
+    "field": "strNameFriendly",
+    "en": "JATL Arrest Warrant",
+    "zh": "JATL 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLThreat",
+    "field": "strNameFriendly",
+    "en": "JATL Public Enemy",
+    "zh": "JATL 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLStolenShip",
+    "field": "strNameFriendly",
+    "en": "JATL Arrest Warrant for Stolen Ship",
+    "zh": "JATL 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLNoUndock",
+    "field": "strNameFriendly",
+    "en": "JATL Arrest Warrant for Failure to Undock",
+    "zh": "JATL 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHArrest",
+    "field": "strNameFriendly",
+    "en": "HQCH Arrest Warrant",
+    "zh": "HQCH 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHThreat",
+    "field": "strNameFriendly",
+    "en": "HQCH Public Enemy",
+    "zh": "HQCH 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHStolenShip",
+    "field": "strNameFriendly",
+    "en": "HQCH Arrest Warrant for Stolen Ship",
+    "zh": "HQCH 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHNoUndock",
+    "field": "strNameFriendly",
+    "en": "HQCH Arrest Warrant for Failure to Undock",
+    "zh": "HQCH 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRArrest",
+    "field": "strNameFriendly",
+    "en": "EJDR Arrest Warrant",
+    "zh": "EJDR 逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRThreat",
+    "field": "strNameFriendly",
+    "en": "EJDR Public Enemy",
+    "zh": "EJDR 公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRStolenShip",
+    "field": "strNameFriendly",
+    "en": "EJDR Arrest Warrant for Stolen Ship",
+    "zh": "EJDR 逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRNoUndock",
+    "field": "strNameFriendly",
+    "en": "EJDR Arrest Warrant for Failure to Undock",
+    "zh": "EJDR 逮捕令：未按要求解除对接"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConArrest",
+    "field": "strNameFriendly",
+    "en": "GalCon Arrest Warrant",
+    "zh": "伽利略邦联逮捕令"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConThreat",
+    "field": "strNameFriendly",
+    "en": "GalCon Public Enemy",
+    "zh": "伽利略邦联公敌"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConStolenShip",
+    "field": "strNameFriendly",
+    "en": "GalCon Arrest Warrant for Stolen Ship",
+    "zh": "伽利略邦联逮捕令：盗窃飞船"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConNoUndock",
+    "field": "strNameFriendly",
+    "en": "GalCon Arrest Warrant for Failure to Undock",
+    "zh": "伽利略邦联逮捕令：未按要求解除对接"
+  }
+]

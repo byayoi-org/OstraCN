@@ -1,0 +1,9 @@
+[
+  {"type":"GUIArrow","method":"Awake","en":"Unlink","zh":"断开连接"},
+  {"type":"GUIChargenCareer","method":"PageCareerTermSummary","en":"Credentials","zh":"资质"},
+  {"type":"GUIChargenCareer","method":"PageCareerTermSummary","en":"Special Events","zh":"特殊事件"},
+  {"type":"GUIAirPump","method":"Awake","en":"Input 1","zh":"输入 1"},
+  {"type":"GUIChargenTraits","method":"DrawSidebar","en":"Subtotal","zh":"小计"},
+  {"type":"Ostranauts.Trading.ShipMarket","method":"GetMarketDescription","en":"Not producing at the moment","zh":"目前未生产"},
+  {"type":"GUIChargenHomeworld","method":"Awake","en":"FUNDS VERIFIED","zh":"资金已核实"}
+]

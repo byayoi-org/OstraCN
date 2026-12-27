@@ -1,0 +1,198 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDR",
+    "field": "strTitle",
+    "en": "Jade Rabbit, Luna",
+    "zh": "月球，玉兔"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDR",
+    "field": "strDesc",
+    "en": "Planet Earth swells on approach to Luna. Your shipboard scope concocts wonders that put archival footage to shame. You lose chunks of time staring at the blue-white gem, waiting for a great continental bank of cloud to part, to reveal an unfamiliar coastline, a glowing tracery of city lights.\r\n\t\r\nInevitably, your heading resolves into the sad grey ball of Luna, and you become embroiled in a tedious argument with someone from the port authority. But the homeland never leaves your thoughts.\r\n\t\r\nShajiang is a letdown by contrast. It's remarkable in its own right, being both one of the oldest stations in the System, and itself capably maintained. But it is eclipsed in importance by the single most important thing there is, and everyone here knows it.\r\n\t\r\nThat, you think, is perhaps why the concourse seems subdued, as you wander its length in one of your rare periods of downtime. One man is particularly subdued: he is facing a wall, eyes closed, unmoving in the thoroughfare. You'll have to alter your course so as to not run into him.",
+    "zh": "飞船驶近月球，地球也在视野里越变越大。船上的望远镜呈现出一幕幕奇景，连档案里的老影像都黯然失色。你望着那颗蓝白相间的宝石，一看就不知过了多久，只等那片大陆般广阔的云层裂开一道缝，露出一段陌生的海岸线，或是城市灯火勾勒出的发光细纹。\n \n可飞船最后对准的，还是月球那张灰扑扑的愁脸。你又跟港务局的某个人陷入了一场无聊的争执。即便如此，那颗故乡的星球也始终萦绕在你心头。\n \n相比之下，砂浆港就有些叫人失望了。单论这座空间站，倒也称得上了不起。它是太阳系最古老的空间站之一，至今仍维护得有模有样。可偏偏有个比世上一切都重要的东西悬在那儿，抢尽了它的风头。这里人人都心知肚明。\n \n难得有点空闲，你沿着大厅一路闲逛，心想，也许正因为这样，大厅里才显得这么沉寂。有个男人尤其安静。他面朝墙壁，闭着眼睛，一动不动地站在过道上。你得绕个弯，才不会撞上他。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRAvoid",
+    "field": "strTitle",
+    "en": "Give him a wide berth",
+    "zh": "远远绕开他"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRAvoid",
+    "field": "strDesc",
+    "en": "You edge past him and he remains unaware of your existence, as is wise.\r\n\t\r\nPast him, a UATG gloms on to you and follows at your shoulder. You wave it away, but the tour guide is well trained to ignore that gesture.\r\n\t\r\n\"<i>... much of Luna's infrastructure was never finished, abandoned by business for Mars and the Belt.\n\nWorkers walked off excavation sites mid-development, leaving wiring exposed, enormous mining drones idle or even actively digging, processed meals and card games left to gather dust ...</i>\"\r\n\t\r\nIt drones on, parroting outdated Luna history to the benefit of no one.",
+    "zh": "你侧身从他旁边挪过去，他倒也明智，始终没有察觉你的存在。\n \n刚走过他身边，一台 UATG 就黏了上来，紧跟在你肩旁。你挥手想把它赶走，可这位导游训练有素，专门学过怎么无视这种手势。\n \n“<i>……月球上有很大一部分基础设施始终没能完工。商家抛下这里，转投火星和小行星带。\n\n工程还只进行到一半，工人们就撤出了挖掘现场。电线裸露在外，巨型无人采矿机有的闲置一旁，有的甚至还在不停地挖。一份份速食和打到一半的牌局，就这么留在原地积灰……</i>”\n \n它还在嗡嗡嗡地念个没完，把早就过时的月球史照本宣科地背了一遍。谁也没捞着什么好处。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRContd",
+    "field": "strTitle",
+    "en": "Ask him what he's doing",
+    "zh": "问他在做什么"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRContd",
+    "field": "strDesc",
+    "en": "He has a tall, bald head, pale brown like a russet egg. He wears a simple synthetic one-piece, no accoutrements. Loitering is an infraction on this station, as on most stations, and yet he has not moved since entering your notice, and shows every sign of remaining there once he leaves it.\r\n\r\nThe time comes to get by him. \"Excuse me,\" you say perfunctorily. Although is it perfunctory?\r\n\r\n\"Don't mind me. Sorry.\" His lips move without opening his eyes.\r\n\r\n\"I have to ask,\" you say - and that is true - \"what are you doing?\"\r\n\r\n\"Praying. More or less,\" he says.\r\n\r\n\"To who?\"\r\n\r\n\"Earth.\"\r\n\r\n\"Why?\"\r\n\r\nHe sighs loudly and opens his eyes. He's not frustrated or put out. It's like he's relishing a long soak in a bathbag. He looks to you pleasantly, enormous eyes to match his big, odd head. \"If you're really interested, my chapter house is a two minute walk. I can run you through the basic materials there.\"",
+    "zh": "他长着一颗高高的光头，浅棕色，像枚褐壳鸡蛋。身上一套朴素的合成纤维连体服，别无装饰。和大多数空间站一样，这里也不许无故逗留。可自打你注意到他，他就没挪过地方。瞧那样子，等你走得看不见他了，他也还会待在原地。\n\n总得从他身边过去了。“借过。”你照例客套了一句。可你真是只想客套一句吗？\n\n“不用管我。抱歉。”他动了动嘴唇，眼睛依然闭着。\n\n“我实在忍不住想问一句，”这倒是实话，“你在做什么？”\n\n“祈祷。差不多吧。”他说。\n\n“向谁祈祷？”\n\n“地球。”\n\n“为什么？”\n\n他长长地叹了口气，睁开眼。那声叹息里没有懊恼，也没有不耐烦，倒像是舒舒服服地在洗浴袋里泡了个长澡。他和颜悦色地望着你，一双眼睛大得出奇，跟那颗又大又怪的脑袋倒是很相称。“你真有兴趣的话，走两分钟就到我们分会的会所了。我可以在那儿给你讲讲入门的东西。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRContdAccept",
+    "field": "strTitle",
+    "en": "Say sure, you're killing time anyway",
+    "zh": "答应他，反正也在打发时间"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRContdAccept",
+    "field": "strDesc",
+    "en": "The chapter house is small, barely a two-room affair, blue and green carpet on every surface but one. That is the enormous observation wall, a tough-glass portal which is improbably facing toward Earth.\r\n\r\nIt gives you pause, both for how ludicrously expensive and rare this is - the official viewing platform charged a mint - and for how suddenly unsafe you feel. They seriously let a structural weakness like this connect to the concourse without a bulkhead?\r\n\r\nThe man enters the room backwards, and clips himself to one of the two chairs, all without changing orientation - which is either toward you, or away from Earth, depending. He is pointed at all times in the same direction like a hunting drone. That is of much more pressing interest than the risk of decompression.\r\n\r\n\"Please, sit, Brother/Sister/Sib,\" he says. You do, wondering if you will upset his sensibilities by facing him. He takes no offence. \"I am Brother Raam.\"\r\n\r\n\"Thank you. Brother.\" You considered, but forewent, pithier alternatives.\r\n\r\n\"We are the Children of Earth,\" he says. \"That is the name of our tradition, but it applies also to you and me. It's inescapable, as are all the tenets we hold dear. Everything we shall discuss today, you already know, on some level.\"\r\n\r\nYou consider this fey, misshapen man, thin and elongated even by the standards of Offworld stock. \"Okay,\" you say.",
+    "zh": "分会的会所很小，勉强算得上有两个房间。四下里铺满了蓝绿相间的地毯，唯独一面墙例外。那是一整面巨大的观景窗，用强化玻璃做的，竟然正对着地球。\n\n你愣住了。一是因为这种景观极其罕见，贵得离谱，光是上趟官方观景台就得花一大笔钱。二是因为你突然觉得很不安全。这么大一处结构弱点，就这么跟大厅连着，中间连道舱壁都不隔？\n\n那男人倒退着进了房间，把自己扣在两把椅子中的一把上，从头到尾都没转过身。要看你怎么说了，他始终面朝着你，或者说，始终背对着地球。他像架狩猎无人机，时时刻刻都朝着同一个方向。眼下这可比失压的危险更让你好奇。\n\n“请坐，弟兄、姊妹，或是同胞。”他说。你坐了下来，心想这样面对着他会不会犯了他的忌讳。他倒一点也不介意。“我是拉姆弟兄。”\n\n“谢谢你。弟兄。”你本来想了几句更俏皮的回答，最后还是忍住了。\n\n“我们是地球之子，”他说，“这是我们这个传统的名字，说的也是你和我。这一点谁都逃不开，就像我们奉为圭臬的每一条信念一样。今天我们要谈的一切，其实你心里多少都已经知道了。”\n\n你端详着这个透着几分灵气、模样却有点古怪的男人。他身形异样，就算按地外人的标准来看，也瘦长得过了头。“好吧。”你说。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam1",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam1",
+    "field": "strDesc",
+    "en": "He folds his hands in his lap. \"Why was I praying to Earth? Well, I wasn't exactly. That's what we say to avoid a tedious conversation in the moment. Being here, now, you have signed up for the tedious conversation in full, so you can't say you weren't warned ... mm.\r\n\r\n\"You notice I refuse to look at Earth if given the option. I am not supposed to face it casually, no matter if there's a window or a bulkhead or the Moon between us. The temptation fuels desire. It's practical, you see.\"\r\n\r\n\"What about pictures? Videos?\"\r\n\r\nHe shakes his head. \"Discouraged, verging on forbidden.\"\r\n\r\n\"Cartoons? A company logo?\"\r\n\r\nHe scoffs. \"Idolatry.\"\r\n\r\n\"Of course.\"",
+    "zh": "他把双手交叠在膝上。“我为什么向地球祈祷？唔，严格说来，我并没有。我们这么说，只是为了免得当场就要给人讲上一大通枯燥的道理。如今你人都来了，等于自愿报名，要把这番乏味的解释从头听到尾。回头可别说我没提醒过你……嗯。\n\n“你也注意到了，只要能选，我就不肯看地球。按规矩，我不能随随便便就面朝着它，不管中间隔的是一扇窗、一道舱壁，还是整个月球。诱惑会助长渴望。你看，这条规矩很实用。”\n\n“照片呢？录像呢？”\n\n他摇摇头。“不提倡，差不多算是禁止。”\n\n“卡通画呢？公司的商标呢？”\n\n他嗤了一声。“偶像崇拜。”\n\n“那当然了。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam2",
+    "field": "strDesc",
+    "en": "\"The founders of the tradition are long dead,\" he continues unperturbed, \"or missing, or in one case bored and no longer interested. They would <i>remember</i> Earth where I can only imagine and dream. Direct physical contact with the divine - yes, I can only dream of such a thing.\"\r\n\r\nHe's sincere, but you can't quite help yourself. \"I'm looking at Earth right now,\" you say, amusing yourself by having it hover above his head, the sole electron above a hydrogen atom. \"What's the big deal?\"\r\n\r\nHis eyes widen. \"No!\" he screams, \"you musn't!\" He half rises out of his chair, but immediately sits down again. \"Only joking. It's not really important whether you look or not. It's a tradition, more of a practise than anything, not a religion. You can be a Christian or a Buddhist or whatever you want, if you want. In fact, it helps. We're all Children of Earth.\"",
+    "zh": "“开创这个传统的前辈们早就去世了，”他不为所动地说下去，“也有的下落不明，还有一位是厌倦了，再也提不起兴趣。他们还能<i>回忆</i>地球，而我只能凭空想象，在梦里追寻。亲身触碰神圣之物……是啊，那种事我也只能在梦里想想了。”\n\n他说得真诚，可你实在有点忍不住。“我现在就在看地球。”你说。你饶有兴致地找了个角度，让地球悬在他脑袋上方，像氢原子里那颗孤零零的电子。“这有什么大不了的？”\n\n他瞪大了眼睛。“不！”他尖叫起来，“千万别看！”他从椅子上猛地起身，起到一半又坐了回去。“开个玩笑。你看不看，其实没那么要紧。这是个传统，更像是一种修习，算不上宗教。只要你愿意，你可以信基督，信佛，想信什么都行。其实有点信仰还挺有帮助。我们都是地球之子。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam3",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam3",
+    "field": "strDesc",
+    "en": "\"Okay,\" you say. \"I've got the basics. You've been very forthcoming. But why do any of this? Instead of refusing to look at Earth you could, I don't know.\" You cast around. \"Get a job.\" It sounded much more appealing off the top of your head, now that it's off the tip of your tongue.\r\n\r\n\"I have a job,\" Raam says mildly. \"This is much more important. Besides, we don't evangelise. We meet here to pray off shift, sometimes with our Muslim siblings.\"\r\n\r\nHe points above him, where a telescope is tethered to a wall in a well-fitting nook. \"Why? You'll get your answer. Take that scope and point it to Earth. Tell me what you see.\"\r\n\r\nYou stand, stretch, and snag the scope from out of its cradle. Raam nods encouragingly. He really doesn't mind you taking a sacriligeous look. You put it to your eye, aiming the other end at Earth. A whole lot of speckled black whizzes past, and a flash of blue. \"No gyros,\" you hear Raam say. \"We don't trust them.\"\r\n\r\nSlowly you hone your aim until the blue is steady. The magnification is absurdly low, compared with that aboard your ship or from the thousands of machine eyes forever fixed upon Earth. This is the real thing, you think, a simple looking glass, an assembly instruction upon the raw bitstream of light. \"Tell me what you see,\" says Raam.",
+    "zh": "“好吧，”你说，“基本的我都明白了。你也真是有问必答。可做这些到底图什么？有这工夫，何必非要忍着不看地球。你大可以，呃……”你四下张望。“找份工作。”这句话刚从脑子里冒出来的时候，可比现在从嘴里说出来动听多了。\n\n“我有工作。”拉姆温和地说，“这件事重要得多。再说，我们也不传教。我们下了班聚在这里祈祷，有时也跟穆斯林弟兄姊妹们一起。”\n\n他朝头顶指了指。墙上有个大小刚好的凹槽，里面拴着一架望远镜。“你问为什么？你会有答案的。把那架望远镜拿下来，对准地球。告诉我你看见了什么。”\n\n你站起来，伸长胳膊，从支架里够出望远镜。拉姆鼓励地点点头。看来他真不介意你这么大不敬地看上一眼。你把一端凑到眼前，另一端指向地球。一大片缀满星点的黑暗飞掠而过，紧接着闪过一抹蓝。“没装陀螺仪。”你听见拉姆说，“我们信不过那东西。”\n\n你慢慢调整方向，直到那片蓝色稳住不动。跟你船上的望远镜比，跟那成千上万只永远盯着地球的机械眼比，这东西的放大倍数低得可笑。可这才是真家伙，你想。一架简简单单的望远镜，直接对着光的原始比特流执行一条汇编指令。“告诉我你看见了什么。”拉姆说。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam4",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam4",
+    "field": "strDesc",
+    "en": "You relax your hands as much as you can. An image swims into view. You gained passing familiarity with Earth's puzzle pieces on the way here, so ... \"The Pacific, I think.\" The equivalent of B on a multiple choice, but you are trying. \"And that's the coast of South America.\"\r\n\r\n\"You are correct,\" says Raam. \"I have the time-to-bearing memorised. Can you see Santiago?\"\r\n\r\nYou frown, which disturbs the eye piece, and refocus. \"I'm not sure,\" you say. \"There's something that might be a city.\" In the daytime, it all looks grey and brown.\r\n\r\n\"In fact you cannot,\" says Raam. \"Nor could you see any Earth city. Nor can we.\"",
+    "zh": "你尽量让双手放松。一幅图像摇摇晃晃地浮现在眼前。来时的路上，你算是勉强认了认地球这幅拼图里的各个板块，所以……“我猜是太平洋。”这跟做选择题蒙个 B 差不多，不过你确实在努力。“那边是南美洲的海岸。”\n\n“答对了。”拉姆说，“什么时间对应什么方位，我都背下来了。你能看见圣地亚哥吗？”\n\n你一皱眉，不小心碰歪了目镜，只好重新对焦。“说不准，”你说，“有块地方看着像座城市。”大白天的，底下看着全是一片灰褐色。\n\n“其实你看不见。”拉姆说，“地球上的任何一座城市，你都看不见。我们也一样。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam5",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam5",
+    "field": "strDesc",
+    "en": "You look up at him to see if he's serious, and he is. \"What do you mean, you can't see cities? I saw plenty on my way here.\"\r\n\r\n\"You saw images of cities,\" he says. He was ready for some degree of pushback on this. \"Images knitted together by proprietary software running on proprietary hardware. It can show you Santiago, Beijing, Tangier, anywhere you like. But they are not accurate.\"\r\n\r\n\"My scope's compromised?\" you ask.\r\n\r\n\"In essence,\" he replies. \"All optics, everywhere. Nobody really knows what goes on in firmware these days.\"\r\n\r\n\"Somebody would have noticed.\"\r\n\r\n\"We did,\" he says. \"We have noticed.\" He stands and faces Earth alongside you with a surprising lack of ceremony. He eyes the planet, critical as a gem appraiser with a suspicious bauble. \"Hello again, old friend,\" he says. From his tone he must mean the kind of old friend who gets on your nerves.",
+    "zh": "你抬头看他，想知道他是不是认真的。他是认真的。“什么叫看不见城市？来的路上我看见好些座呢。”\n\n“你看见的是城市的影像。”他说。看来他早料到你会反驳。“专有硬件上运行着专有软件，这些影像就是软件拼出来的。它能让你看见圣地亚哥、北京、丹吉尔，想看哪儿都行。可那些影像并不准确。”\n\n“我的望远镜让人动过手脚？”你问。\n\n“基本上是的。”他答道，“所有光学设备，哪儿的都一样。如今固件里到底在干什么，谁也说不清。”\n\n“总会有人发现的。”\n\n“我们就发现了。”他说，“我们已经发现了。”他站起身，和你并肩朝向地球，竟连一点仪式都没有。他挑剔地审视着那颗星球，像珠宝鉴定师在打量一件来路可疑的小玩意儿。“又见面了，老朋友。”他说。听那口气，大概是那种能把人烦死的老朋友。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam6",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam6",
+    "field": "strDesc",
+    "en": "\"So what are they hiding?\" you ask. \"What's down there?\" Tanker ships, you think. Like Martian barges but on water. Cowboys. Crops growing, however improbably, in fields, not in floating flood tables. Trees. Billions of wheeled petrol engines idling on haphazard asphalt grids.\r\n\r\n\"Nobody knows that either,\" he says. His eyes track back and forth, sucking up every precious detail. \"I said you can't see anything through that, anyway, not your ship,\" he says, indicating the telescope in your hands. You think back. That is indeed what he said. \"That's just old-fashioned glass and plastic.\"\r\n\r\n\"Through a bigger one, maybe,\" you say doubtfully. You're not totally sure how they work, but Hubble was bigger than this so bigger must mean better.\r\n\r\nRaam turns away from the window with finality. He does not face it again. He crab-walks to a cupboard, rummages around in it, and pulls out some laminated documents. He hands them to you. \"Here. Copies of our independent astronomical observation from a bigger telescope, one that we built ourselves, and therefore trust. It's all analogue, so be especially careful, please.\"",
+    "zh": "“那他们在瞒着我们什么？”你问，“底下到底有什么？”油轮，你想。像火星的驳船，只不过在水上开。牛仔。庄稼，难以置信地长在田地里，而非漂浮的灌溉床上。树。几十亿台装了轮子的汽油发动机，在随意铺成网格的柏油路上怠速空转。\n\n“这个也没人知道。”他的目光来回扫动，贪婪地汲取每一处珍贵的细节。“再说，我指的是你用那架望远镜什么也看不见，可没说你船上那架。”他指了指你手里的望远镜。你回想了一下，他说的还真是这话。“那东西就只有老式的玻璃和塑料。”\n\n“换架大点的，也许就能看见了。”你将信将疑地说。你也不太清楚望远镜的原理，不过哈勃比这个大，所以肯定是越大越好。\n\n拉姆毅然背过身去，再也没面朝那扇窗。他像螃蟹似的横挪到一个柜子前，翻找了一阵，抽出几份塑封的资料递给你。“给。这是我们独立开展天文观测留下的记录副本。用的是一架更大的望远镜，我们亲手造的，所以信得过。全程用的都是模拟设备，请务必小心。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam7",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam7",
+    "field": "strDesc",
+    "en": "They're pictures, reminiscent of satellite photography but markedly worse, lower detail and the hues are subtly off. Still, you think you recognise it. \"Hong Kong,\" you say, looking up. He nods. You look at another. This one's easy. \"New York.\" You move on without needing confirmation. This next one's trickier, but hey, that's a big river through the middle - \"London?\"\r\n\r\n\"Moscow,\" he says. \"Look closer. What do you notice?\" You do as he bids. The cities look like shit, like they did right after Kessler hit, as pockmarked with craters as the Moon somewhere beneath your feet. A quick glance at Raam hints that that's not really what he's expecting you to see. You return to the images. Frankly, the quality isn't great, either. They're noisy, static-y, like a - ah.\r\n\r\nYou look up. \"The pictures are … lossy?\"\r\n\r\n\"Eureka,\" he says. He takes two of them from you and holds them up, fingers carefully placed over the dates printed in the corners. \"Now: these two were taken years apart. Can you tell which was taken first, and which second?\"\r\n\r\nYou glance between them. Hard to say, but you think one is grainier. \"The one on the right, second.\" \r\n\r\n\"Correct again.\" Raam gathers the pictures up, stacks them in a sheaf, and squares it. \"From this, you conclude ...?\"\r\n\r\nYou fold your arms, led to water and made to drink. \"The artifacts are getting worse with time.\"\r\n\r\n\"Three for three,\" Raam says cheerily.",
+    "zh": "是些照片，看着像卫星拍的，画质却差得多，细节少，颜色也有点不对劲。不过你觉得自己还是认得出来。“香港。”你抬起头。他点头。你又看了一张。这张简单。“纽约。”你没等他确认就往下看。下一张有点难，不过，嘿，中间穿过那么大一条河——“伦敦？”\n\n“莫斯科。”他说，“再仔细看看。你注意到了什么？”你照做了。这些城市简直烂透了，就像凯斯勒灾难刚爆发那会儿，遍地都是撞击坑，跟你脚下某处的月球表面一样。你瞥了拉姆一眼，看来他想让你注意的并不是这个。你又低头去看照片。说实话，画质也够呛。满是噪点，一片雪花，就像……啊。\n\n你抬起头。“这些照片……经过有损压缩？”\n\n“正是。”他从你手里拿回两张照片，举了起来，手指恰好遮住印在角落里的日期。“这两张照片的拍摄时间相隔好几年。你能分辨出哪张在先，哪张在后吗？”\n\n你的视线在两张照片之间来回移动。很难说，不过有一张的颗粒感似乎更重些。“右边那张是后来拍的。” \n\n“又答对了。”拉姆收起照片，叠成一摞，磕齐了边。“所以，你的结论是……？”\n\n你抱起双臂。人家都把你牵到水边，按着头让你喝下去了。“时间越往后，压缩造成的失真就越严重。”\n\n“三次全中。”拉姆兴高采烈地说。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam8",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam8",
+    "field": "strDesc",
+    "en": "\"You believe all this?\" you say.\r\n\r\n\"Enough to pray about it, yes,\" he says, carefully filing away the pictures.\r\n\r\n\"How many of you are there?\" you ask.\r\n\r\n\"There's only one of me,\" he says. \"But if you mean, who also believe? A few hundred or so. We don't take a census or a tithe. Mostly Lunaian, some Venusian. Nobody further out has much time for it.\"\r\n\r\n\"Well,\" you say, \"because you seem to believe - what? That the Earth is suffering from ... image compression?\"\r\n\r\nHe interlocks his fingers, looking up at you without expression. \"The Earth, or visible light itself.\"\r\n\r\n\"How?\"\r\n\r\n\"I don't know,\" he says. He's got a careful poker face, but a corner of his mouth twitches. \"That's why I pray.\"",
+    "zh": "“这些事你全信？”你问。\n\n“信。至少信到愿意为此祈祷的地步。”他小心地把照片收好。\n\n“像你这样的有多少人？”你问。\n\n“我嘛，只有一个。”他说，“不过你要是问信这个的还有多少人，大概几百个吧。我们既不搞人口普查，也不收什一税。大多是月球人，也有些金星人。再往外，谁也没什么闲工夫理会这事。”\n\n“嗯，”你说，“因为你们好像相信……相信什么来着？地球正在遭受……图像压缩？”\n\n他十指交扣，面无表情地抬头望着你。“地球，或者说，可见光本身。”\n\n“怎么会？”\n\n“我不知道。”他竭力板着脸，嘴角却抽动了一下。“所以我才祈祷。”"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam9",
+    "field": "strTitle",
+    "en": "Leave",
+    "zh": "离开"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "Raam9",
+    "field": "strDesc",
+    "en": "You find yourself stumbling through the concourse in a daze, later in the shift. You don't quite remember the rest of your interaction with Raam. Some of it might have been argumentative, even quite loud. It's not really important. Maybe that's really why the concourse was, is, subdued. Maybe they all secretly believe what Raam does, even if they don't heed the Azan.\r\n\r\nIt's bullshit, after all, you think, swiping your PDA at the observation deck turnstile and ignoring the obscene fee. It's, it's - Looney Tunes, to borrow an Earth phrase. The Earth isn't a picture. A city can't be lost to image compression.\r\n\r\nYou float toward the inner wall of the glass dome, suitably grandiose for the price, big enough to fall into. There it is, you think. That's Earth. Smaller, somehow, though as distant here as it was in Raam's stupid office-church thing.\r\n\r\nDown there - as above, so below - are people like you. Good little strivers. Beavering away at their own little corner of the world, albeit for them, more literally so. So what if no-one from Offworld has made verifiable contact with them in nearly thirty years? They're <i>there</i>. They have to be. They're just busy. Too busy to pick up a phone, or light a signal fire, or, or, flash the grid lights on and off in Morse code.\r\n\r\nBlue, white, green. Purple, orange, red. Earth, caught between day and night. You swallow, suddenly choked up. Is that -? Yes, a tear beads at the corner of your eye, hanging there like jelly. You swipe it away. It spats on the glass in front of you. Not yet quite obscuring the Earth ... you smear it, helpfully completing the metaphor, the fluid streaking across the Earth, so that if you want to look at it, it's blurry, indistinct ...\r\n\r\nJaw clenched, you turn away from the window. You don't want to look at Earth anymore.",
+    "zh": "同一班次晚些时候，你回过神来，发现自己正恍恍惚惚地穿过大厅，脚下踉踉跄跄。后来你跟拉姆又聊了些什么，已经记不太清了。可能还争了几句，嗓门甚至挺大。那都不重要了。也许这才是大厅刚才那么沉寂、此刻依然那么沉寂的真正原因。也许他们私底下都相信拉姆相信的那些事，哪怕他们听见宣礼声也不去礼拜。\n\n说到底，全是胡扯。你一边想，一边在观景台的闸机上刷了下 PDA，对那笔离谱的费用视而不见。这简直，简直是……借用地球人的说法，活脱脱一出《乐一通》。地球又不是一张图片。一座城市怎么可能被图像压缩给压没了？\n\n你向玻璃穹顶的内壁飘去。穹顶的气派倒是对得起票价，大得像是能让人一头栽进去。就在那儿，你想。那就是地球。这里离地球和拉姆那间不伦不类的办公室兼教堂一样远，可不知怎么，它看上去却小了些。\n\n下面也有和你一样的人。天上如此，地上亦然。一个个本本分分，努力讨生活，在这世界上属于自己的一小块地方埋头苦干。只不过对他们来说，那可真是脚下的一块地。快三十年了，地外还没一个人能拿出证据，证明自己跟他们取得过联系。那又怎样？他们<i>就在那儿</i>。一定在。他们只是忙。忙得没空接电话，没空点起烽火，没空……没空让电网上的灯一明一灭，打几句摩尔斯电码。\n\n蓝，白，绿。紫，橙，红。地球悬在昼夜之间。你咽了口唾沫，喉头忽然一哽。那是……？是的，眼角沁出一滴泪，像果冻似的悬在那里。你抬手一抹，泪珠啪地溅在面前的玻璃上。还没能完全挡住地球……你索性伸手把它抹开，替这个隐喻补上了最后一笔。水痕横过地球，这下你再想看它，就只能看见模模糊糊、朦胧不清的一团……\n\n你咬紧牙关，背过身去。你再也不想看地球了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRContdRefuse",
+    "field": "strTitle",
+    "en": "No thanks",
+    "zh": "不用了，谢谢"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockEJDRContdRefuse",
+    "field": "strDesc",
+    "en": "\"None taken,\" he says, inferring rather than hearing an offer of 'no offense'. He shuts his eyes, face going blank, and you are forced to sidle past him anyway.\r\n\t\r\nYou'd heard about the 'loonies' on Luna, and now you've met the real deal! One for the scrapbook.",
+    "zh": "“没冒犯我。”他说。你并没说出“无意冒犯”这几个字，他倒是替你想到了。他闭上双眼，脸上又没了表情。到头来，你还是得侧着身子从他旁边挤过去。\n \n你早听说月球上有一群“月疯子”，今天总算见着活的了！这事可得在纪念册里记上一笔。"
+  }
+]

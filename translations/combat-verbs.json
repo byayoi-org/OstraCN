@@ -1,0 +1,22 @@
+[
+  {"id":"TXTBluntVerbs","index":0,"en":"bruised","zh":"撞伤"},
+  {"id":"TXTBluntVerbs","index":1,"en":"whipped","zh":"抽伤"},
+  {"id":"TXTBluntVerbs","index":2,"en":"battered","zh":"打伤"},
+  {"id":"TXTBluntVerbs","index":3,"en":"pelted","zh":"击伤"},
+  {"id":"TXTBluntVerbs","index":4,"en":"smacked","zh":"重击"},
+  {"id":"TXTBluntVerbs","index":5,"en":"pounded","zh":"猛击"},
+  {"id":"TXTBluntVerbs","index":6,"en":"crushed","zh":"压碎"},
+  {"id":"TXTBluntVerbs","index":7,"en":"smashed","zh":"砸碎"},
+  {"id":"TXTBluntVerbs","index":8,"en":"whaled on","zh":"痛击"},
+  {"id":"TXTBluntVerbs","index":9,"en":"demolished","zh":"重创"},
+  {"id":"TXTCutVerbs","index":0,"en":"grazed","zh":"擦伤"},
+  {"id":"TXTCutVerbs","index":1,"en":"scratched","zh":"划伤"},
+  {"id":"TXTCutVerbs","index":2,"en":"cut","zh":"割伤"},
+  {"id":"TXTCutVerbs","index":3,"en":"slashed","zh":"砍伤"},
+  {"id":"TXTCutVerbs","index":4,"en":"lacerated","zh":"撕裂"},
+  {"id":"TXTCutVerbs","index":5,"en":"gashed","zh":"割开"},
+  {"id":"TXTCutVerbs","index":6,"en":"carved into","zh":"切伤"},
+  {"id":"TXTCutVerbs","index":7,"en":"tore open","zh":"撕开"},
+  {"id":"TXTCutVerbs","index":8,"en":"mauled","zh":"重创"},
+  {"id":"TXTCutVerbs","index":9,"en":"shredded","zh":"撕碎"}
+]

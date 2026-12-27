@@ -1,0 +1,1114 @@
+[
+  {
+    "file": "plots/plots.json",
+    "id": "SnapPhoto",
+    "field": "strNameFriendly",
+    "en": "Photo Request",
+    "zh": "拍照委托"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "SnapPhoto",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "[contact] wants a photo of [target].",
+    "zh": "[contact]想要一张[target]的照片。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "SnapPhoto",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Return to [contact] with the photo of [target].",
+    "zh": "带着[target]的照片回去找[contact]。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MedHeist",
+    "field": "strNameFriendly",
+    "en": "Medical Heist",
+    "zh": "盗药计划"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MedHeist",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "[protag] will be approached by [contact] with a lucrative, dangerous plan.",
+    "zh": "[contact]会来找[protag]商量一笔高风险、高回报的买卖。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MedHeist",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Choose to persuade or dissuade [contact] from stealing a shipment of valuable hypovolemia medicine.",
+    "zh": "[contact]打算偷一批昂贵的抗低血容量药物。决定是鼓动对方动手，还是劝对方打消念头。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MedHeist",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Wait to see what comes of [contact]'s plan.",
+    "zh": "等一等，看看[contact]的计划进展如何。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MedHeist",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Discover the outcome of [contact]'s medical heist.",
+    "zh": "打听[contact]盗药的结果。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger",
+    "field": "strNameFriendly",
+    "en": "Career Issues",
+    "zh": "职场难题"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find [contact] who could use help with a career issue.",
+    "zh": "找到[contact]，帮忙解决职场难题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks help by talking with [target].",
+    "zh": "[contact]想请你帮忙跟[target]谈谈。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Find [target] and talk with them about [contact]'s career issue.",
+    "zh": "找到[target]，谈谈[contact]的职场难题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Return [contact] to debrief about talking with [target].",
+    "zh": "回去向[contact]转述你和[target]的谈话。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger02",
+    "field": "strNameFriendly",
+    "en": "More Career Issues",
+    "zh": "又遇职场难题"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger02",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Find [contact] who could use help with a high-stakes career issue.",
+    "zh": "找到[contact]，帮忙解决一个事关前途的职场难题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger02",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "[contact] seeks help by talking with [target].",
+    "zh": "[contact]想请你帮忙跟[target]谈谈。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger02",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Find [target] and convince them to resolve [contact]'s career issue.",
+    "zh": "找到[target]，说服对方解决[contact]的职场难题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Messenger02",
+    "field": "aPhaseTitles",
+    "index": 5,
+    "en": "Return [contact] to debrief about talking with [target].",
+    "zh": "回去向[contact]转述你和[target]的谈话。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerFamily",
+    "field": "strNameFriendly",
+    "en": "Family Issues",
+    "zh": "家庭纠纷"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerFamily",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find [contact] who seeks assistance with a family issue.",
+    "zh": "找到[contact]，帮忙处理家庭纠纷。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerFamily",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks help by talking with [target].",
+    "zh": "[contact]想请你帮忙跟[target]谈谈。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerFamily",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Find [target] and talk with them about [contact]'s family issue.",
+    "zh": "找到[target]，谈谈[contact]的家庭纠纷。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerFamily",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Return [contact] to debrief about talking with [target].",
+    "zh": "回去向[contact]转述你和[target]的谈话。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerCorp",
+    "field": "strNameFriendly",
+    "en": "Corporation Issues",
+    "zh": "公司纠纷"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerCorp",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find [contact] who is having an issue with a corporation.",
+    "zh": "找到[contact]，了解与某家公司的纠纷。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerCorp",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks help by talking with [target].",
+    "zh": "[contact]想请你帮忙跟[target]谈谈。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerCorp",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Find [target] and talk with them about [contact]'s corporation issue.",
+    "zh": "找到[target]，谈谈[contact]与公司的纠纷。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerCorp",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Return [contact] to debrief about talking with [target].",
+    "zh": "回去向[contact]转述你和[target]的谈话。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerLegal",
+    "field": "strNameFriendly",
+    "en": "Legal Issues",
+    "zh": "法律纠纷"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerLegal",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find [contact] who wants to talk about a legal issue.",
+    "zh": "找到[contact]，谈谈法律纠纷。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerLegal",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks help by talking with [target].",
+    "zh": "[contact]想请你帮忙跟[target]谈谈。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerLegal",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Find [target] and talk with them about [contact]'s legal issue.",
+    "zh": "找到[target]，谈谈[contact]遇到的法律问题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerLegal",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Return [contact] to debrief about talking with [target].",
+    "zh": "回去向[contact]转述你和[target]的谈话。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerRomanticMatchmaker",
+    "field": "strNameFriendly",
+    "en": "Matchmaker",
+    "zh": "牵线搭桥"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerRomanticMatchmaker",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find [contact] who wants to talk about getting help with a romantic issue.",
+    "zh": "找到[contact]，听听对方在感情上需要什么帮助。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerRomanticMatchmaker",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks help with finding a romantic partner.",
+    "zh": "[contact]想请你帮忙物色一位恋人。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerRomanticMatchmaker",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Find someone to [contact]'s taste willing to try a romantic relationship.",
+    "zh": "找个合[contact]心意、也愿意试着交往的人。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerRomanticMatchmaker",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Return [contact] to debrief about finding a romantic partner.",
+    "zh": "回去向[contact]汇报物色对象的进展。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerTechnical",
+    "field": "strNameFriendly",
+    "en": "Technical Help",
+    "zh": "技术求助"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerTechnical",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find [contact] who could use a hand with a technical issue.",
+    "zh": "找到[contact]，帮忙解决技术问题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerTechnical",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks help by talking with [target].",
+    "zh": "[contact]想请你帮忙跟[target]谈谈。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerTechnical",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Find [target] and talk with them about [contact]'s technical issue.",
+    "zh": "找到[target]，谈谈[contact]遇到的技术问题。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "MessengerTechnical",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Return [contact] to debrief about talking with [target].",
+    "zh": "回去向[contact]转述你和[target]的谈话。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Boop",
+    "field": "strNameFriendly",
+    "en": "Boop Request",
+    "zh": "戳人委托"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "AyoCorpSnitch",
+    "field": "strNameFriendly",
+    "en": "Light Surveillance",
+    "zh": "秘密监视"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "AyoCorpSnitch",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find out what the Port Authority wants.",
+    "zh": "弄清港务局想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "AyoCorpSnitch",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "The Port Authority wants you to plant a bug on [target].",
+    "zh": "港务局要你在[target]身上安放窃听器。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedBreakerBEG",
+    "field": "strNameFriendly",
+    "en": "Framed",
+    "zh": "栽赃陷害"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedBreakerBEG",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find out what [contact] needs.",
+    "zh": "问问[contact]需要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedBreakerBEG",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] wants you to clear their false accusation by talking with [target].",
+    "zh": "[contact]希望你和[target]谈谈，帮忙洗清不实指控。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedManagerBEG",
+    "field": "strNameFriendly",
+    "en": "Hostile Takeover Accusation",
+    "zh": "恶意收购指控"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedManagerBEG",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find out what [contact] needs.",
+    "zh": "问问[contact]需要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedManagerBEG",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] wants you to clear their false accusation by talking with [target].",
+    "zh": "[contact]希望你和[target]谈谈，帮忙洗清不实指控。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedLEOBEG",
+    "field": "strNameFriendly",
+    "en": "Internal Affairs Woes",
+    "zh": "内部调查的麻烦"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedLEOBEG",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find out what [contact] needs.",
+    "zh": "问问[contact]需要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedLEOBEG",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] wants you to clear their false accusation by talking with [target].",
+    "zh": "[contact]希望你和[target]谈谈，帮忙洗清不实指控。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedCrimBEG",
+    "field": "strNameFriendly",
+    "en": "Insurance Fraud",
+    "zh": "保险诈骗"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedCrimBEG",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find out what [contact] needs.",
+    "zh": "问问[contact]需要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedCrimBEG",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] wants you to clear their name by visiting [target].",
+    "zh": "[contact]希望你去拜访[target]，帮忙洗清嫌疑。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedCrimBEG",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "[target] wants you to look further into their accusation of [contact].",
+    "zh": "[target]希望你深入调查其对[contact]的指控。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedCrimBEG",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "[target] invites you to find [deadbody] on their ship.",
+    "zh": "[target]请你到船上寻找[deadbody]。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedCrimBEG",
+    "field": "aPhaseTitles",
+    "index": 5,
+    "en": "Visit [target] to debrief about what you found out about [deadbody].",
+    "zh": "去见[target]，汇报你对[deadbody]的调查结果。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedPrisonerCellmateBEG",
+    "field": "strNameFriendly",
+    "en": "Caught in a Racket",
+    "zh": "卷入骗局"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedPrisonerCellmateBEG",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Find out what [contact] needs.",
+    "zh": "问问[contact]需要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "WrongfullyAccusedPrisonerCellmateBEG",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] wants you to clear their false accusation by talking with [target].",
+    "zh": "[contact]希望你和[target]谈谈，帮忙洗清不实指控。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanBreakoutTeam",
+    "field": "strNameFriendly",
+    "en": "Breakout Banter",
+    "zh": "闲聊突围联赛"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanBreakoutTeam",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "See what [target] wants.",
+    "zh": "问问[target]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanBreakoutTeam",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "[target] wants to banter about Breakout.",
+    "zh": "[target]想聊聊突围联赛。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanBreakoutTeam",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Banter with [target] about your favorite Breakout team.",
+    "zh": "跟[target]聊聊你最喜欢的突围战队。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanSmokes",
+    "field": "strNameFriendly",
+    "en": "Smoking Banter",
+    "zh": "闲聊香烟"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanSmokes",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "See what [target] wants.",
+    "zh": "问问[target]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanSmokes",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "[target] wants to banter about smokes.",
+    "zh": "[target]想聊聊香烟。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoiceFanSmokes",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Banter with [target] about your favorite brand of smokes.",
+    "zh": "跟[target]聊聊你最喜欢的香烟牌子。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoicePanhandling",
+    "field": "strNameFriendly",
+    "en": "Help a Spacer Out",
+    "zh": "帮太空人一把"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ChoicePanhandling",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "[target] wants some spare cash.",
+    "zh": "[target]想讨点零钱。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "FixerTrustIssues",
+    "field": "strNameFriendly",
+    "en": "Trust Issues",
+    "zh": "信任危机"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGCritter",
+    "field": "strNameFriendly",
+    "en": "Rattling Vent",
+    "zh": "咔哒作响的通风口"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGCritter",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "What is making that vent rattle?",
+    "zh": "通风口里是什么在咔哒作响？"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGCritter",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Has something been living in that dirty vent?",
+    "zh": "那个脏兮兮的通风口里是不是住着什么东西？"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGCritter",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "How can you calm or earn the trust of whatever is living in the vent?",
+    "zh": "怎样才能安抚通风口里的小家伙，赢得它的信任？"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGCritter",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "It seems like it trusts you. What is it?",
+    "zh": "它似乎信任你了。它究竟是什么？"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGCritter",
+    "field": "aPhaseTitles",
+    "index": 5,
+    "en": "The critter living in the vent seems to enjoy company now and then.",
+    "zh": "住在通风口里的小家伙似乎挺喜欢偶尔有人陪陪它。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGEmbassy",
+    "field": "strNameFriendly",
+    "en": "Legal Dreams",
+    "zh": "合法居留梦"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGEmbassy",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Wait to be told about embassies",
+    "zh": "等人向你介绍使馆的事。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGEmbassy",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Visit an Embassy (Try OKLG Commercial)",
+    "zh": "去一趟使馆（可以去 OKLG 商业区看看）。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGEmbassy",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Obtain Permanent Resident Visa",
+    "zh": "取得永久居留签证。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "OKLGEmbassy",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Get off this rock, see the worlds, own your own piece of property.",
+    "zh": "离开这块石头，去看看别的星球，置办一份自己的产业。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Lonesome",
+    "field": "strNameFriendly",
+    "en": "Lonesome Polecat",
+    "zh": "孤独的臭鼬"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Meat",
+    "field": "strNameFriendly",
+    "en": "Perpetual Protein Project",
+    "zh": "永续蛋白计划"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Merga",
+    "field": "strNameFriendly",
+    "en": "The Truth Is Out There",
+    "zh": "真相就在外面"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Merga",
+    "field": "aPhaseTitles",
+    "index": 5,
+    "en": "Why is everyone so suddenly fixated on TV news about a missing person?",
+    "zh": "为什么所有人突然都盯着电视上那条寻人新闻？"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Merga",
+    "field": "aPhaseTitles",
+    "index": 6,
+    "en": "Meet [lead_detective] investigating Middlemist at Sol Vermhelo Lounge on VENC",
+    "zh": "去 VENC 的索尔·韦尔梅略酒廊，与负责米德尔米斯特案的[lead_detective]见面。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Merga",
+    "field": "aPhaseTitles",
+    "index": 7,
+    "en": "Interrogate suspects, test alibis, and find hard evidence. Collaborate with [lead_detective] as you go",
+    "zh": "与[lead_detective]联手调查，盘问嫌疑人，核实不在场证明，搜集确凿证据。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Merga",
+    "field": "aPhaseTitles",
+    "index": 8,
+    "en": "Confront your prime suspect in the Middlemist murder",
+    "zh": "找米德尔米斯特谋杀案的头号嫌疑人当面对质。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Merga",
+    "field": "aPhaseTitles",
+    "index": 9,
+    "en": "What happened to Josephus Tanner?",
+    "zh": "约瑟夫斯·坦纳身上究竟发生了什么？"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "NewOKLGFixer",
+    "field": "strNameFriendly",
+    "en": "New Face",
+    "zh": "新面孔"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorFetchGold",
+    "field": "strNameFriendly",
+    "en": "Gold Rush",
+    "zh": "淘金热"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorFetchGold",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "Find out what [contact] wants.",
+    "zh": "弄清[contact]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorFetchGold",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorFetchGold",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks gold ore, a mining laser, a PDC, and a radar.",
+    "zh": "[contact]需要金矿石、采矿激光器、点防御炮和雷达。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCRSFetchGold",
+    "field": "strNameFriendly",
+    "en": "Gold Rush",
+    "zh": "淘金热"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCRSFetchGold",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "Find out what [contact] wants.",
+    "zh": "弄清[contact]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCRSFetchGold",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCRSFetchGold",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks gold ore.",
+    "zh": "[contact]需要金矿石。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCERFetchGold",
+    "field": "strNameFriendly",
+    "en": "Gold Rush",
+    "zh": "淘金热"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCERFetchGold",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "Find out what [contact] wants.",
+    "zh": "弄清[contact]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCERFetchGold",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ProspectorBCERFetchGold",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks gold ore.",
+    "zh": "[contact]需要金矿石。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch",
+    "field": "strNameFriendly",
+    "en": "Salvage Collecting",
+    "zh": "回收物资"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "Find out what [contact] wants.",
+    "zh": "弄清[contact]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks 20 scrap carbon.",
+    "zh": "[contact]需要 20 份废碳料。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch02",
+    "field": "strNameFriendly",
+    "en": "Salvage Collecting",
+    "zh": "回收物资"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch02",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch02",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks 4 undamaged Kang RCS Intake Regulator.",
+    "zh": "[contact]需要 4 个完好的康氏姿控进气调节器。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch03",
+    "field": "strNameFriendly",
+    "en": "Salvage Collecting",
+    "zh": "回收物资"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch03",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "ScavFetch03",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] seeks 1 undamaged Miura 'Hydra' RCS Intake Regulator.",
+    "zh": "[contact]需要 1 个完好的三浦“九头蛇”姿控进气调节器。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch",
+    "field": "strNameFriendly",
+    "en": "Aerostat Parts Reclamation",
+    "zh": "浮空城零件回收"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch",
+    "field": "aPhaseTitles",
+    "index": 0,
+    "en": "Find out what [contact] wants.",
+    "zh": "弄清[contact]想要什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what lucrative work they are offering.",
+    "zh": "拜访[contact]，打听有什么赚钱的活儿。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] offers $20,000 for 20 scrap plastic Caylon from VLA.",
+    "zh": "[contact]愿出 $20,000 收购 20 份来自 VLA 的废旧“凯隆”塑料。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch02",
+    "field": "strNameFriendly",
+    "en": "Aerostat Parts Reclamation",
+    "zh": "浮空城零件回收"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch02",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch02",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] offers $10,000 for 1 undamaged Aerodynamic Slant Wall.",
+    "zh": "[contact]愿出 $10,000 收购 1 面完好的流线型斜舱壁。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch03",
+    "field": "strNameFriendly",
+    "en": "Aerostat Parts Reclamation",
+    "zh": "浮空城零件回收"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch03",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch03",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] offers $100,000 for 1 undamaged Active Stabilizer.",
+    "zh": "[contact]愿出 $100,000 收购 1 个完好的主动稳定器。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch04",
+    "field": "strNameFriendly",
+    "en": "Aerostat Parts Reclamation",
+    "zh": "浮空城零件回收"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch04",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch04",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] offers $75,000 for 1 undamaged Heavy Lift Rotor.",
+    "zh": "[contact]愿出 $75,000 收购 1 个完好的重型升力旋翼。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch05",
+    "field": "strNameFriendly",
+    "en": "Aerostat Parts Reclamation",
+    "zh": "浮空城零件回收"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch05",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Visit [contact] to see what they are seeking.",
+    "zh": "拜访[contact]，看看对方在找什么。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "VLAFetch05",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "[contact] offers $15,000 for a Drone OS datafile.",
+    "zh": "[contact]愿出 $15,000 收购一份无人机操作系统数据文件。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Whodunnit",
+    "field": "strNameFriendly",
+    "en": "Death Investigation",
+    "zh": "死因调查"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Whodunnit",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Committed to investigate or report a death.",
+    "zh": "已答应调查或上报一起死亡事件。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Whodunnit",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Carry casefile to seek clues, report death to interested parties. Close casefile to start another investigation.",
+    "zh": "随身带着案卷搜集线索，向相关人员通报死讯。结案后才能接手下一起调查。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Ceres",
+    "field": "strNameFriendly",
+    "en": "New Arrival",
+    "zh": "初来乍到"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Ceres",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "Take Me Home Tonight! Cult Classic!",
+    "zh": "重温邪典名片《今夜带我回家》！"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Ceres",
+    "field": "aPhaseTitles",
+    "index": 2,
+    "en": "Entering the wilderness of mirrors",
+    "zh": "踏入镜影迷阵"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Ceres",
+    "field": "aPhaseTitles",
+    "index": 3,
+    "en": "Prove your loyalty and worth",
+    "zh": "证明你的忠诚与价值"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "Ceres",
+    "field": "aPhaseTitles",
+    "index": 4,
+    "en": "Take the brain case to the red-lit security zone in 'The Mouth' at Port Mojave",
+    "zh": "把脑匣带到莫哈韦港“巨口”内亮着红灯的安保区。"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "79au",
+    "field": "strNameFriendly",
+    "en": "The Object at 79au",
+    "zh": "79 天文单位外的物体"
+  },
+  {
+    "file": "plots/plots.json",
+    "id": "79au",
+    "field": "aPhaseTitles",
+    "index": 1,
+    "en": "A golden beacon is calling to you in dreams.",
+    "zh": "一座金色信标在梦中呼唤你。"
+  }
+]

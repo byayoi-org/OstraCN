@@ -1,0 +1,282 @@
+[
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetPower",
+    "field": "strDesc",
+    "en": "Enables PDA Damage Preset.",
+    "zh": "可在 PDA 上使用“供电”预设。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetDamage",
+    "field": "strDesc",
+    "en": "Enables PDA Damage Preset.",
+    "zh": "可在 PDA 上使用“损坏”预设。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetPrice",
+    "field": "strDesc",
+    "en": "Enables PDA Damage Preset.",
+    "zh": "可在 PDA 上使用“价格”预设。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetMass",
+    "field": "strDesc",
+    "en": "Enables PDA Damage Preset.",
+    "zh": "可在 PDA 上使用“质量”预设。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetHeat",
+    "field": "strDesc",
+    "en": "Enables PDA Damage Preset.",
+    "zh": "可在 PDA 上使用“热量”预设。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetPressure",
+    "field": "strDesc",
+    "en": "Enables PDA Damage Preset.",
+    "zh": "可在 PDA 上使用“气压”预设。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleFOV",
+    "field": "strDesc",
+    "en": "Enables PDA Field of View Toggle.",
+    "zh": "可在 PDA 上开启或关闭“视野”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleLights",
+    "field": "strDesc",
+    "en": "Enables PDA Lighting Toggle.",
+    "zh": "可在 PDA 上开启或关闭“灯光”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleExteriors",
+    "field": "strDesc",
+    "en": "Enables PDA Exteriors Toggle.",
+    "zh": "可在 PDA 上开启或关闭“外部”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleCeiling",
+    "field": "strDesc",
+    "en": "Enables PDA Ceiling Toggle.",
+    "zh": "可在 PDA 上开启或关闭“天花板”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDATogglePower",
+    "field": "strDesc",
+    "en": "Enables PDA Power Toggle.",
+    "zh": "可在 PDA 上开启或关闭“供电路径”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDATogglePlaceholders",
+    "field": "strDesc",
+    "en": "Enables PDA Placeholders Toggle.",
+    "zh": "可在 PDA 上开启或关闭“占位符”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleTasks",
+    "field": "strDesc",
+    "en": "Enables PDA Tasks Toggle.",
+    "zh": "可在 PDA 上开启或关闭“任务”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleLogScale",
+    "field": "strDesc",
+    "en": "Enables PDA Log Scale Toggle.",
+    "zh": "可在 PDA 上开启或关闭“对数刻度”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleContours",
+    "field": "strDesc",
+    "en": "Enables PDA Contours Toggle.",
+    "zh": "可在 PDA 上开启或关闭“等值线”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleRealTime",
+    "field": "strDesc",
+    "en": "Enables PDA Real Time Toggle.",
+    "zh": "可在 PDA 上开启或关闭“实时更新”。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariableAny",
+    "field": "strDesc",
+    "en": "Enables user to input custom variables.",
+    "zh": "允许用户输入自定义变量。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Power",
+    "field": "strDesc",
+    "en": "Contains special hardware that can measure & display power within a ship.",
+    "zh": "内置专用硬件，可测量并显示船内的供电情况。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Damage",
+    "field": "strDesc",
+    "en": "Contains special hardware that can measure & display damage within a ship.",
+    "zh": "内置专用硬件，可测量并显示船内的受损程度。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Mass",
+    "field": "strDesc",
+    "en": "Contains special hardware that can measure & display mass within a ship.",
+    "zh": "内置专用硬件，可测量并显示船内的物品质量。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Price",
+    "field": "strDesc",
+    "en": "Contains special hardware that can detect & display valuables within a ship.",
+    "zh": "内置专用硬件，可探测并显示船内的贵重物品。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Heat",
+    "field": "strDesc",
+    "en": "Contains special hardware that can measure & display heat within a ship.",
+    "zh": "内置专用硬件，可测量并显示船内的热量。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Pressure",
+    "field": "strDesc",
+    "en": "Contains special hardware that can measure & display pressure within a ship.",
+    "zh": "内置专用硬件，可测量并显示船内的气压。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient01",
+    "field": "strDesc",
+    "en": "Enables use of _____ visual filter.",
+    "zh": "可使用“_____”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient02",
+    "field": "strDesc",
+    "en": "Enables use of Black-White visual filter.",
+    "zh": "可使用“黑白”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient03",
+    "field": "strDesc",
+    "en": "Enables use of Blue-White-Red visual filter.",
+    "zh": "可使用“蓝白红三色”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient04",
+    "field": "strDesc",
+    "en": "Enables use of rainbow visual filter.",
+    "zh": "可使用“彩虹”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient05",
+    "field": "strDesc",
+    "en": "Enables use of White-Red visual filter.",
+    "zh": "可使用“白红双色”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient06",
+    "field": "strDesc",
+    "en": "Enables use of opacity visual filter.",
+    "zh": "可使用“不透明度”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient07",
+    "field": "strDesc",
+    "en": "Enables use of Black-Yellow visual filter.",
+    "zh": "可使用“黑黄双色”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient08",
+    "field": "strDesc",
+    "en": "Enables use of full spectrum visual filter.",
+    "zh": "可使用“全光谱”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient09",
+    "field": "strDesc",
+    "en": "Enables use of heatmap visual filter.",
+    "zh": "可使用“热力图”滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient10",
+    "field": "strDesc",
+    "en": "Enables seemingly glitchy visual filter.",
+    "zh": "可使用模拟画面故障的滤镜。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient11",
+    "field": "strDesc",
+    "en": "Makes your ship look like a disco!",
+    "zh": "让你的飞船看起来像个迪斯科舞厅！"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputGradient",
+    "field": "strDesc",
+    "en": "Enables Gradient Input.",
+    "zh": "可选择渐变类型。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputMinMax",
+    "field": "strDesc",
+    "en": "Enables MinMax Input.",
+    "zh": "可输入最小值和最大值。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputOpacity",
+    "field": "strDesc",
+    "en": "Enables Opacity Input.",
+    "zh": "可输入不透明度。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputValue",
+    "field": "strDesc",
+    "en": "Enables Value Input.",
+    "zh": "可输入数值。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "IsPDACartridge",
+    "field": "strDesc",
+    "en": "[us] can be slotted into a PDA to enable extra features.",
+    "zh": "把[us]插入 PDA 即可启用更多功能。"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "IsDusty",
+    "field": "strDesc",
+    "en": "[us] has its performance limited by dust.",
+    "zh": "积尘影响了[us]的性能。"
+  }
+]

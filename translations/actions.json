@@ -1,0 +1,3488 @@
+[
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAddConnection",
+    "field": "strTitle",
+    "en": "AddConnection",
+    "zh": "添加连接"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRemoveConnection",
+    "field": "strTitle",
+    "en": "Remove Connection",
+    "zh": "移除连接"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAddSignal",
+    "field": "strTitle",
+    "en": "Add Signal",
+    "zh": "添加信号"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRemoveSignal",
+    "field": "strTitle",
+    "en": "Remove Signal",
+    "zh": "移除信号"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBash",
+    "field": "strTitle",
+    "en": "Bash",
+    "zh": "猛砸"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBashAllowStrong",
+    "field": "strTitle",
+    "en": "Bash (Strong)",
+    "zh": "猛砸（强壮）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "BlowDust",
+    "field": "strTitle",
+    "en": "Blow Dust",
+    "zh": "吹掉灰尘"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCancelTaskThem",
+    "field": "strTitle",
+    "en": "Cancel Task(s)",
+    "zh": "取消任务"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSit",
+    "field": "strTitle",
+    "en": "Sit",
+    "zh": "坐下"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitAllow",
+    "field": "strTitle",
+    "en": "Sitting",
+    "zh": "坐着"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitCancel",
+    "field": "strTitle",
+    "en": "Getting Up",
+    "zh": "正在起身"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPC",
+    "field": "strTitle",
+    "en": "Use Service",
+    "zh": "使用服务"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPCAllow",
+    "field": "strTitle",
+    "en": "Using Service",
+    "zh": "正在使用服务"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPCCancel",
+    "field": "strTitle",
+    "en": "Finishing Up",
+    "zh": "正在收尾"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01Scrap",
+    "field": "strTitle",
+    "en": "Cut Open",
+    "zh": "切开"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01ScrapAllow",
+    "field": "strTitle",
+    "en": "Cut Open Crate",
+    "zh": "切开货箱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01ScrapFinish",
+    "field": "strTitle",
+    "en": "Finish Cutting Open Crate",
+    "zh": "货箱已切开"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugTEMP",
+    "field": "strTitle",
+    "en": "Debug Errors",
+    "zh": "排查软件故障"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugTEMPAllow",
+    "field": "strTitle",
+    "en": "Debugging Errors on TEMP",
+    "zh": "正在排查 TEMP 的软件故障"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugFinish",
+    "field": "strTitle",
+    "en": "Finish Debugging Errors",
+    "zh": "软件故障排查完毕"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmire",
+    "field": "strTitle",
+    "en": "Admire",
+    "zh": "欣赏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmireAllow",
+    "field": "strTitle",
+    "en": "Admiring",
+    "zh": "正在欣赏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDenyTired",
+    "field": "strTitle",
+    "en": "Deny: Too Tired",
+    "zh": "太累了，无法执行"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleTEMP",
+    "field": "strTitle",
+    "en": "Dismantle",
+    "zh": "拆解"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleTEMPAllow",
+    "field": "strTitle",
+    "en": "Dismantling",
+    "zh": "正在拆解"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFeedItem",
+    "field": "strTitle",
+    "en": "Deliver",
+    "zh": "运送零件"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireFightStart",
+    "field": "strTitle",
+    "en": "Extinguish Fire",
+    "zh": "扑灭火灾"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguish",
+    "field": "strTitle",
+    "en": "Extinguish",
+    "zh": "灭火"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguishAllow",
+    "field": "strTitle",
+    "en": "Extinguishing",
+    "zh": "正在灭火"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguishCancel",
+    "field": "strTitle",
+    "en": "Cancel Extinguishing",
+    "zh": "取消灭火"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguishDone",
+    "field": "strTitle",
+    "en": "Done Extinguishing",
+    "zh": "灭火完毕"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireStamp",
+    "field": "strTitle",
+    "en": "Stamp",
+    "zh": "踩灭火焰"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireStampAllow",
+    "field": "strTitle",
+    "en": "Stamping",
+    "zh": "正在踩灭火焰"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDispenseLiquid",
+    "field": "strTitle",
+    "en": "Dispense Liquid",
+    "zh": "接取液体"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDispenseLiquidAllow",
+    "field": "strTitle",
+    "en": "Dispensing",
+    "zh": "正在接取液体"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseSimple",
+    "field": "strTitle",
+    "en": "Exercise",
+    "zh": "锻炼"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseTreadmillStart",
+    "field": "strTitle",
+    "en": "Start Exercising",
+    "zh": "开始锻炼"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseTreadmillDo",
+    "field": "strTitle",
+    "en": "Exercising",
+    "zh": "正在锻炼"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseTreadmillDoHot",
+    "field": "strTitle",
+    "en": "Exercising Hard",
+    "zh": "正在剧烈运动"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDenyExerciseTreadmillTired",
+    "field": "strTitle",
+    "en": "Deny: Too Tired or Hot",
+    "zh": "太累或太热，无法锻炼"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExerciseReset",
+    "field": "strTitle",
+    "en": "Reset",
+    "zh": "重置"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01Patch",
+    "field": "strTitle",
+    "en": "Patch",
+    "zh": "贴片补漏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHaulItem",
+    "field": "strTitle",
+    "en": "Haul",
+    "zh": "搬运"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatchCloseStart",
+    "field": "strTitle",
+    "en": "Close",
+    "zh": "关闭"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatchOpenStart",
+    "field": "strTitle",
+    "en": "Open",
+    "zh": "打开"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallNoSparksTEMP",
+    "field": "strTitle",
+    "en": "Install",
+    "zh": "安装"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallNoSparksTEMPAllow",
+    "field": "strTitle",
+    "en": "Installing TEMP",
+    "zh": "正在安装 TEMP"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTReloadItem",
+    "field": "strTitle",
+    "en": "Reload",
+    "zh": "重新装填"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTResumeTaskThem",
+    "field": "strTitle",
+    "en": "Resume Task(s)",
+    "zh": "继续任务"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorBlue",
+    "field": "strTitle",
+    "en": "Set to Blue",
+    "zh": "设为蓝色"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorBlueAllow",
+    "field": "strTitle",
+    "en": "Setting Blue Light",
+    "zh": "正在调成蓝光"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorOrange",
+    "field": "strTitle",
+    "en": "Set to Orange",
+    "zh": "设为橙色"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorOrangeAllow",
+    "field": "strTitle",
+    "en": "Setting Orange Light",
+    "zh": "正在调成橙光"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorRed",
+    "field": "strTitle",
+    "en": "Set to Red",
+    "zh": "设为红色"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorRedAllow",
+    "field": "strTitle",
+    "en": "Setting Red Light",
+    "zh": "正在调成红光"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorPurple",
+    "field": "strTitle",
+    "en": "Set to Purple",
+    "zh": "设为紫色"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorPurpleAllow",
+    "field": "strTitle",
+    "en": "Setting Purple Light",
+    "zh": "正在调成紫光"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorGreen",
+    "field": "strTitle",
+    "en": "Set to Green",
+    "zh": "设为绿色"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorGreenAllow",
+    "field": "strTitle",
+    "en": "Setting Green Light",
+    "zh": "正在调成绿光"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorWhite",
+    "field": "strTitle",
+    "en": "Set to White",
+    "zh": "设为白色"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorWhiteAllow",
+    "field": "strTitle",
+    "en": "Setting White Light",
+    "zh": "正在调成白光"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetTEMP",
+    "field": "strTitle",
+    "en": "Factory Reset",
+    "zh": "恢复出厂设置"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetTEMPAllow",
+    "field": "strTitle",
+    "en": "Factory Resetting TEMP",
+    "zh": "正在将 TEMP 恢复出厂设置"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetFinish",
+    "field": "strTitle",
+    "en": "Finish Factory Reset",
+    "zh": "已恢复出厂设置"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechFireExtinguishNPCCancel",
+    "field": "strTitle",
+    "en": "Fail to Extinguish",
+    "zh": "灭火失败"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTAO2NPC",
+    "field": "strTitle",
+    "en": "Replace",
+    "zh": "更换"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTACO2NPC",
+    "field": "strTitle",
+    "en": "Empty CO2",
+    "zh": "排空 CO2"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1RepairNPC",
+    "field": "strTitle",
+    "en": "Repair",
+    "zh": "维修"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGame",
+    "field": "strTitle",
+    "en": "Play Game",
+    "zh": "玩游戏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameDeny",
+    "field": "strTitle",
+    "en": "Not Interested Right Now",
+    "zh": "现在没兴趣"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameDenyContact",
+    "field": "strTitle",
+    "en": "Wants Contact",
+    "zh": "想找人聊聊"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameDenyEsteem",
+    "field": "strTitle",
+    "en": "Wants Esteem",
+    "zh": "想得到尊重"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameJoin",
+    "field": "strTitle",
+    "en": "Join Game",
+    "zh": "加入游戏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameAllowNew",
+    "field": "strTitle",
+    "en": "Starting New Game",
+    "zh": "正在开始新游戏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameAllow",
+    "field": "strTitle",
+    "en": "Loading Previous game",
+    "zh": "正在读取上次的存档"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameCont",
+    "field": "strTitle",
+    "en": "Playing Game",
+    "zh": "正在玩游戏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameContSide",
+    "field": "strTitle",
+    "en": "Playing Side Objective",
+    "zh": "正在做支线任务"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameContBoss",
+    "field": "strTitle",
+    "en": "Playing Climax Level",
+    "zh": "正在挑战最终关"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameContBossWin",
+    "field": "strTitle",
+    "en": "Victory!",
+    "zh": "胜利！"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameOver",
+    "field": "strTitle",
+    "en": "Game Over",
+    "zh": "游戏结束"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG",
+    "field": "strTitle",
+    "en": "Play Random Track",
+    "zh": "随机播放"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTogglePowerGateVLA",
+    "field": "strTitle",
+    "en": "Toggle Unsanctioned Dock Access",
+    "zh": "切换未授权对接权限"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG01",
+    "field": "strTitle",
+    "en": "Play Track 1: Dustball Sunrise",
+    "zh": "播放曲目 1：《尘星日出》"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG02",
+    "field": "strTitle",
+    "en": "Play Track 2: Trinity",
+    "zh": "播放曲目 2：《三位一体》"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG03",
+    "field": "strTitle",
+    "en": "Play Track 3: Black Glass",
+    "zh": "播放曲目 3：《黑玻璃》"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLGNone",
+    "field": "strTitle",
+    "en": "Stop Playing Music",
+    "zh": "停止播放音乐"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyStart",
+    "field": "strTitle",
+    "en": "Play With",
+    "zh": "玩耍"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToy",
+    "field": "strTitle",
+    "en": "Play With: Default",
+    "zh": "玩耍：默认"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyDinoSingle",
+    "field": "strTitle",
+    "en": "Play With: Single Dino",
+    "zh": "玩耍：一只恐龙"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyDinoBoth",
+    "field": "strTitle",
+    "en": "Play With: Both Dinos",
+    "zh": "玩耍：两只恐龙"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPryOpen",
+    "field": "strTitle",
+    "en": "Pry",
+    "zh": "撬开"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRepairTEMPAllow",
+    "field": "strTitle",
+    "en": "Repairing TEMP",
+    "zh": "正在维修 TEMP"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTScrapTEMP",
+    "field": "strTitle",
+    "en": "Scrap",
+    "zh": "拆成废料"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTScrapTEMPAllow",
+    "field": "strTitle",
+    "en": "Scrapping TEMP",
+    "zh": "正在将 TEMP 拆成废料"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTNavStationCheck",
+    "field": "strTitle",
+    "en": "Use",
+    "zh": "使用"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSpacedFlail",
+    "field": "strTitle",
+    "en": "Flail",
+    "zh": "拼命挣扎"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkill",
+    "field": "strTitle",
+    "en": "Study Skill Training",
+    "zh": "学习新技能"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyInUse",
+    "field": "strTitle",
+    "en": "Material Already In Use",
+    "zh": "教材已有人使用"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyMeaning",
+    "field": "strTitle",
+    "en": "Wants Meaning",
+    "zh": "想找点有意义的事做"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAllow",
+    "field": "strTitle",
+    "en": "Preparing to Study",
+    "zh": "正在准备学习"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAllowCont",
+    "field": "strTitle",
+    "en": "Continuing to Study",
+    "zh": "继续学习"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAdmin",
+    "field": "strTitle",
+    "en": "Study Business Administration",
+    "zh": "学习工商管理"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAdminAllow",
+    "field": "strTitle",
+    "en": "Choosing Next Study Stage",
+    "zh": "正在选择下一阶段的课程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyAdminAlready",
+    "field": "strTitle",
+    "en": "Already Proficient",
+    "zh": "已精通"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngConstruction",
+    "field": "strTitle",
+    "en": "Study Construction Engineering",
+    "zh": "学习建筑施工"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCivil",
+    "field": "strTitle",
+    "en": "Study Civil Engineering",
+    "zh": "学习土木工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCombat",
+    "field": "strTitle",
+    "en": "Study Combat Engineering",
+    "zh": "学习战地工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngElectronic",
+    "field": "strTitle",
+    "en": "Study Electrical Engineering",
+    "zh": "学习电气工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngExcavation",
+    "field": "strTitle",
+    "en": "Study Excavation",
+    "zh": "学习太空采矿"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngMechanical",
+    "field": "strTitle",
+    "en": "Study Mechanical Engineering",
+    "zh": "学习机械工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngRobotics",
+    "field": "strTitle",
+    "en": "Study Robotics Engineering",
+    "zh": "学习机器人工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSoftware",
+    "field": "strTitle",
+    "en": "Study Software Engineering",
+    "zh": "学习软件工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSpaceship",
+    "field": "strTitle",
+    "en": "Study Spaceship Engineering",
+    "zh": "学习飞船工程"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillHacking",
+    "field": "strTitle",
+    "en": "Study Hacking",
+    "zh": "学习黑客技术"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillCont",
+    "field": "strTitle",
+    "en": "Studying",
+    "zh": "正在学习"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillContSide",
+    "field": "strTitle",
+    "en": "Studying: Side Interest",
+    "zh": "学习中：拓展兴趣"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillContChallenge",
+    "field": "strTitle",
+    "en": "Studying: Challenge",
+    "zh": "学习中：遇到难题"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillContChallengeWin",
+    "field": "strTitle",
+    "en": "Studying: Eureka!",
+    "zh": "学习中：豁然开朗！"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillOver",
+    "field": "strTitle",
+    "en": "Weary of Studying",
+    "zh": "学累了"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTogglePower",
+    "field": "strTitle",
+    "en": "Toggle Power",
+    "zh": "切换电源"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecure",
+    "field": "strTitle",
+    "en": "Secure Docked Vessel",
+    "zh": "固定已对接的飞船"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecureAllow",
+    "field": "strTitle",
+    "en": "Securing Docked Vessel",
+    "zh": "正在固定已对接的飞船"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecureDeny",
+    "field": "strTitle",
+    "en": "Can't Secure Tow",
+    "zh": "无法固定拖曳目标"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingRelease",
+    "field": "strTitle",
+    "en": "Release Towed Vessel",
+    "zh": "松开被拖曳的飞船"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingReleaseAllow",
+    "field": "strTitle",
+    "en": "Releasing Towed Vessel",
+    "zh": "正在松开被拖曳的飞船"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingReleaseDeny",
+    "field": "strTitle",
+    "en": "Can't Release Tow",
+    "zh": "无法解除拖曳"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelDrama",
+    "field": "strTitle",
+    "en": "Change to Drama Channel",
+    "zh": "切换到电视剧频道"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelDramaAllow",
+    "field": "strTitle",
+    "en": "Drama Channel Accessed",
+    "zh": "已切换到电视剧频道"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelNews",
+    "field": "strTitle",
+    "en": "Change to News Channel",
+    "zh": "切换到新闻频道"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelNewsAllow",
+    "field": "strTitle",
+    "en": "News Channel Accessed",
+    "zh": "已切换到新闻频道"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchNews",
+    "field": "strTitle",
+    "en": "Watch News",
+    "zh": "看新闻"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchNewsAllow",
+    "field": "strTitle",
+    "en": "Watching News",
+    "zh": "正在看新闻"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchDrama",
+    "field": "strTitle",
+    "en": "Watch Drama Reruns",
+    "zh": "看电视剧重播"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchDramaAllow",
+    "field": "strTitle",
+    "en": "Watching Drama Reruns",
+    "zh": "正在看电视剧重播"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchEnd",
+    "field": "strTitle",
+    "en": "Stop Watching News",
+    "zh": "停止看新闻"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMP",
+    "field": "strTitle",
+    "en": "Restore",
+    "zh": "翻新"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMPAllow",
+    "field": "strTitle",
+    "en": "Restoring",
+    "zh": "正在翻新"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageHullTEMPNPC",
+    "field": "strTitle",
+    "en": "Maintain",
+    "zh": "保养"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageABLTEMP",
+    "field": "strTitle",
+    "en": "Replace ABL Core Liner",
+    "zh": "更换烧蚀式堆芯内衬（ABL）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallTEMP",
+    "field": "strTitle",
+    "en": "Uninstall",
+    "zh": "拆卸"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallTEMPAllow",
+    "field": "strTitle",
+    "en": "Uninstalling TEMP",
+    "zh": "正在拆卸 TEMP"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroToggleLayout",
+    "field": "strTitle",
+    "en": "Change Layout",
+    "zh": "更改布局"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroMirror1x3SlantAllow",
+    "field": "strTitle",
+    "en": "Change to Mirrored Layout",
+    "zh": "切换为镜像布局"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "AIModeDisable",
+    "field": "strTitle",
+    "en": "Behavior: Manual",
+    "zh": "行为模式：手动"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "AIModeEnable",
+    "field": "strTitle",
+    "en": "Behavior: Automatic",
+    "zh": "行为模式：自动"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CancelAction",
+    "field": "strTitle",
+    "en": "Cancel Action",
+    "zh": "取消操作"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QABRecovering",
+    "field": "strTitle",
+    "en": "Recovering...",
+    "zh": "正在恢复……"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QABStunned",
+    "field": "strTitle",
+    "en": "Stunned...",
+    "zh": "眩晕中……"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "WaitReply",
+    "field": "strTitle",
+    "en": "Wait for NPC Reply",
+    "zh": "等待 NPC 回应"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAtmoScrubber",
+    "field": "strTitle",
+    "en": "Control Panel",
+    "zh": "控制面板"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncContactAdult",
+    "field": "strTitle",
+    "en": "Make a new contact.",
+    "zh": "拓展人脉"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncFramedCaught",
+    "field": "strTitle",
+    "en": "Framed and caught.",
+    "zh": "蒙冤入狱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncFriendAdult",
+    "field": "strTitle",
+    "en": "New friend.",
+    "zh": "结交新朋友"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncInjury",
+    "field": "strTitle",
+    "en": "Injury.",
+    "zh": "受伤"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncManslaughter",
+    "field": "strTitle",
+    "en": "Manslaughter.",
+    "zh": "过失杀人"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealJoinFail",
+    "field": "strTitle",
+    "en": "RISK: Join the Scheme (Street Smarts)",
+    "zh": "冒险：入伙（街头规矩）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealIntro",
+    "field": "strTitle",
+    "en": "Shady deal.",
+    "zh": "一桩见不得光的买卖"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealGatherIntel",
+    "field": "strTitle",
+    "en": "Gather Intel for Cops",
+    "zh": "替警察搜集情报"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealBackstab",
+    "field": "strTitle",
+    "en": "Backstab Them",
+    "zh": "背地里拆他们的台"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealReportThem",
+    "field": "strTitle",
+    "en": "Report to Ayotimiwa",
+    "zh": "向阿尤提米瓦举报"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShadyDealViolence",
+    "field": "strTitle",
+    "en": "Instigate Violence",
+    "zh": "挑起冲突"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipHulkSalvage",
+    "field": "strTitle",
+    "en": "Hulk Salvage.",
+    "zh": "回收废弃船体"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipbreakerSaveMoney",
+    "field": "strTitle",
+    "en": "Save Some Money.",
+    "zh": "存一些钱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageContainerPodIntro",
+    "field": "strTitle",
+    "en": "Retrofitted Shipping Container.",
+    "zh": "集装箱改装船"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodIntro",
+    "field": "strTitle",
+    "en": "Salvage Pod.",
+    "zh": "回收舱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipMakeshiftSalvagePodIntro",
+    "field": "strTitle",
+    "en": "Makeshift Salvage Pod.",
+    "zh": "拼装回收舱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodEnduranceIntro",
+    "field": "strTitle",
+    "en": "Endurance Salvage Pod.",
+    "zh": "长航程回收舱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodSmallIntro",
+    "field": "strTitle",
+    "en": "Small Salvage Pod.",
+    "zh": "小型回收舱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipShuttleSmallIntro",
+    "field": "strTitle",
+    "en": "Small Shuttle.",
+    "zh": "小型穿梭艇"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageUtilityPodIntro",
+    "field": "strTitle",
+    "en": "Utility Pod.",
+    "zh": "多用途舱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvageContainerPodTake",
+    "field": "strTitle",
+    "en": "Take Ship",
+    "zh": "收下这艘船"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncShipSalvagePodCont",
+    "field": "strTitle",
+    "en": "Continue Career",
+    "zh": "继续职业生涯"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckIntro",
+    "field": "strTitle",
+    "en": "King Incognito",
+    "zh": "豪门子弟逛酒吧"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckInciteRiot",
+    "field": "strTitle",
+    "en": "Start a Riot",
+    "zh": "挑起骚乱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckPickpocket",
+    "field": "strTitle",
+    "en": "Pick their Pocket",
+    "zh": "顺走钱包"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckMug",
+    "field": "strTitle",
+    "en": "Just Mug Them",
+    "zh": "动手明抢"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckSeduce",
+    "field": "strTitle",
+    "en": "Seduce Them",
+    "zh": "勾引对方"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckCorpSecrets",
+    "field": "strTitle",
+    "en": "Get them Drunk",
+    "zh": "灌醉对方"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRichSchmuckHackPhone",
+    "field": "strTitle",
+    "en": "RISK: Hack Them (Hacking)",
+    "zh": "冒险：入侵手机（黑客技术）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterIntro",
+    "field": "strTitle",
+    "en": "Occupational Hazard",
+    "zh": "回收舱失控"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterHackEngine",
+    "field": "strTitle",
+    "en": "Hack Engine",
+    "zh": "入侵引擎系统"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterNavigate",
+    "field": "strTitle",
+    "en": "Take the Stick",
+    "zh": "接手驾驶"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterEngMechanical",
+    "field": "strTitle",
+    "en": "Jury Rig Engine",
+    "zh": "临时抢修引擎"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterEngSpaceship",
+    "field": "strTitle",
+    "en": "Troubleshoot Engine",
+    "zh": "排查引擎故障"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPodDisasterRiskAbandonShipSuccess",
+    "field": "strTitle",
+    "en": "RISK: Abandon ship! (EVA Suit Ops)",
+    "zh": "冒险：弃船（舱外服操作）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindIntro",
+    "field": "strTitle",
+    "en": "Daily Grind",
+    "zh": "日复一日"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindHacking",
+    "field": "strTitle",
+    "en": "Hacking",
+    "zh": "钻研黑客技术"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindKioskJob",
+    "field": "strTitle",
+    "en": "Electrician Gig",
+    "zh": "接个电工零活"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindOldMovies",
+    "field": "strTitle",
+    "en": "Watch Old Movies",
+    "zh": "看老电影"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindFeverishSuitMaintenance",
+    "field": "strTitle",
+    "en": "Suit Maintenance",
+    "zh": "保养宇航服"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindUndergroundBoxing",
+    "field": "strTitle",
+    "en": "Fight Club",
+    "zh": "参加地下搏击"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncDailyGrindShippingNews",
+    "field": "strTitle",
+    "en": "Go Shipspotting",
+    "zh": "去看飞船进出港"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageIntro",
+    "field": "strTitle",
+    "en": "Rare Salvage",
+    "zh": "难得一见的零件"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageTellAyotimiwa",
+    "field": "strTitle",
+    "en": "Notify Ayotimiwa Corporate",
+    "zh": "通知阿尤提米瓦总部"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageSmash",
+    "field": "strTitle",
+    "en": "Smash It and Feel Alive",
+    "zh": "砸个痛快，找点活着的感觉"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageSmuggleItOffSite",
+    "field": "strTitle",
+    "en": "Smuggle It Through the Blackmarket",
+    "zh": "走黑市把零件运出去"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageTakeItForYourselfSuccess",
+    "field": "strTitle",
+    "en": "RISK: Take It For Yourself (Patient)",
+    "zh": "冒险：据为己有（有耐心）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncRareSalvageBribeBoss",
+    "field": "strTitle",
+    "en": "Bribe Your Boss and Split the Profits",
+    "zh": "贿赂上司，事后分账"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncAnotherYear",
+    "field": "strTitle",
+    "en": "Another Year",
+    "zh": "又过了一年"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameIntro",
+    "field": "strTitle",
+    "en": "Poker Game",
+    "zh": "牌桌上的豪赌"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameCallBluffFail",
+    "field": "strTitle",
+    "en": "RISK: Call The Bluff (Gambling Skill)",
+    "zh": "冒险：跟注，赌他在诈唬（赌博）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameTechnicality",
+    "field": "strTitle",
+    "en": "Call Him On A Technicality",
+    "zh": "按规矩，只收现金"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameFold",
+    "field": "strTitle",
+    "en": "No Thanks...Fold",
+    "zh": "算了，弃牌"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameYoink",
+    "field": "strTitle",
+    "en": "Grab The Key And Run",
+    "zh": "抢了钥匙就跑"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncPokerGameCheat",
+    "field": "strTitle",
+    "en": "Cheat",
+    "zh": "出老千"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestIntro",
+    "field": "strTitle",
+    "en": "Labor Barge Locker",
+    "zh": "劳工驳船上的货箱"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestA",
+    "field": "strTitle",
+    "en": "RISK: Force the Lock (Strong)",
+    "zh": "冒险：砸锁（强壮）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestB",
+    "field": "strTitle",
+    "en": "Hack the Lock",
+    "zh": "破解电子锁"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestC",
+    "field": "strTitle",
+    "en": "Cut Hole in Crate",
+    "zh": "在货箱上切个洞"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestD",
+    "field": "strTitle",
+    "en": "Mislabel Crate",
+    "zh": "故意贴错货箱标签"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncTestE",
+    "field": "strTitle",
+    "en": "Report Poor Security",
+    "zh": "上报安保漏洞"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncUprooted",
+    "field": "strTitle",
+    "en": "Uprooted.",
+    "zh": "背井离乡"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownIntro",
+    "field": "strTitle",
+    "en": "Crackdown",
+    "zh": "突击搜查"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownVents",
+    "field": "strTitle",
+    "en": "Hide In An Air Vent",
+    "zh": "躲进通风管道"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownBluff",
+    "field": "strTitle",
+    "en": "Bluff",
+    "zh": "假扮便衣警员"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownNothingToHide",
+    "field": "strTitle",
+    "en": "Have Nothing To Hide",
+    "zh": "没什么好隐瞒的"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownFakeAPressureAlarm",
+    "field": "strTitle",
+    "en": "Fake A Pressure Alarm",
+    "zh": "谎报舱内失压"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncCrackdownBeAHeroFail",
+    "field": "strTitle",
+    "en": "RISK: Be A Hero (Unarmed Melee)",
+    "zh": "冒险：挺身而出（徒手格斗）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncHomeworldOKLGIntro",
+    "field": "strTitle",
+    "en": "Your First Corporate Checkup",
+    "zh": "第一次公司体检"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CGEncImprisoned",
+    "field": "strTitle",
+    "en": "Time in the Brig",
+    "zh": "入狱服刑"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Defecation",
+    "field": "strTitle",
+    "en": "Preparing to Defecate",
+    "zh": "正在准备排便"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DefecationFinish",
+    "field": "strTitle",
+    "en": "Defecating",
+    "zh": "正在排便"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Draft",
+    "field": "strTitle",
+    "en": "Direct Order",
+    "zh": "直接指挥"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItem",
+    "field": "strTitle",
+    "en": "Drop",
+    "zh": "放下"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemAllow",
+    "field": "strTitle",
+    "en": "Drop Item: Done",
+    "zh": "已放下物品"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemStack",
+    "field": "strTitle",
+    "en": "Drop Item Stack",
+    "zh": "放下整叠"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemStackAllow",
+    "field": "strTitle",
+    "en": "Drop Item Stack: Done",
+    "zh": "已放下整叠物品"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipItem",
+    "field": "strTitle",
+    "en": "Equip",
+    "zh": "装备"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipItemAllow",
+    "field": "strTitle",
+    "en": "Equip Item: Done",
+    "zh": "已装备物品"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipHelmetEvenIfSlotted",
+    "field": "strTitle",
+    "en": "Equip Helmet",
+    "zh": "戴上头盔"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipSuitEvenIfSlotted",
+    "field": "strTitle",
+    "en": "Equip Suit",
+    "zh": "穿上宇航服"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenBody",
+    "field": "strTitle",
+    "en": "View Mirror",
+    "zh": "照镜子"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenLaunch",
+    "field": "strTitle",
+    "en": "Launch Ship",
+    "zh": "驾驶飞船启航"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputer",
+    "field": "strTitle",
+    "en": "Use PDA",
+    "zh": "使用 PDA"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputerLink",
+    "field": "strTitle",
+    "en": "Link to PDA",
+    "zh": "连接到 PDA"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHireAllow",
+    "field": "strTitle",
+    "en": "Discuss Employment",
+    "zh": "商谈雇用事宜"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUILocks",
+    "field": "strTitle",
+    "en": "Access Lock",
+    "zh": "操作锁具"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIMultiSheet",
+    "field": "strTitle",
+    "en": "Read",
+    "zh": "阅读"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspect",
+    "field": "strTitle",
+    "en": "Inspect",
+    "zh": "检查"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetLicense",
+    "field": "strTitle",
+    "en": "License Info",
+    "zh": "许可证信息"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetUserGuide",
+    "field": "strTitle",
+    "en": "View User Guide",
+    "zh": "查看使用指南"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBounties",
+    "field": "strTitle",
+    "en": "Bounty Board",
+    "zh": "悬赏板"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRacingKiosk",
+    "field": "strTitle",
+    "en": "Start Race or View Leagues",
+    "zh": "开始比赛或查看联赛"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIResBroker",
+    "field": "strTitle",
+    "en": "Access Real Estate Broker",
+    "zh": "联系房产经纪人"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBroker",
+    "field": "strTitle",
+    "en": "Access Ship Broker",
+    "zh": "联系飞船经纪人"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBrokerTransponder",
+    "field": "strTitle",
+    "en": "Access Transponder Sales",
+    "zh": "选购应答器"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBrokerRating",
+    "field": "strTitle",
+    "en": "Access Ship Rating",
+    "zh": "评定飞船等级"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITrade",
+    "field": "strTitle",
+    "en": "Offer to Trade",
+    "zh": "提出交易"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllow",
+    "field": "strTitle",
+    "en": "Browse the Market",
+    "zh": "逛市场"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllowOKLGFixer",
+    "field": "strTitle",
+    "en": "Browse the OKLG Black Market",
+    "zh": "逛 OKLG 黑市"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllowOKLGLicensed",
+    "field": "strTitle",
+    "en": "Browse the OKLG Licensed Kiosk",
+    "zh": "使用 OKLG 持证交易终端"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicense",
+    "field": "strTitle",
+    "en": "Buy 24hr License ($5000)",
+    "zh": "购买 24 小时回收许可证（$5000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseB",
+    "field": "strTitle",
+    "en": "Buy 72hr License ($13,500)",
+    "zh": "购买 72 小时回收许可证（$13,500）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseC",
+    "field": "strTitle",
+    "en": "Buy 7-day License ($30,000)",
+    "zh": "购买 7 天回收许可证（$30,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseD",
+    "field": "strTitle",
+    "en": "Buy 30-day License ($120,000)",
+    "zh": "购买 30 天回收许可证（$120,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseE",
+    "field": "strTitle",
+    "en": "Buy 300-day License ($1 million)",
+    "zh": "购买 300 天回收许可证（$1,000,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeKiosk",
+    "field": "strTitle",
+    "en": "Trade",
+    "zh": "交易"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBulkTraderPodTrade",
+    "field": "strTitle",
+    "en": "Cargo Pod Trade",
+    "zh": "货舱交易"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeUIOpen",
+    "field": "strTitle",
+    "en": "Begin Trading",
+    "zh": "开始交易"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSBuy100",
+    "field": "strTitle",
+    "en": "Buy 100 CCRE Scrip ($10,000)",
+    "zh": "买入 100 CCRE 代币（$10,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSBuy1000",
+    "field": "strTitle",
+    "en": "Buy 1000 CCRE Scrip ($50,000)",
+    "zh": "买入 1000 CCRE 代币（$50,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERBuy100",
+    "field": "strTitle",
+    "en": "Buy 100 GalFed Scrip ($10,000)",
+    "zh": "买入 100 GalFed 代币（$10,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERBuy1000",
+    "field": "strTitle",
+    "en": "Buy 1000 GalFed Scrip ($50,000)",
+    "zh": "买入 1000 GalFed 代币（$50,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSSell100",
+    "field": "strTitle",
+    "en": "Sell 100 CCRE Scrip (+$1,000)",
+    "zh": "卖出 100 CCRE 代币（+$1,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSSell1000",
+    "field": "strTitle",
+    "en": "Sell 1000 CCRE Scrip (+$15,000)",
+    "zh": "卖出 1000 CCRE 代币（+$15,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERSell100",
+    "field": "strTitle",
+    "en": "Sell 100 GalFed Scrip (+$1,000)",
+    "zh": "卖出 100 GalFed 代币（+$1,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERSell1000",
+    "field": "strTitle",
+    "en": "Sell 1000 GalFed Scrip (+$15,000)",
+    "zh": "卖出 1000 GalFed 代币（+$15,000）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITransit",
+    "field": "strTitle",
+    "en": "Access Transit",
+    "zh": "搭乘站内交通"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "HoverMenacingly",
+    "field": "strTitle",
+    "en": "Hover Menacingly",
+    "zh": "在附近虎视眈眈"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Inventory",
+    "field": "strTitle",
+    "en": "Inventory",
+    "zh": "物品栏"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonItemAllow",
+    "field": "strTitle",
+    "en": "Jettison Item: Done",
+    "zh": "已抛出舱外"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonItem",
+    "field": "strTitle",
+    "en": "Jettison",
+    "zh": "抛出舱外"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "UnjamWeapon",
+    "field": "strTitle",
+    "en": "Unjam Weapon",
+    "zh": "排除武器卡弹"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DeployStructureCCRE",
+    "field": "strTitle",
+    "en": "Deploy Beacon (CCRE Faction)",
+    "zh": "部署信标（CCRE 阵营）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DeployStructureGalileanConfederacy",
+    "field": "strTitle",
+    "en": "Deploy Beacon (Galilean Confederacy)",
+    "zh": "部署信标（伽利略邦联）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStart",
+    "field": "strTitle",
+    "en": "Drag",
+    "zh": "拖拽"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragAllow",
+    "field": "strTitle",
+    "en": "Drag: Done",
+    "zh": "已开始拖拽"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStop",
+    "field": "strTitle",
+    "en": "Stop Drag",
+    "zh": "停止拖拽"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ShakeOff",
+    "field": "strTitle",
+    "en": "Shake Off",
+    "zh": "甩掉拖拽物"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItem",
+    "field": "strTitle",
+    "en": "Pick Up",
+    "zh": "拾取"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemAllow",
+    "field": "strTitle",
+    "en": "Pick Up Item: Done",
+    "zh": "已拾取物品"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemStack",
+    "field": "strTitle",
+    "en": "Pick Up Stack",
+    "zh": "拾取整叠"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemStackAllow",
+    "field": "strTitle",
+    "en": "Pick Up Item Stack: Done",
+    "zh": "已拾取整叠物品"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekAchievement",
+    "field": "strTitle",
+    "en": "Remember Cheating Death",
+    "zh": "回想死里逃生的经历"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecation",
+    "field": "strTitle",
+    "en": "Defecate On",
+    "zh": "如厕"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecationNoNeed",
+    "field": "strTitle",
+    "en": "Defecate On (Low Need)",
+    "zh": "如厕（便意不强）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrink",
+    "field": "strTitle",
+    "en": "Drink",
+    "zh": "饮用"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkHydratorNotThirstyPlayer",
+    "field": "strTitle",
+    "en": "Drink (Not Thirsty)",
+    "zh": "饮用（不渴）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkLiquorPlayerDrunk",
+    "field": "strTitle",
+    "en": "Drink While Drunk",
+    "zh": "醉了还要喝"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkGluttonously",
+    "field": "strTitle",
+    "en": "Drink Gluttonously",
+    "zh": "大口猛灌"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirect",
+    "field": "strTitle",
+    "en": "Inject Meds",
+    "zh": "注射药物"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirectAllowDone",
+    "field": "strTitle",
+    "en": "Tossing spent injector",
+    "zh": "正在丢弃用过的注射器"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiNauseaDirectNoNeed",
+    "field": "strTitle",
+    "en": "Use (Not Nauseous)",
+    "zh": "使用（无恶心感）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFamily",
+    "field": "strTitle",
+    "en": "Remember Family",
+    "zh": "回想家人"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirect",
+    "field": "strTitle",
+    "en": "Eat",
+    "zh": "食用"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirectLowNeed",
+    "field": "strTitle",
+    "en": "Eat (Not Hungry)",
+    "zh": "食用（不饿）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirectGlutton",
+    "field": "strTitle",
+    "en": "Eat Gluttonously",
+    "zh": "狼吞虎咽"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodItem",
+    "field": "strTitle",
+    "en": "Search for Food",
+    "zh": "寻找食物"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekOxygen",
+    "field": "strTitle",
+    "en": "Look for Oxygen",
+    "zh": "寻找氧气"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekOxygenAllow",
+    "field": "strTitle",
+    "en": "Breathing Oxygen",
+    "zh": "正在吸氧"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy",
+    "field": "strTitle",
+    "en": "Cocoon",
+    "zh": "躲起来独处"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2",
+    "field": "strTitle",
+    "en": "Look for Privacy",
+    "zh": "找个独处的地方"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2Allow",
+    "field": "strTitle",
+    "en": "Taking a Moment",
+    "zh": "正在独处"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2Deny",
+    "field": "strTitle",
+    "en": "Cannot Get a Moment Alone",
+    "zh": "找不到独处的机会"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSecurity",
+    "field": "strTitle",
+    "en": "Relaxing",
+    "zh": "正在放松"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekSecurityChair",
+    "field": "strTitle",
+    "en": "Relax",
+    "zh": "放松"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekSecurityChairDeny",
+    "field": "strTitle",
+    "en": "Can't Relax",
+    "zh": "无法放松"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimple",
+    "field": "strTitle",
+    "en": "Sleep",
+    "zh": "睡觉"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleAllow",
+    "field": "strTitle",
+    "en": "Sleeps",
+    "zh": "正在睡觉"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleDeny",
+    "field": "strTitle",
+    "en": "Trying to fall asleep",
+    "zh": "正在尝试入睡"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleDenySocialCombat",
+    "field": "strTitle",
+    "en": "Can't sleep in conversation",
+    "zh": "交谈时无法入睡"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleDenyAirtight",
+    "field": "strTitle",
+    "en": "Can't sleep in helmet",
+    "zh": "戴着头盔无法入睡"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleLieDownComfortable",
+    "field": "strTitle",
+    "en": "Trying to fall asleep comfortably",
+    "zh": "正在找个舒服的姿势入睡"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleLieDownMedical",
+    "field": "strTitle",
+    "en": "Trying to rest and recuperate",
+    "zh": "正在静养"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateDroneDecoy",
+    "field": "strTitle",
+    "en": "Activate 'Rave' Drone Decoy (1-use)",
+    "zh": "启动“狂欢”无人机诱饵（一次性）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateOxygenCandle",
+    "field": "strTitle",
+    "en": "Activate Oxygen Candle (1-use)",
+    "zh": "启动氧烛（一次性）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRouseSleeper",
+    "field": "strTitle",
+    "en": "Rouse from Sleep",
+    "zh": "叫醒"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SOCComplainAboutWork",
+    "field": "strTitle",
+    "en": "Complain About Work",
+    "zh": "抱怨工作"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SOCBlank",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SocialCombat",
+    "field": "strTitle",
+    "en": "Socialize",
+    "zh": "社交"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Strip",
+    "field": "strTitle",
+    "en": "Strip",
+    "zh": "搜走随身物品"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobot",
+    "field": "strTitle",
+    "en": "Scrap Drone",
+    "zh": "拆解无人机"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "TASKCourseCorrection",
+    "field": "strTitle",
+    "en": "Course Correction",
+    "zh": "修正航线"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Unconscious",
+    "field": "strTitle",
+    "en": "Unconscious",
+    "zh": "失去意识"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Undraft",
+    "field": "strTitle",
+    "en": "Undraft",
+    "zh": "解除直接指挥"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Wait",
+    "field": "strTitle",
+    "en": "Wait For",
+    "zh": "等待"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QuickWaitWork",
+    "field": "strTitle",
+    "en": "Planning Work",
+    "zh": "正在安排工作"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Walk",
+    "field": "strTitle",
+    "en": "Walk To",
+    "zh": "走到这里"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Wander",
+    "field": "strTitle",
+    "en": "Wander",
+    "zh": "闲逛"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DrawCig",
+    "field": "strTitle",
+    "en": "Draw Cigarette",
+    "zh": "取出香烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDrawCigAllow",
+    "field": "strTitle",
+    "en": "Draw Cigarette: Done",
+    "zh": "已取出香烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCig",
+    "field": "strTitle",
+    "en": "Light up",
+    "zh": "点烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCigViceroyAllow",
+    "field": "strTitle",
+    "en": "Lighting",
+    "zh": "正在点烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSnuffCig",
+    "field": "strTitle",
+    "en": "Snuff out",
+    "zh": "掐灭香烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSnuffCigAllow",
+    "field": "strTitle",
+    "en": "Snuffing",
+    "zh": "正在掐灭香烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCig",
+    "field": "strTitle",
+    "en": "Smoke",
+    "zh": "吸烟"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygiene",
+    "field": "strTitle",
+    "en": "Freshen Up",
+    "zh": "清洁身体"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneLowNeed",
+    "field": "strTitle",
+    "en": "Freshen Up (Low Need)",
+    "zh": "清洁身体（不太需要）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneAllowTrash",
+    "field": "strTitle",
+    "en": "Cleansing",
+    "zh": "正在清洁"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneAllowTrashDone",
+    "field": "strTitle",
+    "en": "Tossing used wipe",
+    "zh": "正在丢弃用过的湿巾"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneTeeth",
+    "field": "strTitle",
+    "en": "Brush Teeth",
+    "zh": "刷牙"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneTeethAllow",
+    "field": "strTitle",
+    "en": "Brushing Teeth",
+    "zh": "正在刷牙"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneWater",
+    "field": "strTitle",
+    "en": "Freshen Up with Water",
+    "zh": "用水清洗身体"
+  },
+  {
+    "file": "interactions/interactions_qol.json",
+    "id": "MarkAsScrap",
+    "field": "strTitle",
+    "en": "Mark as Scrap",
+    "zh": "标记为废料"
+  },
+  {
+    "file": "interactions/interactions_qol.json",
+    "id": "MarkAsNotScrap",
+    "field": "strTitle",
+    "en": "Unmark as Scrap",
+    "zh": "取消废料标记"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBash",
+    "field": "strTooltip",
+    "en": "Reduces target's condition until it is damaged or destroyed.",
+    "zh": "降低目标的完好度，直至目标损坏或彻底毁坏。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSit",
+    "field": "strTooltip",
+    "en": "Sits down.",
+    "zh": "坐下来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitSecure",
+    "field": "strTooltip",
+    "en": "Sits down and fastens securely.",
+    "zh": "坐下并系紧安全带。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPC",
+    "field": "strTooltip",
+    "en": "Uses kiosk service.",
+    "zh": "使用终端提供的服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01Scrap",
+    "field": "strTooltip",
+    "en": "Destroys container to access its contents.",
+    "zh": "破坏容器，取出里面的东西。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugTEMP",
+    "field": "strTooltip",
+    "en": "Runs debug and troubleshooting procedures to remove errors in target's software.",
+    "zh": "运行调试和故障排查程序，修复目标的软件错误。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmire",
+    "field": "strTooltip",
+    "en": "Seek a mood boost by witnessing some beauty. Target must be installed.",
+    "zh": "欣赏美好的事物，试着改善心情。目标必须已经安装。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleTEMP",
+    "field": "strTooltip",
+    "en": "Carefully disassembles an item to maximize scrap output. Warning: Dismantling is usually irreversible.",
+    "zh": "仔细拆解物品，尽可能多地回收废料。警告：拆解通常无法撤销。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleNoSparksTEMP",
+    "field": "strTooltip",
+    "en": "Carefully disassembles an item to maximize salvage. Warning: Dismantling is usually irreversible.",
+    "zh": "仔细拆解物品，尽可能多地回收有用的材料。警告：拆解通常无法撤销。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguish",
+    "field": "strTooltip",
+    "en": "Tries to extinguish a fire with a fire extinguisher.",
+    "zh": "尝试用灭火器扑灭火焰。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireStamp",
+    "field": "strTooltip",
+    "en": "Tries to stamp out a fire without any special tools.",
+    "zh": "不用专门的工具，试着用脚把火踩灭。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDispenseLiquid",
+    "field": "strTooltip",
+    "en": "Dispenses liquid into a carried waterproof container.",
+    "zh": "用随身携带的防水容器接取液体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseSimple",
+    "field": "strTooltip",
+    "en": "Exercises until too tired, too hot, or purposefully stops.\nTwo hours of exercise per day are needed to counteract atrophy without meds.",
+    "zh": "持续锻炼，直到太累、太热或主动停下。\n如果不服药，每天需要锻炼两小时才能抵消肌肉萎缩的影响。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01Patch",
+    "field": "strTooltip",
+    "en": "Applies a patch to rapidly seal gas leaks.",
+    "zh": "用补片快速封住漏气处。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHaulItem",
+    "field": "strTooltip",
+    "en": "Transports item to an appropriate storage zone (if one is assigned).",
+    "zh": "将物品搬到合适的储物区。需要先划定相应的储物区。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatchCloseStart",
+    "field": "strTooltip",
+    "en": "Closes the door. Warning: atmospheric conditions may vary significantly on the other side!",
+    "zh": "关上舱门。注意：门另一侧的气压和气体成分可能大不相同！"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatchOpenStart",
+    "field": "strTooltip",
+    "en": "Opens the door. Warning: atmospheric conditions may vary significantly on the other side!",
+    "zh": "打开舱门。注意：门另一侧的气压和气体成分可能大不相同！"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallNoSparksTEMP",
+    "field": "strTooltip",
+    "en": "Installs a loose item at a selected location to make it a functioning part of the ship.",
+    "zh": "将未安装的物品固定在所选位置，使其成为飞船上能正常工作的部件。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallTEMPAllow",
+    "field": "strTooltip",
+    "en": "Begins installing [them] at a selected location.",
+    "zh": "开始在所选位置安装 [them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorBlue",
+    "field": "strTooltip",
+    "en": "Assigns the light to a selected color.",
+    "zh": "将灯光调成选定的颜色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetTEMP",
+    "field": "strTooltip",
+    "en": "Resets the lock to factory settings with PIN 0000.",
+    "zh": "将锁恢复出厂设置，密码重置为 0000。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGame",
+    "field": "strTooltip",
+    "en": "Plays a challenging arcade game, achieving some alone time, autonomy, and escapism from real life fear and meaninglessness.",
+    "zh": "独自挑战街机游戏，享受自己做主的乐趣，暂时摆脱现实生活中的恐惧与空虚。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameJoin",
+    "field": "strTooltip",
+    "en": "Plays a game with a companion.\nAchieves contact and possibly belonging for you both.\nAchieves autonomy and escapism from the fear and meaninglessness of real life.",
+    "zh": "和同伴一起玩游戏。\n既能满足双方的社交需求，也可能让你们找到归属感。\n享受自己做主的乐趣，暂时摆脱现实生活中的恐惧与空虚。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG",
+    "field": "strTooltip",
+    "en": "Plays one of the songs available on this device.",
+    "zh": "随机播放这台设备上的一首歌。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTogglePowerGateVLA",
+    "field": "strTooltip",
+    "en": "Toggles power on/off.",
+    "zh": "接通或切断电源。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG01",
+    "field": "strTooltip",
+    "en": "Plays Track 1: Dustball Sunrise on this device.",
+    "zh": "用这台设备播放曲目 1：《尘星日出》。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG02",
+    "field": "strTooltip",
+    "en": "Plays Track 2: Trinity on this device.",
+    "zh": "用这台设备播放曲目 2：《三位一体》。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG03",
+    "field": "strTooltip",
+    "en": "Plays Track 3: The Metal Barge on this device.",
+    "zh": "用这台设备播放曲目 3：《黑玻璃》。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLGNone",
+    "field": "strTooltip",
+    "en": "Plays no music, remaining on standby while still powered.",
+    "zh": "停止播放音乐，保持通电待机。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyStart",
+    "field": "strTooltip",
+    "en": "Plays imaginatively with [them].",
+    "zh": "发挥想象力，和 [them] 一起玩。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPryOpen",
+    "field": "strTooltip",
+    "en": "Forces open the target using a prying tool.",
+    "zh": "用撬棍之类的工具强行撬开目标。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRepairTEMP",
+    "field": "strTooltip",
+    "en": "Repairs a non-functioning, damaged item so it works again.",
+    "zh": "维修已经损坏、无法运转的物品，使其恢复正常功能。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTScrapTEMP",
+    "field": "strTooltip",
+    "en": "Hastily breaks down an item to remove it. Produces a few scrap parts.",
+    "zh": "快速拆掉物品，只能回收少量废料和零件。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkill",
+    "field": "strTooltip",
+    "en": "Studies to slowly develop toward gaining a new skill. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步掌握一项新技能。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAdmin",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward business administration skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通工商管理。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngConstruction",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward construction skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通建筑施工。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCivil",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward civil engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通土木工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCombat",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward combat engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通战地工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngElectronic",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward electrical engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通电气工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngExcavation",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward excavation skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通太空采矿。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngMechanical",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward mechanical engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通机械工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngRobotics",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward robotics engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通机器人工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSoftware",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward software engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通软件工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSpaceship",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward spaceship engineering skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通飞船工程。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillHacking",
+    "field": "strTooltip",
+    "en": "Studies to slowly build toward hacking skill proficiency. Gains privacy and a sense of achievement, but may get tiresome or lonesome.",
+    "zh": "通过学习逐步精通黑客技术。既能独处，又能获得成就感，但学久了也可能感到疲惫或孤单。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecure",
+    "field": "strTooltip",
+    "en": "Secures a docked vessel with towing equipment, protecting it from maneuver damage.",
+    "zh": "用拖曳设备固定已对接的飞船，以免机动时受损。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingRelease",
+    "field": "strTooltip",
+    "en": "Releases a docked vessel from being secured with towing equipment. Clamps will now be subject to maneuver damage.",
+    "zh": "松开拖曳设备，解除对已对接飞船的固定。此后机动时，对接夹可能会受损。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelDrama",
+    "field": "strTooltip",
+    "en": "Changes channel to play dramatic reruns.",
+    "zh": "切换到重播电视剧的频道。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelNews",
+    "field": "strTooltip",
+    "en": "Changes channel to system-wide news.",
+    "zh": "切换到播报全太阳系新闻的频道。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchNews",
+    "field": "strTooltip",
+    "en": "Takes some time to watch the news.",
+    "zh": "花点时间看看新闻。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchDrama",
+    "field": "strTooltip",
+    "en": "Takes some time to watch dramatic reruns.",
+    "zh": "花点时间看看重播的电视剧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMP",
+    "field": "strTooltip",
+    "en": "Removes wear and tear on a functioning, but worn-out item.",
+    "zh": "消除物品的磨损。仅适用于已有磨损但仍能正常使用的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageABLTEMP",
+    "field": "strTooltip",
+    "en": "Replaces worn-out ablative core liner on a reactor core.",
+    "zh": "更换反应堆中已经磨损的烧蚀式堆芯内衬。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallTEMP",
+    "field": "strTooltip",
+    "en": "Uninstalls a part of the ship, so it can be moved elsewhere.",
+    "zh": "拆下飞船部件，方便将它移到别处。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroToggleLayout",
+    "field": "strTooltip",
+    "en": "Changes the part layout for use in an alternate arrangement.",
+    "zh": "改变部件布局，以便换一种方式安装。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAtmoScrubber",
+    "field": "strTooltip",
+    "en": "Accesses target's control panel dials, switches, and signal links.",
+    "zh": "操作控制面板上的旋钮和开关，设置信号连接。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItem",
+    "field": "strTooltip",
+    "en": "Drop a single item from inventory to a nearby tile.",
+    "zh": "从物品栏取出一件物品，放到附近的地格上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemStack",
+    "field": "strTooltip",
+    "en": "Drop a stack of items from inventory to a nearby tile.",
+    "zh": "从物品栏取出一整叠物品，放到附近的地格上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipItem",
+    "field": "strTooltip",
+    "en": "Attempts to slot item to an appropriate open held or worn slot.",
+    "zh": "尝试将物品放入合适且空闲的手持槽或穿戴槽。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAccessPanel",
+    "field": "strTooltip",
+    "en": "Accesses target's control panel dials and switches.",
+    "zh": "操作控制面板上的旋钮和开关。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAlarm",
+    "field": "strTooltip",
+    "en": "Accesses target's control panel override settings, dials, and switches.",
+    "zh": "在控制面板上更改手动接管设置，操作旋钮和开关。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBattery",
+    "field": "strTooltip",
+    "en": "Views target's charge meter.",
+    "zh": "查看电量表。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUICargoPod",
+    "field": "strTooltip",
+    "en": "Views target's control panel.",
+    "zh": "查看控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenBody",
+    "field": "strTooltip",
+    "en": "Views or alters character appearance.",
+    "zh": "查看或修改角色外观。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenCareer",
+    "field": "strTooltip",
+    "en": "Views or decides character background, contacts, and skills.",
+    "zh": "查看或选择角色的出身经历、人脉和技能。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenHomeworld",
+    "field": "strTooltip",
+    "en": "Views or alters character homeworld and legal status.",
+    "zh": "查看或更改角色的母星和法律身份。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenTraits",
+    "field": "strTooltip",
+    "en": "Views or alters character personality traits.",
+    "zh": "查看或修改角色的性格特质。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputer",
+    "field": "strTooltip",
+    "en": "Activates PDA computer.",
+    "zh": "启动 PDA。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputerLink",
+    "field": "strTooltip",
+    "en": "Connects ship notifications to display on personal PDA.",
+    "zh": "将飞船通知同步到个人 PDA 上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIJobs",
+    "field": "strTooltip",
+    "en": "Find and accept paying jobs.",
+    "zh": "查找并接下有报酬的工作。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUILocks",
+    "field": "strTooltip",
+    "en": "Views or interact with item's lock panel.",
+    "zh": "查看或操作物品的锁具面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIMultiSheet",
+    "field": "strTooltip",
+    "en": "Views item's contents in detail.",
+    "zh": "详细阅读物品中的内容。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheet",
+    "field": "strTooltip",
+    "en": "Views item in detail.",
+    "zh": "仔细查看物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetUserGuide",
+    "field": "strTooltip",
+    "en": "Views item schematics diagram and use labels.",
+    "zh": "查看物品的结构示意图和使用说明。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBounties",
+    "field": "strTooltip",
+    "en": "Accesses the bounty board at a kiosk.",
+    "zh": "在终端上查看悬赏板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIPDAFerry",
+    "field": "strTooltip",
+    "en": "Accesses the ferry request service at a kiosk.",
+    "zh": "在终端上申请渡船服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRacingKiosk",
+    "field": "strTooltip",
+    "en": "Allows to register for and view racing leagues",
+    "zh": "报名参赛或查看竞速联赛。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRefuelStation",
+    "field": "strTooltip",
+    "en": "Allows refilling installed fuel and life support containers on your ship.",
+    "zh": "为飞船上已安装的燃料容器和生命维持系统储罐补充物资。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUINavStation",
+    "field": "strTooltip",
+    "en": "Accesses ship piloting, docking, navigation, and status controls.",
+    "zh": "打开飞船的驾驶、对接、导航和状态控制界面。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIReactor",
+    "field": "strTooltip",
+    "en": "Accesses target's control panel dials, switches, and settings.",
+    "zh": "操作控制面板上的旋钮和开关，调整相关设置。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIResBroker",
+    "field": "strTooltip",
+    "en": "Allows access to the real estate broker's selection of properties available to legal residents.",
+    "zh": "向房产经纪人查询面向合法居民的房源。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBroker",
+    "field": "strTooltip",
+    "en": "Allows access to the ship broker's selection of ships, transponders for ships you own, and rating services",
+    "zh": "查看经纪人出售的飞船，为名下的飞船选购应答器，或申请飞船评级。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBrokerTransponder",
+    "field": "strTooltip",
+    "en": "Allows access to the ship broker's selection of transponders for ships you own",
+    "zh": "向飞船经纪人查询可为名下飞船选购的应答器。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBrokerRating",
+    "field": "strTooltip",
+    "en": "Allows access to the ship broker's ship rating service",
+    "zh": "请飞船经纪人为飞船评级。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITrade",
+    "field": "strTooltip",
+    "en": "Allows buying or selling items from inventory or barter zones assigned on your ship.",
+    "zh": "买卖物品栏或本船指定交易区内的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicense",
+    "field": "strTooltip",
+    "en": "Purchases a 24-hour \"Yellow\" official salvage license.",
+    "zh": "购买有效期为 24 小时的黄色官方回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseB",
+    "field": "strTooltip",
+    "en": "Purchases a 72-hour \"Red\" official salvage license.",
+    "zh": "购买有效期为 72 小时的红色官方回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseC",
+    "field": "strTooltip",
+    "en": "Purchases a 7-day \"Blue \" official salvage license.",
+    "zh": "购买有效期为 7 天的蓝色官方回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseD",
+    "field": "strTooltip",
+    "en": "Purchases a 30-day \"Silver\" official salvage license.",
+    "zh": "购买有效期为 30 天的银色官方回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseE",
+    "field": "strTooltip",
+    "en": "Purchases a 300-day \"Black\" official salvage license.",
+    "zh": "购买有效期为 300 天的黑色官方回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBulkTraderPodTrade",
+    "field": "strTooltip",
+    "en": "Allows buying or selling intermodal cargo pods from this station and your ship.",
+    "zh": "买卖本空间站和自己飞船上的联运货舱。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSBuy100",
+    "field": "strTooltip",
+    "en": "Purchases 100 CCRE faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "买入 100 枚 CCRE 阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSBuy1000",
+    "field": "strTooltip",
+    "en": "Purchases 1000 CCRE faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "买入 1000 枚 CCRE 阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERBuy100",
+    "field": "strTooltip",
+    "en": "Purchases 100 Galilean Confederacy faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "买入 100 枚伽利略邦联阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERBuy1000",
+    "field": "strTooltip",
+    "en": "Purchases 1000 Galilean Confederacy faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "买入 1000 枚伽利略邦联阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSSell100",
+    "field": "strTooltip",
+    "en": "Sells 100 CCRE faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "卖出 100 枚 CCRE 阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSSell1000",
+    "field": "strTooltip",
+    "en": "Sells 1000 CCRE faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "卖出 1000 枚 CCRE 阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERSell100",
+    "field": "strTooltip",
+    "en": "Sells 100 Galilean Confederacy faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "卖出 100 枚伽利略邦联阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERSell1000",
+    "field": "strTooltip",
+    "en": "Sells 1000 Galilean Confederacy faction currency, \"scrip\" (at a depressing exchange rate).\nNote: This exchange does not impact standing.",
+    "zh": "卖出 1000 枚伽利略邦联阵营代币（汇率低得让人心凉）。\n注意：这笔兑换不会影响阵营声望。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITransit",
+    "field": "strTooltip",
+    "en": "Allows transport between station districts.",
+    "zh": "搭乘站内交通工具，往返空间站的各个区域。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Inventory",
+    "field": "strTooltip",
+    "en": "Views target's contents.",
+    "zh": "查看目标中存放的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonItem",
+    "field": "strTooltip",
+    "en": "Irretrievably ejects item into space.",
+    "zh": "将物品抛入太空。抛出后将无法找回。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "UnjamWeapon",
+    "field": "strTooltip",
+    "en": "Unjams this weapon",
+    "zh": "排除这件武器的卡弹故障。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DeployStructureCCRE",
+    "field": "strTooltip",
+    "en": "Deploys structure into space",
+    "zh": "将设施部署到太空中。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonCorpse",
+    "field": "strTooltip",
+    "en": "Irretrievably ejects target into space.",
+    "zh": "将目标抛入太空。抛出后将无法找回。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStart",
+    "field": "strTooltip",
+    "en": "Hold item in drag slot. Slows movement.",
+    "zh": "将物品放入拖拽槽。拖拽时移动速度会降低。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStop",
+    "field": "strTooltip",
+    "en": "Remove item from drag slot.",
+    "zh": "将物品从拖拽槽中移出。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropCorpse",
+    "field": "strTooltip",
+    "en": "Remove target from drag slot.",
+    "zh": "将目标从拖拽槽中移出。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ShakeOff",
+    "field": "strTooltip",
+    "en": "Shake item off person dragging. Returns dragged item to the floor.",
+    "zh": "将对方拖拽的物品甩脱，让它重新落到地上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItem",
+    "field": "strTooltip",
+    "en": "Move item to a valid inventory slot or stack.",
+    "zh": "将物品放入合适的物品栏槽位，或叠放到同类物品上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemStack",
+    "field": "strTooltip",
+    "en": "Move item stack to a valid, empty inventory slot.",
+    "zh": "将整叠物品放入物品栏中合适的空槽位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekAchievement",
+    "field": "strTooltip",
+    "en": "Attempts to improve sense of achievement.",
+    "zh": "试着提升成就感。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecation",
+    "field": "strTooltip",
+    "en": "Tries to void one's bowels in a toilet.",
+    "zh": "试着在马桶上排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecationNoNeed",
+    "field": "strTooltip",
+    "en": "Tries to void one's bowels in a toilet, even if there is little need at this time.",
+    "zh": "即使便意不强，也试着在马桶上排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrink",
+    "field": "strTooltip",
+    "en": "Drinks one serving of the liquid or liquid contents.",
+    "zh": "喝一份所选液体或容器里的饮料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkHydratorNotThirstyPlayer",
+    "field": "strTooltip",
+    "en": "Drinks one serving of the liquid or liquid contents, even if not thirsty.",
+    "zh": "即使不渴，也喝一份所选液体或容器里的饮料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkLiquor",
+    "field": "strTooltip",
+    "en": "Drinks one serving of the liquid or liquid contents, for recreational purposes.",
+    "zh": "喝上一杯，找点乐子。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkLiquorPlayerDrunk",
+    "field": "strTooltip",
+    "en": "Drinks one serving of the liquid or liquid contents, for either recreational or simply liver-destroying purposes.",
+    "zh": "再喝一杯。也许是为了找乐子，也许只是想跟自己的肝过不去。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkGluttonously",
+    "field": "strTooltip",
+    "en": "Guzzles the liquid or liquid contents.",
+    "zh": "大口猛灌所选液体或容器里的饮料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntibioticPrescDirect",
+    "field": "strTooltip",
+    "en": "Eats one pill.",
+    "zh": "服用一粒药片。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirect",
+    "field": "strTooltip",
+    "en": "Injects medication to boost high-G tolerance for a short time.",
+    "zh": "注射药物，暂时提高对高过载的耐受力。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiHypoVPrescDirect",
+    "field": "strTooltip",
+    "en": "Injects medication to eventually improve hypovolemia symptoms in the body.",
+    "zh": "注射药物，逐渐缓解血容量不足的症状。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiRadPrescDirect",
+    "field": "strTooltip",
+    "en": "Injects medication to reduce radiation present in the body.",
+    "zh": "注射药物，降低体内的辐射水平。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugBoneDensityPrescDirect",
+    "field": "strTooltip",
+    "en": "Injects medication to stave off atrophy, bone brittleness, and other health effects of life in micro-g.",
+    "zh": "注射药物，预防肌肉萎缩、骨质脆化等微重力生活带来的健康问题。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFamily",
+    "field": "strTooltip",
+    "en": "Attempts to improve one's sense of belonging.",
+    "zh": "试着找回归属感。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirect",
+    "field": "strTooltip",
+    "en": "Consumes the item.",
+    "zh": "吃掉这件物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodItem",
+    "field": "strTooltip",
+    "en": "Retrieves a food item from target, if possible.",
+    "zh": "试着从目标中取出一份食物。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy",
+    "field": "strTooltip",
+    "en": "Attempts to find privacy.",
+    "zh": "试着独处一会儿。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2",
+    "field": "strTooltip",
+    "en": "Attempts to find private space.",
+    "zh": "找个可以独处的地方。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSecurity",
+    "field": "strTooltip",
+    "en": "Attempts to calm down to restore a sense of security. Must be sitting and not in physical or social combat.",
+    "zh": "试着平静下来，找回安全感。必须先坐下，并且不能处于肢体冲突或社交交锋中。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimple",
+    "field": "strTooltip",
+    "en": "Attempts to sleep here.",
+    "zh": "尝试在这里睡觉。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateDroneDecoy",
+    "field": "strTooltip",
+    "en": "Activates the 'Rave' to attract nearby drone attention. Once activated, the decoy cannot be deactivated or used later.",
+    "zh": "启动“狂欢”，吸引附近无人机的注意。诱饵一经启动就无法关闭，也不能留到下次使用。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateOxygenCandle",
+    "field": "strTooltip",
+    "en": "Activates chemical reactions that produce slow but steady oxygen, even in vacuum. Once activated, the oxygen candle cannot be deactivated or used later.\nFor faster pressure, use in a small room.",
+    "zh": "启动化学反应，缓慢而稳定地释放氧气，在真空中也能使用。氧烛一经启动就无法关闭，也不能留到下次使用。\n想让气压更快升高，请在小房间里使用。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRouseSleeper",
+    "field": "strTooltip",
+    "en": "Tries to rouse target from sleep.\nDoes not work if target is knocked out rather than just asleep.",
+    "zh": "试着叫醒熟睡的目标。\n如果对方已经昏迷，这招就不管用了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SocialCombat",
+    "field": "strTooltip",
+    "en": "Brings up the social interface.",
+    "zh": "打开社交界面。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Strip",
+    "field": "strTooltip",
+    "en": "Removes worn and carried items from a nonresponsive target.",
+    "zh": "从失去反应的目标身上取走穿戴和携带的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "StripDeny",
+    "field": "strTooltip",
+    "en": "Prevents target from removing our worn and carried items.",
+    "zh": "阻止对方拿走自己穿戴和携带的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobot",
+    "field": "strTooltip",
+    "en": "Salvages a nonresponsive robotics target into component parts.",
+    "zh": "拆解失去反应的机器人，回收其中的零件。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "TASKCourseCorrection",
+    "field": "strTooltip",
+    "en": "Double checks the flight path.",
+    "zh": "再次核对飞行路线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Wander",
+    "field": "strTooltip",
+    "en": "Walk to a random place nearby.",
+    "zh": "随机走到附近某个地方。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DrawCig",
+    "field": "strTooltip",
+    "en": "Slots a cigarette to an empty mouth or hand slot.",
+    "zh": "取出一支香烟，放到空着的嘴部槽或手持槽。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCig",
+    "field": "strTooltip",
+    "en": "Lights an unlit cigarette in a mouth or hand slot.",
+    "zh": "点燃嘴部槽或手持槽中尚未点燃的香烟。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSnuffCig",
+    "field": "strTooltip",
+    "en": "Turns a lit cigarette into a cigarette butt.",
+    "zh": "掐灭点着的香烟，留下烟头。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCig",
+    "field": "strTooltip",
+    "en": "Repeats smoking a lit cigarette in a mouth or hand slot until cancelled or it burns out.",
+    "zh": "持续抽嘴部槽或手持槽中点燃的香烟，直到取消或香烟燃尽。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygiene",
+    "field": "strTooltip",
+    "en": "Improves hygiene by using up item.",
+    "zh": "消耗这件物品，改善个人卫生。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneTeeth",
+    "field": "strTooltip",
+    "en": "Improves hygiene but can only offer benefits every few hours or after eating or smoking.",
+    "zh": "刷牙能改善个人卫生。每隔几小时，或在进食、吸烟后，才能再次获得效果。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneWater",
+    "field": "strTooltip",
+    "en": "Improves hygiene by using up water.",
+    "zh": "消耗一些水，改善个人卫生。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHire",
+    "field": "strTitle",
+    "en": "Hire (debug)",
+    "zh": "雇用（调试）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHire",
+    "field": "strTooltip",
+    "en": "Begins hiring negotiations.",
+    "zh": "开始商谈雇用条件。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHireFire",
+    "field": "strTitle",
+    "en": "Fire (debug)",
+    "zh": "解雇（调试）"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHireFire",
+    "field": "strTooltip",
+    "en": "Ends target's employment on this crew.",
+    "zh": "将此人从船员队伍中解雇。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DEBUGAskSkills",
+    "field": "strTitle",
+    "en": "Ask About Skills.",
+    "zh": "询问技能。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DEBUGAskSkills",
+    "field": "strTooltip",
+    "en": "Invites target to reveal all of their skills.",
+    "zh": "请对方展示自己掌握的全部技能。"
+  }
+]

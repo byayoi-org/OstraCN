@@ -1,0 +1,5329 @@
+[
+  {
+    "file": "condowners/condowners.json",
+    "id": "AABarTechnoLowPass",
+    "field": "strNameShort",
+    "en": "Sink",
+    "zh": "洗手池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Regolith",
+    "field": "strNameShort",
+    "en": "Regolith",
+    "zh": "岩屑"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "RegolithVoid",
+    "field": "strNameShort",
+    "en": "Void",
+    "zh": "真空"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Crew01",
+    "field": "strNameShort",
+    "en": "Person",
+    "zh": "人员"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Robot01",
+    "field": "strNameShort",
+    "en": "Robot",
+    "zh": "机器人"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyfootLA",
+    "field": "strNameShort",
+    "en": "L Foot",
+    "zh": "左脚"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyfootRA",
+    "field": "strNameShort",
+    "en": "R Foot",
+    "zh": "右脚"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyhandLA",
+    "field": "strNameShort",
+    "en": "L Hand",
+    "zh": "左手"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyRobothandR",
+    "field": "strNameShort",
+    "en": "R Hand",
+    "zh": "右手"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmLowerLA",
+    "field": "strNameShort",
+    "en": "Lower L Arm",
+    "zh": "左前臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmLowerRA",
+    "field": "strNameShort",
+    "en": "Lower R Arm",
+    "zh": "右前臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmUpperLA",
+    "field": "strNameShort",
+    "en": "Upper L Arm",
+    "zh": "左上臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmUpperRA",
+    "field": "strNameShort",
+    "en": "Upper R Arm",
+    "zh": "右上臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegLowerLA",
+    "field": "strNameShort",
+    "en": "Lower L Leg",
+    "zh": "左小腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegLowerRA",
+    "field": "strNameShort",
+    "en": "Lower R Leg",
+    "zh": "右小腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegUpperLA",
+    "field": "strNameShort",
+    "en": "Upper L Leg",
+    "zh": "左大腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "RobotBodyMovementUnit",
+    "field": "strNameShort",
+    "en": "Robot Legs",
+    "zh": "机械腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegUpperRA",
+    "field": "strNameShort",
+    "en": "Upper R Leg",
+    "zh": "右大腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAeroParts3x301",
+    "field": "strNameShort",
+    "en": "Stabilizer",
+    "zh": "稳定器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAICargo01",
+    "field": "strNameShort",
+    "en": "AI Cargo",
+    "zh": "AI 货物"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiGravPen01",
+    "field": "strNameShort",
+    "en": "Gravusine Pen",
+    "zh": "Gravusine 注射笔"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiHypoVPen01",
+    "field": "strNameShort",
+    "en": "AntiHypo-V Pen",
+    "zh": "抗低血容量注射笔"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiRadPen01",
+    "field": "strNameShort",
+    "en": "AntiRad Pen",
+    "zh": "抗辐射注射笔"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01",
+    "field": "strNameShort",
+    "en": "Arcade: Breakout 2K79",
+    "zh": "街机：突围 2K79"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01Dmg",
+    "field": "strNameShort",
+    "en": "Arcade Game",
+    "zh": "街机游戏"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop01",
+    "field": "strNameShort",
+    "en": "Bartop",
+    "zh": "吧台台面"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop03",
+    "field": "strNameShort",
+    "en": "Bar Corner",
+    "zh": "吧台转角"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookEnvManual01",
+    "field": "strNameShort",
+    "en": "Manual",
+    "zh": "操作手册"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookStudyEngElectronic01",
+    "field": "strNameShort",
+    "en": "Elec. Eng. Textbook",
+    "zh": "电气工程教材"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanister01",
+    "field": "strNameShort",
+    "en": "Canister",
+    "zh": "储气罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimateDmg",
+    "field": "strNameShort",
+    "en": "Cargo Frame",
+    "zh": "货舱框架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoD2O01",
+    "field": "strNameShort",
+    "en": "D2O Cargo",
+    "zh": "重水货物"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoHE301",
+    "field": "strNameShort",
+    "en": "HE3 Cargo",
+    "zh": "氦-3 货物"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoOre01",
+    "field": "strNameShort",
+    "en": "Ore Cargo",
+    "zh": "矿石货物"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoScience01",
+    "field": "strNameShort",
+    "en": "Science Cargo",
+    "zh": "科研货物"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoVolatiles01",
+    "field": "strNameShort",
+    "en": "Volatiles Cargo",
+    "zh": "挥发物货物"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01",
+    "field": "strNameShort",
+    "en": "Cargo Web",
+    "zh": "货网"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair01",
+    "field": "strNameShort",
+    "en": "Stool",
+    "zh": "凳子"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair02",
+    "field": "strNameShort",
+    "en": "Chair",
+    "zh": "椅子"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairStrap01",
+    "field": "strNameShort",
+    "en": "Seat",
+    "zh": "座椅"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCouch01",
+    "field": "strNameShort",
+    "en": "Couch",
+    "zh": "沙发"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCooler01Off",
+    "field": "strNameShort",
+    "en": "Cooler",
+    "zh": "冷却器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate02_PLOT_Ceres_Brain_Case",
+    "field": "strNameShort",
+    "en": "Brain Case",
+    "zh": "脑匣"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDataCard01",
+    "field": "strNameShort",
+    "en": "Data Card",
+    "zh": "数据卡"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPDACart00",
+    "field": "strNameShort",
+    "en": "PDA Cartridge",
+    "zh": "PDA 卡带"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster00",
+    "field": "strNameShort",
+    "en": "Poster",
+    "zh": "海报"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01",
+    "field": "strNameShort",
+    "en": "Permit",
+    "zh": "许可证"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentWhodunnit01",
+    "field": "strNameShort",
+    "en": "Case File",
+    "zh": "案卷"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocument01_PLOT_Ceres_Ben_Notebook",
+    "field": "strNameShort",
+    "en": "Ben's Notes",
+    "zh": "本的笔记"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly01",
+    "field": "strNameShort",
+    "en": "Dolly",
+    "zh": "手推车"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly02",
+    "field": "strNameShort",
+    "en": "Loader Dolly",
+    "zh": "装卸推车"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor02Closed",
+    "field": "strNameShort",
+    "en": "Launch Area",
+    "zh": "出发区"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor03Transit",
+    "field": "strNameShort",
+    "en": "Transit Lift",
+    "zh": "交通梯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor03Transitb",
+    "field": "strNameShort",
+    "en": "Transit Lift (Up)",
+    "zh": "交通梯（上行）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor03TransitExpress",
+    "field": "strNameShort",
+    "en": "Transit Lift X",
+    "zh": "快速交通梯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle01",
+    "field": "strNameShort",
+    "en": "Bottle",
+    "zh": "瓶子"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkFlask01",
+    "field": "strNameShort",
+    "en": "Flask",
+    "zh": "水壶"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkPouch01",
+    "field": "strNameShort",
+    "en": "Pouch",
+    "zh": "小袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDroneDecoy01",
+    "field": "strNameShort",
+    "en": "Decoy",
+    "zh": "诱饵"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDroneDecoy01On",
+    "field": "strNameShort",
+    "en": "Drone Decoy",
+    "zh": "无人机诱饵"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignalBeacon01",
+    "field": "strNameShort",
+    "en": "Beacon",
+    "zh": "信标"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate01",
+    "field": "strNameShort",
+    "en": "Floor",
+    "zh": "地板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate4x401",
+    "field": "strNameShort",
+    "en": "Turbine",
+    "zh": "涡轮机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelAirlock01",
+    "field": "strNameShort",
+    "en": "Sign",
+    "zh": "标牌"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelBloom",
+    "field": "strNameShort",
+    "en": "Emblem",
+    "zh": "徽记"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherAcceptableAlgae",
+    "field": "strNameShort",
+    "en": "Trenchers",
+    "zh": "Trenchers 口粮"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot01",
+    "field": "strNameShort",
+    "en": "Vendor Food",
+    "zh": "摊贩食品"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01OnWheel",
+    "field": "strNameShort",
+    "en": "Heavy Lift Rotor Blade",
+    "zh": "重型升力旋翼叶片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01On",
+    "field": "strNameShort",
+    "en": "Heavy Lift Rotor",
+    "zh": "重型升力旋翼"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01",
+    "field": "strNameShort",
+    "en": "Jukebox",
+    "zh": "点唱机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskComms01",
+    "field": "strNameShort",
+    "en": "Kiosk",
+    "zh": "自助终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskEmbassy01VENC",
+    "field": "strNameShort",
+    "en": "Kiosk: VENC Embassy",
+    "zh": "VENC 大使馆终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFurnishings01",
+    "field": "strNameShort",
+    "en": "Kiosk: Furnishings",
+    "zh": "家具终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGFoodCart01",
+    "field": "strNameShort",
+    "en": "Xinhua Cart",
+    "zh": "新华餐车"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGFoodCart02",
+    "field": "strNameShort",
+    "en": "Suya Cart",
+    "zh": "苏亚烤肉车"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskResBroker01VENC",
+    "field": "strNameShort",
+    "en": "Kiosk: Real Estate",
+    "zh": "房产终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies03",
+    "field": "strNameShort",
+    "en": "Kiosk: Licensed",
+    "zh": "特许经营终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskGovt01",
+    "field": "strNameShort",
+    "en": "Kiosk: Faction",
+    "zh": "阵营终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskTransit01",
+    "field": "strNameShort",
+    "en": "Transit",
+    "zh": "交通"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskRacingVenus",
+    "field": "strNameShort",
+    "en": "Kiosk: Racing",
+    "zh": "竞速终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLeggings01",
+    "field": "strNameShort",
+    "en": "Leggings",
+    "zh": "紧身裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1White",
+    "field": "strNameShort",
+    "en": "Light",
+    "zh": "灯具"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmComponentMotor01",
+    "field": "strNameShort",
+    "en": "Motor",
+    "zh": "电机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOssifexPen01",
+    "field": "strNameShort",
+    "en": "Ossifex Pen",
+    "zh": "Ossifex 注射笔"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPants01",
+    "field": "strNameShort",
+    "en": "Jeans",
+    "zh": "牛仔裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPantsCargo01",
+    "field": "strNameShort",
+    "en": "Pants",
+    "zh": "长裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsScreen01",
+    "field": "strNameShort",
+    "en": "Screen",
+    "zh": "屏幕"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillAntibiotic01",
+    "field": "strNameShort",
+    "en": "Pill",
+    "zh": "药片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle01",
+    "field": "strNameShort",
+    "en": "Pill Bottle",
+    "zh": "药瓶"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter01",
+    "field": "strNameShort",
+    "en": "Planter",
+    "zh": "花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x101",
+    "field": "strNameShort",
+    "en": "Rack",
+    "zh": "置物架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01",
+    "field": "strNameShort",
+    "en": "Bay",
+    "zh": "储物区"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin1x101",
+    "field": "strNameShort",
+    "en": "Bin",
+    "zh": "储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101_Titan",
+    "field": "strNameShort",
+    "en": "Depot",
+    "zh": "仓库"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01Off",
+    "field": "strNameShort",
+    "en": "Intake",
+    "zh": "进气口"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTG01",
+    "field": "strNameShort",
+    "en": "RTG",
+    "zh": "放射性同位素温差发电机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapClothClean",
+    "field": "strNameShort",
+    "en": "Cloth",
+    "zh": "布料"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapTrash",
+    "field": "strNameShort",
+    "en": "Trash",
+    "zh": "垃圾"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSecretCompartment01",
+    "field": "strNameShort",
+    "en": "Secret Compartment",
+    "zh": "暗格"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShirt01",
+    "field": "strNameShort",
+    "en": "Shirt",
+    "zh": "衬衫"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShirtHoodie01",
+    "field": "strNameShort",
+    "en": "Hoodie",
+    "zh": "连帽衫"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShoe01L",
+    "field": "strNameShort",
+    "en": "Shoe L",
+    "zh": "左鞋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShoe01R",
+    "field": "strNameShort",
+    "en": "Shoe R",
+    "zh": "右鞋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStabilizerActive01Dmg",
+    "field": "strNameShort",
+    "en": "Active Stabilizer",
+    "zh": "主动稳定器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch01On",
+    "field": "strNameShort",
+    "en": "Switch",
+    "zh": "开关"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTable01",
+    "field": "strNameShort",
+    "en": "Table",
+    "zh": "桌子"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTerminal01",
+    "field": "strNameShort",
+    "en": "Terminal",
+    "zh": "终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToilet01",
+    "field": "strNameShort",
+    "en": "Toilet",
+    "zh": "马桶"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTablet01",
+    "field": "strNameShort",
+    "en": "Tablet",
+    "zh": "平板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWorkLamp01",
+    "field": "strNameShort",
+    "en": "Lamp",
+    "zh": "灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToothbrush01",
+    "field": "strNameShort",
+    "en": "Toothbrush",
+    "zh": "牙刷"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01",
+    "field": "strNameShort",
+    "en": "Tow Brace",
+    "zh": "拖曳支架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToyDinosaur01",
+    "field": "strNameShort",
+    "en": "Toy",
+    "zh": "玩具"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01",
+    "field": "strNameShort",
+    "en": "Strength Trainer",
+    "zh": "力量训练器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01",
+    "field": "strNameShort",
+    "en": "Treadmill",
+    "zh": "跑步机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTShirt01",
+    "field": "strNameShort",
+    "en": "T-Shirt",
+    "zh": "短袖衫"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTV01",
+    "field": "strNameShort",
+    "en": "TV",
+    "zh": "电视"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmUbiqWISPNode01",
+    "field": "strNameShort",
+    "en": "WISP Node",
+    "zh": "WISP 节点"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVendingMachineCoffee",
+    "field": "strNameShort",
+    "en": "Coffee Machine",
+    "zh": "咖啡机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWall1x1",
+    "field": "strNameShort",
+    "en": "Wall",
+    "zh": "舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x1",
+    "field": "strNameShort",
+    "en": "Aero Wall",
+    "zh": "流线型舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x2Slant",
+    "field": "strNameShort",
+    "en": "Slant Aero Wall",
+    "zh": "流线型斜舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallThin1x1",
+    "field": "strNameShort",
+    "en": "Frame",
+    "zh": "框架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1",
+    "field": "strNameShort",
+    "en": "Window",
+    "zh": "舷窗"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidBlood",
+    "field": "strNameShort",
+    "en": "Blood",
+    "zh": "血液"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidCoffee",
+    "field": "strNameShort",
+    "en": "Coffee",
+    "zh": "咖啡"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidRiceWine",
+    "field": "strNameShort",
+    "en": "Rice Wine",
+    "zh": "米酒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidVodka",
+    "field": "strNameShort",
+    "en": "Vodka",
+    "zh": "伏特加"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidWater",
+    "field": "strNameShort",
+    "en": "Water",
+    "zh": "水"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit01",
+    "field": "strNameShort",
+    "en": "Coat",
+    "zh": "外套"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit02",
+    "field": "strNameShort",
+    "en": "Coveralls",
+    "zh": "连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketClipPoint01",
+    "field": "strNameShort",
+    "en": "Clip Point",
+    "zh": "挂扣点"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketBreast01",
+    "field": "strNameShort",
+    "en": "Pocket",
+    "zh": "口袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketPDACarts01",
+    "field": "strNameShort",
+    "en": "PDA Carts",
+    "zh": "PDA 卡带"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketCargo01",
+    "field": "strNameShort",
+    "en": "Cargo Pocket",
+    "zh": "工装口袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketHoodie01",
+    "field": "strNameShort",
+    "en": "Hoodie Pocket",
+    "zh": "连帽衫口袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ReservedTerminalOKLGPortAuthority",
+    "field": "strNameShort",
+    "en": "P.A. Terminal",
+    "zh": "公共广播终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ReservedStationFlotillaOrganizer",
+    "field": "strNameShort",
+    "en": "Organizer Planter",
+    "zh": "收纳花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ReservedStationFlotillaBroker",
+    "field": "strNameShort",
+    "en": "Broker Station",
+    "zh": "经纪人工作站"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Compartment",
+    "field": "strNameShort",
+    "en": "Compartment",
+    "zh": "舱室"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SysExplosionFusion",
+    "field": "strNameShort",
+    "en": "Explosion",
+    "zh": "爆炸"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SysORG",
+    "field": "strNameShort",
+    "en": "Organization",
+    "zh": "组织"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "TIL",
+    "field": "strNameShort",
+    "en": "Tile",
+    "zh": "地块"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Robot01",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Weaver\" Light Construction Drone",
+    "zh": "贝达特“织工”轻型工程无人机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Robot02",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Enforcer\" Heavy Security & Construction Drone",
+    "zh": "贝达特“执法者”重型安保工程无人机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyfootLA",
+    "field": "strNameFriendly",
+    "en": "Left Foot",
+    "zh": "左脚"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyfootRA",
+    "field": "strNameFriendly",
+    "en": "Right Foot",
+    "zh": "右脚"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyhandLA",
+    "field": "strNameFriendly",
+    "en": "Left Hand",
+    "zh": "左手"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyRobothandR",
+    "field": "strNameFriendly",
+    "en": "Right Hand",
+    "zh": "右手"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmLowerLA",
+    "field": "strNameFriendly",
+    "en": "Lower Left Arm",
+    "zh": "左前臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmLowerRA",
+    "field": "strNameFriendly",
+    "en": "Lower Right Arm",
+    "zh": "右前臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmUpperLA",
+    "field": "strNameFriendly",
+    "en": "Upper Left Arm",
+    "zh": "左上臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmUpperRA",
+    "field": "strNameFriendly",
+    "en": "Upper Right Arm",
+    "zh": "右上臂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegLowerLA",
+    "field": "strNameFriendly",
+    "en": "Lower Left Leg",
+    "zh": "左小腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegLowerRA",
+    "field": "strNameFriendly",
+    "en": "Lower Right Leg",
+    "zh": "右小腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegUpperLA",
+    "field": "strNameFriendly",
+    "en": "Upper Left Leg",
+    "zh": "左大腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "RobotBodyMovementUnit",
+    "field": "strNameFriendly",
+    "en": "Robot Movement Unit",
+    "zh": "机器人移动单元"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegUpperRA",
+    "field": "strNameFriendly",
+    "en": "Upper Right Leg",
+    "zh": "右大腿"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAeroParts3x301",
+    "field": "strNameFriendly",
+    "en": "Hull Stabilizer",
+    "zh": "船体稳定器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAeroParts3x301Loose",
+    "field": "strNameFriendly",
+    "en": "Hull Stabilizer (Loose)",
+    "zh": "船体稳定器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAICargo01Loose",
+    "field": "strNameFriendly",
+    "en": "AI Cargo (Loose)",
+    "zh": "AI 货物（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAICargo01LooseDmg",
+    "field": "strNameFriendly",
+    "en": "AI Cargo (Loose, Damaged)",
+    "zh": "AI 货物（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAICargo01Off",
+    "field": "strNameFriendly",
+    "en": "AI Cargo (Off)",
+    "zh": "AI 货物（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAICargo01Dmg02",
+    "field": "strNameFriendly",
+    "en": "AI Cargo (Damaged)",
+    "zh": "AI 货物（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAICargo01OffLoose",
+    "field": "strNameFriendly",
+    "en": "AI Cargo (Off, Loose)",
+    "zh": "AI 货物（关闭、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02Dmg",
+    "field": "strNameFriendly",
+    "en": "Air Pump (Damaged)",
+    "zh": "气泵（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Air Pump (Damaged, Loose)",
+    "zh": "气泵（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02Off",
+    "field": "strNameFriendly",
+    "en": "Air Pump (Off)",
+    "zh": "气泵（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02OffLoose",
+    "field": "strNameFriendly",
+    "en": "Air Pump (Loose)",
+    "zh": "气泵（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02OnG",
+    "field": "strNameFriendly",
+    "en": "Air Pump",
+    "zh": "气泵"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2Off",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm (Off)",
+    "zh": "二氧化碳压力报警器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2OffLoose",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm (Loose)",
+    "zh": "二氧化碳压力报警器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2Dmg",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm (Damaged)",
+    "zh": "二氧化碳压力报警器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2DmgLoose",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm (Damaged, Loose)",
+    "zh": "二氧化碳压力报警器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2OnG",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm",
+    "zh": "二氧化碳压力报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2OnY",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm (Warning)",
+    "zh": "二氧化碳压力报警器（警告）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2OnR",
+    "field": "strNameFriendly",
+    "en": "CO2 Pressure Alarm (Alert)",
+    "zh": "二氧化碳压力报警器（报警）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsOff",
+    "field": "strNameFriendly",
+    "en": "Contaminants Pressure Alarm (Off)",
+    "zh": "污染物分压报警器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsOffLoose",
+    "field": "strNameFriendly",
+    "en": "Contaminants Pressure Alarm (Loose)",
+    "zh": "污染物分压报警器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsDmg",
+    "field": "strNameFriendly",
+    "en": "Contaminants Pressure Alarm (Damaged)",
+    "zh": "污染物分压报警器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Contaminants Pressure Alarm (Damaged, Loose)",
+    "zh": "污染物分压报警器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsOnG",
+    "field": "strNameFriendly",
+    "en": "Contaminants Pressure Alarm",
+    "zh": "污染物分压报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsOnR",
+    "field": "strNameFriendly",
+    "en": "Contaminants Pressure Alarm (Alert)",
+    "zh": "污染物分压报警器（报警）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2Off",
+    "field": "strNameFriendly",
+    "en": "N2 Pressure Alarm (Off)",
+    "zh": "氮气压力报警器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2OffLoose",
+    "field": "strNameFriendly",
+    "en": "N2 Pressure Alarm (Loose)",
+    "zh": "氮气压力报警器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2Dmg",
+    "field": "strNameFriendly",
+    "en": "N2 Pressure Alarm (Damaged)",
+    "zh": "氮气压力报警器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2DmgLoose",
+    "field": "strNameFriendly",
+    "en": "N2 Pressure Alarm (Damaged, Loose)",
+    "zh": "氮气压力报警器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2OnG",
+    "field": "strNameFriendly",
+    "en": "N2 Pressure Alarm",
+    "zh": "氮气压力报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2OnR",
+    "field": "strNameFriendly",
+    "en": "N2 Pressure Alarm (Alert)",
+    "zh": "氮气压力报警器（报警）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempOnB",
+    "field": "strNameFriendly",
+    "en": "Thermostat (Too Cold)",
+    "zh": "恒温器（过冷）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempOnR",
+    "field": "strNameFriendly",
+    "en": "Thermostat (Too Warm)",
+    "zh": "恒温器（过热）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01OnG",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna (Active)",
+    "zh": "应答器天线（启用）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01Off",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna (Off)",
+    "zh": "应答器天线（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01Loose",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna (Loose)",
+    "zh": "应答器天线（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01Dmg",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna (Damaged)",
+    "zh": "应答器天线（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna (Damaged, Loose)",
+    "zh": "应答器天线（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna02Off",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna: Hardened (Off)",
+    "zh": "加固型应答器天线（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna02Loose",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna: Hardened (Loose)",
+    "zh": "加固型应答器天线（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna02Dmg",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna: Hardened (Damaged)",
+    "zh": "加固型应答器天线（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna: Hardened (Damaged, Loose)",
+    "zh": "加固型应答器天线（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna02OnG",
+    "field": "strNameFriendly",
+    "en": "XPDR Antenna: Hardened (Active)",
+    "zh": "加固型应答器天线（启用）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiGravPen01",
+    "field": "strNameFriendly",
+    "en": "Anti G-LOC Pen Injector: Gravusine",
+    "zh": "抗过载昏厥注射笔：Gravusine"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiHypoVPen01",
+    "field": "strNameFriendly",
+    "en": "AntiHypo-V Pen Injector: Sanguifil",
+    "zh": "抗低血容量注射笔：Sanguifil"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiRadPen01",
+    "field": "strNameFriendly",
+    "en": "AntiRad Pen Injector: ChymAdd",
+    "zh": "抗辐射注射笔：ChymAdd"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01",
+    "field": "strNameFriendly",
+    "en": "Arcade Cabinet: Breakout 2K79",
+    "zh": "街机：突围 2K79"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01Dmg",
+    "field": "strNameFriendly",
+    "en": "Arcade Gaming Cabinet (Damaged)",
+    "zh": "街机（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01Off",
+    "field": "strNameFriendly",
+    "en": "Arcade Gaming Cabinet (Off)",
+    "zh": "街机（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01Loose",
+    "field": "strNameFriendly",
+    "en": "Arcade Gaming Cabinet (Loose)",
+    "zh": "街机（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Arcade Gaming Cabinet (Damaged Loose)",
+    "zh": "街机（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02Off",
+    "field": "strNameFriendly",
+    "en": "Contaminant AtmoScrubber (Off)",
+    "zh": "污染物净化器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02OffLoose",
+    "field": "strNameFriendly",
+    "en": "Contaminant AtmoScrubber (Loose)",
+    "zh": "污染物净化器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02",
+    "field": "strNameFriendly",
+    "en": "Contaminant AtmoScrubber",
+    "zh": "污染物净化器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02Dmg",
+    "field": "strNameFriendly",
+    "en": "Contaminant AtmoScrubber (Damaged)",
+    "zh": "污染物净化器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Contaminant AtmoScrubber (Loose, Damaged)",
+    "zh": "污染物净化器（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack01",
+    "field": "strNameFriendly",
+    "en": "Backpack: Pearson \"Yukon\"",
+    "zh": "皮尔森“育空”背包"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack02",
+    "field": "strNameFriendly",
+    "en": "Backpack: Black Wing \"KOMPART\"",
+    "zh": "黑翼“KOMPART”背包"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack03",
+    "field": "strNameFriendly",
+    "en": "Tote: Ayotimiwa \"Loyalty\" (Limited Edition)",
+    "zh": "阿尤提米瓦“忠诚”限量版手提袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop01",
+    "field": "strNameFriendly",
+    "en": "Cherry Wood Bartop",
+    "zh": "樱桃木吧台台面"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop02Loose",
+    "field": "strNameFriendly",
+    "en": "Cherry Wood Bartop (Loose)",
+    "zh": "樱桃木吧台台面（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop03",
+    "field": "strNameFriendly",
+    "en": "Cherry Wood Bartop Corner",
+    "zh": "樱桃木吧台转角"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop03Loose",
+    "field": "strNameFriendly",
+    "en": "Cherry Wood Bartop Corner (Loose)",
+    "zh": "樱桃木吧台转角（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDisp01",
+    "field": "strNameFriendly",
+    "en": "Battery: Azul Disposable BB ",
+    "zh": "阿祖尔一次性 BB 电池 "
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01",
+    "field": "strNameFriendly",
+    "en": "Sleeping Bunk",
+    "zh": "卧铺"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01Off",
+    "field": "strNameFriendly",
+    "en": "Sleeping Bunk (Off)",
+    "zh": "卧铺（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01Dmg",
+    "field": "strNameFriendly",
+    "en": "Sleeping Bunk (Damaged)",
+    "zh": "卧铺（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01Loose",
+    "field": "strNameFriendly",
+    "en": "Sleeping Bunk (Loose)",
+    "zh": "卧铺（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Sleeping Bunk (Damaged, Loose)",
+    "zh": "卧铺（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01",
+    "field": "strNameFriendly",
+    "en": "Van Buren \"Infirmaway\" Medical Bed",
+    "zh": "范布伦“Infirmaway”医疗床"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01Off",
+    "field": "strNameFriendly",
+    "en": "Van Buren \"Infirmaway\" Medical Bed (Off)",
+    "zh": "范布伦“Infirmaway”医疗床（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01Dmg",
+    "field": "strNameFriendly",
+    "en": "Van Buren \"Infirmaway\" Medical Bed  (Damaged)",
+    "zh": "范布伦“Infirmaway”医疗床（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01Loose",
+    "field": "strNameFriendly",
+    "en": "Van Buren \"Infirmaway\" Medical Bed  (Loose)",
+    "zh": "范布伦“Infirmaway”医疗床（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Van Buren \"Infirmaway\" Medical Bed (Damaged, Loose)",
+    "zh": "范布伦“Infirmaway”医疗床（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookEnvManual01",
+    "field": "strNameFriendly",
+    "en": "Manual: Environmental",
+    "zh": "环境控制手册"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookFusionManual01",
+    "field": "strNameFriendly",
+    "en": "Manual: Fusion",
+    "zh": "聚变手册"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookPolarisNavManual01",
+    "field": "strNameFriendly",
+    "en": "Flight Manual: Nav Console",
+    "zh": "飞行手册：导航台"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookStudyEngElectronic01",
+    "field": "strNameFriendly",
+    "en": "Textbook: Electrical Engineering",
+    "zh": "电气工程教材"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBoxAntiNausea01",
+    "field": "strNameFriendly",
+    "en": "Box: Van Buren \"Nausaway\" Anti-Nausea Pills",
+    "zh": "范布伦“Nausaway”止吐片（盒装）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanister01",
+    "field": "strNameFriendly",
+    "en": "Gas Canister",
+    "zh": "储气罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanister01Dmg",
+    "field": "strNameFriendly",
+    "en": "Gas Canister (Damaged)",
+    "zh": "储气罐（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanister01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "01 Canister (Damaged, Loose)",
+    "zh": "01 型储气罐（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanister01Loose",
+    "field": "strNameFriendly",
+    "en": "01 Canister (Loose)",
+    "zh": "01 型储气罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLHe02",
+    "field": "strNameFriendly",
+    "en": "Liq. He Tank",
+    "zh": "液氦罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLHe02Loose",
+    "field": "strNameFriendly",
+    "en": "Liq. He Tank (Loose)",
+    "zh": "液氦罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimate",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Climate-controlled",
+    "zh": "温控货舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimateLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Climate-Controlled (Loose)",
+    "zh": "温控货舱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimateDmg",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod Frame: Climate-Controlled (Damaged)",
+    "zh": "温控货舱框架（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimateDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod Frame: Climate-Controlled (Damaged, Loose)",
+    "zh": "温控货舱框架（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRad",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Radiation-shielded",
+    "zh": "防辐射货舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRadLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Radiation-shielded (Loose)",
+    "zh": "防辐射货舱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRadDmg",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Radiation-shielded (Damaged)",
+    "zh": "防辐射货舱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRadDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Radiation-shielded (Damaged, Loose)",
+    "zh": "防辐射货舱（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpec",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Specialty",
+    "zh": "专用货舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpecLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Specialty (Loose)",
+    "zh": "专用货舱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpecDmg",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Specialty (Damaged)",
+    "zh": "专用货舱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpecDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod: Specialty (Damaged, Loose)",
+    "zh": "专用货舱（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoVolatiles01",
+    "field": "strNameFriendly",
+    "en": "Volatiles Canister",
+    "zh": "挥发物储罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01Loose",
+    "field": "strNameFriendly",
+    "en": "Cargo Web (Loose)",
+    "zh": "货网（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01Dmg",
+    "field": "strNameFriendly",
+    "en": "Cargo Web (Damaged)",
+    "zh": "货网（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Web (Loose, Damaged)",
+    "zh": "货网（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair01",
+    "field": "strNameFriendly",
+    "en": "Spacer Stool",
+    "zh": "太空凳"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair01Loose",
+    "field": "strNameFriendly",
+    "en": "Spacer Stool (Loose)",
+    "zh": "太空凳（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair01Dmg",
+    "field": "strNameFriendly",
+    "en": "Spacer Stool (Damaged)",
+    "zh": "太空凳（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Spacer Stool (Damaged, Loose)",
+    "zh": "太空凳（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair02Loose",
+    "field": "strNameFriendly",
+    "en": "Chair (Loose)",
+    "zh": "椅子（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair02Dmg",
+    "field": "strNameFriendly",
+    "en": "Chair (Damaged)",
+    "zh": "椅子（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Chair (Damaged Loose)",
+    "zh": "椅子（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairCube01b",
+    "field": "strNameFriendly",
+    "en": "Seat: Testudo \"Concourse Series 1-B\"",
+    "zh": "特斯图多“候机厅 1-B 系列”座椅"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairCube01bLoose",
+    "field": "strNameFriendly",
+    "en": "Seat: Testudo \"Concourse Series 1-B\" (Loose)",
+    "zh": "特斯图多“候机厅 1-B 系列”座椅（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairCube01bDmg",
+    "field": "strNameFriendly",
+    "en": "Seat: Testudo \"Concourse Series 1-B\" (Damaged)",
+    "zh": "特斯图多“候机厅 1-B 系列”座椅（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairCube01bDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Seat: Testudo \"Concourse Series 1-B\" (Damaged Loose)",
+    "zh": "特斯图多“候机厅 1-B 系列”座椅（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairStrap01",
+    "field": "strNameFriendly",
+    "en": "Passenger Seat",
+    "zh": "乘客座椅"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairStrap01Off",
+    "field": "strNameFriendly",
+    "en": "Passenger Seat (Off)",
+    "zh": "乘客座椅（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairStrap01Dmg",
+    "field": "strNameFriendly",
+    "en": "Passenger Seat (Damaged)",
+    "zh": "乘客座椅（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairStrap01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Passenger Seat (Damaged, Loose)",
+    "zh": "乘客座椅（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTACO2",
+    "field": "strNameFriendly",
+    "en": "CO2 Canister",
+    "zh": "二氧化碳罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTACO2Dmg",
+    "field": "strNameFriendly",
+    "en": "CO2 Canister (Damaged)",
+    "zh": "二氧化碳罐（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTACO2DmgLoose",
+    "field": "strNameFriendly",
+    "en": "CO2 Canister (Damaged, Loose)",
+    "zh": "二氧化碳罐（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTACO2Loose",
+    "field": "strNameFriendly",
+    "en": "CO2 Canister (Loose)",
+    "zh": "二氧化碳罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAN2",
+    "field": "strNameFriendly",
+    "en": "N2 Canister",
+    "zh": "氮气筒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAN2Dmg",
+    "field": "strNameFriendly",
+    "en": "N2 Canister (Damaged)",
+    "zh": "氮气筒（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAN2DmgLoose",
+    "field": "strNameFriendly",
+    "en": "N2 Canister (Damaged, Loose)",
+    "zh": "氮气筒（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAN2Loose",
+    "field": "strNameFriendly",
+    "en": "N2 Canister (Loose)",
+    "zh": "氮气筒（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCooler01Off",
+    "field": "strNameFriendly",
+    "en": "Cooler (Off)",
+    "zh": "冷却器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCooler01OffLoose",
+    "field": "strNameFriendly",
+    "en": "Cooler (Off, Loose)",
+    "zh": "冷却器（关闭、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCooler01Dmg",
+    "field": "strNameFriendly",
+    "en": "Cooler (Damaged)",
+    "zh": "冷却器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCooler01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Cooler (Loose, Damaged)",
+    "zh": "冷却器（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate01",
+    "field": "strNameFriendly",
+    "en": "Rakow Smart Crate",
+    "zh": "拉科夫智能储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate01Lock",
+    "field": "strNameFriendly",
+    "en": "Rakow Smart Crate (Locked)",
+    "zh": "拉科夫智能储物箱（锁定）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate02_PLOT_Ceres_Brain_Case",
+    "field": "strNameFriendly",
+    "en": "Renbao Cerebrum Armature",
+    "zh": "仁宝大脑支架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDataCard01",
+    "field": "strNameFriendly",
+    "en": "Renbao R014 Data Card",
+    "zh": "仁宝 R014 数据卡"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPDACart00",
+    "field": "strNameFriendly",
+    "en": "Renbao Blank Cartridge",
+    "zh": "仁宝空白卡带"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHackingDataCard01",
+    "field": "strNameFriendly",
+    "en": "Hacking Data Card",
+    "zh": "入侵数据卡"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster00",
+    "field": "strNameFriendly",
+    "en": "Poster: New Earth Ostracon",
+    "zh": "海报：新地球陶片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster00Loose",
+    "field": "strNameFriendly",
+    "en": "Poster: New Earth Ostracon (Loose)",
+    "zh": "海报：新地球陶片（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster01",
+    "field": "strNameFriendly",
+    "en": "Poster: Grande Prêmio do Encantado",
+    "zh": "海报：恩坎塔多大奖赛"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster01Loose",
+    "field": "strNameFriendly",
+    "en": "Poster: Grande Prêmio do Encantado (Loose)",
+    "zh": "海报：恩坎塔多大奖赛（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys03Closed",
+    "field": "strNameFriendly",
+    "en": "Secondary Exterior Airlock (Closed)",
+    "zh": "次外气闸舱（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys03Open",
+    "field": "strNameFriendly",
+    "en": "Secondary Exterior Airlock (Opened)",
+    "zh": "次外气闸舱（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys03ClosedLoose",
+    "field": "strNameFriendly",
+    "en": "Secondary Exterior Airlock (Loose)",
+    "zh": "次外气闸舱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys03ClosedDmg",
+    "field": "strNameFriendly",
+    "en": "Secondary Exterior Airlock (Damaged)",
+    "zh": "次外气闸舱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys03ClosedDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Secondary Exterior Airlock (Damaged, Loose)",
+    "zh": "次外气闸舱（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys02Closed",
+    "field": "strNameFriendly",
+    "en": "Primary Exterior Airlock (Closed)",
+    "zh": "主外气闸舱（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys02Open",
+    "field": "strNameFriendly",
+    "en": "Primary Exterior Airlock (Opened)",
+    "zh": "主外气闸舱（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentOgiso01",
+    "field": "strNameFriendly",
+    "en": "Poster: Work Safety",
+    "zh": "海报：作业安全"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentOgiso01Loose",
+    "field": "strNameFriendly",
+    "en": "Poster: Work Safety (Loose)",
+    "zh": "海报：作业安全（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01",
+    "field": "strNameFriendly",
+    "en": "Permit: Yellow Ayotimiwa Salvage Permit",
+    "zh": "阿尤提米瓦黄色回收许可"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01b",
+    "field": "strNameFriendly",
+    "en": "Permit: Red Ayotimiwa Salvage Permit",
+    "zh": "阿尤提米瓦红色回收许可"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01c",
+    "field": "strNameFriendly",
+    "en": "Permit: Blue Ayotimiwa Salvage Permit",
+    "zh": "阿尤提米瓦蓝色回收许可"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01d",
+    "field": "strNameFriendly",
+    "en": "Permit: Silver Ayotimiwa Salvage Permit",
+    "zh": "阿尤提米瓦银色回收许可"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01e",
+    "field": "strNameFriendly",
+    "en": "Permit: Black Ayotimiwa Salvage Permit",
+    "zh": "阿尤提米瓦黑色回收许可"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentWhodunnit01",
+    "field": "strNameFriendly",
+    "en": "Case File: Death Investigation",
+    "zh": "案卷：死因调查"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocument01_PLOT_Ceres_Ben_Notebook",
+    "field": "strNameFriendly",
+    "en": "Ben Choong's Notebook",
+    "zh": "本·钟的笔记本"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly01",
+    "field": "strNameFriendly",
+    "en": "Testudo \"SuperHandy\" Equipment Truck",
+    "zh": "特斯图多“SuperHandy”设备推车"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly01Dmg",
+    "field": "strNameFriendly",
+    "en": "Testudo \"SuperHandy\" Equipment Truck (Damaged)",
+    "zh": "特斯图多“SuperHandy”设备推车（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly02",
+    "field": "strNameFriendly",
+    "en": "Testudo \"HyperHandy\" Equipment Truck",
+    "zh": "特斯图多“HyperHandy”设备推车"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly02Dmg",
+    "field": "strNameFriendly",
+    "en": "Testudo \"HyperHandy\" Equipment Truck (Damaged)",
+    "zh": "特斯图多“HyperHandy”设备推车（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01Closed",
+    "field": "strNameFriendly",
+    "en": "Door (Closed, Off)",
+    "zh": "舱门（关闭、断电）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01ClosedLocked",
+    "field": "strNameFriendly",
+    "en": "Door (Closed, Off, Locked)",
+    "zh": "舱门（关闭、断电、锁定）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01ClosedOn",
+    "field": "strNameFriendly",
+    "en": "Door (Closed)",
+    "zh": "舱门（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01ClosedOnLocked",
+    "field": "strNameFriendly",
+    "en": "Door (Closed, Locked)",
+    "zh": "舱门（关闭、锁定）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01ClosedLoose",
+    "field": "strNameFriendly",
+    "en": "Door (Closed, Loose)",
+    "zh": "舱门（关闭、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01Open",
+    "field": "strNameFriendly",
+    "en": "Door (Opened, Off)",
+    "zh": "舱门（开启、断电）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01OpenLocked",
+    "field": "strNameFriendly",
+    "en": "Door (Opened, Locked, Off)",
+    "zh": "舱门（开启、锁定、断电）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01OpenOn",
+    "field": "strNameFriendly",
+    "en": "Door (Opened)",
+    "zh": "舱门（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01OpenOnLocked",
+    "field": "strNameFriendly",
+    "en": "Door (Opened, Locked)",
+    "zh": "舱门（开启、锁定）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01ClosedDmg",
+    "field": "strNameFriendly",
+    "en": "Door (Closed, Damaged)",
+    "zh": "舱门（关闭、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor03Transit",
+    "field": "strNameFriendly",
+    "en": "Transit Lift (Down)",
+    "zh": "交通梯（下行）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor03TransitExpress",
+    "field": "strNameFriendly",
+    "en": "Transit Lift (Express)",
+    "zh": "交通梯（直达）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor03TransitExpressDmg",
+    "field": "strNameFriendly",
+    "en": "Transit Lift (Express, Damaged)",
+    "zh": "交通梯（直达、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle01",
+    "field": "strNameFriendly",
+    "en": "Bottle of \"Bismertnaya\" Vodka",
+    "zh": "瓶装“不朽”伏特加"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle01Dmg",
+    "field": "strNameFriendly",
+    "en": "Broken Bottle",
+    "zh": "碎酒瓶"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle02",
+    "field": "strNameFriendly",
+    "en": "Bottle of \"Label 99\" Rice Wine",
+    "zh": "瓶装“99 号”米酒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkFlask01",
+    "field": "strNameFriendly",
+    "en": "Flask (4L)",
+    "zh": "水壶（4 L）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkFlask02",
+    "field": "strNameFriendly",
+    "en": "Flask (8L)",
+    "zh": "水壶（8 L）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkPouch01",
+    "field": "strNameFriendly",
+    "en": "Drink Pouch",
+    "zh": "饮料袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDroneDecoy01",
+    "field": "strNameFriendly",
+    "en": "'Rave' Drone Decoy",
+    "zh": "“狂欢”无人机诱饵"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDroneDecoy01On",
+    "field": "strNameFriendly",
+    "en": "'Rave' Drone Decoy (Active)",
+    "zh": "“狂欢”无人机诱饵（启用）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignalBeacon01",
+    "field": "strNameFriendly",
+    "en": "ASC \"SB-03a\" Microsatellite Beacon",
+    "zh": "ASC“SB-03a”微型卫星信标"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignalBeacon01Dmg",
+    "field": "strNameFriendly",
+    "en": "ASC \"SB-03a\" Microsatellite Beacon (Damaged)",
+    "zh": "ASC“SB-03a”微型卫星信标（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignalBeacon01Loose",
+    "field": "strNameFriendly",
+    "en": "ASC \"SB-03a\" Microsatellite Beacon (Loose)",
+    "zh": "ASC“SB-03a”微型卫星信标（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignalBeacon01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "ASC \"SB-03a\" Microsatellite Beacon (Damaged, Loose)",
+    "zh": "ASC“SB-03a”微型卫星信标（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate01Loose",
+    "field": "strNameFriendly",
+    "en": "Floor (Loose)",
+    "zh": "地板（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate01Dmg",
+    "field": "strNameFriendly",
+    "en": "Floor (Damaged)",
+    "zh": "地板（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate01Patch",
+    "field": "strNameFriendly",
+    "en": "Floor (Patched)",
+    "zh": "地板（已修补）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate02",
+    "field": "strNameFriendly",
+    "en": "Polished Regolith Floor",
+    "zh": "抛光岩屑地板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate03",
+    "field": "strNameFriendly",
+    "en": "Tile Floor",
+    "zh": "瓷砖地板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate4x401",
+    "field": "strNameFriendly",
+    "en": "Turbine Lifter",
+    "zh": "涡轮升力装置"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorGrate4x401Loose",
+    "field": "strNameFriendly",
+    "en": "Turbine Lifter (Loose)",
+    "zh": "涡轮升力装置（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelAirlock01",
+    "field": "strNameFriendly",
+    "en": "Sign: \"Airlock\"",
+    "zh": "标牌：气闸舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelArrow01",
+    "field": "strNameFriendly",
+    "en": "Sign: Arrow",
+    "zh": "箭头标牌"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelLoading",
+    "field": "strNameFriendly",
+    "en": "Sign: \"Loading\"",
+    "zh": "标牌：装卸区"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelDormInstall",
+    "field": "strNameFriendly",
+    "en": "Sign: \"Install Conduit Here\"",
+    "zh": "标牌：在此安装电缆"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelBloom",
+    "field": "strNameFriendly",
+    "en": "Emblem: Bloom",
+    "zh": "徽记：绽放"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelDynastyCoin",
+    "field": "strNameFriendly",
+    "en": "Emblem: Dynasty Coin",
+    "zh": "徽记：王朝钱币"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelEagle",
+    "field": "strNameFriendly",
+    "en": "Emblem: Eagle",
+    "zh": "徽记：雄鹰"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelEagleLarge",
+    "field": "strNameFriendly",
+    "en": "Emblem: Eagle Large",
+    "zh": "大型雄鹰徽记"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFloorLabelStarsAndStripes",
+    "field": "strNameFriendly",
+    "en": "Emblem: Stars And Stripes",
+    "zh": "徽记：星条旗"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01Off",
+    "field": "strNameFriendly",
+    "en": "Transponder/IFF (Off): Polaris \"VDX-01\"",
+    "zh": "北极星“VDX-01”敌我识别应答器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01Loose",
+    "field": "strNameFriendly",
+    "en": "Transponder/IFF (Loose): Polaris \"VDX-01\"",
+    "zh": "北极星“VDX-01”敌我识别应答器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01Dmg",
+    "field": "strNameFriendly",
+    "en": "Transponder/IFF (Damaged): Polaris \"VDX-01\"",
+    "zh": "北极星“VDX-01”敌我识别应答器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Transponder/IFF (Damaged, Loose): Polaris \"VDX-01\"",
+    "zh": "北极星“VDX-01”敌我识别应答器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01OnR",
+    "field": "strNameFriendly",
+    "en": "Transponder/IFF: Polaris \"VDX-01\"",
+    "zh": "北极星“VDX-01”敌我识别应答器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherAcceptableAlgae",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Acceptable Algae",
+    "zh": "Trenchers 口粮：还算能吃的藻类"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherChipotlePorkCheeseSpread",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Chipotle Pork with Cheese Spread",
+    "zh": "Trenchers 口粮：烟熏辣椒猪肉配奶酪酱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherKungPaoChicken",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Kung Pao Chicken",
+    "zh": "Trenchers 口粮：宫保鸡丁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherMysteryMeatInSurpriseSauce",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Mystery Meat in Surprise Sauce",
+    "zh": "Trenchers 口粮：惊喜酱汁神秘肉"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherNachoFiesta",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Nacho Fiesta",
+    "zh": "Trenchers 口粮：玉米片盛宴"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherPizzaPouch",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Pizza Pouch",
+    "zh": "Trenchers 口粮：披萨口袋饼"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherSpicyBuffaloWings",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Spicy Buffalo Wings with Ranch Dip",
+    "zh": "Trenchers 口粮：香辣鸡翅配牧场酱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherSweetPotatoCakeGardenSalad",
+    "field": "strNameFriendly",
+    "en": "Food: Trenchers Sweet Potato Cake and Garden Salad",
+    "zh": "Trenchers 口粮：红薯饼配田园沙拉"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot01",
+    "field": "strNameFriendly",
+    "en": "Street Food: Szechuan Beef with Pink Peppercorn",
+    "zh": "街头小吃：粉红胡椒川味牛肉"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot02",
+    "field": "strNameFriendly",
+    "en": "Street Food: Algae Broth in a Bag with Alligator Pepper and Seared Tomatoes",
+    "zh": "街头小吃：西非胡椒炙番茄袋装藻汤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot03",
+    "field": "strNameFriendly",
+    "en": "Street Food: Kebab of Chicken in a Yaji Spice Rub",
+    "zh": "街头小吃：亚吉香料烤鸡肉串"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot04",
+    "field": "strNameFriendly",
+    "en": "Street Food: Spot Prawn Curry Stir Fry",
+    "zh": "街头小吃：咖喱炒斑点虾"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot05",
+    "field": "strNameFriendly",
+    "en": "Street Food: Entomoprotein Noodles with Nestégg Herb-and-Dairy Flakes",
+    "zh": "街头小吃：虫蛋白面配 Nestégg 香草奶片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot06",
+    "field": "strNameFriendly",
+    "en": "Street Food: Chili Vinegar Fish Balls",
+    "zh": "街头小吃：辣醋鱼丸"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHatch01Closed",
+    "field": "strNameFriendly",
+    "en": "Access Hatch (Closed)",
+    "zh": "检修舱盖（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHatch01Open",
+    "field": "strNameFriendly",
+    "en": "Access Hatch (Open)",
+    "zh": "检修舱盖（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHatch01Loose",
+    "field": "strNameFriendly",
+    "en": "Access Hatch (Loose)",
+    "zh": "检修舱盖（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01OnWheel",
+    "field": "strNameFriendly",
+    "en": "Rotor Blade",
+    "zh": "旋翼叶片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01On",
+    "field": "strNameFriendly",
+    "en": "Heavy Lift Rotor (On)",
+    "zh": "重型升力旋翼（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01Off",
+    "field": "strNameFriendly",
+    "en": "Heavy Lift Rotor (Off)",
+    "zh": "重型升力旋翼（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01Dmg",
+    "field": "strNameFriendly",
+    "en": "Heavy Lift Rotor (Damaged)",
+    "zh": "重型升力旋翼（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01Loose",
+    "field": "strNameFriendly",
+    "en": "Heavy Lift Rotor (Loose)",
+    "zh": "重型升力旋翼（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Heavy Lift Rotor (Damaged, Loose)",
+    "zh": "重型升力旋翼（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHullPatch01",
+    "field": "strNameFriendly",
+    "en": "The Holden Patch",
+    "zh": "霍尔登船体补片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Rock-It\" Jukebox (Dive Bar)",
+    "zh": "贝达特“Rock-It”点唱机（小酒馆）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01b",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Rock-It\" Jukebox (Techno)",
+    "zh": "贝达特“Rock-It”点唱机（电子舞曲）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01c",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Rock-It\" Jukebox (Upscale)",
+    "zh": "贝达特“Rock-It”点唱机（高档酒吧）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01None",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Rock-It\" Jukebox (Standby)",
+    "zh": "贝达特“Rock-It”点唱机（待机）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01Off",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Rock-It\" Jukebox (Off)",
+    "zh": "贝达特“Rock-It”点唱机（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01Loose",
+    "field": "strNameFriendly",
+    "en": "Beydat \"Rock-It\" Jukebox (Loose)",
+    "zh": "贝达特“Rock-It”点唱机（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKiosk01",
+    "field": "strNameFriendly",
+    "en": "Docking and Refuel Services",
+    "zh": "对接与补给服务"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskCargo01",
+    "field": "strNameFriendly",
+    "en": "Cargo Trade Kiosk",
+    "zh": "货物交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskEmbassy01VENC",
+    "field": "strNameFriendly",
+    "en": "Embassy Services: Encantado, Venus",
+    "zh": "金星恩坎塔多大使馆服务"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFerry01",
+    "field": "strNameFriendly",
+    "en": "Ferry Services",
+    "zh": "渡船服务"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFlotillaScrap01",
+    "field": "strNameFriendly",
+    "en": "Flotilla Scrap Kiosk",
+    "zh": "船队废料交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFurnishings01",
+    "field": "strNameFriendly",
+    "en": "Furnishings Kiosk",
+    "zh": "家具终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskGenericScrap01",
+    "field": "strNameFriendly",
+    "en": "Scrap Kiosk",
+    "zh": "废料交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskHealth01",
+    "field": "strNameFriendly",
+    "en": "Self Care Kiosk",
+    "zh": "自我调理终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskJobs01",
+    "field": "strNameFriendly",
+    "en": "Career Kiosk",
+    "zh": "职业终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskJobs02",
+    "field": "strNameFriendly",
+    "en": "Gig Nexus Job Kiosk",
+    "zh": "零工中心终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGFoodCart01",
+    "field": "strNameFriendly",
+    "en": "Xinhua Fusion Street Food Vendor",
+    "zh": "新华融合料理摊"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGFoodCart02",
+    "field": "strNameFriendly",
+    "en": "Mai Suya Street Food Vendor",
+    "zh": "迈·苏亚烤肉摊"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGShipBroker01",
+    "field": "strNameFriendly",
+    "en": "Ship Broker Kiosk",
+    "zh": "飞船交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskResBroker01VENC",
+    "field": "strNameFriendly",
+    "en": "Real Estate Kiosk (VENC)",
+    "zh": "房产终端（VENC）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskVORBScrap01",
+    "field": "strNameFriendly",
+    "en": "VORB Scrap Kiosk",
+    "zh": "VORB 废料交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies01",
+    "field": "strNameFriendly",
+    "en": "Supply Kiosk",
+    "zh": "补给终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies02",
+    "field": "strNameFriendly",
+    "en": "OKLG Scrap Kiosk",
+    "zh": "OKLG 废料交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies03",
+    "field": "strNameFriendly",
+    "en": "OKLG Licensed Supply Kiosk",
+    "zh": "OKLG 特许补给终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskGovt01",
+    "field": "strNameFriendly",
+    "en": "Faction Supplies Kiosk",
+    "zh": "阵营补给终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskTransit01",
+    "field": "strNameFriendly",
+    "en": "Transit Kiosk",
+    "zh": "交通终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskAerostatScrap01",
+    "field": "strNameFriendly",
+    "en": "Aerostat Scrap Kiosk",
+    "zh": "浮空城废料交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskVote01",
+    "field": "strNameFriendly",
+    "en": "Feature Vote Kiosk",
+    "zh": "功能投票终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskRacingVenus",
+    "field": "strNameFriendly",
+    "en": "Racing League Kiosk",
+    "zh": "竞速联赛终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLeggings01",
+    "field": "strNameFriendly",
+    "en": "Compression Leggings: Yellow",
+    "zh": "黄色压缩紧身裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLeggings02",
+    "field": "strNameFriendly",
+    "en": "Leggings: Galaxy Print",
+    "zh": "星空印花紧身裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1White",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: White",
+    "zh": "白色顶灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1WhiteOff",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: White (Off)",
+    "zh": "白色顶灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1WhiteOffLoose",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: White (Loose)",
+    "zh": "白色顶灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Blue",
+    "zh": "蓝色顶灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1Off",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Blue (Off)",
+    "zh": "蓝色顶灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OffLoose",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Blue (Loose)",
+    "zh": "蓝色顶灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1Orange",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Orange",
+    "zh": "橙色顶灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OrangeOff",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Orange (Off)",
+    "zh": "橙色顶灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OrangeOffLoose",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Orange (Loose)",
+    "zh": "橙色顶灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantGreen",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Green",
+    "zh": "绿色顶灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantGreenOff",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Green (Off)",
+    "zh": "绿色顶灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantGreenOffLoose",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Green (Loose)",
+    "zh": "绿色顶灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantPurple",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Purple",
+    "zh": "紫色顶灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantPurpleOff",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Purple (Off)",
+    "zh": "紫色顶灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantPurpleOffLoose",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Plurple (Loose)",
+    "zh": "紫色顶灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantRed",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Red",
+    "zh": "红色顶灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantRedOff",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Red (Off)",
+    "zh": "红色顶灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantRedOffLoose",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Red (Loose)",
+    "zh": "红色顶灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1Custom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Blue Setting",
+    "zh": "顶灯（蓝光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OffCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Blue Setting (Off)",
+    "zh": "顶灯（蓝光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Blue Setting (Loose)",
+    "zh": "顶灯（蓝光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OrangeCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Orange Setting",
+    "zh": "顶灯（橙光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OrangeOffCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Orange Setting (Off)",
+    "zh": "顶灯（橙光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1OrangeOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Orange Setting (Loose)",
+    "zh": "顶灯（橙光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantRedCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Red Setting",
+    "zh": "顶灯（红光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantRedOffCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Red Setting (Off)",
+    "zh": "顶灯（红光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantRedOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Red Setting (Loose)",
+    "zh": "顶灯（红光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantPurpleCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Purple Setting",
+    "zh": "顶灯（紫光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantPurpleOffCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Purple Setting (Off)",
+    "zh": "顶灯（紫光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantPurpleOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Purple Setting (Loose)",
+    "zh": "顶灯（紫光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantGreenCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Green Setting",
+    "zh": "顶灯（绿光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantGreenOffCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Green Setting (Off)",
+    "zh": "顶灯（绿光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1VibrantGreenOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: Green Setting (Loose)",
+    "zh": "顶灯（绿光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1WhiteCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: White Setting",
+    "zh": "顶灯（白光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1WhiteOffCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: White Setting (Off)",
+    "zh": "顶灯（白光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitCeiling1x1WhiteOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Overhead Light: White Setting (Loose)",
+    "zh": "顶灯（白光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Blue",
+    "zh": "蓝色壁灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0Off",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Blue (Off)",
+    "zh": "蓝色壁灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OffLoose",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Blue (Loose)",
+    "zh": "蓝色壁灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0Orange",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Orange",
+    "zh": "橙色壁灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OrangeOff",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Orange (Off)",
+    "zh": "橙色壁灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OrangeOffLoose",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Orange (Loose)",
+    "zh": "橙色壁灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantRed",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Red",
+    "zh": "红色壁灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantRedOff",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Red (Off)",
+    "zh": "红色壁灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantRedOffLoose",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Red (Loose)",
+    "zh": "红色壁灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantPurple",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Purple",
+    "zh": "紫色壁灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantPurpleOff",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Purple (Off)",
+    "zh": "紫色壁灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantPurpleOffLoose",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Purple (Loose)",
+    "zh": "紫色壁灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantGreen",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Green",
+    "zh": "绿色壁灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantGreenOff",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Green (Off)",
+    "zh": "绿色壁灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantGreenOffLoose",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Green (Loose)",
+    "zh": "绿色壁灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0White",
+    "field": "strNameFriendly",
+    "en": "Wall Light: White",
+    "zh": "白色壁灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0WhiteOff",
+    "field": "strNameFriendly",
+    "en": "Wall Light: White (Off)",
+    "zh": "白色壁灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0WhiteOffLoose",
+    "field": "strNameFriendly",
+    "en": "Wall Light: White (Loose)",
+    "zh": "白色壁灯（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0Custom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Blue Setting",
+    "zh": "壁灯（蓝光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OffCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Blue Setting (Off)",
+    "zh": "壁灯（蓝光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Blue Setting (Loose)",
+    "zh": "壁灯（蓝光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OrangeCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Orange Setting",
+    "zh": "壁灯（橙光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OrangeOffCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Orange Setting (Off)",
+    "zh": "壁灯（橙光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0OrangeOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Orange Setting (Loose)",
+    "zh": "壁灯（橙光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantRedCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Red Setting",
+    "zh": "壁灯（红光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantRedOffCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Red Setting (Off)",
+    "zh": "壁灯（红光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantRedOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Red Setting (Loose)",
+    "zh": "壁灯（红光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantPurpleCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Purple Setting",
+    "zh": "壁灯（紫光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantPurpleOffCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Purple Setting (Off)",
+    "zh": "壁灯（紫光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantPurpleOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Purple Setting (Loose)",
+    "zh": "壁灯（紫光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantGreenCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Green Setting",
+    "zh": "壁灯（绿光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantGreenOffCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Green Setting (Off)",
+    "zh": "壁灯（绿光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0VibrantGreenOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: Green Setting (Loose)",
+    "zh": "壁灯（绿光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0WhiteCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: White Setting",
+    "zh": "壁灯（白光）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0WhiteOffCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: White Setting (Off)",
+    "zh": "壁灯（白光）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLitWall1x0WhiteOffLooseCustom",
+    "field": "strNameFriendly",
+    "en": "Wall Light: White Setting (Loose)",
+    "zh": "壁灯（白光）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO201",
+    "field": "strNameFriendly",
+    "en": "CO2 Scrubber Cartridge",
+    "zh": "二氧化碳净化器滤芯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO201Dmg",
+    "field": "strNameFriendly",
+    "en": "CO2 Scrubber Cartridge (Damaged)",
+    "zh": "二氧化碳净化器滤芯（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO202",
+    "field": "strNameFriendly",
+    "en": "CO2 Filter: EVA",
+    "zh": "舱外宇航服二氧化碳过滤器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO202Dmg",
+    "field": "strNameFriendly",
+    "en": "CO2 Filter: EVA (Damaged)",
+    "zh": "舱外宇航服二氧化碳过滤器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmComponentMotor01",
+    "field": "strNameFriendly",
+    "en": "Component: Motor",
+    "zh": "零件：电机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeatSink01",
+    "field": "strNameFriendly",
+    "en": "Component: Heat Sink",
+    "zh": "零件：散热器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmComponentMobo01",
+    "field": "strNameFriendly",
+    "en": "Component: Motherboard",
+    "zh": "零件：主板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOssifexPen01",
+    "field": "strNameFriendly",
+    "en": "Anti Atrophy Pen Injector: Ossifex",
+    "zh": "抗肌肉萎缩注射笔：Ossifex"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOxygenCandle01",
+    "field": "strNameFriendly",
+    "en": "Oxygen Candle",
+    "zh": "氧烛"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOxygenCandle01On",
+    "field": "strNameFriendly",
+    "en": "Oxygen Candle (Active)",
+    "zh": "氧烛（启用）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPants01",
+    "field": "strNameFriendly",
+    "en": "Pants: Blue Jeans",
+    "zh": "蓝色牛仔裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPantsCargo01",
+    "field": "strNameFriendly",
+    "en": "Cargo Pants: Navy",
+    "zh": "海军蓝工装裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPantsCargoStrapped01",
+    "field": "strNameFriendly",
+    "en": "Harness Pants: Sunflower",
+    "zh": "向日葵黄背带裤"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsElecSmall01",
+    "field": "strNameFriendly",
+    "en": "Small Electronic Parts",
+    "zh": "小型电子零件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsMechSmall01",
+    "field": "strNameFriendly",
+    "en": "Small Mechanical Parts",
+    "zh": "小型机械零件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsScreen01",
+    "field": "strNameFriendly",
+    "en": "Spare Screen",
+    "zh": "备用屏幕"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillAntibiotic01",
+    "field": "strNameFriendly",
+    "en": "Pill: Van Buren \"Amoxicillin\" Antibiotic",
+    "zh": "范布伦阿莫西林抗生素片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillAntiNausea01",
+    "field": "strNameFriendly",
+    "en": "Pill: Van Buren \"Nausaway\" Anti-Nausea",
+    "zh": "范布伦“Nausaway”止吐片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle01",
+    "field": "strNameFriendly",
+    "en": "Pill Bottle: PharmaCon \"Cavilo\" Pain Relief Pills",
+    "zh": "PharmaCon“Cavilo”止痛片（瓶装）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle02",
+    "field": "strNameFriendly",
+    "en": "Pill Bottle: Van Buren \"Hydrocodone\" Pain Relief Pills",
+    "zh": "范布伦氢可酮止痛片（瓶装）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle03",
+    "field": "strNameFriendly",
+    "en": "Pill Bottle: Van Buren \"Amoxicillin\" Antibiotic Pills",
+    "zh": "范布伦阿莫西林抗生素片（瓶装）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillPainkillerMinor01",
+    "field": "strNameFriendly",
+    "en": "Pill: PharmaCon \"Cavilo\" Pain Relief",
+    "zh": "PharmaCon“Cavilo”止痛片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillPainkiller01",
+    "field": "strNameFriendly",
+    "en": "Pill: Van Buren \"Hydrocodone\" Pain Relief",
+    "zh": "范布伦氢可酮止痛片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter01",
+    "field": "strNameFriendly",
+    "en": "Lit Planter",
+    "zh": "带灯花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter1x101",
+    "field": "strNameFriendly",
+    "en": "Succulent Planter",
+    "zh": "多肉植物花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter2x101",
+    "field": "strNameFriendly",
+    "en": "Bonsai Planter",
+    "zh": "盆景花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter2x201",
+    "field": "strNameFriendly",
+    "en": "Agave Planter",
+    "zh": "龙舌兰花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter2x202",
+    "field": "strNameFriendly",
+    "en": "Monstera Planter",
+    "zh": "龟背竹花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPlanter3x101",
+    "field": "strNameFriendly",
+    "en": "Hedge Planter",
+    "zh": "绿篱花槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x101",
+    "field": "strNameFriendly",
+    "en": "Rack 1x1",
+    "zh": "置物架 1×1"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x101Loose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x1 (Loose)",
+    "zh": "置物架 1×1（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x101Dmg",
+    "field": "strNameFriendly",
+    "en": "Rack 1x1 (Damaged)",
+    "zh": "置物架 1×1（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x101DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x1 (Loose, Damaged)",
+    "zh": "置物架 1×1（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x201",
+    "field": "strNameFriendly",
+    "en": "Rack 1x2",
+    "zh": "置物架 1×2"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x201Loose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x2 (Loose)",
+    "zh": "置物架 1×2（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x201Dmg",
+    "field": "strNameFriendly",
+    "en": "Rack 1x2 (Damaged)",
+    "zh": "置物架 1×2（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x201DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x2 (Loose, Damaged)",
+    "zh": "置物架 1×2（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x301",
+    "field": "strNameFriendly",
+    "en": "Rack 1x3",
+    "zh": "置物架 1×3"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x301Loose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x3 (Loose)",
+    "zh": "置物架 1×3（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x301Dmg",
+    "field": "strNameFriendly",
+    "en": "Rack 1x3 (Damaged)",
+    "zh": "置物架 1×3（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x301DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x3 (Loose, Damaged)",
+    "zh": "置物架 1×3（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x401",
+    "field": "strNameFriendly",
+    "en": "Rack 1x4",
+    "zh": "置物架 1×4"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x401Loose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x4 (Loose)",
+    "zh": "置物架 1×4（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x401Dmg",
+    "field": "strNameFriendly",
+    "en": "Rack 1x4 (Damaged)",
+    "zh": "置物架 1×4（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack1x401DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Rack 1x4 (Loose, Damaged)",
+    "zh": "置物架 1×4（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack2x2C01",
+    "field": "strNameFriendly",
+    "en": "Rack Corner",
+    "zh": "转角置物架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack2x2C01Loose",
+    "field": "strNameFriendly",
+    "en": "Rack Corner (Loose)",
+    "zh": "转角置物架（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack2x2C01Dmg",
+    "field": "strNameFriendly",
+    "en": "Rack Corner (Damaged)",
+    "zh": "转角置物架（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack2x2C01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Rack Corner (Loose, Damaged)",
+    "zh": "转角置物架（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01",
+    "field": "strNameFriendly",
+    "en": "Storage Bay",
+    "zh": "储物区"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01Loose",
+    "field": "strNameFriendly",
+    "en": "Storage Bay (Loose)",
+    "zh": "储物区（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01Dmg",
+    "field": "strNameFriendly",
+    "en": "Storage Bay (Damaged)",
+    "zh": "储物区（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Storage Bay (Loose, Damaged)",
+    "zh": "储物区（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin1x101",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin",
+    "zh": "舱壁储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin1x101Loose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin (Loose)",
+    "zh": "舱壁储物箱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin1x101Dmg",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin (Damaged)",
+    "zh": "舱壁储物箱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin1x101DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin (Loose, Damaged)",
+    "zh": "舱壁储物箱（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x101",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 2x",
+    "zh": "双格舱壁储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x101Loose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 2x (Loose)",
+    "zh": "双格舱壁储物箱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x101Dmg",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 2x (Damaged)",
+    "zh": "双格舱壁储物箱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x101DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 2x (Loose, Damaged)",
+    "zh": "双格舱壁储物箱（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 3x",
+    "zh": "三格舱壁储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101Loose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 3x (Loose)",
+    "zh": "三格舱壁储物箱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101Dmg",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 3x (Damaged)",
+    "zh": "三格舱壁储物箱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin 3x (Loose, Damaged)",
+    "zh": "三格舱壁储物箱（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101_Titan",
+    "field": "strNameFriendly",
+    "en": "Munitions Depot",
+    "zh": "弹药库"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x2C01",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin: Corner",
+    "zh": "转角舱壁储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x2C01Loose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin: Corner (Loose)",
+    "zh": "转角舱壁储物箱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x2C01Dmg",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin: Corner (Damaged)",
+    "zh": "转角舱壁储物箱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x2C01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Bulkhead Bin: Corner (Loose, Damaged)",
+    "zh": "转角舱壁储物箱（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101",
+    "field": "strNameFriendly",
+    "en": "Subfloor Bin",
+    "zh": "地板下储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101Loose",
+    "field": "strNameFriendly",
+    "en": "Subfloor Bin (Loose)",
+    "zh": "地板下储物箱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101Dmg",
+    "field": "strNameFriendly",
+    "en": "Subfloor Bin (Damaged)",
+    "zh": "地板下储物箱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101Patch",
+    "field": "strNameFriendly",
+    "en": "Subfloor Bin (Patched)",
+    "zh": "地板下储物箱（已修补）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01Off",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Testudo \"S-Lift\" (Off)",
+    "zh": "特斯图多“S-Lift”姿控推进器组件（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01Loose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Testudo \"S-Lift\" (Loose)",
+    "zh": "特斯图多“S-Lift”姿控推进器组件（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Testudo \"S-Lift\"",
+    "zh": "特斯图多“S-Lift”姿控推进器组件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01Dmg",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Testudo \"S-Lift\" (Damaged)",
+    "zh": "特斯图多“S-Lift”姿控推进器组件（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Testudo \"S-Lift\" (Damaged, Loose)",
+    "zh": "特斯图多“S-Lift”姿控推进器组件（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster02Off",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Havlorson \"Washburne\" (Off)",
+    "zh": "霍尔沃森“Washburne”姿控推进器组件（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster02Loose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Havlorson \"Washburne\" (Loose)",
+    "zh": "霍尔沃森“Washburne”姿控推进器组件（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster02",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Havlorson \"Washburne\"",
+    "zh": "霍尔沃森“Washburne”姿控推进器组件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster02Dmg",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Havlorson \"Washburne\" (Damaged)",
+    "zh": "霍尔沃森“Washburne”姿控推进器组件（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Havlorson \"Washburne\" (Damaged, Loose)",
+    "zh": "霍尔沃森“Washburne”姿控推进器组件（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster03Off",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Ryokka \"CL-03\" (Off)",
+    "zh": "凉花“CL-03”姿控推进器组件（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster03Loose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Ryokka \"CL-03\" (Loose)",
+    "zh": "凉花“CL-03”姿控推进器组件（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster03",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Ryokka \"CL-03\"",
+    "zh": "凉花“CL-03”姿控推进器组件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster03Dmg",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Ryokka \"CL-03\" (Damaged)",
+    "zh": "凉花“CL-03”姿控推进器组件（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster03DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Ryokka \"CL-03\" (Damaged, Loose)",
+    "zh": "凉花“CL-03”姿控推进器组件（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster04Off",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Miura \"Chimera\" (Off)",
+    "zh": "三浦“奇美拉”姿控推进器组件（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster04Loose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Miura \"Chimera\" (Loose)",
+    "zh": "三浦“奇美拉”姿控推进器组件（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster04",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Miura \"Chimera\"",
+    "zh": "三浦“奇美拉”姿控推进器组件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster04Dmg",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Miura \"Chimera\" (Damaged)",
+    "zh": "三浦“奇美拉”姿控推进器组件（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster04DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RCS Thruster Assembly: Miura \"Chimera\" (Damaged, Loose)",
+    "zh": "三浦“奇美拉”姿控推进器组件（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01Off",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Miura \"Hydra\" (Off)",
+    "zh": "三浦“九头蛇”姿控进气调节器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01Loose",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Miura \"Hydra\" (Loose)",
+    "zh": "三浦“九头蛇”姿控进气调节器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Miura \"Hydra\"",
+    "zh": "三浦“九头蛇”姿控进气调节器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01Dmg",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Miura \"Hydra\" (Damaged)",
+    "zh": "三浦“九头蛇”姿控进气调节器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Miura \"Hydra\" (Loose, Damaged)",
+    "zh": "三浦“九头蛇”姿控进气调节器（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro02Off",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Kang \"2202\" (Off)",
+    "zh": "康氏“2202”姿控进气调节器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro02Loose",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Kang \"2202\" (Loose)",
+    "zh": "康氏“2202”姿控进气调节器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro02",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Kang \"2202\"",
+    "zh": "康氏“2202”姿控进气调节器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro02Dmg",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Kang \"2202\" (Damaged)",
+    "zh": "康氏“2202”姿控进气调节器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RCS Intake Regulator: Kang \"2202\" (Loose, Damaged)",
+    "zh": "康氏“2202”姿控进气调节器（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC02Ignition",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor: Station",
+    "zh": "空间站惯性约束聚变反应堆"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC02IgnitionMini",
+    "field": "strNameFriendly",
+    "en": "Power Uplink: Station",
+    "zh": "空间站电力接驳器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC02Off",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor: Station (Off)",
+    "zh": "空间站惯性约束聚变反应堆（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC02OffLoose",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor: Station (Loose)",
+    "zh": "空间站惯性约束聚变反应堆（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03Batt",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor (Battery Mode)",
+    "zh": "惯性约束聚变反应堆（电池模式）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03Ignition",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor (Running)",
+    "zh": "惯性约束聚变反应堆（运行中）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03Off",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor (Off)",
+    "zh": "惯性约束聚变反应堆（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03OffLoose",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor (Loose)",
+    "zh": "惯性约束聚变反应堆（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03Dmg",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor (Damaged)",
+    "zh": "惯性约束聚变反应堆（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03DmgLoose",
+    "field": "strNameFriendly",
+    "en": "IC Fusion Reactor (Loose, Damaged)",
+    "zh": "惯性约束聚变反应堆（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTG01",
+    "field": "strNameFriendly",
+    "en": "RC-5 Radioisotope Thermoelectric Generator",
+    "zh": "RC-5 放射性同位素温差发电机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTG01Dmg",
+    "field": "strNameFriendly",
+    "en": "RC-5 Radioisotope Thermoelectric Generator (Damaged)",
+    "zh": "RC-5 放射性同位素温差发电机（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTG01Loose",
+    "field": "strNameFriendly",
+    "en": "RC-5 Radioisotope Thermoelectric Generator (Loose)",
+    "zh": "RC-5 放射性同位素温差发电机（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTG01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "RC-5 Radioisotope Thermoelectric Generator (Loose, Damaged)",
+    "zh": "RC-5 放射性同位素温差发电机（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapAluminum",
+    "field": "strNameFriendly",
+    "en": "Scrap Aluminum",
+    "zh": "废铝"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapCarbonFiber",
+    "field": "strNameFriendly",
+    "en": "Scrap Carbon Fiber",
+    "zh": "废碳纤维"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapClothClean",
+    "field": "strNameFriendly",
+    "en": "Scrap Cloth (Clean)",
+    "zh": "干净布料边角料"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapClothDirty",
+    "field": "strNameFriendly",
+    "en": "Scrap Cloth (Dirty)",
+    "zh": "脏布料边角料"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapPlastic",
+    "field": "strNameFriendly",
+    "en": "Scrap 'Caylon' Plastic",
+    "zh": "废旧“凯隆”塑料"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapSteel",
+    "field": "strNameFriendly",
+    "en": "Scrap Steel",
+    "zh": "废钢"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSealTemp01",
+    "field": "strNameFriendly",
+    "en": "\"Ripley\" Temporary Blister Seal Wall",
+    "zh": "“雷普利”临时鼓包密封墙"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSealTemp01Loose",
+    "field": "strNameFriendly",
+    "en": "\"Ripley\" Temporary Blister Seal Kit (Loose)",
+    "zh": "“雷普利”临时鼓包密封套件（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShirt01",
+    "field": "strNameFriendly",
+    "en": "Shirt: Gray Long-Sleeve",
+    "zh": "灰色长袖衫"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShirtHoodie01",
+    "field": "strNameFriendly",
+    "en": "Sweatshirt: Ayotimiwa",
+    "zh": "阿尤提米瓦运动衫"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShoe01L",
+    "field": "strNameFriendly",
+    "en": "Shoe: Black Wing \"Terra Toe\" (Left)",
+    "zh": "黑翼“Terra Toe”左鞋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShoe01R",
+    "field": "strNameFriendly",
+    "en": "Shoe: Black Wing \"Terra Toe\" (Right)",
+    "zh": "黑翼“Terra Toe”右鞋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignNeon01",
+    "field": "strNameFriendly",
+    "en": "\"Mescaform\" Neon Sign",
+    "zh": "“梅斯卡福姆”霓虹招牌"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignNeon01Off",
+    "field": "strNameFriendly",
+    "en": "\"Mescaform\" Neon Sign (Off)",
+    "zh": "“梅斯卡福姆”霓虹招牌（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignNeon01Loose",
+    "field": "strNameFriendly",
+    "en": "\"Mescaform\" Neon Sign (Loose)",
+    "zh": "“梅斯卡福姆”霓虹招牌（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSink01Loose",
+    "field": "strNameFriendly",
+    "en": "Sink (Loose)",
+    "zh": "洗手池（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSink01Starter",
+    "field": "strNameFriendly",
+    "en": "Sink (Dorm)",
+    "zh": "宿舍洗手池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStabilizerActive01Off",
+    "field": "strNameFriendly",
+    "en": "Active Stabilizer (Off)",
+    "zh": "主动稳定器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStabilizerActive01Dmg",
+    "field": "strNameFriendly",
+    "en": "Active Stabilizer (Damaged)",
+    "zh": "主动稳定器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStabilizerActive01Loose",
+    "field": "strNameFriendly",
+    "en": "Active Stabilizer (Loose)",
+    "zh": "主动稳定器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStabilizerActive01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Active Stabilizer (Damaged, Loose)",
+    "zh": "主动稳定器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch01On",
+    "field": "strNameFriendly",
+    "en": "Power Switch (On)",
+    "zh": "电源开关（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch01Off",
+    "field": "strNameFriendly",
+    "en": "Power Switch (Off)",
+    "zh": "电源开关（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch01Loose",
+    "field": "strNameFriendly",
+    "en": "Power Switch (Loose)",
+    "zh": "电源开关（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch01Dmg",
+    "field": "strNameFriendly",
+    "en": "Power Switch (Damaged)",
+    "zh": "电源开关（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Power Switch (Loose, Damaged)",
+    "zh": "电源开关（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch02Off",
+    "field": "strNameFriendly",
+    "en": "Dock Access Manual Override Switch (Off)",
+    "zh": "对接权限手动强制开关（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01",
+    "field": "strNameFriendly",
+    "en": "'SB-8011' Signal Box (On)",
+    "zh": "“SB-8011”信号盒（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01Off",
+    "field": "strNameFriendly",
+    "en": "'SB-8011' Signal Box (Off)",
+    "zh": "“SB-8011”信号盒（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01Dmg",
+    "field": "strNameFriendly",
+    "en": "'SB-8011' Signal Box (Damaged)",
+    "zh": "“SB-8011”信号盒（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01Loose",
+    "field": "strNameFriendly",
+    "en": "'SB-8011' Signal Box (Loose)",
+    "zh": "“SB-8011”信号盒（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "'SB-8011' Signal Box (Damaged, Loose)",
+    "zh": "“SB-8011”信号盒（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTable01",
+    "field": "strNameFriendly",
+    "en": "Bar Table",
+    "zh": "酒吧桌"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTable01Loose",
+    "field": "strNameFriendly",
+    "en": "Bar Table (Loose)",
+    "zh": "酒吧桌（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTable02",
+    "field": "strNameFriendly",
+    "en": "Dining Table",
+    "zh": "餐桌"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTable02Loose",
+    "field": "strNameFriendly",
+    "en": "Dining Table (Loose)",
+    "zh": "餐桌（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTerminal01Loose",
+    "field": "strNameFriendly",
+    "en": "Computer Terminal (Loose)",
+    "zh": "计算机终端（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTerminal01Off",
+    "field": "strNameFriendly",
+    "en": "Terminal (Off)",
+    "zh": "终端（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToilet01Loose",
+    "field": "strNameFriendly",
+    "en": "Toilet (Loose)",
+    "zh": "马桶（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolHacksaw01",
+    "field": "strNameFriendly",
+    "en": "Horang \"PlastHak\" Hacksaw",
+    "zh": "霍朗“PlastHak”钢锯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWorkLamp01",
+    "field": "strNameFriendly",
+    "en": "Phoebus Work Lamp (Off)",
+    "zh": "福玻斯工作灯（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWorkLamp01On",
+    "field": "strNameFriendly",
+    "en": "Phoebus Work Lamp",
+    "zh": "福玻斯工作灯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToothbrush01",
+    "field": "strNameFriendly",
+    "en": "Testudo \"AstroBristle Classic\"",
+    "zh": "特斯图多“经典太空刷”牙刷"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace",
+    "zh": "凉花“T7N”拖曳支架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01Secured",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace (Secured)",
+    "zh": "凉花“T7N”拖曳支架（锁紧）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01Off",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace (Off)",
+    "zh": "凉花“T7N”拖曳支架（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01OffSecured",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace (Off, Secured)",
+    "zh": "凉花“T7N”拖曳支架（关闭、锁紧）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01Dmg",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace (Damaged)",
+    "zh": "凉花“T7N”拖曳支架（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01DmgSecured",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace (Damaged, Secured)",
+    "zh": "凉花“T7N”拖曳支架（损坏、锁紧）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01Loose",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace 1/2 (Loose)",
+    "zh": "凉花“T7N”拖曳支架 1/2（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Ryokka \"T7N\" Towing Brace 1/2 (Damaged, Loose)",
+    "zh": "凉花“T7N”拖曳支架 1/2（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToyDinosaur01",
+    "field": "strNameFriendly",
+    "en": "Toy: Parasaurolofillion",
+    "zh": "玩具：副栉龙"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToyDinosaur02",
+    "field": "strNameFriendly",
+    "en": "Toy: Tudykosaurus Rex",
+    "zh": "玩具：图迪克霸王龙"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01",
+    "field": "strNameFriendly",
+    "en": "Functional Load Exercise eXosystem (FLEX)",
+    "zh": "功能负重训练外骨骼（FLEX）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01Active",
+    "field": "strNameFriendly",
+    "en": "Functional Load Exercise eXosystem (FLEX) (Running)",
+    "zh": "功能负重训练外骨骼（FLEX，运行中）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01Off",
+    "field": "strNameFriendly",
+    "en": "Functional Load Exercise eXosystem (FLEX) (Off)",
+    "zh": "功能负重训练外骨骼（FLEX）（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01Dmg",
+    "field": "strNameFriendly",
+    "en": "Functional Load Exercise eXosystem (FLEX) (Damaged)",
+    "zh": "功能负重训练外骨骼（FLEX）（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Functional Load Exercise eXosystem (FLEX) (Damaged, Loose)",
+    "zh": "功能负重训练外骨骼（FLEX）（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01Loose",
+    "field": "strNameFriendly",
+    "en": "Functional Load Exercise eXosystem (FLEX) (Loose)",
+    "zh": "功能负重训练外骨骼（FLEX）（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01Active",
+    "field": "strNameFriendly",
+    "en": "Treadmill (Running)",
+    "zh": "跑步机（运行中）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01Off",
+    "field": "strNameFriendly",
+    "en": "Treadmill (Off)",
+    "zh": "跑步机（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01Dmg",
+    "field": "strNameFriendly",
+    "en": "Treadmill (Damaged)",
+    "zh": "跑步机（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Treadmill: Halvorson \"Ibn Battuta\" (Damaged, Loose)",
+    "zh": "霍尔沃森“伊本·白图泰”跑步机（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01Loose",
+    "field": "strNameFriendly",
+    "en": "Treadmill: Halvorson \"Ibn Battuta\" (Loose)",
+    "zh": "霍尔沃森“伊本·白图泰”跑步机（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTShirt01",
+    "field": "strNameFriendly",
+    "en": "T-shirt: White",
+    "zh": "白色短袖衫"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTV01",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Smart\" TV",
+    "zh": "仁宝智能电视"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTV01Drama",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Smart\" TV (Playing Reruns)",
+    "zh": "仁宝智能电视（重播中）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTV01Off",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Smart\" TV (Off)",
+    "zh": "仁宝智能电视（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTV01Loose",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Smart\" TV (Loose)",
+    "zh": "仁宝智能电视（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmUbiqWISPNode01",
+    "field": "strNameFriendly",
+    "en": "Ubiq WISP Node",
+    "zh": "Ubiq WISP 节点"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmUbiqWISPNode01Hacked",
+    "field": "strNameFriendly",
+    "en": "Ubiq WISP Node (Hacked)",
+    "zh": "Ubiq WISP 节点（已入侵）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent01Closed",
+    "field": "strNameFriendly",
+    "en": "Air Vent (Closed)",
+    "zh": "通风口（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent01Open",
+    "field": "strNameFriendly",
+    "en": "Air Vent (Open)",
+    "zh": "通风口（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent01Loose",
+    "field": "strNameFriendly",
+    "en": "Air Vent (Loose)",
+    "zh": "通风口（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent02Closed",
+    "field": "strNameFriendly",
+    "en": "Auto Air Vent (Closed)",
+    "zh": "自动通风口（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent02Off",
+    "field": "strNameFriendly",
+    "en": "Auto Air Vent (Off)",
+    "zh": "自动通风口（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent02Open",
+    "field": "strNameFriendly",
+    "en": "Auto Air Vent (Open)",
+    "zh": "自动通风口（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent02Loose",
+    "field": "strNameFriendly",
+    "en": "Auto Air Vent (Loose)",
+    "zh": "自动通风口（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent03Closed",
+    "field": "strNameFriendly",
+    "en": "Power Vent (Closed, Off)",
+    "zh": "动力通风口（关闭、关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent03Open",
+    "field": "strNameFriendly",
+    "en": "Power Vent (Open)",
+    "zh": "动力通风口（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent03Loose",
+    "field": "strNameFriendly",
+    "en": "Power Vent (Loose)",
+    "zh": "动力通风口（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWall1x1Dmg",
+    "field": "strNameFriendly",
+    "en": "Wall (Damaged)",
+    "zh": "舱壁（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWall1x1Patch",
+    "field": "strNameFriendly",
+    "en": "Wall (Patched)",
+    "zh": "舱壁（已修补）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x1",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic Angled Wall",
+    "zh": "流线型斜角舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x1Loose",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic Angled Wall (Loose)",
+    "zh": "流线型斜角舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x1Sq",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic Wall",
+    "zh": "流线型舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x1SqLoose",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic Wall (Loose)",
+    "zh": "流线型舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x2Slant",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x2 Slant Wall (RH)",
+    "zh": "流线型 1×2 右斜舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x2SlantLoose",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x2 Slant Wall (Loose, RH)",
+    "zh": "流线型 1×2 右斜舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x2SlantB",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x2 Slant Wall (LH)",
+    "zh": "流线型 1×2 左斜舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x2SlantBLoose",
+    "field": "strNameFriendly",
+    "en": "Left-hand Aerodynamic 1x2 Slant Wall (Loose, LH)",
+    "zh": "流线型 1×2 左斜舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x3Slant",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x3 Slant Wall (RH)",
+    "zh": "流线型 1×3 右斜舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x3SlantLoose",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x3 Slant Wall (Loose, RH)",
+    "zh": "流线型 1×3 右斜舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x3SlantB",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x3 Slant Wall (LH)",
+    "zh": "流线型 1×3 左斜舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x3SlantBLoose",
+    "field": "strNameFriendly",
+    "en": "Aerodynamic 1x3 Slant Wall (Loose, LH)",
+    "zh": "流线型 1×3 左斜舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallPlastic1x1",
+    "field": "strNameFriendly",
+    "en": "Wall: Caylon \"DuraWal Interior Series\"",
+    "zh": "凯隆“DuraWal 室内系列”舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallPlastic1x1Loose",
+    "field": "strNameFriendly",
+    "en": "Wall (Loose): Caylon \"DuraWal Interior Series\"",
+    "zh": "凯隆“DuraWal 室内系列”舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallPlastic1x1Dmg",
+    "field": "strNameFriendly",
+    "en": "Wall (Damaged): Caylon \"DuraWal Interior Series\"",
+    "zh": "凯隆“DuraWal 室内系列”舱壁（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallPlastic1x1Patch",
+    "field": "strNameFriendly",
+    "en": "Wall (Patched): Caylon \"DuraWal Interior Series\"",
+    "zh": "凯隆“DuraWal 室内系列”舱壁（已修补）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallThin1x1",
+    "field": "strNameFriendly",
+    "en": "Whipple Framework: Testudo \"Rain Series\"",
+    "zh": "特斯图多“雨系列”惠普尔防护框架"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1",
+    "field": "strNameFriendly",
+    "en": "Window Angled Wall",
+    "zh": "带窗斜角舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1Loose",
+    "field": "strNameFriendly",
+    "en": "Window Angled Wall (Loose)",
+    "zh": "带窗斜角舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1Dmg",
+    "field": "strNameFriendly",
+    "en": "Window Wall (Damaged)",
+    "zh": "带窗舱壁（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1Patch",
+    "field": "strNameFriendly",
+    "en": "Window Wall (Patched)",
+    "zh": "带窗舱壁（已修补）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1Sq",
+    "field": "strNameFriendly",
+    "en": "Window Wall",
+    "zh": "带窗舱壁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1SqLoose",
+    "field": "strNameFriendly",
+    "en": "Window Wall (Loose)",
+    "zh": "带窗舱壁（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWristPDA01",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Portal\" PDA",
+    "zh": "仁宝“传送门”PDA"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWristPDA01Locked",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Portal\" PDA (Locked)",
+    "zh": "仁宝“传送门”PDA（锁定）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWristPDA01Dmg",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Portal\" PDA (Damaged)",
+    "zh": "仁宝“传送门”PDA（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidCoffee",
+    "field": "strNameFriendly",
+    "en": "Moretti Coffee",
+    "zh": "莫雷蒂咖啡"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidRiceWine",
+    "field": "strNameFriendly",
+    "en": "Label 99 Rice Wine",
+    "zh": "99 号米酒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidVodka",
+    "field": "strNameFriendly",
+    "en": "Bismertnaya Vodka",
+    "zh": "不朽伏特加"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit01",
+    "field": "strNameFriendly",
+    "en": "Brown Duster",
+    "zh": "棕色防尘大衣"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit02",
+    "field": "strNameFriendly",
+    "en": "Yellow Coveralls: Ayotimiwa",
+    "zh": "阿尤提米瓦黄色连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit03",
+    "field": "strNameFriendly",
+    "en": "Red Coveralls: Newcal",
+    "zh": "新加州红色连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit04",
+    "field": "strNameFriendly",
+    "en": "Seagreen Coveralls: Ubiq",
+    "zh": "Ubiq 海绿色连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit05",
+    "field": "strNameFriendly",
+    "en": "Tan Coveralls: Atlantis",
+    "zh": "亚特兰蒂斯棕褐色连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit06",
+    "field": "strNameFriendly",
+    "en": "Gunmetal Coveralls: Tharsis Landing",
+    "zh": "塔寺津枪灰色连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit07",
+    "field": "strNameFriendly",
+    "en": "Purple Coveralls",
+    "zh": "紫色连体工作服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketBattDisp01",
+    "field": "strNameFriendly",
+    "en": "Disposable BB Battery Compartment",
+    "zh": "一次性 BB 电池舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketBreast01",
+    "field": "strNameFriendly",
+    "en": "Breast Pocket",
+    "zh": "胸袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketCoat01",
+    "field": "strNameFriendly",
+    "en": "Coat Pocket",
+    "zh": "大衣口袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketPDACarts01",
+    "field": "strNameFriendly",
+    "en": "Renbao \"Portal\" PDA Cart Compartment",
+    "zh": "仁宝“传送门”PDA 卡带槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVABatt01",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA Battery Compartment",
+    "zh": "宾厄姆-12 宇航服电池舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVACO201",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA CO2 filter Compartment",
+    "zh": "宾厄姆-12 宇航服二氧化碳滤芯槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVAO201",
+    "field": "strNameFriendly",
+    "en": "O2 Bottle Compartment",
+    "zh": "氧气瓶舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketHip01",
+    "field": "strNameFriendly",
+    "en": "Hip Pocket",
+    "zh": "裤后袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketPouchSmall01",
+    "field": "strNameFriendly",
+    "en": "Small Pouch",
+    "zh": "小袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketSmall01",
+    "field": "strNameFriendly",
+    "en": "Stretch Pocket",
+    "zh": "弹力口袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCBanterBreakout",
+    "field": "strNameFriendly",
+    "en": "Banter: Breakout",
+    "zh": "闲聊：突围"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCNameDropCrim",
+    "field": "strNameFriendly",
+    "en": "Name Drop: Criminal",
+    "zh": "提起罪犯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCNameDropLEO",
+    "field": "strNameFriendly",
+    "en": "Name Drop: Law Enforcement Officer",
+    "zh": "提起执法人员"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCNameDropManager",
+    "field": "strNameFriendly",
+    "en": "Name Drop: Corporate Manager",
+    "zh": "提起公司经理"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCCigarette",
+    "field": "strNameFriendly",
+    "en": "Cigarette",
+    "zh": "香烟"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCDarkJoke",
+    "field": "strNameFriendly",
+    "en": "Dark Joke",
+    "zh": "黑色笑话"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCVenusStory",
+    "field": "strNameFriendly",
+    "en": "Venus Story",
+    "zh": "金星轶事"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCDefy",
+    "field": "strNameFriendly",
+    "en": "Defy",
+    "zh": "反抗"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCEncourage",
+    "field": "strNameFriendly",
+    "en": "Encourage",
+    "zh": "鼓励"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCFishCompliment",
+    "field": "strNameFriendly",
+    "en": "Fish for Compliment",
+    "zh": "讨夸"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCInspirePurpose",
+    "field": "strNameFriendly",
+    "en": "Inspire with Purpose",
+    "zh": "激发使命感"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCInsult",
+    "field": "strNameFriendly",
+    "en": "Insult",
+    "zh": "侮辱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCInviteDrink",
+    "field": "strNameFriendly",
+    "en": "Invite for Drink",
+    "zh": "邀人喝酒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCOfferSmoke",
+    "field": "strNameFriendly",
+    "en": "Offer a Smoke",
+    "zh": "递烟"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCPretendCatch",
+    "field": "strNameFriendly",
+    "en": "Pretend to Catch",
+    "zh": "假装接球"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCPretendFumble",
+    "field": "strNameFriendly",
+    "en": "Pretend to Fumble",
+    "zh": "假装失手"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCReassure",
+    "field": "strNameFriendly",
+    "en": "Reassure",
+    "zh": "安慰"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCReminisce",
+    "field": "strNameFriendly",
+    "en": "Reminisce",
+    "zh": "怀旧"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCShareAnotherStory",
+    "field": "strNameFriendly",
+    "en": "Share Another Story",
+    "zh": "再讲个故事"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCShootersSuck",
+    "field": "strNameFriendly",
+    "en": "Shooters Suck",
+    "zh": "射手队真烂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCThrowPass",
+    "field": "strNameFriendly",
+    "en": "Throw a Pass",
+    "zh": "传球"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SOCWarriorsSuck",
+    "field": "strNameFriendly",
+    "en": "Warriors Suck",
+    "zh": "勇士队真烂"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Social Moves",
+    "field": "strNameFriendly",
+    "en": "Social Moves",
+    "zh": "社交招式"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "DataFile",
+    "field": "strNameFriendly",
+    "en": "Data File",
+    "zh": "数据文件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "DataStore",
+    "field": "strNameFriendly",
+    "en": "Data Storage Device",
+    "zh": "数据存储设备"
+  }
+]

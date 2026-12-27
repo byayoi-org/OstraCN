@@ -1,0 +1,359 @@
+[
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Docking",
+    "zh": "教程：对接"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock1",
+    "field": "strArticleTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock1",
+    "field": "strArticleBody",
+    "en": "Once you are within docking range of a vessel you intend to board, the first step is to negotiate docking clearance.\n\nTo do this, you switch to the COMMS panel, similar to when you were undocking.",
+    "zh": "想登上另一艘飞船？进入对接范围后，先得联系对方，取得对接许可。\n\n和之前脱离对接时一样，先切换到通信面板（COMMS）。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Docking",
+    "zh": "教程：对接"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock2",
+    "field": "strArticleTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock2",
+    "field": "strArticleBody",
+    "en": "Docking can be an intimidating prospect for first-time flyers, and with good reason. It is likely to be one of the riskier actions taken by scrappers, where a light touch and timing are important, and one misstep can spell certain doom.\n\nWith a bit of practice, however, we hope you'll find this procedure to gradually become less...  alien.\n\nThe main trick to this UI is to use the same controls as flying to align the smaller, moving ring (1) with the larger, static one. Rotation controls side-to-side alignment, and forward/reverse thrust controls distance (size of moving ring).\n\nThe ship range sidebar (2) can help with gauging distance and orientation, and includes readouts for VREL, RNG, and if possible, ETA.",
+    "zh": "第一次开飞船，想到要对接，难免有点发怵。这可不是多虑。对拆船人来说，对接恐怕是最危险的操作之一。手要轻，时机要准，稍有差池就可能一命呜呼。\n\n不过，多练几次，这套操作应该就没那么……陌生了。\n\n诀窍在于用平时开飞船的那套操作，把移动的小圆环（1）和固定的大圆环对齐。转动船身调整左右位置，向前或向后推进则能改变距离，也就是小圆环的大小。\n\n侧边的飞船测距栏（2）可以帮你判断距离和朝向。这里会显示相对速度（VREL）、距离（RNG），如果能算出来，还会显示预计抵达时间（ETA）。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Docking",
+    "zh": "教程：对接"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock3",
+    "field": "strArticleTitle",
+    "en": "Docking",
+    "zh": "对接"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDock3",
+    "field": "strArticleBody",
+    "en": "If it seems like the ship bucks and jukes of it's own accord, a moment or two after you let go of the controls, that's not the dev team injecting \"a challenging minigame\" into docking to pad out our play times. What do you take us for? Common hucksters?!\n\nNo, it's probably the \"Station Keeping\" system that we specifically told you to turn on mere seconds ago, trying to stabilize your ship when you go hands-free.\n\nWhich... okay, I guess that <i>is</i> our fault. Mea culpa.\n\nFeel free to turn that toggle off, or not, as you prefer. It's only there for those who prefer it.",
+    "zh": "要是松开操纵杆一两秒后，飞船突然自己上蹿下跳、左摇右晃，可别以为开发组为了凑游戏时长，特意在对接时塞了个“颇具挑战性的小游戏”。把我们当什么人了？江湖骗子吗？！\n\n多半是几秒钟前我们特意让你打开的“匹配速度”（Station Keeping）系统，趁你松手时试图稳住飞船。\n\n这么说来……好吧，<i>还真是</i>我们的错。对不住了。\n\n想关就关，想开就开。这个开关就是给有需要的人准备的。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Salvaging a Derelict",
+    "zh": "教程：回收废船"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict1",
+    "field": "strArticleTitle",
+    "en": "The Tutorial Derelict",
+    "zh": "教程中的废弃飞船"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict1",
+    "field": "strArticleBody",
+    "en": "Salvaging is lucrative, dangerous work, so Ayotimiwa offers licenses to those foolhardy and desperate enough to take it.\n\nSalvage licenses have a duration of validity, usually on the order of days. When it expires, they will become invalid, and their legal protections forfeit.\n\nReading the salvage license will show how long it's valid for. If it runs out while you're salvaging, don't panic just yet. Ayotimiwa has security crawling the junkyard looking for illegal scavs, but they're not infallible.\n\nIt's not yet a crime until the law catches up with you. That's always been our policy.",
+    "zh": "拆解回收这行来钱快，风险也高。阿尤提米瓦会给那些够莽、又实在走投无路的人发放回收许可证。\n\n回收许可证通常只管几天。一旦过期，许可证就会失效，你也就失去了相应的法律保护。\n\n查看许可证就能知道它还能用多久。要是干到一半许可证过期了，先别慌。阿尤提米瓦的安保人员遍布整个废船场，专抓无证拾荒者，可他们也有看走眼的时候。\n\n没被逮到就不算犯法。我们一向这么认为。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Obstacles to Salvage",
+    "zh": "教程：回收路上的障碍"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict2",
+    "field": "strArticleTitle",
+    "en": "Doors, Walls, Power & Applied Force",
+    "zh": "门、墙、电力与蛮力"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict2",
+    "field": "strArticleBody",
+    "en": "While you're out there salvaging in the big wide junkyard, you're going to come across all kinds of derelicts with all kinds of problems.\n\nHere in this tutorial derelict, we've simulated - at great expense - some common problems. For instance, that power network? Missing a conduit. Further in, there's a door. That door? Damaged somehow!\n\nBut maybe if that loose conduit nearby could be installed to complete the circuit, or you could find a crowbar for the unpowered door...",
+    "zh": "在广袤的废船场里拆解回收时，你会碰到各式各样的废弃飞船，遇上五花八门的麻烦。\n\n我们斥巨资在这艘教学用的废弃飞船上模拟了几种常见的麻烦。看见那片电网了吗？少了根电缆。再往里走有扇门。那扇门呢？不知怎么就坏了！\n\n不过，要是把旁边那根散落的电缆装上，接通电路，或者找根撬棍来对付那扇没电的门……"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Choice Paralysis",
+    "zh": "教程：选择困难"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict3",
+    "field": "strArticleTitle",
+    "en": "What To Take And What To Leave Behind",
+    "zh": "带走什么，留下什么"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict3",
+    "field": "strArticleBody",
+    "en": "The markets, plural, back on K-LEG will pay top dollar for whatever salvage you can strip out of a derelict. The rarer the part, the better the condition, the more top the dollar.\n\nHowever, it's a time consuming task, and your air isn't getting any more breathable. (And your ship's battery is always draining!) Try to prioritise the more valuable parts to strip - pause if you need to. \n\nYou have a vague context of what items are worth, represented by the number of dollar signs displayed on the MTT for that item. With a better business sense, you can know the exact dollar amount it is worth instead.\n\nSomething to consider: the commercial value is not the only way you might decide what to take home with you...",
+    "zh": "K-LEG 的几家市场，没错，不止一家，都愿意出高价收购你从废弃飞船上拆下来的东西。零件越稀有、成色越好，价钱就越高。\n\n不过拆东西要花时间，空气也只会越来越难呼吸。（别忘了，飞船的电池一直在耗电！）尽量先拆值钱的部件，拿不定主意就暂停游戏想一想。\n\n你对物品的价值大致有个数。看看物品的详情面板（MTT）里有几个美元符号，就知道它大概值多少钱。要是生意头脑再好些，就能直接看到确切的金额。\n\n再想想看，除了能卖多少钱，还有什么理由让你想把一件东西带回家呢……"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict4",
+    "field": "strNodeLabel",
+    "en": "Tutorial: The Return Journey",
+    "zh": "教程：返航"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict4",
+    "field": "strArticleTitle",
+    "en": "When Your Pockets Are Full ...",
+    "zh": "等你装满了口袋……"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialDerelict4",
+    "field": "strArticleBody",
+    "en": "When you feel you've scavenged a commodity surplus, it's time to pack up and fly back to K-LEG.\n\nWe can't really tell you when that is - that's up to you. But try uninstalling some of the more expensive parts and dragging them back to your ship. Get something that displays well, y'know?\n\nWe won't hold your hand back to K-LEG, either. This step will conclude the second you set foot on K-LEG station proper, and not before.",
+    "zh": "等你觉得捡到的东西够多了，就该收拾收拾，飞回 K-LEG 了。\n\n多少才算够？这得你自己说了算。不妨挑几件贵点的部件拆下来，拖回自己的飞船。总得有点拿得出手的东西吧？\n\n回 K-LEG 的路也得你自己找。只有当你双脚踏上 K-LEG 空间站的那一刻，这一步才算完成。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Station Upkeep",
+    "zh": "教程：靠站整备"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn1",
+    "field": "strArticleTitle",
+    "en": "Exchanging Marginal Utilities",
+    "zh": "把零件换成票子"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn1",
+    "field": "strArticleBody",
+    "en": "There are several ways to turn your items into dollars. The easiest is through the kiosks dotted around the K-LEG hub.\n\nThe licensed kiosk can only be accessed while you're carrying a valid salvage permit, like the one you picked up on the derelict. It will buy back most items at a reasonable price.\n\nThe scrap kiosk, on the other hand, is relegated to low-value scrap and parts, but is always available. Even to the unlicensed.\n\nThen there is the matter of a rumor about a black market fixer...",
+    "zh": "把东西换成钱的办法有好几种。最简单的就是去找散布在 K-LEG 枢纽区的交易终端。\n\n持证交易终端只向随身带着有效回收许可证的人开放。你在废弃飞船上捡到的那张就能用。这里收购大部分物品，价格也算公道。\n\n废料交易终端只收廉价废料和零件，不过随时都能用。没证也行。\n\n还有传言说，这里有个黑市中间人……"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Bills",
+    "zh": "教程：账单"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn2",
+    "field": "strArticleTitle",
+    "en": "Keeping The Vultures At Bay",
+    "zh": "让债主消停一会儿"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn2",
+    "field": "strArticleBody",
+    "en": "Now you have some money in your pocket, you're wondering what it's good for. Don't fret: space life has all sorts of hidden charges and liens to track and pay off.\n\nYou can find them and track them in the finances screen, accessible by ␞Click␞ your cash balance on the main UI.\n\nDocking with K-LEG is relatively cheap, but someone's counting those beans.",
+    "zh": "兜里终于有钱了，正愁没处花？放心，太空生活有的是隐形收费，还有各种欠款等着你记账、结清。\n\n用 ␞Click␞ 点击主界面上的现金余额，就能打开财务界面，查看和跟踪这些账单。\n\n在 K-LEG 对接花不了几个钱，可每一分都有人记着呢。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Fuel",
+    "zh": "教程：燃料"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn3",
+    "field": "strArticleTitle",
+    "en": "Fungible Units Of Energetic Liquid refilling",
+    "zh": "加满再出发"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialKLEGReturn3",
+    "field": "strArticleBody",
+    "en": "The last step of station upkeep is right near the docking airlock. The fuel kiosk will let you refill missing reactant, gases, and recharge your batteries (literally if not figuratively).\n\nMake sure you're topped up before heading out again.",
+    "zh": "靠站整备的最后一步就在对接气闸舱旁边。燃料终端可以补充消耗掉的反应物和气体，还能给电池充电（至于你本人能不能跟着恢复点精神，就不好说了）。\n\n再次出发前，记得把该加的都加满。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Ferry",
+    "zh": "教程：渡船"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry",
+    "field": "strArticleTitle",
+    "en": "Ferry Intro",
+    "zh": "初识渡船"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry",
+    "field": "strArticleBody",
+    "en": "Sometimes, during the course of a spaceship simulation game, you need to go places without your spaceship. Maybe your spaceship won't go there? Maybe you lost your spaceship? Maybe you yearn for a simpler time of hours spent staring at a seatback safety card?\n\nYour reasons are not for us to judge.\n\nBut if you're here, you're probably requesting a ferry service, and there are some things you should know.",
+    "zh": "玩飞船模拟游戏，有时候偏偏得撇下自己的飞船出趟门。也许你的飞船到不了那儿？也许你把飞船弄丢了？又或许你只是怀念过去的单纯时光，能对着前排椅背上的安全须知卡一看就是几个小时？\n\n至于为什么，我们就不过问了。\n\n不过，既然你翻到了这里，多半是想叫艘渡船。有几件事你得先了解一下。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Short and Long Range",
+    "zh": "教程：短途与长途"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry1",
+    "field": "strArticleTitle",
+    "en": "P.A.S.S. Ferry",
+    "zh": "P.A.S.S. 渡船"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry1",
+    "field": "strArticleBody",
+    "en": "The P.A.S.S. ferry service runs a series of scheduled and charter flights throughout the System. It is a holdover from the halcyon days of human expansion into space.\n\nFor a nominal fee, PASSengers can take scheduled \"Long Range Service\" trips between most major ports of call, as well as \"Chartered Ferry\" service near most major stations.\n\nSimply access any PASS terminal (1), or the PASS app on your PDA (2), and you can see a list of destinations, the price of transit, the estimated travel time, and if applicable, the waiting time for pickup.",
+    "zh": "P.A.S.S. 渡船服务在整个太阳系开设了多条定期航线，还提供包船服务。这套服务从人类向太空扩张的黄金时代一直延续至今。\n\n只要付上一小笔钱，乘客就能搭乘定期的“长途航班”（Long Range Service），往返于大多数主要港口之间。大多数大型空间站附近还提供“包船”（Chartered Ferry）服务。\n\n找一台 PASS 终端（1），或打开 PDA 上的 PASS 应用（2），就能看到目的地列表、票价和预计航程时间。如果需要等船来接，这里还会显示等候时间。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Short Range",
+    "zh": "教程：短途"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry2",
+    "field": "strArticleTitle",
+    "en": "Local Shuttle Service",
+    "zh": "本地接驳服务"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry2",
+    "field": "strArticleBody",
+    "en": "The Local Shuttle and Ship's Tender Division runs a chartered ferry that can take passengers between most local stations, as well as to and from ships owned by the passenger. This can be useful for quick jaunts to do a mission, hopping a ride back to station from a dead ship, or getting out to a newly purchased derelict.\n\nPrices are based on the trip length, and pick-up ETA is based on dispatch distance from the primary regional station.\n\nRequesting local service will immediately dispatch a shuttle from the nearest regional station, and the PASS app will show the countdown until pick-up arrives.",
+    "zh": "本地接驳与交通艇部提供包船服务，能接送乘客往返于本地大多数空间站之间，也能送你前往自己名下的飞船，或从船上把你接走。无论是赶去做个任务、从抛锚的飞船搭船回站，还是去接收刚买下的废弃飞船，这项服务都很方便。\n\n票价按航程远近计算。接驳船多久能到，则取决于你离本区域的主站有多远。\n\n一旦申请本地接驳服务，最近的区域空间站就会立刻派出接驳船。PASS 应用上会显示抵达倒计时。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Long Range",
+    "zh": "教程：长途"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry3",
+    "field": "strArticleTitle",
+    "en": "Interplanetary Service",
+    "zh": "行星际航班"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry3",
+    "field": "strArticleBody",
+    "en": "Long range voyages can be booked between most regional starports, though the cost (in both dollars and time) is not trivial. Each destination lists the price and estimated flight duration, with a button to REQUEST the flight if you so choose.\n\nFlights depart from the main port area regularly. If you don't see the REQUEST button on long range flights, you're likely not standing in the departure zone map. The departure zone will be listed just above the long range flight listings.\n\nBecause of this departure requirement, all long range flights have zero waiting time to begin.",
+    "zh": "大多数区域星港之间都有长途航班可订，不过要花的钱和时间都不少。每个目的地旁都列着票价和预计飞行时长。选好后，点击“申请”（REQUEST）按钮即可订票。\n\n航班定期从主港区出发。如果在长途航班旁看不到“申请”（REQUEST）按钮，多半是因为你还没进入出发区所在的地图。出发区的名称就在长途航班列表正上方。\n\n正因为要先到出发区才能订票，所以所有长途航班都无须等候，订好就能走。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry4",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Fees & Cancellation",
+    "zh": "教程：收费与取消"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry4",
+    "field": "strArticleTitle",
+    "en": "Fees & Cancellation",
+    "zh": "收费与取消"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry4",
+    "field": "strArticleBody",
+    "en": "The PASS ferry service charges a fee for any service request, whether ultimately fulfilled or not. The minute you hit REQUEST, a shuttle is dispatched, and someone's gotta pay for all that reaction mass (and maybe a pilot, too, if they're lucky).\n\nCancelling a request before the ferry arrives charges a nominal dispatch fee. Once the ferry arrives, however, you're on the hook for the whole ticket price, whether you take it or not.",
+    "zh": "每次申请 PASS 渡船服务都要付费，即使最后没坐上船也一样。你一按“申请”（REQUEST），接驳船就出发了。消耗的推进剂总得有人买单吧？（运气好的话，驾驶员也能领到工钱。）\n\n在渡船抵达前取消，只需付一小笔调度费。可一旦渡船到了，无论坐不坐，都得照付全额票款。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry5",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Trip Duration",
+    "zh": "教程：旅途耗时"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry5",
+    "field": "strArticleTitle",
+    "en": "Trip Duration",
+    "zh": "旅途耗时"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialFerry5",
+    "field": "strArticleBody",
+    "en": "One more note about PASS travel for the intrepid passenger. Some of these trips, especially interplanetary ones, can take a long time. Like <i>really</i> long.\n\nIt is usually more time efficient (if not more economical) to fly yourself to an interplanetary destination, so if time is important to you, bear that in mind.\n\nOnce you board the flight, that time passes instantly. You (and any crew following you) will appear at the other end with the duration having passed. While you and your crew won't suddenly starve or suffocate from the time jump, the rest of the world plods on.\n\nFor best results, you should be sure to pay any current shift fees to avoid late penalties, finish any gigs that may expire, and double check where your ships are now vs. where they're heading. The NAV TIME/ZOOM module has a FFWD slider that can be useful to see where ships will be at some time in the future. Or if you want to be extra sure (and can afford the docking fees), just dock it at a station and rest assured it'll be right where you left it.",
+    "zh": "想搭 PASS 渡船远行的勇士们，还有件事得提醒你们。有些航程要花很长时间，尤其是行星际航班。那可<i>真的</i>要等上好久。\n\n前往另一颗行星时，自己开飞船通常更省时间，虽然未必更省钱。要是赶时间，记得考虑这一点。\n\n一登船，游戏时间就会直接跳过整段航程。等你和随行的船员在目的地现身时，旅途所需的时间就已经过去了。你和船员倒不会因为时间跳跃突然饿死或窒息，可外面的世界仍在照常运转。\n\n出发前，最好结清本班次的费用，免得挨罚。把快到期的零工做完，再确认一下名下的飞船现在在哪儿、正往哪儿去。拖动导航台“时间／缩放”（TIME/ZOOM）模块中的快进（FFWD）滑块，就能预览飞船将来会飞到哪里。要是想更稳妥些，又付得起对接费，干脆把飞船停靠在空间站。回来时它还会在原地等你。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialMainConclusion",
+    "field": "strNodeLabel",
+    "en": "Tutorial No More",
+    "zh": "教程到此为止"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialMainConclusion",
+    "field": "strArticleTitle",
+    "en": "The End! (?)",
+    "zh": "大结局！（？）"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialMainConclusion",
+    "field": "strArticleBody",
+    "en": "You have reached the end of the main tutorial!\n\nTake a deep breath. You earned it!\n\nThere's much more to see in Ostranauts, and more to learn. In future, we might offer more tutorials for more advanced features, especially if we get feedback saying that's what you want.\n\nIn the meantime, what happens next is up to you. Travel the System. Fall in love. Get in a fight, make some money, solve a mystery. Build your dream ship. And resist oppression. Wherever you can, in whatever form you can, always and forever. \n\nGood luck.",
+    "zh": "你已经完成了主线教程！\n\n深呼吸，歇口气吧。这是你应得的！\n\n《Ostranauts》里还有许多地方值得一看，也还有很多东西可学。今后我们或许会为更复杂的功能制作进阶教程，尤其是收到大家的呼声之后。\n\n接下来，就看你的了。去周游太阳系，去谈场恋爱。打上一架，赚上一笔，解开一个谜团。造出梦想中的飞船。还有，反抗压迫。无论身在何处，用你能用的一切方式，永远反抗下去。\n\n祝你好运。"
+  }
+]

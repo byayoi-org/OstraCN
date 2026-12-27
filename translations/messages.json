@@ -1,0 +1,377 @@
+[
+  {
+    "key": "ATC_DENIED_NODOCKS",
+    "en": "NO DOCKING FACILITIES",
+    "zh": "无对接设施"
+  },
+  {
+    "key": "ATC_DENIED_UNPAID",
+    "en": "UNPAID FEES",
+    "zh": "费用未结清"
+  },
+  {
+    "key": "ATC_DENIED_XPDR",
+    "en": "NO TRANSPONDER",
+    "zh": "缺少应答器"
+  },
+  {
+    "key": "ATC_NOTE_LOCK_LIFT01",
+    "en": "LOCKDOWN LIFTED",
+    "zh": "封锁已解除"
+  },
+  {
+    "key": "ATC_NOTE_LOCK_LIFT02",
+    "en": "BY ADMIN",
+    "zh": "由管理员解除"
+  },
+  {
+    "key": "COMMS_PATROL_BOARDING",
+    "en": "Officers boarding. Crew is ordered to disarm and present for inspection.",
+    "zh": "执法人员正在登船。全体船员放下武器，接受检查。"
+  },
+  {
+    "key": "COMMS_PATROL_BOARDING_PREPARE",
+    "en": ".\nPrepare to be boarded for inspection.",
+    "zh": "。\n请准备接受登船检查。"
+  },
+  {
+    "key": "COMMS_PATROL_BOARDING_UNDOCK",
+    "en": ".\nUndock your vessel, stand off, and prepare to be boarded.",
+    "zh": "。\n请解除对接，驶离泊位，准备接受登船检查。"
+  },
+  {
+    "key": "COMMS_PATROL_LICENSE_DIVERT",
+    "en": ".\nYour transponder's salvage permit appears to be in good order.\nHave a good day, citizen.",
+    "zh": "。\n你方应答器中的回收许可有效。\n祝你今天愉快，公民。"
+  },
+  {
+    "key": "COMMS_PATROL_PREAMBLE1",
+    "en": "Ship ",
+    "zh": "飞船 "
+  },
+  {
+    "key": "COMMS_PATROL_PREAMBLE2",
+    "en": ", this is ",
+    "zh": "，这里是 "
+  },
+  {
+    "key": "COMMS_PATROL_PREAMBLE3",
+    "en": " out from ",
+    "zh": " 来自 "
+  },
+  {
+    "key": "NAV_BOARDING_LEO",
+    "en": "Local Authority boarding!",
+    "zh": "当地执法人员正在登船！"
+  },
+  {
+    "key": "NAV_LOG_AP_DISABLED",
+    "en": "Autopilot disengaged.",
+    "zh": "自动驾驶已关闭。"
+  },
+  {
+    "key": "NAV_LOG_AP_ENABLED",
+    "en": "Autopilot engaged.",
+    "zh": "自动驾驶已开启。"
+  },
+  {
+    "key": "NAV_LOG_CREW_TRANSFER",
+    "en": " transferred to ",
+    "zh": " 已转移至 "
+  },
+  {
+    "key": "NAV_LOG_CREW_TRANSFER_IN",
+    "en": " transferred from ",
+    "zh": " 从以下地点转入： "
+  },
+  {
+    "key": "NAV_LOG_CREW_DESTROY",
+    "en": " vanished",
+    "zh": " 已失踪"
+  },
+  {
+    "key": "NAV_LOG_DOCK",
+    "en": "Docked with ",
+    "zh": "已对接： "
+  },
+  {
+    "key": "NAV_LOG_DOCKDESPAWN",
+    "en": "Docked & Despawned with ",
+    "zh": "已对接并移出场景： "
+  },
+  {
+    "key": "NAV_LOG_IMPACT",
+    "en": "Impact detected with ",
+    "zh": "检测到碰撞，对方为 "
+  },
+  {
+    "key": "NAV_LOG_MOORED",
+    "en": "Moored with ",
+    "zh": "已系泊： "
+  },
+  {
+    "key": "NAV_LOG_OWNER_CHANGED",
+    "en": "Registered owner changed to: ",
+    "zh": "登记所有人现已变更为： "
+  },
+  {
+    "key": "NAV_LOG_TERMINATOR",
+    "en": ".",
+    "zh": "。"
+  },
+  {
+    "key": "NAV_LOG_TRADE_DELIVERED",
+    "en": "Received delivery of item(s) in zone: ",
+    "zh": "已收到货物，交付区域： "
+  },
+  {
+    "key": "NAV_LOG_UNDOCK",
+    "en": "Undocked from ",
+    "zh": "已解除对接： "
+  },
+  {
+    "key": "NAV_LOG_UNMOORED",
+    "en": "UnMoored from ",
+    "zh": "已解除系泊： "
+  },
+  {
+    "key": "NAV_LOG_USER_SESSION",
+    "en": "New user session started: ",
+    "zh": "新用户会话已开始： "
+  },
+  {
+    "key": "PDA_TIMER_FINISHED",
+    "en": "Timer Finished",
+    "zh": "计时结束"
+  },
+  {
+    "key": "PDA_TIMER_FINISHED_DESC",
+    "en": "Reopen the PDA timer app to reset.",
+    "zh": "重新打开 PDA 的计时器应用即可重置。"
+  },
+  {
+    "key": "PDA_VIZ_ERROR_NO_CARTS",
+    "en": "No cartridges found in PDA. Vizor app requires cartridges inside PDA to work.",
+    "zh": "PDA 内没有卡带。装入卡带才能使用 Vizor 应用。"
+  },
+  {
+    "key": "PDA_VIZ_ERROR_NO_SLOTTED",
+    "en": "No Slotted PDAs found. Vizor app requires a working PDA slotted in the forearm.",
+    "zh": "未装备 PDA。请将可用的 PDA 装在前臂上，才能使用 Vizor 应用。"
+  },
+  {
+    "key": "PDA_VIZ_ERROR_TOO_MANY",
+    "en": "More than one Slotted PDA's found. Using first.",
+    "zh": "已装备多个 PDA，使用第一个。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_CEILING",
+    "en": "Shows ceiling mounted objects such as conduits.",
+    "zh": "显示装在舱顶的物体，如电缆。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_CEILING_TITLE",
+    "en": "Ceiling",
+    "zh": "舱顶"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_CONTOURS",
+    "en": "Adds shadows to help see item depths",
+    "zh": "添加阴影，让物品的层次更分明。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_CONTOURS_TITLE",
+    "en": "Contours",
+    "zh": "轮廓"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_EXTERIORS",
+    "en": "Shows stars/clouds/planets outside ships",
+    "zh": "显示飞船外的恒星、云层与行星。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_EXTERIORS_TITLE",
+    "en": "Exteriors",
+    "zh": "舱外景象"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_FOV",
+    "en": "Darkens areas outside the player's natural line of sight.",
+    "zh": "调暗角色自然视野以外的区域。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_FOV_TITLE",
+    "en": "Field of View",
+    "zh": "视野"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_LIGHTS",
+    "en": "Toggles between realistic in world lighting and flat colors.",
+    "zh": "在真实光照与纯色显示之间切换。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_LIGHTS_TITLE",
+    "en": "Lighting",
+    "zh": "光照"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_LOG",
+    "en": "Uses logarithmic scaling (lower numbers are more visually distinct)",
+    "zh": "使用对数刻度，让较小数值之间的差异更明显。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_LOG_TITLE",
+    "en": "Log Scale",
+    "zh": "对数刻度"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_PLACEHOLDERS",
+    "en": "Shows semi transparent construction placeholders",
+    "zh": "以半透明轮廓显示待建物体。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_PLACEHOLDERS_TITLE",
+    "en": "Task Placeholders",
+    "zh": "建造预览"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_POWER",
+    "en": "Shows electrical connections as moving lines.",
+    "zh": "用流动的线条显示电路连接。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_POWER_TITLE",
+    "en": "Powerline Toggle",
+    "zh": "显示电路"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_TASKS",
+    "en": "Shows task icons above tasks",
+    "zh": "在任务上方显示对应图标。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_TASKS_TITLE",
+    "en": "Task Icons",
+    "zh": "任务图标"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_UPDATES",
+    "en": "Regularly updates visuals (may have performance impact)",
+    "zh": "定期刷新画面，可能影响性能。"
+  },
+  {
+    "key": "PDA_VIZ_TOGGLE_UPDATES_TITLE",
+    "en": "Real Time Updates",
+    "zh": "实时刷新"
+  },
+  {
+    "key": "TRADE_PRISTINE",
+    "en": " (Pristine)",
+    "zh": " （全新）"
+  },
+  {
+    "key": "TRADE_REFURBISHED",
+    "en": " (Refurbished, ",
+    "zh": " （已翻新， "
+  },
+  {
+    "key": "Bounty_TXT_1",
+    "en": "Piracy",
+    "zh": "海盗行为"
+  },
+  {
+    "key": "Bounty_TXT_10",
+    "en": "Multiple accounts of murder",
+    "zh": "多起谋杀"
+  },
+  {
+    "key": "Bounty_TXT_11",
+    "en": "Fraud",
+    "zh": "诈骗"
+  },
+  {
+    "key": "Bounty_TXT_12",
+    "en": "Black market trading",
+    "zh": "黑市交易"
+  },
+  {
+    "key": "Bounty_TXT_13",
+    "en": "Extortion",
+    "zh": "敲诈勒索"
+  },
+  {
+    "key": "Bounty_TXT_14",
+    "en": "Armed robbery",
+    "zh": "持械抢劫"
+  },
+  {
+    "key": "Bounty_TXT_15",
+    "en": "Weapons trafficking",
+    "zh": "走私武器"
+  },
+  {
+    "key": "Bounty_TXT_16",
+    "en": "Hacking secure networks",
+    "zh": "入侵受保护的网络"
+  },
+  {
+    "key": "Bounty_TXT_17",
+    "en": "Spaceship theft",
+    "zh": "盗窃飞船"
+  },
+  {
+    "key": "Bounty_TXT_18",
+    "en": "Station bombings",
+    "zh": "炸毁空间站设施"
+  },
+  {
+    "key": "Bounty_TXT_19",
+    "en": "Destruction of public property",
+    "zh": "破坏公共财产"
+  },
+  {
+    "key": "Bounty_TXT_2",
+    "en": "Smuggling restricted tech",
+    "zh": "走私受管制技术"
+  },
+  {
+    "key": "Bounty_TXT_20",
+    "en": "Tampering with signal beacons",
+    "zh": "篡改信号信标"
+  },
+  {
+    "key": "Bounty_TXT_3",
+    "en": "Assaulting security forces",
+    "zh": "袭击安保部队"
+  },
+  {
+    "key": "Bounty_TXT_4",
+    "en": "Raiding cargo freighters",
+    "zh": "劫掠货船"
+  },
+  {
+    "key": "Bounty_TXT_5",
+    "en": "Raiding civilian ships",
+    "zh": "劫掠民用飞船"
+  },
+  {
+    "key": "Bounty_TXT_6",
+    "en": "Attacking patrols",
+    "zh": "袭击巡逻队"
+  },
+  {
+    "key": "Bounty_TXT_7",
+    "en": "Sabotage of corporate infrastructure",
+    "zh": "破坏企业基础设施"
+  },
+  {
+    "key": "Bounty_TXT_8",
+    "en": "Espionage",
+    "zh": "间谍活动"
+  },
+  {
+    "key": "Bounty_TXT_9",
+    "en": "Murder",
+    "zh": "谋杀"
+  }
+]

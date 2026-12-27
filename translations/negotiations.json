@@ -1,0 +1,12 @@
+[
+  {"file":"context/context.json","id":"ACTFixerEntryUs","field":"strTitle","en":"Fixer","zh":"黑市掮客"},
+  {"file":"context/context.json","id":"ACTFixerEntryUs","field":"strMainText","en":"Convince The Fixer to give you access to the black market.","zh":"说服掮客，让你进入黑市交易。"},
+  {"file":"context/context.json","id":"ACTPortAuthorityEntryUs","field":"strTitle","en":"Port Authority","zh":"港务局"},
+  {"file":"context/context.json","id":"ACTPortAuthorityEntryUs","field":"strMainText","en":"Convince the clerk to let your docking fees slide this time.","zh":"说服办事员，这次就免了你的停泊费。"},
+  {"file":"context/context.json","id":"ACTPoliceShakedownThem","field":"strTitle","en":"Police Shakedown","zh":"警察盘查"},
+  {"file":"context/context.json","id":"ACTPoliceShakedownThem","field":"strMainText","en":"Convince the cops to let you go about your business, or at least minimize your fine.","zh":"说服警察放你走，好让你继续办事。至少也要把罚款压到最低。"},
+  {"file":"context/context.json","id":"ACTSTKFollowThem","field":"strTitle","en":"Stakes Follow","zh":"说服对方跟随"},
+  {"file":"context/context.json","id":"ACTSTKFollowThem","field":"strMainText","en":"Convince them to follow you.","zh":"说服对方跟你走。"},
+  {"file":"context/context.json","id":"ACTSTKTemplateThem","field":"strTitle","en":"Ask for Favor","zh":"请人帮忙"},
+  {"file":"context/context.json","id":"ACTSTKTemplateThem","field":"strMainText","en":"Convince them to do a favor for you.","zh":"说服对方帮你一个忙。"}
+]

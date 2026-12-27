@@ -1,0 +1,4230 @@
+[
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_None",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Nothing",
+    "zh": "受惊反应：沉默"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_None",
+    "field": "strDesc",
+    "en": "[us] [says] nothing.",
+    "zh": "[us]一声不吭。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_AhCrap",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Ah Crap",
+    "zh": "受惊反应：糟糕"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_AhCrap",
+    "field": "strDesc",
+    "en": "[us] [says] \"Ah crap.\"",
+    "zh": "[us]说：“哎，糟了。”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_AllDie",
+    "field": "strTitle",
+    "en": "Big Scare Bark: All Die",
+    "zh": "受惊反应：死定了"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_AllDie",
+    "field": "strDesc",
+    "en": "[us] [says] \"We're all gonna die!\"",
+    "zh": "[us]喊道：“咱们全都得死！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_CantDoThis",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Can't Do This",
+    "zh": "受惊反应：撑不住了"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_CantDoThis",
+    "field": "strDesc",
+    "en": "[us] [says] \"I can't do this!\"",
+    "zh": "[us]喊道：“我真的不行了！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Exciting",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Exciting",
+    "zh": "受惊反应：真刺激"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Exciting",
+    "field": "strDesc",
+    "en": "[us] [says] \"Ooh! Exciting!\"",
+    "zh": "[us]欢呼道：“哇，真刺激！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Meh",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Meh",
+    "zh": "受惊反应：不以为意"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Meh",
+    "field": "strDesc",
+    "en": "[us] [says] \"Meh.\"",
+    "zh": "[us]说：“就这？”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Nice",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Nice",
+    "zh": "受惊反应：不错"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Nice",
+    "field": "strDesc",
+    "en": "[us] [says] \"Nice.\"",
+    "zh": "[us]说：“不错。”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_NotThatBad",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Not That Bad",
+    "zh": "受惊反应：没那么糟"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_NotThatBad",
+    "field": "strDesc",
+    "en": "[us] [says] \"I'm sure it's not that bad.\"",
+    "zh": "[us]说：“放心，肯定没那么糟。”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_OhGod",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Oh God",
+    "zh": "受惊反应：天哪"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_OhGod",
+    "field": "strDesc",
+    "en": "[us] [says] \"Oh god!\"",
+    "zh": "[us]惊呼：“天哪！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_OhNo",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Oh No",
+    "zh": "受惊反应：不好"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_OhNo",
+    "field": "strDesc",
+    "en": "[us] [says] \"Oh no!\"",
+    "zh": "[us]惊呼：“坏了！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_PrettyBad",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Pretty Bad",
+    "zh": "受惊反应：不太妙"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_PrettyBad",
+    "field": "strDesc",
+    "en": "[us] [says] \"That's probably pretty bad.\"",
+    "zh": "[us]说：“这下恐怕麻烦大了。”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_SaveOthers",
+    "field": "strTitle",
+    "en": "Big Scare Bark: SaveOthers",
+    "zh": "受惊反应：惦记同伴"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_SaveOthers",
+    "field": "strDesc",
+    "en": "[us] [says] \"I should check on everyone.\"",
+    "zh": "[us]说：“我得去看看大伙儿有没有事。”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_SaveSelf",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Save Self",
+    "zh": "受惊反应：各自逃命"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_SaveSelf",
+    "field": "strDesc",
+    "en": "[us] [says] \"Everyone for themselves!\"",
+    "zh": "[us]喊道：“各自逃命吧！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Yay",
+    "field": "strTitle",
+    "en": "Big Scare Bark: Yay",
+    "zh": "受惊反应：好耶"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTBark_Yay",
+    "field": "strDesc",
+    "en": "[us] [says] \"Yay!\"",
+    "zh": "[us]说：“好耶！”"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTCollisionBig",
+    "field": "strTitle",
+    "en": "Collision Event Intro",
+    "zh": "发生碰撞"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTCollisionBig",
+    "field": "strDesc",
+    "en": "[us] just had a collision.",
+    "zh": "[us]刚遭遇了一场碰撞。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTCollisionBigShallow",
+    "field": "strTitle",
+    "en": "Collision Event Intro (Shallow)",
+    "zh": "发生擦碰"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTCollisionBigShallow",
+    "field": "strDesc",
+    "en": "[us] just had a collision.",
+    "zh": "[us]刚遭遇了一次擦碰。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTExposeVoid",
+    "field": "strTitle",
+    "en": "Void Exposure Event Intro",
+    "zh": "暴露于真空"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTExposeVoid",
+    "field": "strDesc",
+    "en": "[us] just got exposed to the void.",
+    "zh": "[us]刚刚暴露在真空中。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBig",
+    "field": "strTitle",
+    "en": "Big Scare Event Intro",
+    "zh": "受到惊吓"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBig",
+    "field": "strDesc",
+    "en": "[us] just had a big scare.",
+    "zh": "[us]吓了一大跳。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigBasic",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Basic)",
+    "zh": "受惊反应（一般）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigBasic",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigAgliophobic",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Agliophobic)",
+    "zh": "受惊反应（怕疼）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigAgliophobic",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigApathetic",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Apathetic)",
+    "zh": "受惊反应（冷漠）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigApathetic",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigBrave",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Brave)",
+    "zh": "受惊反应（勇敢）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigBrave",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigComedian",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Comedian)",
+    "zh": "受惊反应（幽默风趣）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigComedian",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigCraven",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Craven)",
+    "zh": "受惊反应（胆小）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigCraven",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigMasochist",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Masochist)",
+    "zh": "受惊反应（受虐倾向）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigMasochist",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigOptimist",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Optimist)",
+    "zh": "受惊反应（乐观）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigOptimist",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigPessimist",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Pessimist)",
+    "zh": "受惊反应（悲观）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigPessimist",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigQuitter",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Quitter)",
+    "zh": "受惊反应（轻言放弃）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigQuitter",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigSelfish",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Selfish)",
+    "zh": "受惊反应（自私）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigSelfish",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigSelfless",
+    "field": "strTitle",
+    "en": "Big Scare Effects (Selfless)",
+    "zh": "受惊反应（无私）"
+  },
+  {
+    "file": "interactions/interactions_events.json",
+    "id": "EVTScareBigSelfless",
+    "field": "strDesc",
+    "en": "[us] [is] processing a big scare.",
+    "zh": "[us]惊魂未定，正慢慢缓过劲来。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourExerciseStrengthTrainer",
+    "field": "strTitle",
+    "en": "Strength Training",
+    "zh": "力量训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourExerciseStrengthTrainer",
+    "field": "strDesc",
+    "en": "Focus on strength training during down time\n(tiring and hygiene cost)",
+    "zh": "利用空闲时间练力量\n（容易疲劳，卫生状况也会变差）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourExerciseTreadmill",
+    "field": "strTitle",
+    "en": "Fitness Training",
+    "zh": "体能训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourExerciseTreadmill",
+    "field": "strDesc",
+    "en": "Focus on cardio fitness training during down time\n(tiring and hygiene cost)",
+    "zh": "利用空闲时间锻炼心肺耐力\n（容易疲劳，卫生状况也会变差）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepComfortably",
+    "field": "strTitle",
+    "en": "Sleeping Comfortably",
+    "zh": "安睡"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepComfortably",
+    "field": "strDesc",
+    "en": "Focus on snoozing comfortably during down time",
+    "zh": "趁空闲打个舒服的盹"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepComfortablyOnSleepShift",
+    "field": "strTitle",
+    "en": "Sleeping Comfortably",
+    "zh": "安睡"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepComfortablyOnSleepShift",
+    "field": "strDesc",
+    "en": "Focus on sleeping comfortably during down time",
+    "zh": "趁休息时间好好睡一觉"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleep",
+    "field": "strTitle",
+    "en": "Sleeping",
+    "zh": "睡觉"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleep",
+    "field": "strDesc",
+    "en": "Focus on trying to sleep during down time",
+    "zh": "有空就试着睡一会儿"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepOnSleepShift",
+    "field": "strTitle",
+    "en": "Sleeping",
+    "zh": "睡觉"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepOnSleepShift",
+    "field": "strDesc",
+    "en": "Focus on trying to sleep during down time",
+    "zh": "趁休息时间试着睡一会儿"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepMedical",
+    "field": "strTitle",
+    "en": "Medical Recovery",
+    "zh": "休养康复"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepMedical",
+    "field": "strDesc",
+    "en": "Focus on trying to heal and sleep during down time",
+    "zh": "有空就多睡一会儿，养养身子"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepMedicalOnSleepShift",
+    "field": "strTitle",
+    "en": "Medical Recovery",
+    "zh": "休养康复"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourSleepMedicalOnSleepShift",
+    "field": "strDesc",
+    "en": "Focus on trying to heal and sleep during down time",
+    "zh": "趁休息时间多睡一会儿，养养身子"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourIncapacitated",
+    "field": "strTitle",
+    "en": "Incapacitated",
+    "zh": "丧失行动能力"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourIncapacitated",
+    "field": "strDesc",
+    "en": "Unable to do any actions",
+    "zh": "无法采取任何行动"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourDead",
+    "field": "strTitle",
+    "en": "Dead",
+    "zh": "死亡"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourDead",
+    "field": "strDesc",
+    "en": "Dead",
+    "zh": "死亡"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourShiftSleep",
+    "field": "strTitle",
+    "en": "Resting",
+    "zh": "休息"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourShiftSleep",
+    "field": "strDesc",
+    "en": "Focus on trying to rest during sleep shift",
+    "zh": "到了睡觉的时间，尽量好好休息"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourShiftFree",
+    "field": "strTitle",
+    "en": "Free Time",
+    "zh": "自由活动"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourShiftFree",
+    "field": "strDesc",
+    "en": "Focus on relaxing and enjoying free shift.",
+    "zh": "趁自由活动的时间放松一下。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourShiftWork",
+    "field": "strTitle",
+    "en": "Working",
+    "zh": "工作"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourShiftWork",
+    "field": "strDesc",
+    "en": "Focus on ship duties and maintenance during work shift.",
+    "zh": "工作时专心处理船务、保养飞船。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyAdmin",
+    "field": "strTitle",
+    "en": "Business Administration Training",
+    "zh": "工商管理训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyAdmin",
+    "field": "strDesc",
+    "en": "Focus on business administration training during down time",
+    "zh": "休息时专心学习工商管理"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngConstruction",
+    "field": "strTitle",
+    "en": "Construction Engineering Training",
+    "zh": "建筑施工训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngConstruction",
+    "field": "strDesc",
+    "en": "Focus on construction engineering training during down time",
+    "zh": "休息时专心学习建筑施工"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngCivil",
+    "field": "strTitle",
+    "en": "Civil Engineering Training",
+    "zh": "土木工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngCivil",
+    "field": "strDesc",
+    "en": "Focus on civil engineering training during down time",
+    "zh": "休息时专心学习土木工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngCombat",
+    "field": "strTitle",
+    "en": "Combat Engineering Training",
+    "zh": "战地工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngCombat",
+    "field": "strDesc",
+    "en": "Focus on combat engineering training during down time",
+    "zh": "休息时专心学习战地工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngElectronic",
+    "field": "strTitle",
+    "en": "Electrical Engineering Training",
+    "zh": "电气工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngElectronic",
+    "field": "strDesc",
+    "en": "Focus on electrical engineering training during down time",
+    "zh": "休息时专心学习电气工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngExcavation",
+    "field": "strTitle",
+    "en": "Excavation Training",
+    "zh": "太空采矿训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngExcavation",
+    "field": "strDesc",
+    "en": "Focus on excavation training during down time",
+    "zh": "休息时专心学习太空采矿"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngMechanical",
+    "field": "strTitle",
+    "en": "Mechanical Engineering Training",
+    "zh": "机械工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngMechanical",
+    "field": "strDesc",
+    "en": "Focus on mechanical engineering training during down time",
+    "zh": "休息时专心学习机械工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngRobotics",
+    "field": "strTitle",
+    "en": "Robotics Engineering Training",
+    "zh": "机器人工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngRobotics",
+    "field": "strDesc",
+    "en": "Focus on robotics engineering training during down time",
+    "zh": "休息时专心学习机器人工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngSoftware",
+    "field": "strTitle",
+    "en": "Software Engineering Training",
+    "zh": "软件工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngSoftware",
+    "field": "strDesc",
+    "en": "Focus on software engineering training during down time",
+    "zh": "休息时专心学习软件工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngSpaceship",
+    "field": "strTitle",
+    "en": "Spaceship Engineering Training",
+    "zh": "飞船工程训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyEngSpaceship",
+    "field": "strDesc",
+    "en": "Focus on spaceship engineering training during down time",
+    "zh": "休息时专心学习飞船工程"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyHacking",
+    "field": "strTitle",
+    "en": "Hacking Training",
+    "zh": "黑客技术训练"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "Tick1HourStudyHacking",
+    "field": "strDesc",
+    "en": "Focus on hacking training during down time",
+    "zh": "休息时专心学习黑客技术"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventAmbitious",
+    "field": "strTitle",
+    "en": "Share Dreams (Ambitious)",
+    "zh": "畅谈梦想（雄心勃勃）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventAmbitious",
+    "field": "strDesc",
+    "en": "[us] [raves] about [us-pos] dreams and upcoming successes to [them].",
+    "zh": "[us]兴冲冲地跟[them]聊起[us-pos]梦想，说有几件大事眼看就要办成了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventArrogant",
+    "field": "strTitle",
+    "en": "Brags (Arrogant)",
+    "zh": "吹嘘（傲慢）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventArrogant",
+    "field": "strDesc",
+    "en": "[us] [brags] about [us-pos] accomplishments while taking credit for [them-pos] efforts.",
+    "zh": "[us]把[us-pos]成绩吹得天花乱坠，连[them-pos]功劳都算到了自己头上。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventBrave",
+    "field": "strTitle",
+    "en": "Inspired (Brave)",
+    "zh": "以身作则（勇敢）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventBrave",
+    "field": "strDesc",
+    "en": "[us] inspired [them] by facing fears and difficulty head-on.",
+    "zh": "[us]迎着困难挺身而出，连[them]也跟着鼓起了勇气。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventCharismatic",
+    "field": "strTitle",
+    "en": "Inspire (Charismatic)",
+    "zh": "鼓舞人心（魅力非凡）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventCharismatic",
+    "field": "strDesc",
+    "en": "[us] [inspires] [them] with a renewed sense of purpose.",
+    "zh": "经[us]一番鼓励，[them]又有了奔头。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventComedian",
+    "field": "strTitle",
+    "en": "Entertain (Comedian)",
+    "zh": "逗人开心（幽默风趣）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventComedian",
+    "field": "strDesc",
+    "en": "[us] entertained [them] with humor.",
+    "zh": "[us]讲了些笑话，把[them]逗乐了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventCraven",
+    "field": "strTitle",
+    "en": "Share Fears (Craven)",
+    "zh": "倾诉恐惧（胆小）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventCraven",
+    "field": "strDesc",
+    "en": "[us] [worries] to [them] about [us-pos] fears.",
+    "zh": "[us]向[them]倾诉了[us-pos]种种顾虑和恐惧。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventDiligent",
+    "field": "strTitle",
+    "en": "Complimented (Diligent)",
+    "zh": "受到表扬（勤奋）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventDiligent",
+    "field": "strDesc",
+    "en": "[us] [earns] a compliment from [them] for [us-pos] diligent efforts.",
+    "zh": "[us]干活卖力，连[them]都夸起了[us-pos]那股勤快劲儿。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventFinicky",
+    "field": "strTitle",
+    "en": "Complain (Finicky)",
+    "zh": "发牢骚（挑剔）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventFinicky",
+    "field": "strDesc",
+    "en": "[us] [rants] excessively to [them] about a series of small details.",
+    "zh": "[us]揪着一堆小事不放，跟[them]抱怨个没完。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventFollower",
+    "field": "strTitle",
+    "en": "Seeks Help (Follower)",
+    "zh": "找人商量（习惯听命）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventFollower",
+    "field": "strDesc",
+    "en": "[us] [seeks] advice from [them] about basic life decisions.",
+    "zh": "[us]连日常小事都拿不定主意，只好找[them]商量。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventForgiving",
+    "field": "strTitle",
+    "en": "Forgives (Forgiving)",
+    "zh": "原谅过失（宽容）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventForgiving",
+    "field": "strDesc",
+    "en": "[us] [forgives] [them] for an earlier offense.",
+    "zh": "[us]原谅了[them]先前的冒犯。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGenius",
+    "field": "strTitle",
+    "en": "Elaborates Theories (Genius)",
+    "zh": "阐述理论（天才）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGenius",
+    "field": "strDesc",
+    "en": "[us] [elaborates] brilliant theories to [them].",
+    "zh": "[us]把几套精妙的理论掰开揉碎，讲给[them]听。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGlutton",
+    "field": "strTitle",
+    "en": "Share cravings about good food (Glutton)",
+    "zh": "惦记美食（贪吃）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGlutton",
+    "field": "strDesc",
+    "en": "[us] can't stop telling [them] about cravings for delicious, unavailable foods.",
+    "zh": "[us]跟[them]念叨个没完，说起的全是眼下吃不着的美味。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGregarious",
+    "field": "strTitle",
+    "en": "Enjoy Company (Gregarious)",
+    "zh": "享受陪伴（合群）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGregarious",
+    "field": "strDesc",
+    "en": "[us] warmly [enjoys] the company of [them].",
+    "zh": "[us]有[them]作伴，心情格外好。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventHonest",
+    "field": "strTitle",
+    "en": "Tell hard truth (Honest)",
+    "zh": "直言相告（诚实）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventHonest",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] a hard, uncomfortable truth.",
+    "zh": "[us]跟[them]说了实话，尽管那话听着很刺耳。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventHumble",
+    "field": "strTitle",
+    "en": "Share credit (Humble)",
+    "zh": "分享功劳（谦逊）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventHumble",
+    "field": "strDesc",
+    "en": "[us] [lets] [them] enjoy credit for a shared effort.",
+    "zh": "[us]把两人一起干成的事，归功于[them]。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventHumorless",
+    "field": "strTitle",
+    "en": "Kill the fun (Humorless)",
+    "zh": "扫兴（不苟言笑）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventHumorless",
+    "field": "strDesc",
+    "en": "[us] [squashes] the levity and playfulness [them] tries to bring to the situation.",
+    "zh": "[them]本想开个玩笑活跃气氛，结果被[us]泼了盆冷水。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventImpatient",
+    "field": "strTitle",
+    "en": "Restless (Impatient)",
+    "zh": "坐立不安（急躁）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventImpatient",
+    "field": "strDesc",
+    "en": "[us] [complains] to [them] about wasted time and restlessly having to wait.",
+    "zh": "[us]等得坐立不安，忍不住跟[them]抱怨，白白浪费了这么多时间。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventKind",
+    "field": "strTitle",
+    "en": "Affirms (Kind)",
+    "zh": "夸奖别人（善良）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventKind",
+    "field": "strDesc",
+    "en": "[us] warmly [affirms] positive aspects of [them].",
+    "zh": "[us]热情地夸了[them]一番。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLeader",
+    "field": "strTitle",
+    "en": "Coordinates (Leader)",
+    "zh": "协调合作（领导者）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLeader",
+    "field": "strDesc",
+    "en": "[us] [motivates] effective joint efforts with [them].",
+    "zh": "[us]分派好活儿，和[them]配合得有条不紊。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLeader02",
+    "field": "strTitle",
+    "en": "Rally (Leader)",
+    "zh": "鼓舞士气（领导者）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLeader02",
+    "field": "strDesc",
+    "en": "[us] [uplifts] both [them] and [3rd] with a rallying visionary speech.",
+    "zh": "[us]慷慨激昂地讲起了今后的打算，听得[them]和[3rd]都干劲十足。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLiar",
+    "field": "strTitle",
+    "en": "Deceive (Liar)",
+    "zh": "哄骗（惯于说谎）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLiar",
+    "field": "strDesc",
+    "en": "[us] [gets] [us-pos] way through manipulating [them] with deception.",
+    "zh": "[us]编了套谎话，哄得[them]照着[us-pos]意思办了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLoyal",
+    "field": "strTitle",
+    "en": "Stick around (Loyal)",
+    "zh": "不离不弃（忠诚）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLoyal",
+    "field": "strDesc",
+    "en": "[us] [has] [them-pos] back during a tough time.",
+    "zh": "[us]在最艰难的日子里，一直是[them-pos]坚强后盾。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLustful",
+    "field": "strTitle",
+    "en": "Lewd Banter (Lustful)",
+    "zh": "开荤玩笑（性观念开放）"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventLustful",
+    "field": "strDesc",
+    "en": "[us] [banters] lewdly with [them].",
+    "zh": "[us]和[them]你一句我一句地开起了荤玩笑。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodHygienePoor",
+    "field": "strTitle",
+    "en": "Critiques Hygiene",
+    "zh": "数落卫生习惯"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodHygienePoor",
+    "field": "strDesc",
+    "en": "[us] criticized [them] for off-putting hygiene habits.",
+    "zh": "[us]嫌[them]太不讲卫生，当面数落了一通。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAchievement",
+    "field": "strTitle",
+    "en": "Complain about uselessness",
+    "zh": "觉得自己没用"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAchievement",
+    "field": "strDesc",
+    "en": "[us] [complains] to [them] about feeling useless.",
+    "zh": "[us]向[them]抱怨，觉得自己一点用都没有。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAltruismThem",
+    "field": "strTitle",
+    "en": "Complain about selfishness",
+    "zh": "嫌对方自私"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAltruismThem",
+    "field": "strDesc",
+    "en": "[us] complained about [them] being too selfish.",
+    "zh": "[us]抱怨[them]太自私了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAltruism",
+    "field": "strTitle",
+    "en": "Complain about what we deserve",
+    "zh": "抱怨付出没回报"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAltruism",
+    "field": "strDesc",
+    "en": "[us] [complains] about never getting what [us-subj] [deserves] to [them].",
+    "zh": "[us]向[them]诉苦，说不管怎么付出，[us-subj]都得不到应有的回报。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAutonomy",
+    "field": "strTitle",
+    "en": "Complain about micromanagement",
+    "zh": "抱怨管得太细"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodAutonomy",
+    "field": "strDesc",
+    "en": "[us] [complains] to [them] about feeling micromanaged and wanting a break.",
+    "zh": "[us]跟[them]抱怨，连芝麻大的事都有人管，真想喘口气。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodContact",
+    "field": "strTitle",
+    "en": "Complain about loneliness",
+    "zh": "无人倾听"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodContact",
+    "field": "strDesc",
+    "en": "[us] [complains] to [them] about feeling like nobody listens to [us-obj].",
+    "zh": "[us]向[them]诉苦，觉得从来没人肯听[us-obj]把话说完。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodEsteem",
+    "field": "strTitle",
+    "en": "Complain about esteem",
+    "zh": "抱怨不受尊重"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodEsteem",
+    "field": "strDesc",
+    "en": "[us] [complains] to [them] about feeling like nobody respects [us-obj].",
+    "zh": "[us]向[them]抱怨，说根本没人尊重[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodMeaning",
+    "field": "strTitle",
+    "en": "Complain about meaninglessness",
+    "zh": "感叹日子没滋味"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodMeaning",
+    "field": "strDesc",
+    "en": "[us] complained to [them] about lacking meaning and beauty in life.",
+    "zh": "[us]跟[them]说，日子过得没滋没味，连件让人觉得美好的事都找不到。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodSelfRespect",
+    "field": "strTitle",
+    "en": "Complain about self-respect",
+    "zh": "厌恶自己"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodSelfRespect",
+    "field": "strDesc",
+    "en": "[us] [expresses] insecurities and self-loathing to [them].",
+    "zh": "[us]跟[them]说起心里的不安，坦言有时连自己都讨厌。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodSecurity",
+    "field": "strTitle",
+    "en": "Complain about anxiety",
+    "zh": "倾吐忧虑"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodSecurity",
+    "field": "strDesc",
+    "en": "[us] [unloads] to [them] about [us-pos] anxieties and sense of horror.",
+    "zh": "[us]向[them]一吐苦水，把[us-pos]担忧和恐惧都说了出来。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodPrivacy",
+    "field": "strTitle",
+    "en": "Complain about privacy",
+    "zh": "想独处"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodPrivacy",
+    "field": "strDesc",
+    "en": "[us] [whines] to [them] about needing space and lacking privacy.",
+    "zh": "[us]跟[them]抱怨，连点隐私都没有，就想一个人清静一会儿。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodWeird",
+    "field": "strTitle",
+    "en": "Mutter superstitiously",
+    "zh": "念念有词"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodWeird",
+    "field": "strDesc",
+    "en": "[them] [finds] [us] erratically muttering, gesturing, and scrawling superstitious symbols and text on any surfaces.",
+    "zh": "[them]发现[us]举止古怪，嘴里念念有词，手上不停比画，逮着什么就往上写咒语、画符号。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodMerga",
+    "field": "strTitle",
+    "en": "Watch the Void",
+    "zh": "凝望虚空"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMoodMerga",
+    "field": "strDesc",
+    "en": "[us] [confides] in [them] about feeling like something ominous and powerful is out there hunting [us-obj].",
+    "zh": "[us]悄悄告诉[them]，总觉得外头有什么可怕的东西正盯着[us-obj]，穷追不舍。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillSong",
+    "field": "strTitle",
+    "en": "Entertain (Song)",
+    "zh": "唱歌助兴"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillSong",
+    "field": "strDesc",
+    "en": "[us] entertained [them] by singing catchy space shanties and popular anthems.",
+    "zh": "[us]唱了几首朗朗上口的太空号子和流行歌曲，听得[them]兴致盎然。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberFamily",
+    "field": "strTitle",
+    "en": "Remember Family",
+    "zh": "想家"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberFamily",
+    "field": "strDesc",
+    "en": "[us] remembered family, thinking of past conversations and moments with [them].",
+    "zh": "[us]想家了，想起和[them]一起度过的日子，还有当年聊过的那些话。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseFamily",
+    "field": "strTitle",
+    "en": "Interact with Family",
+    "zh": "与家人谈心"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseFamily",
+    "field": "strDesc",
+    "en": "[us] [has] a hard but important conversation with [them]. Blood is thicker than water, sometimes.",
+    "zh": "[us]和[them]谈了件难开口的要紧事。毕竟血浓于水嘛。至少有时候是这样。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberFriend",
+    "field": "strTitle",
+    "en": "Remember Friend",
+    "zh": "想念朋友"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberFriend",
+    "field": "strDesc",
+    "en": "[us] thought fondly of past conversations and moments with [us-pos] friend [them].",
+    "zh": "[us]想起[us-pos]老朋友[them]，回忆起当年一起说说笑笑的日子，心里暖洋洋的。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseFriend",
+    "field": "strTitle",
+    "en": "Interact with Friend",
+    "zh": "与朋友谈心"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseFriend",
+    "field": "strDesc",
+    "en": "[us] [has] a hard but important conversation with [them]. Friendship takes work!",
+    "zh": "[us]和[them]好好谈了谈。有些话很难开口，可要想做长久的朋友，就得把话说开。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberLover",
+    "field": "strTitle",
+    "en": "Remember Crush",
+    "zh": "想念心上人"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberLover",
+    "field": "strDesc",
+    "en": "[us] fantasized about being intimate with [them].",
+    "zh": "[us]想入非非，幻想着和[them]亲热。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseLover",
+    "field": "strTitle",
+    "en": "Engage Crush",
+    "zh": "亲近心上人"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseLover",
+    "field": "strDesc",
+    "en": "[us] found a moment to share intimacy with [them].",
+    "zh": "[us]忙里偷闲，和[them]亲热了一会儿。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConversePartner",
+    "field": "strTitle",
+    "en": "Engage Loopmate",
+    "zh": "与伴侣亲热"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConversePartner",
+    "field": "strDesc",
+    "en": "[us] found a moment to share loopmate intimacy with [them]. Keeping that flame alive.",
+    "zh": "[us]抽空和伴侣[them]温存了一会儿。日子久了，也得给感情升升温。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberEx",
+    "field": "strTitle",
+    "en": "Dream of Lost Love",
+    "zh": "怀念旧情"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberEx",
+    "field": "strDesc",
+    "en": "[us] fantasized about lost chemistry with [them], before things grew cold.",
+    "zh": "[us]又想起和[them]热恋时的情景，仿佛两人之间从没冷淡过。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberIntimacy",
+    "field": "strTitle",
+    "en": "Dream of Intimacy",
+    "zh": "渴望有人相伴"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloRememberIntimacy",
+    "field": "strDesc",
+    "en": "[us] whined about loneliness and wanting a lover.",
+    "zh": "[us]抱怨太寂寞了，真想找个恋人。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseEx",
+    "field": "strTitle",
+    "en": "Engage Ex",
+    "zh": "与前任争吵"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventConverseEx",
+    "field": "strDesc",
+    "en": "[us] had an ugly ex-lover's spat with [them].",
+    "zh": "[us]和前任[them]吵得不可开交。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloForgivingEnemy",
+    "field": "strTitle",
+    "en": "Dream of Reconciliation",
+    "zh": "盼望和解"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloForgivingEnemy",
+    "field": "strDesc",
+    "en": "[us] reflected on ways to forgive and resolve the conflicts and hostility with their enemy [them].",
+    "zh": "[us]琢磨着，该怎么原谅仇人[them]，了结这段恩怨。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloVengeance",
+    "field": "strTitle",
+    "en": "Dream of Vengeance",
+    "zh": "幻想复仇"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloVengeance",
+    "field": "strDesc",
+    "en": "[us] dreamed of giving their enemy [them] what they deserve.",
+    "zh": "[us]想象着亲手给仇人[them]一个教训。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloCruelEnemy",
+    "field": "strTitle",
+    "en": "Dream of Vengeance",
+    "zh": "幻想仇人遭殃"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloCruelEnemy",
+    "field": "strDesc",
+    "en": "[us] delighted in daydreaming of [us-pos] enemy [them] suffering horrific fates.",
+    "zh": "[us]一想到[us-pos]仇人[them]会落得怎样凄惨的下场，心里就痛快极了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloCruel",
+    "field": "strTitle",
+    "en": "Dream of Vengeance",
+    "zh": "幻想拿无辜者出气"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloCruel",
+    "field": "strDesc",
+    "en": "[us] imagined venting [us-pos] aggressions on innocent spacers or petware.",
+    "zh": "[us]想象着把[us-pos]怒火撒在无辜的太空人或电子宠物身上。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloComplacent",
+    "field": "strTitle",
+    "en": "Find contentment",
+    "zh": "知足常乐"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloComplacent",
+    "field": "strDesc",
+    "en": "[us] found contentment in the little things. The secret of happiness is wanting what you have.",
+    "zh": "[us]从生活的点滴中尝到了甜头。懂得知足，日子就过得舒心。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloPatient",
+    "field": "strTitle",
+    "en": "Patient Biding Time",
+    "zh": "耐心等待"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloPatient",
+    "field": "strDesc",
+    "en": "[us] bided the time patiently in comfortable reflection. Good things come to those who wait.",
+    "zh": "[us]不慌不忙地等着，正好趁这会儿想想心事。好事值得等。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloImpatient",
+    "field": "strTitle",
+    "en": "Impatiently Agonize About Time",
+    "zh": "等得心焦"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSoloImpatient",
+    "field": "strDesc",
+    "en": "[us] agonized over wasted time. Time and tide wait for no one.",
+    "zh": "[us]眼看时间白白溜走，急得心里直冒火。时间可不等人。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventApathetic",
+    "field": "strTitle",
+    "en": "Go With the Flow",
+    "zh": "顺其自然"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventApathetic",
+    "field": "strDesc",
+    "en": "[us] grooved on the moment, without fussing about much of anything. Que sera, sera.",
+    "zh": "[us]什么都懒得操心，眼下过得舒坦就好。该来的总会来。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillSpaceship",
+    "field": "strTitle",
+    "en": "Spaceship Engineering Design",
+    "zh": "构思飞船改造方案"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillSpaceship",
+    "field": "strDesc",
+    "en": "[us] dreamed of re-engineering the ship design.",
+    "zh": "[us]琢磨起这艘船要是重新设计，能怎么改。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillSoftware",
+    "field": "strTitle",
+    "en": "Software Engineering Update",
+    "zh": "校验控制软件"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillSoftware",
+    "field": "strDesc",
+    "en": "Cleaned the controls and re-validated software of [them].",
+    "zh": "[them]的控制面板擦干净了，软件也重新校验过了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillElectronicBatteries",
+    "field": "strTitle",
+    "en": "Electronic Engineering Battery Update",
+    "zh": "清理电池接头"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillElectronicBatteries",
+    "field": "strDesc",
+    "en": "[us] cleaned the connections and corrosion on [them].",
+    "zh": "[us]清理了[them]的接线端子，除去了上面的锈迹。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillElectronic",
+    "field": "strTitle",
+    "en": "Electronic Engineering Update",
+    "zh": "重新布线"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventSkillElectronic",
+    "field": "strDesc",
+    "en": "[us] spent time rewiring [them].",
+    "zh": "[us]抽空给[them]重新布了线。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventAdmiringShipParts",
+    "field": "strTitle",
+    "en": "Clean the Ship",
+    "zh": "欣赏船上设备"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventAdmiringShipParts",
+    "field": "strDesc",
+    "en": "[us] admired the [them]. Isn't it just wonderful?",
+    "zh": "[us]端详着[them]，越看越欣赏。真漂亮！"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventFinickyCleaningShipParts",
+    "field": "strTitle",
+    "en": "Clean the Ship",
+    "zh": "再次清洁设备"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventFinickyCleaningShipParts",
+    "field": "strDesc",
+    "en": "[us] cleaned the [them] again, just to be safe.",
+    "zh": "[us]还是不放心，又把[them]仔细清洁了一遍。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventTendingShipParts",
+    "field": "strDesc",
+    "en": "[us] tinkered with the [them].",
+    "zh": "[us]花了点时间摆弄[them]。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMakeMessShipParts",
+    "field": "strTitle",
+    "en": "Clean the Ship",
+    "zh": "弄乱船上设备"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventMakeMessShipParts",
+    "field": "strDesc",
+    "en": "[us] left the [them] in a mess again.",
+    "zh": "[us]又把[them]弄得一团糟。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventTendingAppearance",
+    "field": "strDesc",
+    "en": "[us] [engages] in a self-care beauty routine.",
+    "zh": "[us]照例花了些时间打理仪容。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventTendingAppearanceSink",
+    "field": "strDesc",
+    "en": "[us] [spends] considerable time at the [them] primping and enhancing [us-pos] appearance.",
+    "zh": "[us]在[them]前磨蹭了老半天，仔细打理[us-pos]仪容。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventTendingAppearanceUgly",
+    "field": "strDesc",
+    "en": "[us] gets lost in self-loathing at the [them] critiquing [us-pos] appearance.",
+    "zh": "[us]在[them]前盯着[us-pos]脸挑毛病，越看越讨厌自己。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventTemperate",
+    "field": "strDesc",
+    "en": "[us] [resists] the urge to enjoy a small indulgence.",
+    "zh": "[us]本想犒劳一下自己，最后还是忍住了。"
+  },
+  {
+    "file": "interactions/interactions_events_ffwd.json",
+    "id": "FFWDEventGluttonIndulgenceCarried",
+    "field": "strDesc",
+    "en": "[us] [fails] to resist the urge to enjoy a small indulgence, and [savors] [them] all to [us-reflexive].",
+    "zh": "[us]到底没忍住，想犒劳一下[us-reflexive]，便拿出[them]独自享用。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "CGAssignAttraction",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us",
+    "zh": "设定恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "CGAssignAttraction",
+    "field": "strDesc",
+    "en": "[us] [gains] romantic preferences.",
+    "zh": "[us]有了自己的恋爱偏好。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMale",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man",
+    "zh": "设定男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMaleTitan",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man from Titan",
+    "zh": "设定来自土卫六的男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMaleVenus",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man from Venus",
+    "zh": "设定来自金星的男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMaleXinhua",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man from Xinhua",
+    "zh": "设定来自新华的男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMaleEJDR",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man from EJDR",
+    "zh": "设定来自EJDR的男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMaleVessel",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man from the Belt or an independent Vessel",
+    "zh": "设定来自小行星带或独立飞船的男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMaleOther",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a man",
+    "zh": "设定男性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemale",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman",
+    "zh": "设定女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemaleTitan",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman from Titan",
+    "zh": "设定来自土卫六的女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemaleVenus",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman from Venus",
+    "zh": "设定来自金星的女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemaleXinhua",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman from Xinhua",
+    "zh": "设定来自新华的女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemaleEJDR",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman from EJDR",
+    "zh": "设定来自EJDR的女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemaleVessel",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman from the Belt or an independent Vessel",
+    "zh": "设定来自小行星带或独立飞船的女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionFemaleOther",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a woman",
+    "zh": "设定女性的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNB",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as NB",
+    "zh": "设定非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNBTitan",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a NB from Titan",
+    "zh": "设定来自土卫六的非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNBVenus",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a NB from Venus",
+    "zh": "设定来自金星的非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNBXinhua",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a NB from Xinhua",
+    "zh": "设定来自新华的非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNBEJDR",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a NB from EJDR",
+    "zh": "设定来自EJDR的非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNBVessel",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as a NB from the Belt or an independent Vessel",
+    "zh": "设定来自小行星带或独立飞船的非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionNBOther",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us as NB",
+    "zh": "设定非二元性别者的恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionOther",
+    "field": "strTitle",
+    "en": "Adds romantic preferences to us",
+    "zh": "设定恋爱偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPoly",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us",
+    "zh": "设定伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPoly",
+    "field": "strDesc",
+    "en": "[us] [gains] relationship preferences.",
+    "zh": "[us]有了自己的伴侣关系偏好。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Titan",
+    "zh": "设定来自土卫六的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyTitanCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Titan",
+    "zh": "设定来自土卫六的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyVenusCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Venus",
+    "zh": "设定来自金星的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyXinhuaCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Xinhua",
+    "zh": "设定来自新华的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyEJDRCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from EJDR",
+    "zh": "设定来自EJDR的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyVesselCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from the Belt or an independent Vessel",
+    "zh": "设定来自小行星带或独立飞船的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyOtherCitizen",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us",
+    "zh": "设定伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyTitan",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Titan",
+    "zh": "设定来自土卫六的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyVenus",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Venus",
+    "zh": "设定来自金星的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyXinhua",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from Xinhua",
+    "zh": "设定来自新华的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyEJDR",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from EJDR",
+    "zh": "设定来自EJDR的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyVessel",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us as a NB from the Belt or an independent Vessel",
+    "zh": "设定来自小行星带或独立飞船的非二元性别者的伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PSPAssignAttractionMonoPolyOther",
+    "field": "strTitle",
+    "en": "Adds relationship preferences to us",
+    "zh": "设定伴侣关系偏好"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SeekIntimacySolo",
+    "field": "strTitle",
+    "en": "Consume Spicy Media",
+    "zh": "浏览成人内容"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SeekIntimacySolo",
+    "field": "strDesc",
+    "en": "[us] [peruses] through whatever rousing media [us-subj] can find on [them].",
+    "zh": "[us]把[us-subj]能在[them]上找到的香艳内容都翻了一遍。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartDeny",
+    "field": "strTitle",
+    "en": "Won't Flirt",
+    "zh": "无意调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartDeny",
+    "field": "strDesc",
+    "en": "[us] [isn't] interested in flirting with [them].",
+    "zh": "[us]没兴趣跟[them]调情。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartMan",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartMan",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartMan",
+    "field": "strTooltip",
+    "en": "[us] [raises] [us-pos] eyebrows suggestively at [them]",
+    "zh": "[us]望着[them]，[us-pos]眉梢一挑，透着几分暧昧。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartWoman",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartWoman",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartWoman",
+    "field": "strTooltip",
+    "en": "[us] [raises] [us-pos] eyebrows suggestively at [them]",
+    "zh": "[us]望着[them]，[us-pos]眉梢一挑，透着几分暧昧。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartNB",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartNB",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartNB",
+    "field": "strTooltip",
+    "en": "[us] [raises] [us-pos] eyebrows suggestively at [them]",
+    "zh": "[us]望着[them]，[us-pos]眉梢一挑，透着几分暧昧。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartManPlayer",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartManPlayer",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartManPlayer",
+    "field": "strTooltip",
+    "en": "[us] [pretends] to make suggestive advances toward [them]",
+    "zh": "[us]装模作样地跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartWomanPlayer",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartWomanPlayer",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartWomanPlayer",
+    "field": "strTooltip",
+    "en": "[us] [pretends] to make suggestive advances toward [them]",
+    "zh": "[us]装模作样地跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartNBPlayer",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartNBPlayer",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStartNBPlayer",
+    "field": "strTooltip",
+    "en": "[us] [pretends] to make suggestive advances toward [them]",
+    "zh": "[us]装模作样地跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStart",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStart",
+    "field": "strDesc",
+    "en": "[us] [checks] if attracted to [them].",
+    "zh": "[us]琢磨着自己对[them]有没有感觉。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtStart",
+    "field": "strTooltip",
+    "en": "[us] [raises] [us-pos] eyebrows suggestively at [them]",
+    "zh": "[us]望着[them]，[us-pos]眉梢一挑，透着几分暧昧。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBawdyCommentaryMen",
+    "field": "strTitle",
+    "en": "Muse About Attractive Men",
+    "zh": "聊聊有魅力的男性"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBawdyCommentaryMen",
+    "field": "strDesc",
+    "en": "[us] [makes] comments about attractive men.",
+    "zh": "[us]谈起了有魅力的男性。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBawdyCommentaryWomen",
+    "field": "strTitle",
+    "en": "Muse About Attractive Women",
+    "zh": "聊聊有魅力的女性"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBawdyCommentaryWomen",
+    "field": "strDesc",
+    "en": "[us] [makes] comments about attractive women.",
+    "zh": "[us]谈起了有魅力的女性。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBawdyCommentaryNB",
+    "field": "strTitle",
+    "en": "Muse About Attractive People",
+    "zh": "聊聊有魅力的人"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBawdyCommentaryNB",
+    "field": "strDesc",
+    "en": "[us] [makes] comments about attractive people.",
+    "zh": "[us]谈起了有魅力的人。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueDeny",
+    "field": "strTitle",
+    "en": "Won't Flirt",
+    "zh": "无意回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueDeny",
+    "field": "strDesc",
+    "en": "[us] [isn't] interested in flirting with [them].",
+    "zh": "[us]没兴趣回应[them]的调情。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinue",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinue",
+    "field": "strDesc",
+    "en": "[us] [checks] if attracted to [them].",
+    "zh": "[us]琢磨着自己对[them]有没有感觉。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinue",
+    "field": "strTooltip",
+    "en": "[us] [responds] flirtatiously to [them]",
+    "zh": "[us]也向[them]抛了个媚眼。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueMan",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueMan",
+    "field": "strDesc",
+    "en": "[us] [responds] flirtatiously to [them].",
+    "zh": "[us]也向[them]抛了个媚眼。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueWoman",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueWoman",
+    "field": "strDesc",
+    "en": "[us] [responds] flirtatiously to [them].",
+    "zh": "[us]也向[them]抛了个媚眼。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueNB",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueNB",
+    "field": "strDesc",
+    "en": "[us] [responds] flirtatiously to [them].",
+    "zh": "[us]也向[them]抛了个媚眼。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueManPlayer",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueManPlayer",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueManPlayer",
+    "field": "strTooltip",
+    "en": "[us] [flirts] with [them].",
+    "zh": "[us]也跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueWomanPlayer",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueWomanPlayer",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueWomanPlayer",
+    "field": "strTooltip",
+    "en": "[us] [flirts] with [them].",
+    "zh": "[us]也跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueNBPlayer",
+    "field": "strTitle",
+    "en": "Flirt Back",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueNBPlayer",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtContinueNBPlayer",
+    "field": "strTooltip",
+    "en": "[us] [flirts] with [them].",
+    "zh": "[us]也跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyMen",
+    "field": "strTitle",
+    "en": "Repeat, Sexually",
+    "zh": "挑逗地重复原话"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyMen",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyMen",
+    "field": "strTooltip",
+    "en": "[us] [repeats] what [them] just said, but sexually.",
+    "zh": "[us]把[them]刚说的话重复了一遍，语气却透着挑逗。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyWomen",
+    "field": "strTitle",
+    "en": "Repeat, Sexually",
+    "zh": "挑逗地重复原话"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyWomen",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyWomen",
+    "field": "strTooltip",
+    "en": "[us] [repeats] what [them] just said, but sexually.",
+    "zh": "[us]把[them]刚说的话重复了一遍，语气却透着挑逗。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyNB",
+    "field": "strTitle",
+    "en": "Repeat, Sexually",
+    "zh": "挑逗地重复原话"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyNB",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCRepeatSexuallyNB",
+    "field": "strTooltip",
+    "en": "[us] [repeats] what [them] just said, but sexually.",
+    "zh": "[us]把[them]刚说的话重复了一遍，语气却透着挑逗。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkMan",
+    "field": "strTitle",
+    "en": "Invite for Drink",
+    "zh": "约对方喝一杯"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkMan",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkMan",
+    "field": "strTooltip",
+    "en": "[us] suggestively [asks] if [them] would like to get a drink.",
+    "zh": "[us]语带暧昧地问[them]要不要一起去喝一杯。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkWoman",
+    "field": "strTitle",
+    "en": "Invite for Drink",
+    "zh": "约对方喝一杯"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkWoman",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkWoman",
+    "field": "strTooltip",
+    "en": "[us] suggestively [asks] if [them] would like to get a drink.",
+    "zh": "[us]语带暧昧地问[them]要不要一起去喝一杯。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkNB",
+    "field": "strTitle",
+    "en": "Invite for Drink",
+    "zh": "约对方喝一杯"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkNB",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteDrinkNB",
+    "field": "strTooltip",
+    "en": "[us] suggestively [asks] if [them] would like to get a drink.",
+    "zh": "[us]语带暧昧地问[them]要不要一起去喝一杯。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayMan",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "你带路吧"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayMan",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayMan",
+    "field": "strTooltip",
+    "en": "[us] [shrugs] and [tells] [them] to lead the way.",
+    "zh": "[us]耸了耸肩，示意[them]在前面带路。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayWoman",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "你带路吧"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayWoman",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayWoman",
+    "field": "strTooltip",
+    "en": "[us] [shrugs] and [tells] [them] to lead the way.",
+    "zh": "[us]耸了耸肩，示意[them]在前面带路。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayNB",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "你带路吧"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayNB",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayNB",
+    "field": "strTooltip",
+    "en": "[us] [shrugs] and [tells] [them] to lead the way.",
+    "zh": "[us]耸了耸肩，示意[them]在前面带路。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedMan",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "跟我来"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedMan",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedMan",
+    "field": "strTooltip",
+    "en": "[us] [smiles] and [leads] the way.",
+    "zh": "[us]笑了笑，主动走到前面带路。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedWoman",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "跟我来"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedWoman",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedWoman",
+    "field": "strTooltip",
+    "en": "[us] [smiles] and [leads] the way.",
+    "zh": "[us]笑了笑，主动走到前面带路。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedNB",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "跟我来"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedNB",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCLeadTheWayEnthusedNB",
+    "field": "strTooltip",
+    "en": "[us] [smiles] and [leads] the way.",
+    "zh": "[us]笑了笑，主动走到前面带路。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakMan",
+    "field": "strTitle",
+    "en": "Spicy Smoke Break",
+    "zh": "边抽烟边调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakMan",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakMan",
+    "field": "strTooltip",
+    "en": "[us] and [them] enjoy close proximity, sensuous glances, shared breath, and a lick of double entendre as they smoke.",
+    "zh": "[us]和[them]凑在一起抽烟，近得能感到彼此的呼吸。两人眉来眼去，说的话也别有深意。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakWoman",
+    "field": "strTitle",
+    "en": "Spicy Smoke Break",
+    "zh": "边抽烟边调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakWoman",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakWoman",
+    "field": "strTooltip",
+    "en": "[us] and [them] enjoy close proximity, sensuous glances, shared breath, and a lick of double entendre as they smoke.",
+    "zh": "[us]和[them]凑在一起抽烟，近得能感到彼此的呼吸。两人眉来眼去，说的话也别有深意。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakNB",
+    "field": "strTitle",
+    "en": "Spicy Smoke Break",
+    "zh": "边抽烟边调情"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakNB",
+    "field": "strDesc",
+    "en": "[us] [checks] if [us-contractIs] attracted to [them].",
+    "zh": "[us]暗自琢磨，[us-subj]是不是有点喜欢[them]？"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCSmokeSaucyBreakNB",
+    "field": "strTooltip",
+    "en": "[us] and [them] enjoy close proximity, sensuous glances, shared breath, and a lick of double entendre as they smoke.",
+    "zh": "[us]和[them]凑在一起抽烟，近得能感到彼此的呼吸。两人眉来眼去，说的话也别有深意。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMan",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMan",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopWoman",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopWoman",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopNB",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopNB",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAIPolyMan",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAIPolyMan",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAIPolyWoman",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAIPolyWoman",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAIPolyNB",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAIPolyNB",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMonoMan",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMonoMan",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMonoWoman",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMonoWoman",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMonoNB",
+    "field": "strTitle",
+    "en": "Invite to Romantic Loop",
+    "zh": "提议结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopMonoNB",
+    "field": "strDesc",
+    "en": "[us] [invites] [them] to enter a formal romantic partnership, initiating the spacer tradition of sealing a loop.",
+    "zh": "[us]邀请[them]按太空人的传统“结环”，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMan",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMan",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptWoman",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptWoman",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptNB",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptNB",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptManAI",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptManAI",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptWomanAI",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptWomanAI",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptNBAI",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptNBAI",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoManCheck",
+    "field": "strTitle",
+    "en": "Clarify Monogamous Expectations",
+    "zh": "说清楚只接受一对一的关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoManCheck",
+    "field": "strDesc",
+    "en": "[us] [is] interested, but [clarifies] that [us-subj] [expects] to have only one romantic partner, asking if [them] [agrees] before sealing any loop.",
+    "zh": "[us]有意结为伴侣，但先说明[us-subj]只接受一对一的关系，想在结环前问问[them]是否同意。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoWomanCheck",
+    "field": "strTitle",
+    "en": "Clarify Monogamous Expectations",
+    "zh": "说清楚只接受一对一的关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoWomanCheck",
+    "field": "strDesc",
+    "en": "[us] [is] interested, but [clarifies] that [us-subj] [expects] to have only one romantic partner, asking if [them] [agrees] before sealing any loop.",
+    "zh": "[us]有意结为伴侣，但先说明[us-subj]只接受一对一的关系，想在结环前问问[them]是否同意。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoNBCheck",
+    "field": "strTitle",
+    "en": "Clarify Monogamous Expectations",
+    "zh": "说清楚只接受一对一的关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoNBCheck",
+    "field": "strDesc",
+    "en": "[us] [is] interested, but [clarifies] that [us-subj] [expects] to have only one romantic partner, asking if [them] [agrees] before sealing any loop.",
+    "zh": "[us]有意结为伴侣，但先说明[us-subj]只接受一对一的关系，想在结环前问问[them]是否同意。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoMan",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoMan",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoWoman",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoWoman",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoNB",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptMonoNB",
+    "field": "strDesc",
+    "en": "[us] [accepts] the offer from [them] to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them]的邀请。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptNotMono",
+    "field": "strTitle",
+    "en": "Seal Romantic Loop",
+    "zh": "结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopAcceptNotMono",
+    "field": "strDesc",
+    "en": "[us] [accepts] [them-pos] conditions and agrees to enter a formal romantic partnership, completing the spacer tradition of sealing a loop.",
+    "zh": "[us]接受了[them-pos]条件。两人依照太空人的传统完成“结环”仪式，正式结为伴侣。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDeny",
+    "field": "strTitle",
+    "en": "Reject Romantic Loop",
+    "zh": "拒绝结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDeny",
+    "field": "strDesc",
+    "en": "[us] [rejects] [them-pos] offer to enter a formal romantic partnership.",
+    "zh": "[us]拒绝了[them-pos]结伴请求。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyRepeat",
+    "field": "strTitle",
+    "en": "Reject Romantic Loop",
+    "zh": "拒绝结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyRepeat",
+    "field": "strDesc",
+    "en": "[us] [repeats] their rejection of [them-pos] offer, with increasing annoyance, \"Are you seriously pestering me about this?\"",
+    "zh": "[us]再次拒绝了[them-pos]提议，越来越不耐烦：“你还真打算缠着我问个没完？”"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyMonoNotSingle",
+    "field": "strTitle",
+    "en": "Reject Romantic Loop",
+    "zh": "拒绝结为伴侣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyMonoNotSingle",
+    "field": "strDesc",
+    "en": "[us] [is] already in a relationship, so [declines] [them-pos] offer to enter a formal romantic partnership.",
+    "zh": "[us]已经有伴侣了，因此婉拒了[them-pos]结伴请求。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyMan",
+    "field": "strTitle",
+    "en": "Not Interested in Men",
+    "zh": "对男性没兴趣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyMan",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in men, so [rejects] [them-pos] offer to enter a formal romantic partnership.",
+    "zh": "[us]对男性没兴趣，拒绝了[them-pos]结伴请求。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyWoman",
+    "field": "strTitle",
+    "en": "Not Interested in Women",
+    "zh": "对女性没兴趣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyWoman",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in women, so [rejects] [them-pos] offer to enter a formal romantic partnership.",
+    "zh": "[us]对女性没兴趣，拒绝了[them-pos]结伴请求。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyNB",
+    "field": "strTitle",
+    "en": "Not Interested in Non-Binary People",
+    "zh": "对非二元性别者没兴趣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopDenyNB",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in non-binary people, so [rejects] [them-pos] offer to enter a formal romantic partnership.",
+    "zh": "[us]对非二元性别者没兴趣，拒绝了[them-pos]结伴请求。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtDenyMen",
+    "field": "strTitle",
+    "en": "Not Interested in Men",
+    "zh": "对男性没兴趣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtDenyMen",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [us-contractIs] not interested in men romantically.",
+    "zh": "[us]告诉[them]，[us-subj]没兴趣和男性谈恋爱。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtDenyWomen",
+    "field": "strTitle",
+    "en": "Not Interested in Women",
+    "zh": "对女性没兴趣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtDenyWomen",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [us-contractIs] not interested in women romantically.",
+    "zh": "[us]告诉[them]，[us-subj]没兴趣和女性谈恋爱。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtDenyNB",
+    "field": "strTitle",
+    "en": "Not Interested in Non-Binary People",
+    "zh": "对非二元性别者没兴趣"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCFlirtDenyNB",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [us-contractIs] not interested in non-binary people romantically.",
+    "zh": "[us]告诉[them]，[us-subj]没兴趣和非二元性别者谈恋爱。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBreakUp",
+    "field": "strTitle",
+    "en": "Sever Romantic Loop",
+    "zh": "解除伴侣关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBreakUp",
+    "field": "strDesc",
+    "en": "[us] [informs] [them] that they're severing the loop. They're done with this romantic partnership.",
+    "zh": "[us]告诉[them]，两人的环就此解开，这段感情到此为止。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBreakUpEasy",
+    "field": "strTitle",
+    "en": "Sever Romantic Loop",
+    "zh": "解除伴侣关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBreakUpEasy",
+    "field": "strDesc",
+    "en": "[us] [informs] [them] that they're severing the loop. They're done with this romantic partnership.",
+    "zh": "[us]告诉[them]，两人的环就此解开，这段感情到此为止。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBreakUpPlayer",
+    "field": "strTitle",
+    "en": "Sever Romantic Loop",
+    "zh": "解除伴侣关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCBreakUpPlayer",
+    "field": "strDesc",
+    "en": "[us] [informs] [them] that they're severing the loop. They're done with this romantic partnership.",
+    "zh": "[us]告诉[them]，两人的环就此解开，这段感情到此为止。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKiss",
+    "field": "strTitle",
+    "en": "Invite to Kiss",
+    "zh": "试着亲吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKiss",
+    "field": "strDesc",
+    "en": "[us] [leans] in to kiss [them].",
+    "zh": "[us]凑上前去，想吻[them]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissAllow",
+    "field": "strTitle",
+    "en": "Invite to Kiss",
+    "zh": "试着亲吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissAllow",
+    "field": "strDesc",
+    "en": "[us] [leans] in to kiss [them].",
+    "zh": "[us]凑上前去，想吻[them]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissAirtight",
+    "field": "strTitle",
+    "en": "Invite to Spacer Kiss",
+    "zh": "发起太空之吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissAirtight",
+    "field": "strDesc",
+    "en": "[us] [taps] [us-pos] helmet intimately initiating a spacer kiss.",
+    "zh": "[us]亲昵地敲了敲[us-pos]头盔，邀对方来个太空之吻。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissAirtightThem",
+    "field": "strTitle",
+    "en": "Invite to Kiss",
+    "zh": "试着亲吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissAirtightThem",
+    "field": "strDesc",
+    "en": "[us] [leans] in to plant kisses on [them-pos] helmet.",
+    "zh": "[us]凑上前去，在[them-pos]头盔上落下几个吻。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinue",
+    "field": "strTitle",
+    "en": "Deepen Kiss",
+    "zh": "加深这个吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinue",
+    "field": "strDesc",
+    "en": "[us] [deepens] into sharing kisses with [them-obj].",
+    "zh": "[us]和[them-obj]越吻越深。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAllow",
+    "field": "strTitle",
+    "en": "Deepen Kiss",
+    "zh": "加深这个吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAllow",
+    "field": "strDesc",
+    "en": "[us] [deepens] into sharing passionate kisses with [them-obj], savoring their taste.",
+    "zh": "[us]和[them-obj]热烈地深吻，细细品味着对方的气息。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAirtight",
+    "field": "strTitle",
+    "en": "Spacer Kiss",
+    "zh": "太空之吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAirtight",
+    "field": "strDesc",
+    "en": "[us] [deepens] into sharing spacer kisses with [them-obj]. It's not as good as sharing lips, but it'll do.",
+    "zh": "[us]和[them-obj]隔着头盔越吻越投入。虽说比不上双唇相触，也算聊胜于无。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAirtightThem",
+    "field": "strTitle",
+    "en": "Spacer Kiss",
+    "zh": "太空之吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAirtightThem",
+    "field": "strDesc",
+    "en": "[us] [deepens] into peppering [them-obj] with spacer kisses.",
+    "zh": "[us]隔着头盔给了[them-obj]一连串太空之吻。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAirtightBoth",
+    "field": "strTitle",
+    "en": "Spacer Kiss",
+    "zh": "太空之吻"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerKissContinueAirtightBoth",
+    "field": "strDesc",
+    "en": "[us] [deepens] into sharing spacer kisses with [them-obj], tapping helmets and mirror breathing.",
+    "zh": "[us]和[them-obj]越吻越投入，头盔轻轻相碰，连呼吸也渐渐合上了节拍。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerAdvancesDeny",
+    "field": "strTitle",
+    "en": "Rebuff Advances",
+    "zh": "拒绝示爱"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerAdvancesDeny",
+    "field": "strDesc",
+    "en": "[us] [rebuffs] [them-pos] advances.",
+    "zh": "[us]回绝了[them-pos]示爱。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerAdvancesHygieneDeny",
+    "field": "strTitle",
+    "en": "Rebuff Due to Hygiene",
+    "zh": "嫌对方不够干净"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCPartnerAdvancesHygieneDeny",
+    "field": "strDesc",
+    "en": "[us] [rebuffs] [them-pos] advances and advises cleaning up a little first.",
+    "zh": "[us]回绝了[them-pos]示爱，建议对方先去洗洗。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "ACTWitnessFlirtCancel",
+    "field": "strTitle",
+    "en": "Witness Cancel",
+    "zh": "目击后中止行动"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "ACTWitnessFlirtCancel",
+    "field": "strDesc",
+    "en": "[them] witnessed [us] do something romantic with [3rd], and stopped.",
+    "zh": "[them]撞见[us]和[3rd]亲热，愣住了。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousTowardPartnerAdd",
+    "field": "strTitle",
+    "en": "Gain Pledge to Confront Jealously",
+    "zh": "因嫉妒而决定当面对质"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousTowardPartnerAdd",
+    "field": "strDesc",
+    "en": "[us] witnessed [them] do something romantic with [3rd], and stopped. [us-subj] looks upset.",
+    "zh": "[us]撞见[them]和[3rd]亲热，当场愣住了。[us-subj]看起来很不是滋味。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutPartnerAdd",
+    "field": "strTitle",
+    "en": "Confront Jealously",
+    "zh": "吃醋，找对方当面对质"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutPartnerAdd",
+    "field": "strDesc",
+    "en": "[us] witnessed [them] do something romantic with [3rd], and stopped. [us-subj] looks upset.",
+    "zh": "[us]撞见[them]和[3rd]亲热，当场愣住了。[us-subj]看起来很不是滋味。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutCrush",
+    "field": "strTitle",
+    "en": "Watch Jealously",
+    "zh": "眼红地看着"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutCrush",
+    "field": "strDesc",
+    "en": "[us] wistfully [watches] [them] and [3rd] share intimacy together.",
+    "zh": "[us]怅然若失地看着[them]和[3rd]亲热。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutCrushShim",
+    "field": "strTitle",
+    "en": "Watch Jealously",
+    "zh": "眼红地看着"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutCrushShim",
+    "field": "strDesc",
+    "en": "[them] wistfully [watches] [us] and [3rd] share intimacy together.",
+    "zh": "[them]怅然若失地看着[us]和[3rd]亲热。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutAffectionAdd",
+    "field": "strTitle",
+    "en": "Heckle Jealously",
+    "zh": "酸溜溜地起哄"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "PLGAIJealousAboutAffectionAdd",
+    "field": "strDesc",
+    "en": "[us] gains pledge to tell [them] and [3rd] to get a room already.",
+    "zh": "[us]打定主意，得让[them]和[3rd]找个房间再亲热。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCJealousTowardPartner",
+    "field": "strTitle",
+    "en": "Confront Jealously",
+    "zh": "吃醋，找对方当面对质"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCJealousTowardPartner",
+    "field": "strDesc",
+    "en": "[us] jealously [confronts] [them] about cheating on [us-obj].",
+    "zh": "[us]醋意大发，当面质问[them]为什么背叛[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCJealousAboutPartner",
+    "field": "strTitle",
+    "en": "Confront Jealously",
+    "zh": "吃醋，找对方当面对质"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCJealousAboutPartner",
+    "field": "strDesc",
+    "en": "[us] jealously [confronts] [them] about making moves on [3rd].",
+    "zh": "[us]醋意大发，当面质问[them]为什么要勾搭[3rd]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCJealousAboutAffection",
+    "field": "strTitle",
+    "en": "Confront Jealously",
+    "zh": "吃醋，找对方当面对质"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCJealousAboutAffection",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to get a room already.",
+    "zh": "[us]叫[them]要亲热就找个房间去。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLover",
+    "field": "strTitle",
+    "en": "Force Them to see Us as Crush",
+    "zh": "让对方迷上自己"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLover",
+    "field": "strDesc",
+    "en": "[us] [motivates] [them] into having a crush on [us-obj].",
+    "zh": "[us]让[them]迷上了[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverUs",
+    "field": "strTitle",
+    "en": "Consider Them a Crush",
+    "zh": "把对方当作心上人"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverUs",
+    "field": "strDesc",
+    "en": "[us] [sees] [them] as alluring.",
+    "zh": "[us]觉得[them]很迷人。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverAllow",
+    "field": "strTitle",
+    "en": "Force Them to see Us as Crush",
+    "zh": "让对方迷上自己"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverAllow",
+    "field": "strDesc",
+    "en": "[us] [motivates] [them] into having a crush on [us-obj].",
+    "zh": "[us]让[them]迷上了[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverEx",
+    "field": "strTitle",
+    "en": "Force Ex-Crush",
+    "zh": "让对方不再迷恋自己"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverEx",
+    "field": "strDesc",
+    "en": "[us] [motivates] [them] to stop having a crush on [us-obj].",
+    "zh": "[us]让[them]不再迷恋[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverExUs",
+    "field": "strTitle",
+    "en": "Consider Them Ex-Crush",
+    "zh": "不再迷恋对方"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverExUs",
+    "field": "strDesc",
+    "en": "[us] [stops] seeing [them] as alluring.",
+    "zh": "[us]不再觉得[them]那么迷人了。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverExAllow",
+    "field": "strTitle",
+    "en": "Force Ex-Crush",
+    "zh": "让对方不再迷恋自己"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForceLoverExAllow",
+    "field": "strDesc",
+    "en": "[us] [motivates] [them] to stop having a crush on [us-obj].",
+    "zh": "[us]让[them]不再迷恋[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForcePartner",
+    "field": "strTitle",
+    "en": "Force Partnership",
+    "zh": "确立伴侣关系"
+  },
+  {
+    "file": "interactions/interactions_relationships.json",
+    "id": "SOCInviteToLoopForcePartner",
+    "field": "strDesc",
+    "en": "[us] [initiates] partnership with [them].",
+    "zh": "[us]和[them]建立了伴侣关系。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "ShowSocialCore",
+    "field": "strTitle",
+    "en": "Awkward Chit Chat",
+    "zh": "尬聊"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "ShowSocialCore",
+    "field": "strDesc",
+    "en": "[us] [feels] okay saying awkward chitchat",
+    "zh": "[us]不介意没话找话"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "ShowSocialCore",
+    "field": "strTooltip",
+    "en": "Shows Awkward Chitchat options. I.e. things anyone can say regardless of skills/traits/relationships, but which have little impact.",
+    "zh": "显示尬聊选项。无论技能、特质和人际关系如何，谁都能聊这些话题，不过影响很小。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "HideSocialCore",
+    "field": "strTitle",
+    "en": "Hide Awkward Chit Chat",
+    "zh": "隐藏尬聊选项"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "HideSocialCore",
+    "field": "strDesc",
+    "en": "[us] [doesn't] feel okay saying awkward chitchat",
+    "zh": "[us]不愿意没话找话"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "HideSocialCore",
+    "field": "strTooltip",
+    "en": "Hides Awkward Chitchat options.",
+    "zh": "隐藏尬聊选项。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCLookBusy",
+    "field": "strTitle",
+    "en": "Look Busy",
+    "zh": "装忙"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCLookBusy",
+    "field": "strDesc",
+    "en": "[us] [fidgets] in an attempt to look busy for [them].",
+    "zh": "[us]在[them]面前东摸摸西弄弄，装作很忙。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCAskHowDoing",
+    "field": "strTitle",
+    "en": "Ask How They Are",
+    "zh": "问问近况"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCAskHowDoing",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] how [them-contractIs] doing.",
+    "zh": "[us]跟[them]打了声招呼，问[them-subj]近来过得怎么样。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCComplainAboutLAs",
+    "field": "strTitle",
+    "en": "Complain About Authorities",
+    "zh": "抱怨当局管得太宽"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCComplainAboutLAs",
+    "field": "strDesc",
+    "en": "[us] [complains] to [them] about the overzealous local authorities.",
+    "zh": "[us]跟[them]抱怨，说当地官员什么事都要插一手。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCTalkWeather",
+    "field": "strTitle",
+    "en": "Talk About Weather",
+    "zh": "聊天气"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCTalkWeather",
+    "field": "strDesc",
+    "en": "[us] [comments] to [them] about the recent humidity and temperature on board.",
+    "zh": "[us]跟[them]聊起船上最近的湿度和气温。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCMildFunny",
+    "field": "strTitle",
+    "en": "Mildly Funny Comment",
+    "zh": "开个小玩笑"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCMildFunny",
+    "field": "strDesc",
+    "en": "[us] [makes] a mildly funny comment to [them].",
+    "zh": "[us]跟[them]开了个还算有趣的玩笑。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCLookAtUs",
+    "field": "strTitle",
+    "en": "Look at Us",
+    "zh": "瞧瞧咱们"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCLookAtUs",
+    "field": "strDesc",
+    "en": "[us] [says] to [them], \"Hey. Look at us.\".",
+    "zh": "[us]对[them]说：“嘿，瞧瞧咱们。”"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCLightTouch",
+    "field": "strTitle",
+    "en": "Lightly Touch",
+    "zh": "轻搭对方手臂"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCLightTouch",
+    "field": "strDesc",
+    "en": "[us] gently [places] [us-pos] hand on [them-pos] arm.",
+    "zh": "[us]把[us-pos]手轻轻搭在[them-pos]胳膊上。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCMetaphysicalQuandary",
+    "field": "strTitle",
+    "en": "Metaphysical Quandary",
+    "zh": "抛个哲学难题"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCMetaphysicalQuandary",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] a metaphysics question nobody here is qualified to answer.",
+    "zh": "[us]给[them]出了道形而上学的难题。可在场的谁也不是这方面的行家。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCSooo",
+    "field": "strTitle",
+    "en": "So...",
+    "zh": "那个……"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCSooo",
+    "field": "strDesc",
+    "en": "[us] awkwardly [says] to [them], \"So...\".",
+    "zh": "[us]尴尬地对[them]说：“那个……”"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCScanRoom",
+    "field": "strTitle",
+    "en": "Scan the Room",
+    "zh": "环顾四周"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCScanRoom",
+    "field": "strDesc",
+    "en": "[us] [scans] the room, nervously.",
+    "zh": "[us]紧张地环顾四周。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCMentionHeadline",
+    "field": "strTitle",
+    "en": "Mention Headline",
+    "zh": "提起一则头条"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCMentionHeadline",
+    "field": "strDesc",
+    "en": "[us] [mentions] a headline to [them] that [us-subj] recently read.",
+    "zh": "[us]跟[them]提起了[us-subj]前阵子读到的一则头条新闻。"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCTeleportThemTest",
+    "field": "strTitle",
+    "en": "Arrest",
+    "zh": "逮捕"
+  },
+  {
+    "file": "interactions/interactions_social_core.json",
+    "id": "SOCTeleportThemTest",
+    "field": "strDesc",
+    "en": "[us] [arrests] [them] and [us-sends] [them-obj] to jail.",
+    "zh": "[us]逮捕了[them]，把[them-obj]送进了监狱。"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCWitnessCancel",
+    "field": "strTitle",
+    "en": "Witness Cancel",
+    "zh": "目击后中止行动"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCWitnessCancel",
+    "field": "strDesc",
+    "en": "[them] noticed [us] do something to [3rd], and stopped.",
+    "zh": "[them]注意到[us]对[3rd]的举动，停了下来。"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCKiss",
+    "field": "strTitle",
+    "en": "Kiss",
+    "zh": "亲吻"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCKiss",
+    "field": "strDesc",
+    "en": "[us] warmly [greets] [them] with a lover's kiss.",
+    "zh": "[us]用一个热吻跟恋人[them]打了声招呼。"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetFriend",
+    "field": "strTitle",
+    "en": "\"Long Time No See!\"",
+    "zh": "“好久不见！”"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetFriend",
+    "field": "strDesc",
+    "en": "[us] [cheers] at the sight of a friend, \"It's [them]! Long time, no see!\"",
+    "zh": "[us]一见到朋友就欢呼起来：“是[them]！好久不见！”"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetEnemy",
+    "field": "strTitle",
+    "en": "Greet Enemy",
+    "zh": "冲仇人冷笑"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetEnemy",
+    "field": "strDesc",
+    "en": "[us] [sneers] at [them] and [us-mutters] multilingual curses on [them-pos] name.",
+    "zh": "[us]冲[them]冷笑一声，念叨着[them-pos]名字，换了好几种语言低声咒骂。"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetCaptain",
+    "field": "strTitle",
+    "en": "Greet Captain",
+    "zh": "向船长敬礼"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetCaptain",
+    "field": "strDesc",
+    "en": "[us] [greets] [us-pos] captain with a salute.",
+    "zh": "[us]向[us-pos]船长敬了个礼。"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetAI",
+    "field": "strTitle",
+    "en": "Start Conversation",
+    "zh": "上前搭话"
+  },
+  {
+    "file": "interactions/interactions_social_relationships.json",
+    "id": "SOCGreetAI",
+    "field": "strDesc",
+    "en": "[us] [approaches] [them] to talk.",
+    "zh": "[us]走近[them]，开口搭话。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerRecognizeFriend",
+    "field": "strTitle",
+    "en": "Recognize Friend/Contact",
+    "zh": "认出朋友或熟人"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerRecognizeFriend",
+    "field": "strDesc",
+    "en": "[us] [recognizes] [them] and [gives] a friendly nod. [us] [says] [them] has access to the black market whenever they should ever need it.",
+    "zh": "[us]认出了[them]，友好地点点头。[us]说，只要有需要，[them]随时都能来黑市交易。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStart",
+    "field": "strTitle",
+    "en": "Blank Stare",
+    "zh": "面无表情地打量"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStart",
+    "field": "strDesc",
+    "en": "[us] [looks] [them] up and down and [says] that selling parts from the Boneyard is in violation of vital Ayotimiwa rules and regulations. Besides, even if it weren't, [us] [doesn't] do business with strangers unless someone can vouch for [them-obj].",
+    "zh": "[us]上下打量着[them]，说倒卖废船场的零件严重违反阿尤提米瓦的规章制度。再说了，就算不违规，[us]也不跟陌生人做生意，除非有人肯为[them-obj]担保。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStartAngry",
+    "field": "strTitle",
+    "en": "Acknowledge Them Angrily",
+    "zh": "没好气地回应"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStartAngry",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that they don't like strangers. And besides, [us-contractIs] in a bad mood, so it's probably best that [them] [finds] somebody else to bother.",
+    "zh": "[us]告诉[them]，自己不喜欢陌生人。况且[us-subj]现在心情不好，[them]最好找别人烦去。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStartBusy",
+    "field": "strTitle",
+    "en": "Acknowledge Them Busily",
+    "zh": "忙着招呼熟客"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStartBusy",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [is] far too busy right now to deal with anyone outside [us-pos] regulars.",
+    "zh": "[us]告诉[them]，[us-subj]眼下忙得不可开交，除了[us-pos]老主顾，谁也顾不上。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStartCooldown",
+    "field": "strTitle",
+    "en": "Blow them Off",
+    "zh": "打发对方走"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoStartCooldown",
+    "field": "strDesc",
+    "en": "[us] [scowls] impatiently and [tells] [them] to come back another time.",
+    "zh": "[us]不耐烦地皱起眉头，叫[them]改天再来。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCrackKnuckles",
+    "field": "strTitle",
+    "en": "Crack Your Knuckles and Glare",
+    "zh": "捏响指关节，瞪着对方"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCrackKnuckles",
+    "field": "strDesc",
+    "en": "[us] [pops] their knuckles and [stares] down [them]",
+    "zh": "[us]捏得指关节咔咔响，狠狠瞪着[them]"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoIntimidate",
+    "field": "strTitle",
+    "en": "Threaten the Fixer with Violence",
+    "zh": "用拳头威胁黑市掮客"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoIntimidate",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-pos] right hook can vouch for [us-obj], and [cracks] [us-pos] knuckles.",
+    "zh": "[us]说[us-pos]右勾拳就能给[us-obj]担保，说着把[us-pos]指关节捏得咔咔响。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoIntimidateResist",
+    "field": "strTitle",
+    "en": "Resist Intimidate",
+    "zh": "不吃威胁这一套"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoIntimidateResist",
+    "field": "strDesc",
+    "en": "[us] [laughs] and [tells] [them] [us-subj] [isn't] afraid of a barroom brawl, especially with a nobody like [them-obj].",
+    "zh": "[us]大笑着告诉[them]，[us-subj]可不怕在酒吧里打架，尤其是跟[them-obj]这种无名小卒打。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoIntimidateSuccumb",
+    "field": "strTitle",
+    "en": "Succumb to Intimidate",
+    "zh": "被吓住了"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoIntimidateSuccumb",
+    "field": "strDesc",
+    "en": "[us] [backs] into the corner and [tells] [them] to relax. The black market is open to anyone with something to sell. There's no need to resort to violence.",
+    "zh": "[us]退到角落里，叫[them]别激动。只要手里有货，谁都能来黑市卖。犯不着动手。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCompliment",
+    "field": "strTitle",
+    "en": "Compliment Their Appearance",
+    "zh": "夸对方长得好看"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCompliment",
+    "field": "strDesc",
+    "en": "[us] [remarks] on a unique and lovely feature of [them-pos] appearance.",
+    "zh": "[us]挑出[them-pos]相貌中一处别有韵味的地方，夸赞了一番。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharm",
+    "field": "strTitle",
+    "en": "Attempt to Charm the Fixer",
+    "zh": "试着迷住黑市掮客"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharm",
+    "field": "strDesc",
+    "en": "[us] [touches] [them] on the hand and [says] [them-subj] [doesn't] look like the kind who goes in for rules and regulations",
+    "zh": "[us]轻轻碰了碰[them]的手，说[them-subj]看着可不像个循规蹈矩的人"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmResist",
+    "field": "strTitle",
+    "en": "Resist Charm",
+    "zh": "不为所动"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmResist",
+    "field": "strDesc",
+    "en": "[us] [pulls] [us-pos] hand away and [says] [us-subj] [isn't] desperate enough to go in for that, even on a backwater station like OKLG.",
+    "zh": "[us]抽回[us-pos]手，说就算是在 OKLG 这种穷乡僻壤，[us-subj]也没饥渴到要吃这一套。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmResistPrefs",
+    "field": "strTitle",
+    "en": "Resist Charm",
+    "zh": "不为所动"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmResistPrefs",
+    "field": "strDesc",
+    "en": "[us] [smiles] but [pulls] [us-pos] hand away and [says] [us-subj] [doesn't] swing that way.",
+    "zh": "[us]笑着抽回[us-pos]手，说[us-subj]不好这口。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmSuccumbMan",
+    "field": "strTitle",
+    "en": "Succumb to Charm",
+    "zh": "被打动了"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmSuccumbMan",
+    "field": "strDesc",
+    "en": "[us] [puts] on a tough face but it's clear [us-subj] [is] blushing. [us-subj] [keeps] [us-pos] own hand where it is and [tells] [them] that the black market is open to [them-obj] when [them-subj] [needs] it.",
+    "zh": "[us]板着脸装出一副强硬的样子，可[us-subj]分明已经脸红了。[us-subj]没把[us-pos]手抽回来，只告诉[them]，只要[them-subj]有需要，黑市随时为[them-obj]敞开大门。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmSuccumbWoman",
+    "field": "strTitle",
+    "en": "Succumb to Charm",
+    "zh": "被打动了"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmSuccumbWoman",
+    "field": "strDesc",
+    "en": "[us] [puts] on a tough face but it's clear [us-subj] [is] blushing. [us-subj] [keeps] [us-pos] own hand where it is and [tells] [them] that the black market is open to [them-obj] when [them-subj] [needs] it.",
+    "zh": "[us]板着脸装出一副强硬的样子，可[us-subj]分明已经脸红了。[us-subj]没把[us-pos]手抽回来，只告诉[them]，只要[them-subj]有需要，黑市随时为[them-obj]敞开大门。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmSuccumbNB",
+    "field": "strTitle",
+    "en": "Succumb to Charm",
+    "zh": "被打动了"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoCharmSuccumbNB",
+    "field": "strDesc",
+    "en": "[us] [puts] on a tough face but it's clear [us-subj] [is] blushing. [us-subj] [keeps] [us-pos] own hand where it is and [tells] [them] that the black market is open to [them-obj] when [them-subj] [needs] it.",
+    "zh": "[us]板着脸装出一副强硬的样子，可[us-subj]分明已经脸红了。[us-subj]没把[us-pos]手抽回来，只告诉[them]，只要[them-subj]有需要，黑市随时为[them-obj]敞开大门。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoPrivacyFail",
+    "field": "strTitle",
+    "en": "Tell Them to Get Lost",
+    "zh": "叫对方走开"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoPrivacyFail",
+    "field": "strDesc",
+    "en": "[us] [says] [them] [is] a little too curious and tells [them-obj] to get lost.",
+    "zh": "[us]嫌[them]好奇心太重，叫[them-obj]赶紧走人。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoAltruismFail",
+    "field": "strTitle",
+    "en": "Tell Them to Fuck Off",
+    "zh": "叫对方滚蛋"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoAltruismFail",
+    "field": "strDesc",
+    "en": "[us] [says] that [them-subj] [them-is] useless to [us-obj], just another piece of space trash shoved into a forgotten corner of this wretched excuse for a station that everyone is forced to call 'home'.",
+    "zh": "[us]说[them-subj]对[us-obj]屁用都没有，也就是块太空垃圾，被塞进了这座破烂空间站里一个没人记得的角落。就这么个鬼地方，大伙儿还非得管它叫“家”。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropCrim",
+    "field": "strTitle",
+    "en": "Name Drop Your Criminal Contact",
+    "zh": "搬出认识的黑道人物"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropCrim",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-pos] friend [3rd] told [us-obj] that [them] was the person to see. [3rd-subj] said that [them] was a straight shooter. [3rd-subj] said [them] knew a good opportunity when [them-subj] saw one.",
+    "zh": "[us]说，[us-pos]朋友[3rd]告诉[us-obj]，这事找[them]就对了。[3rd-subj]夸[them]为人爽快。[3rd-subj]还说，好买卖只要摆到[them]面前，[them-subj]一眼就能看出来。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropCrimAllow",
+    "field": "strTitle",
+    "en": "React to Criminal Name Drop",
+    "zh": "回应对方搬出的黑道熟人"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropCrimAllow",
+    "field": "strDesc",
+    "en": "[us] [stares] at [them] for a long moment before cracking a wide smile. [us] [says] that anyone crazy enough to hang with [3rd] must be good people. [us] [says] [them-subj] can browse [us-pos] wares at any time, so long as [them-subj] [knows] how to keep [them-pos] mouth shut.",
+    "zh": "[us]盯着[them]看了好一会儿，忽然咧嘴一笑。[us]说，敢跟[3rd]混在一块儿的，准是自己人。[us]答应[them-subj]随时都能来挑[us-pos]货，前提是[them-subj]得管好[them-pos]嘴。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropManager",
+    "field": "strTitle",
+    "en": "Name Drop Your OKLG Manager Contact",
+    "zh": "搬出认识的 OKLG 经理"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropManager",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [3rd] [knows] about the black market being run out of the back of K-Leg's only bar.",
+    "zh": "[us]问[them]，[3rd]知不知道 K-Leg 唯一那家酒吧后头还开着个黑市。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropManagerAllow",
+    "field": "strTitle",
+    "en": "React to OKLG Manager Name Drop",
+    "zh": "回应对方搬出的 OKLG 经理"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropManagerAllow",
+    "field": "strDesc",
+    "en": "[us] [sighs] and [says] [us-subj] [hopes] [them] [knows] what [them-contractIs] doing. Nobody likes a double agent. If [them] [wants] to trade, though, the market is open to them. For now.",
+    "zh": "[us]叹了口气，说[us-subj]只盼[them]清楚[them-subj]在干什么。谁也不喜欢双面间谍。不过，[them]要是想做买卖，黑市的门还开着。暂时开着。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropLEO",
+    "field": "strTitle",
+    "en": "Name Drop Your Law Enforcement Contact",
+    "zh": "搬出认识的执法人员"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropLEO",
+    "field": "strDesc",
+    "en": "[us] [says] that Officer [3rd] [has] caught wind of a black market being run out of the Mescaform. But seeing as Officer [3rd] is a friend, [us] might be able to throw [3rd-obj] off the scent. Assuming [them] [is] willing to play nice.",
+    "zh": "[us]说，[3rd]警官听到了风声，梅斯卡福姆酒吧里有人在做黑市买卖。不过[3rd]警官是朋友，[us]兴许有办法把[3rd-obj]引到别处去。前提是[them]肯配合。"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropLEOAllow",
+    "field": "strTitle",
+    "en": "React to Law Enforcement Name Drop",
+    "zh": "回应对方搬出的执法人员"
+  },
+  {
+    "file": "interactions/interactions_fixer.json",
+    "id": "SOCTradeFixerConvoNameDropLEOAllow",
+    "field": "strDesc",
+    "en": "[us] [says] that Officer [3rd] couldn't sniff out a crime ring no matter how bad it reeked. But even a dumb cop is bad for business, so [us] [accepts] [them-pos] proposal and [opens] up the market so long as [them-subj] can keep [3rd] away.",
+    "zh": "[us]说，就算那帮罪犯臭上天，[3rd]警官也嗅不出半点线索。可警察再蠢也会坏了生意，[us]便接受了[them-pos]提议。只要[them-subj]能让[3rd]离这儿远点，黑市的买卖就能做。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotCombatStart",
+    "field": "strTitle",
+    "en": "Begin Romantic Entrapment",
+    "zh": "设下桃色陷阱"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotCombatStart",
+    "field": "strDesc",
+    "en": "[us] [flashes] a winning smile and [begins] the process of emotional manipulation.",
+    "zh": "[us]露出迷人的微笑，开始玩弄对方的感情。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotCombatStart",
+    "field": "strTooltip",
+    "en": "Engages the target of a honeypot operation, with the aim towards gaining their trust to learn valuable information.",
+    "zh": "接近桃色陷阱的目标，争取赢得对方的信任，套取有价值的情报。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotPrivacyFail",
+    "field": "strTitle",
+    "en": "Tell Them You Need Space",
+    "zh": "告诉对方你需要一点空间"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotPrivacyFail",
+    "field": "strDesc",
+    "en": "[us] [says] [them] [is] starting to crowd [us-obj], and that what [us-subj] [needs] right now is a little space.",
+    "zh": "[us]说[them]缠得[us-obj]快喘不过气来了，[us-subj]现在只想一个人静静。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotSecurityFail",
+    "field": "strTitle",
+    "en": "Air Your Suspicions",
+    "zh": "说出心中的疑虑"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotSecurityFail",
+    "field": "strDesc",
+    "en": "[us] [says] all this attention is starting to feel suspicious and [asks] [them], \"Was anything ever real?\"",
+    "zh": "[us]越想越觉得这番殷勤可疑，便问[them]：“你对我，到底有没有过半点真心？”"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotDance",
+    "field": "strTitle",
+    "en": "Dance",
+    "zh": "跳舞"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotDance",
+    "field": "strDesc",
+    "en": "[us] [attempts] to draw [them] into an impromptu dance.",
+    "zh": "[us]试着拉上[them]即兴跳支舞。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotDance",
+    "field": "strTooltip",
+    "en": "Attempts to flirt with the target through dance.",
+    "zh": "试着借跳舞的机会跟目标调情。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotDemonstrateVulnerability",
+    "field": "strTitle",
+    "en": "Demonstrate Vulnerability",
+    "zh": "展露脆弱的一面"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotDemonstrateVulnerability",
+    "field": "strDesc",
+    "en": "[us] briefly [exposes] an aspect of [us-pos] personality most people leave guarded.",
+    "zh": "[us]一时卸下了心防，显露出[us-pos]另一面。换作别人，多半会把这一面藏得严严实实。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotDemonstrateVulnerability",
+    "field": "strTooltip",
+    "en": "Shares a weakness with the target to build a stronger emotional connection.",
+    "zh": "向目标坦露弱点，拉近彼此的感情。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotMirrorBehavior",
+    "field": "strTitle",
+    "en": "Mirror Their Mannerisms",
+    "zh": "模仿对方的言行"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotMirrorBehavior",
+    "field": "strDesc",
+    "en": "[us] [makes] small talk while subtly reflecting [them-pos] mannerisms, speech patterns, and gestures.",
+    "zh": "[us]一边闲聊，一边不露痕迹地模仿[them-pos]神态、说话腔调和手势。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotMirrorBehavior",
+    "field": "strTooltip",
+    "en": "Subtlly mimic their body language to build trust.",
+    "zh": "不露痕迹地模仿对方的肢体语言，博取信任。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotSong",
+    "field": "strTitle",
+    "en": "Sing for Them",
+    "zh": "为对方唱首歌"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotSong",
+    "field": "strDesc",
+    "en": "[us] [vocalizes] a melody for [them] with improvised lyrics cleverly merging the present moment with allusions to familiar tunes.",
+    "zh": "[us]为[them]唱了支小曲，现编的歌词巧妙地把眼前的情景和耳熟能详的老歌串在了一起。"
+  },
+  {
+    "file": "interactions/interactions_honeypot.json",
+    "id": "SOCHoneypotSong",
+    "field": "strTooltip",
+    "en": "Attempts to impress the target with clever song.",
+    "zh": "试着用一首别出心裁的歌打动目标。"
+  }
+]

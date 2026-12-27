@@ -1,0 +1,72 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMSUZ",
+    "field": "strTitle",
+    "en": "Suzhou Orbital",
+    "zh": "苏州宫"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMSUZ",
+    "field": "strDesc",
+    "en": "Welcome to Suzhou! While still impressive, the underfunded Suzhou Orbital will always pale in comparison to the paradise of its sister orbital Hangzhou.\n\nSuzhou Orbital primarily leases acres and acres of its internal surface area to corporations seeking minimal regulation and oversight such as DND Cola, Renbao Smart Technologies, Inc., and Ogiso's Resgister.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "zh": "欢迎来到苏州宫！这里的景象依然令人赞叹，可惜经费不足。和它那宛如天堂的姊妹空间城杭州宫相比，苏州宫总要逊色几分。\n\n苏州宫的主要生意，是把内壁上的大片土地租给那些希望少受监管的企业。DND 可乐、仁宝智能科技公司和奥吉索船籍登记处都在此列。\n\n也许再过些时日，访客除了使用港口、做做买卖，还能获准参与更多活动。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS",
+    "field": "strTitle",
+    "en": "Tharsis Landing, Mars",
+    "zh": "火星，塔寺津"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS",
+    "field": "strDesc",
+    "en": "The port of call for Tharsis Landing, the largest megacity in the system, is Yangshan. Arriving there now, you see that Xinhua architects designed and built it with utmost care. The floors are inlaid with white marble that boast a delicate black spiderwebbing, formations of mineral deposits built up over thousands of years back on Earth. The bright red upholstery of the elegant-yet-functional furniture in the many common areas also hangs as drapery in the corners, beside windows, and even along the walls, giving the space a softness you didn't expect, given the harsh reputation of the government here.\n\nThe spacers seem calm, focused, and bear a confidence that only comes with the certainty of security. Most of them move quickly towards the metro terminal and gather there, where the nicest transit vessels you've ever seen arrive and depart at intervals of exactly three minutes.\n\nWhen the trains depart, you can see beyond them through huge windows to the Martian surface. From up here, it doesn't look like much. Just a few industrial zones connected by neat roadways. And off in the distance, the high walls and low valleys of Noctis Labyrinthus, where Xinhua sends anyone they deem a problem.",
+    "zh": "前往全太阳系最大的都市塔寺津，要在洋山港靠岸。你刚一抵达，就看得出新华的建筑师在设计和建造这座港口时费尽了心思。地面镶着白色大理石，细如蛛网的黑色纹理是矿物在地球上沉积了数千年才留下的。随处可见的公共休息区里，家具既雅致又实用。包着软垫的那种鲜红色织物，还被裁成帷幔，垂在角落里、窗户旁，甚至沿墙挂了一圈。早听说这里的政府以严苛著称，没想到地方倒布置得这么温馨。\n\n来往的太空人神色平静，心无旁骛，举手投足间有种笃定。只有确信自己安然无虞的人，才会有那样的自信。他们大多快步走向地铁站，在那里等车。你从没见过这么气派的列车，每隔三分钟就有一班进出站，分秒不差。\n\n列车开走后，透过候车区的巨幅落地窗，火星地表一览无余。从这个高度看下去，实在没什么好看的。几片工业区，几条整齐的公路把它们连在一起。再远些，便是夜迷宫的峭壁和深谷。凡是被新华认定为麻烦的人，都会被送到那里。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS01",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS01",
+    "field": "strDesc",
+    "en": "Below your feet, however, you know there is a teeming mass of life beyond anything you've ever seen: dozens of kilometers of lava tubes where massive subscrapers reach into the heart of the planet, each a fully contained metropolitan complex housing hundreds of thousands of residents. Entire generations will live and die within a single building there, many of them without a single thought to what life outside the city even looks like.\n\nThat is why, perhaps, there appear to be more spacers entering the trains than stepping off. Knowing what you do about the rest of the system, it's hard to blame anyone clamoring for a place to call their permanent home.",
+    "zh": "可你知道，脚下涌动着你这辈子都没见过的人潮。熔岩管道绵延数十公里，一座座庞大的地下高楼从洞顶直探星球深处。每座楼都是一座自给自足的小城，住着几十万人。一代又一代人在同一栋楼里生老病死，其中许多人一辈子都没想过城外的日子是什么样。\n\n也许正因如此，你眼前上车的太空人似乎比下车的多。见识过太阳系其他地方的生活，你很难责怪那些挤破头也想在这里安个家的人。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS_SUB",
+    "field": "strTitle",
+    "en": "Tharsis Landing, Mars",
+    "zh": "火星，塔寺津"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS_SUB",
+    "field": "strDesc",
+    "en": "Transit to the Heifei District terminates in a tiny vestibule that stares directly into the yawning mouth of the largest cave you've ever seen. Stepping towards the thick windows that give a view of the space, you're instantly overcome with a dizziness that you're certain is a symptom of vertigo, and you have to grasp a railing to prevent from losing your balance.\n\nBelow, huge stretches of tunnel extend so far that your vision fails to find their terminus. These are the Martian lava tubes that serve as the foundation for the massive Tharsis metropolis, the harsh result of a geological history that presented to early Chinese colonists as a difficulty and became, instead, opportunity.",
+    "zh": "前往合肥区的列车停在一间小小的前厅外。正对前厅的，是你见过的最大洞窟，洞口大张着。你走向那几扇能看清洞内景象的厚玻璃窗，顿时一阵天旋地转。准是恐高症犯了。你只得一把抓住栏杆，才没失去平衡。\n\n下方，巨大的隧道一路伸向远处，任你怎么眺望也看不到尽头。这就是托起塔寺津这座庞大都市的火星熔岩管道。严酷的地质变迁留下了这些洞穴。最早抵达这里的中国殖民者起初为它们发愁，后来却从中找到了机遇。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS_SUB01",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMTRS_SUB01",
+    "field": "strDesc",
+    "en": "Lining the tunnels, you see the gargantuan subscrapers that have become the civilizational icons of the system. Hundreds of identical rows of prefabbed tenement apartments fall away into the black, each made with abundant building materials on Mars such as iron, basalt fiber, sulfur concrete, and glass. Interspersed between the huge tenement blocks are public squares, metro stations, and knotty grids of alleys that serve as the commercial districts of a given neighborhood.\n\nEven from here, you see teeming throngs shuffling on foot and bike through the many streets, the population flowing like blood through arteries and capillaries, cycling life through the central hub of the subscraper out to its extremities and back again. Occasionally, a drone lifts off and travels from one subscraper to the next, a privilege reserved for cargo and emergency services, air space being limited as it is within the tunnels.\n\nTwelve million residents and counting. Each of them accounted for, if not provided for by, a government whose central planning extends out for another hundred years.\n\nOr so they claim.",
+    "zh": "隧道两侧排列着巨大的地下高楼。这些建筑如今已是太阳系文明的标志。几百排一模一样的预制公寓一路向下，隐没在黑暗里。建材在火星上随处可得，有铁、玄武岩纤维、硫磺混凝土和玻璃。巨大的住宅楼群之间散布着公共广场和地铁站，纵横交错的小巷便是各个街区的商业中心。\n\n哪怕隔得这么远，你还是看得见一条条街上熙熙攘攘的人群，步行的、骑车的，缓缓向前挪动。人流像穿行在动脉和毛细血管里的血液，从地下高楼的中央枢纽涌向各个角落，又从四面八方汇拢回来，让整座建筑生生不息。偶尔有架无人机腾空而起，从一座楼飞往另一座。隧道里空域有限，只有货运和应急部门才有这种特权。\n\n一千二百万人，还在增加。政府的统筹规划已经排到了一百年后。未必人人都能得到照顾，但人人都登记在册。\n\n至少他们是这么说的。"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {"path":"encounters/ENCCrime.png","title":"证物袋","zh":"仅限授权人员拆封。请勿用此袋盛放潮湿的证物。\n案件编号 1044B　证物编号 03\n证物为蛇头帮（Snakehead）的标志卡，在身份不明的男性 #375A 的躯干上发现。\n受害者姓名未提供。嫌疑人栏填写的是犯罪组织“Shakeheads”。"},
+  {"path":"encounters/ENCFerryPickup.png","title":"搭乘渡船","zh":"你上船啦！"},
+  {"path":"encounters/EncFirstDockOKLG_BIZ.png","title":"商业区 · 人物名牌","zh":"左侧　阿里安娜·奥乔亚（Arianna Ochoa）\n右侧　普雷斯顿·格雷戈里（Preston Gregory）"},
+  {"path":"encounters/EncFirstDockOKLG_MES.png","title":"酒吧霓虹招牌","zh":"梅斯卡福姆（MESCAFORM）"},
+  {"path":"encounters/EncFirstUndockFees.png","title":"导航警告","zh":"导航系统已锁定。"},
+  {"path":"encounters/ENCHandset.png","title":"RST 腕式终端","zh":"正在初始化……\n左侧按键从上到下为运行（RUN）、设置（SET）、结束（END）。"},
+  {"path":"encounters/ENCHyunLeePetware.png","title":"制服背标","zh":"Hyun Lee Petware 宠物公司"},
+  {"path":"encounters/ENCImprisoned.png","title":"监区指示牌","zh":"监区 D0001 至 D20…（末尾被遮挡）"},
+  {"path":"encounters/EncLaunchShip.png","title":"驾驶舱里的商标","zh":"DND 可乐和总督牌香烟的广告图案。"},
+  {"path":"encounters/EncPurpleSuit.png","title":"紫色连体工作服","zh":"左侧是“大马士革玫瑰”商标图案的局部。"},
+  {"path":"encounters/ENCRacingInfo.png","title":"金星竞速联赛","zh":"无执照，距青铜执照还差 15 分。联赛有选拔赛、金星青铜联赛、白银联赛和黄金联赛。\n选拔赛　体验各类赛道的短程入门赛。报名费 $100.0，点击“加入联赛”。点对点赛有 5 个航标，跑 1 圈。环形赛有 6 个航标，跑 2 圈。定向赛有 5 个航标，跑 1 圈。\n金星青铜联赛　适合新手飞行员。两项赛事的前 3 名分别获得 10、5、3 点执照积分。选拔赛奖金依次为 $500.0、$300.0、$200.0，青铜联赛为 $10000.0、$5000.0、$2500.0。\n赛道与成绩\n新星崛起　定向赛，9 个航标，1 圈。轨道极低，会带你进入金星低层大气的高压深渊。\n天梯　环形赛，11 个航标，1 圈。\n圆环　环形赛，4 个航标，4 圈。小巧的赛道考验操控精度。\n右上星图　缩放范围 10.80 km，标有起点 A、B。\n通信面板　已接通 VENC。选“竞速”，再选“开始练习”或“开始比赛”。另可申请离港、索取船员名单或市场数据。"}
+]

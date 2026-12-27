@@ -1,0 +1,627 @@
+[
+  {
+    "key": "GUI_FINANCE_BTN_PAY",
+    "en": "Pay Selected Payees",
+    "zh": "向所选收款方付款"
+  },
+  {
+    "key": "GUI_FINANCE_BTN_PREPAY",
+    "en": "Prepay Mortgage",
+    "zh": "提前偿还贷款"
+  },
+  {
+    "key": "GUI_FINANCE_BTN_PREPAY_ERR",
+    "en": "More than 1 selected",
+    "zh": "已选中多项（限 1 项）"
+  },
+  {
+    "key": "GUI_FINANCE_COLUMN_AMOUNT",
+    "en": "Amount",
+    "zh": "金额"
+  },
+  {
+    "key": "GUI_FINANCE_COLUMN_DATE",
+    "en": "Date",
+    "zh": "日期"
+  },
+  {
+    "key": "GUI_FINANCE_COLUMN_PAID",
+    "en": "Paid",
+    "zh": "已付"
+  },
+  {
+    "key": "GUI_FINANCE_COLUMN_PAYEE",
+    "en": "Payee",
+    "zh": "收款方"
+  },
+  {
+    "key": "GUI_FINANCE_COLUMN_PAYOR",
+    "en": "Payor",
+    "zh": "付款方"
+  },
+  {
+    "key": "GUI_FINANCE_DESCRIPTION",
+    "en": "Description",
+    "zh": "说明"
+  },
+  {
+    "key": "GUI_FINANCE_ERROR_NO_FUNDS",
+    "en": "Insufficient funds to pay selected payees. Please uncheck payees until Cash Reserves covers Total Expenses.",
+    "zh": "资金不足，无法向所选收款方付款。请取消勾选部分收款方，直到现金储备足以支付总支出。"
+  },
+  {
+    "key": "GUI_FINANCE_ERROR_NO_SELECTED",
+    "en": "No payees selected. Please select one or more payees to pay.",
+    "zh": "尚未选择收款方。请至少选中一位收款方再付款。"
+  },
+  {
+    "key": "GUI_FINANCE_LATE",
+    "en": "<color=#D63900FF>(Late Payment Fee)</color> For missed payment on ",
+    "zh": "<color=#D63900FF>（滞纳金）</color> 逾期未付： "
+  },
+  {
+    "key": "GUI_FINANCE_LOG_NO_FUNDS",
+    "en": "Insufficient funds to pay ",
+    "zh": "资金不足，无法支付 "
+  },
+  {
+    "key": "GUI_FINANCE_LOG_PAID",
+    "en": "Paid ",
+    "zh": "已支付 "
+  },
+  {
+    "key": "GUI_FINANCE_LOG_RECEIVED",
+    "en": "Received from ",
+    "zh": "收到款项，付款方： "
+  },
+  {
+    "key": "GUI_FINANCE_MORTGAGE01",
+    "en": "Mortgage on ",
+    "zh": "抵押贷款： "
+  },
+  {
+    "key": "GUI_FINANCE_MORTGAGE02",
+    "en": "; Remaining: ",
+    "zh": "，剩余应还： "
+  },
+  {
+    "key": "GUI_FINANCE_OVERDUE",
+    "en": "<color=#D63900FF>(Overdue)</color> ",
+    "zh": "<color=#D63900FF>（已逾期）</color> "
+  },
+  {
+    "key": "GUI_FINANCE_REPORTEDCURRENCY",
+    "en": "Reported in $USD",
+    "zh": "以美元（$USD）计价"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT",
+    "en": "Shift",
+    "zh": "班次"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT_HOURS_1",
+    "en": "<size=60%>Shift Period payments due no later than 06:00",
+    "zh": "<size=60%>本班次付款截止时间为 06:00"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT_HOURS_2",
+    "en": "<size=60%>Shift Period payments due no later than 12:00",
+    "zh": "<size=60%>本班次付款截止时间为 12:00"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT_HOURS_3",
+    "en": "<size=60%>Shift Period payments due no later than 18:00",
+    "zh": "<size=60%>本班次付款截止时间为 18:00"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT_HOURS_4",
+    "en": "<size=60%>Shift Period payments due no later than 00:00",
+    "zh": "<size=60%>本班次付款截止时间为 00:00"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT_PENAL",
+    "en": "WARNING: Shift ended with unpaid debt. Late penalties applied.",
+    "zh": "警告！班次结束时仍有欠款，已加收滞纳金。"
+  },
+  {
+    "key": "GUI_FINANCE_SHIFT_WARN",
+    "en": "WARNING: Shift end in 5 minutes. Click money total to resolve payments.",
+    "zh": "警告！本班次将在 5 分钟后结束。点击现金余额即可结清账单。"
+  },
+  {
+    "key": "GUI_FINANCE_SUBHEADING_CASHRESERVES",
+    "en": "End-of-Shift Cash Reserves",
+    "zh": "班次结束时的现金储备"
+  },
+  {
+    "key": "GUI_FINANCE_SUBHEADING_GROSSINCOME",
+    "en": "Gross Income",
+    "zh": "总收入"
+  },
+  {
+    "key": "GUI_FINANCE_SUBHEADING_NETPROFIT",
+    "en": "Net Profit",
+    "zh": "净利润"
+  },
+  {
+    "key": "GUI_FINANCE_SUBHEADING_SELECTEDPAYEEBALANCE",
+    "en": "Selected Payee Balance",
+    "zh": "所选收款方余额"
+  },
+  {
+    "key": "GUI_FINANCE_SUBHEADING_TOTALEXPENSES",
+    "en": "Total Expenses",
+    "zh": "总支出"
+  },
+  {
+    "key": "GUI_FINANCE_TABLE_INCOME",
+    "en": "Income",
+    "zh": "收入"
+  },
+  {
+    "key": "GUI_FINANCE_TABLE_OPERATINGEXPENSES",
+    "en": "Operating Expenses",
+    "zh": "运营支出"
+  },
+  {
+    "key": "GUI_FINANCE_TITLE",
+    "en": "Finances Management: ",
+    "zh": "财务管理： "
+  },
+  {
+    "key": "GUI_JOBS_BONUS_1",
+    "en": "Bronze Tier Payout",
+    "zh": "青铜级报酬"
+  },
+  {
+    "key": "GUI_JOBS_BONUS_2",
+    "en": "Silver Tier Payout!",
+    "zh": "白银级报酬！"
+  },
+  {
+    "key": "GUI_JOBS_BONUS_4",
+    "en": "Gold Tier Payout!!",
+    "zh": "黄金级报酬！！"
+  },
+  {
+    "key": "GUI_JOBS_BONUS_8",
+    "en": "Platinum Tier Payout!!!",
+    "zh": "铂金级报酬！！！"
+  },
+  {
+    "key": "GUI_JOBS_BTN_ABANDON",
+    "en": "Abandon",
+    "zh": "放弃"
+  },
+  {
+    "key": "GUI_JOBS_BTN_OPEN_GIGS",
+    "en": "Open Gigs",
+    "zh": "可接零工"
+  },
+  {
+    "key": "GUI_JOBS_BTN_REFRESH",
+    "en": "Refresh",
+    "zh": "刷新"
+  },
+  {
+    "key": "GUI_JOBS_BTN_RETURNTOP",
+    "en": "Return to Top",
+    "zh": "返回顶部"
+  },
+  {
+    "key": "GUI_JOBS_BTN_TAKE_GIG",
+    "en": "Take Gig",
+    "zh": "接下零工"
+  },
+  {
+    "key": "GUI_JOBS_BTN_TAKEN_GIGS",
+    "en": "My Gigs",
+    "zh": "我的零工"
+  },
+  {
+    "key": "GUI_JOBS_BTN_TURNIN",
+    "en": "Turn-In",
+    "zh": "交差"
+  },
+  {
+    "key": "GUI_JOBS_INVALID_PREFIX",
+    "en": "Gig Canceled: ",
+    "zh": "零工已取消： "
+  },
+  {
+    "key": "GUI_JOBS_INVALID_FOR_CLIENT",
+    "en": " for Client: ",
+    "zh": " 委托人： "
+  },
+  {
+    "key": "GUI_JOBS_INVALID_NULL_USTHEM",
+    "en": "Client/Target ID Missing",
+    "zh": "缺少委托人或目标的 ID"
+  },
+  {
+    "key": "GUI_JOBS_INVALID_OFFER_EXPIRED",
+    "en": "Offer Has Expired",
+    "zh": "委托已过期"
+  },
+  {
+    "key": "GUI_JOBS_INVALID_MISSING_CLIENT",
+    "en": "Client Has Gone Missing",
+    "zh": "委托人下落不明"
+  },
+  {
+    "key": "GUI_JOBS_INVALID_MISSING_TARGET",
+    "en": "Target Has Gone Missing",
+    "zh": "目标下落不明"
+  },
+  {
+    "key": "GUI_JOBS_INVALID_MISSING_3RD",
+    "en": "3rd Party Has Gone Missing",
+    "zh": "第三方下落不明"
+  },
+  {
+    "key": "GUI_JOBS_LEDGER_COLLATERAL_PREFIX",
+    "en": "Collateral for Gig: ",
+    "zh": "零工保证金： "
+  },
+  {
+    "key": "GUI_JOBS_LOG_TURNEDIN",
+    "en": "Job turned-in: ",
+    "zh": "已交差： "
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ABANDONED",
+    "en": "<align=\"center\">Job Abandoned</align>",
+    "zh": "<align=\"center\">已放弃工作</align>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_CLIENT",
+    "en": "<b>Client: </b>",
+    "zh": "<b>委托人： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_COST",
+    "en": "<b>Cost: </b>",
+    "zh": "<b>成本： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_DEFAULT",
+    "en": "<align=\"center\">No job selected.</align>",
+    "zh": "<align=\"center\">尚未选择工作。</align>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_DROPOFF_REGID",
+    "en": "<b>Drop-off Locker: </b>",
+    "zh": "<b>交货柜： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_DURATION",
+    "en": "<b>Duration: </b>",
+    "zh": "<b>时限： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_DURATION_EXPIRED",
+    "en": "<b>Duration: EXPIRED</b>",
+    "zh": "<b>时限：已过期</b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_CANNOTTAKE1",
+    "en": "<align=\"center\">Cannot Take Gig:\n",
+    "zh": "<align=\"center\">无法接下零工：\n"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_EXPIRED",
+    "en": "Gig Time Limit Expired",
+    "zh": "零工已超时"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_INCOMPLETE1",
+    "en": "<align=\"center\">Cannot Turn-In: ",
+    "zh": "<align=\"center\">无法交差： "
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_INSUFFICIENTFUNDS",
+    "en": "Insufficient Funds for Contract Fee",
+    "zh": "资金不足，无法支付签约手续费"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_INV_FULL",
+    "en": "Locker must be empty to take this gig.",
+    "zh": "必须清空储物柜才能接下这份零工。"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_INV_MISSING",
+    "en": "Locker is missing following items:\n",
+    "zh": "储物柜内缺少以下物品：\n"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_NOTCOMPLETE",
+    "en": "Gig Not Complete",
+    "zh": "零工尚未完成"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_WRONG_DEST",
+    "en": "Wrong drop-off kiosk.",
+    "zh": "请前往指定的交货终端。"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_ERROR_WRONG_ORIGIN",
+    "en": "Wrong pick-up kiosk.",
+    "zh": "请前往指定的取货终端。"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_GIG",
+    "en": "<b>Gig: </b>",
+    "zh": "<b>零工： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_PAYOUT",
+    "en": "<b>Payout: </b>",
+    "zh": "<b>报酬： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_PICKUP_REGID",
+    "en": "<b>Pick-up Locker: </b>",
+    "zh": "<b>取货柜： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_SHIP_PREFIX",
+    "en": "the ",
+    "zh": "飞船 "
+  },
+  {
+    "key": "GUI_JOBS_MAIN_TAKEN",
+    "en": "<align=\"center\">Job taken.</align>",
+    "zh": "<align=\"center\">已接下工作。</align>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_TITLE",
+    "en": "<b>Title: </b>",
+    "zh": "<b>标题： </b>"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_TITLE_ERROR",
+    "en": "ERROR",
+    "zh": "错误"
+  },
+  {
+    "key": "GUI_JOBS_MAIN_TURNEDIN1",
+    "en": "<align=\"center\">Job turned-in.\n",
+    "zh": "<align=\"center\">已交差。\n"
+  },
+  {
+    "key": "GUI_JOBS_NAMECO",
+    "en": "Gig Nexus, LLC",
+    "zh": "零工中心有限责任公司"
+  },
+  {
+    "key": "GUI_JOBS_ROW_PRICE1",
+    "en": "Cost: $",
+    "zh": "成本： $"
+  },
+  {
+    "key": "GUI_JOBS_ROW_PRICE2",
+    "en": "Payout: $",
+    "zh": "报酬： $"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_DURATION",
+    "en": "<b>Duration: </b>",
+    "zh": "<b>时限： </b>"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_EMPTY1",
+    "en": "<b>No gigs taken.</b>\n\nFind gigs at your nearest Gig Nexus today!\n\n",
+    "zh": "<b>你还没接零工。</b>\n\n今天就去附近的零工中心找份活儿吧！\n\n"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_EMPTY2",
+    "en": "<b>Are you a Gig Pro?</b>\n\nReady to start taking and turning in gigs on the go? Subscribe* to ProGig status to unlock gig management tools in the palm of your hand!\n\n<size=60%>*Offer valid in select locations. Offers and offer elements including, but not limited to, participating locations and eligible gigs, are subject to availability, network capacity, station closures and additional restrictions and exclusions, may change or be canceled without notice, and are not guaranteed. Must purchase a valid Gig Nexus Pro subscription for full access to special features. Pro management features may not be available for certain gigs and at certain locations including kiosks that are not owned or operated by Gig Nexus. Not valid in combination with other offers, discounts, promotions or with any previous purchase. Minimum subscription term and/or separate upgrades may be required. Offers are for personal use only and may not be transferred or resold.",
+    "zh": "<b>你是零工达人吗？</b>\n\n想随时随地接活、交差？订阅专业会员（ProGig）*，就能在掌上管理零工！\n\n<size=60%>*本优惠仅限指定地点。优惠及其各项内容（包括但不限于参与地点和适用零工）受供应情况、网络容量、空间站关闭以及其他限制和除外条款的影响，可能随时变更或取消，恕不另行通知，亦不保证提供。须持有有效的零工中心专业版付费订阅，方可使用全部专属功能。部分零工和地点可能不支持专业版管理功能，包括不由零工中心持有或运营的终端。本优惠不可与其他优惠、折扣或促销活动叠加使用，也不适用于以往的购买。可能要求订满最低期限、另行升级，或同时满足这两项要求。优惠仅供个人使用，不得转让或转售。"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_ITEMS",
+    "en": "<b>Items: </b>",
+    "zh": "<b>物品： </b>"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_LOCATION",
+    "en": "<b>Location: </b>",
+    "zh": "<b>位置： </b>"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_LOCKER_DROPOFF",
+    "en": "<b>Drop-Off Location: </b>",
+    "zh": "<b>交货地点： </b>"
+  },
+  {
+    "key": "GUI_JOBSPDA_ROW_TARGET",
+    "en": "<b>Target: </b>",
+    "zh": "<b>目标： </b>"
+  },
+  {
+    "key": "GUI_TRADE_BUTTON_ACCEPT",
+    "en": "ACCEPT",
+    "zh": "接受"
+  },
+  {
+    "key": "GUI_TRADE_BUTTON_BUY",
+    "en": "BUY",
+    "zh": "购买"
+  },
+  {
+    "key": "GUI_TRADE_BUTTON_EXIT",
+    "en": "EXIT",
+    "zh": "退出"
+  },
+  {
+    "key": "GUI_TRADE_BUTTON_EXPANDHIDE",
+    "en": "EXPAND/HIDE",
+    "zh": "展开／隐藏"
+  },
+  {
+    "key": "GUI_TRADE_BUTTON_RESET",
+    "en": "RESET",
+    "zh": "重置"
+  },
+  {
+    "key": "GUI_TRADE_BUTTON_SELL",
+    "en": "SELL",
+    "zh": "出售"
+  },
+  {
+    "key": "GUI_TRADE_DEPARTMENT_LICENSING01",
+    "en": " DEPARTMENT OF",
+    "zh": " 许可"
+  },
+  {
+    "key": "GUI_TRADE_DEPARTMENT_LICENSING02",
+    "en": "LICENSING",
+    "zh": "管理处"
+  },
+  {
+    "key": "GUI_TRADE_ERROR_DATAITEM",
+    "en": "Data items can not be send to a barter zone",
+    "zh": "数据类物品无法送往交易区。"
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_FUNDS",
+    "en": "Insufficient funds to complete transaction.",
+    "zh": "资金不足，无法完成交易。"
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_ITEM",
+    "en": "Item no longer available ",
+    "zh": "物品已无法交易： "
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_SPACE",
+    "en": "Not enough space to transfer item ",
+    "zh": "空间不足，无法将物品 "
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_SPACE_2",
+    "en": " to ",
+    "zh": " 转移至 "
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_SPACE_3",
+    "en": ". Aborting sale.",
+    "zh": "。已中止出售。"
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_XPDR",
+    "en": "No transponders available.",
+    "zh": "没有可用的应答器。"
+  },
+  {
+    "key": "GUI_TRADE_ERROR_NO_ZONES",
+    "en": " has no room to carry item(s), and no barter zones designated. ",
+    "zh": " 没有足够空间携带这些物品，也未指定交易区。 "
+  },
+  {
+    "key": "GUI_TRADE_ERROR_PEOPLE_ON_SHIP",
+    "en": "Cannot sell ship while people are onboard.",
+    "zh": "飞船上还有人，无法出售。"
+  },
+  {
+    "key": "GUI_TRADE_ERROR_RESTOCKING",
+    "en": " is closing for restocking. Please come back later.",
+    "zh": " 正在闭店补货，请稍后再来。"
+  },
+  {
+    "key": "GUI_TRADE_LAST_UPDATE",
+    "en": "Next Inventory Update: ",
+    "zh": "下次库存更新： "
+  },
+  {
+    "key": "GUI_TRADE_LAST_UPDATE_NA",
+    "en": "N/A",
+    "zh": "不适用"
+  },
+  {
+    "key": "GUI_TRADE_LOG_BUY",
+    "en": "Traded ",
+    "zh": "已交易 "
+  },
+  {
+    "key": "GUI_TRADE_NET_LBL_BUY",
+    "en": "Buying",
+    "zh": "买入"
+  },
+  {
+    "key": "GUI_TRADE_NET_LBL_SELL",
+    "en": "Selling",
+    "zh": "卖出"
+  },
+  {
+    "key": "GUI_TRADE_REPLACEMENT_XPDR",
+    "en": "REPLACEMENT TRANSPONDER",
+    "zh": "补办应答器"
+  },
+  {
+    "key": "GUI_TRADE_SENT_TO_ZONE",
+    "en": "Purchased item(s) transferred to zone: ",
+    "zh": "所购物品已转移至交易区： "
+  },
+  {
+    "key": "GUI_TRADE_TITLE_BUY",
+    "en": "from ",
+    "zh": "购自 "
+  },
+  {
+    "key": "GUI_TRADE_TITLE_SELL",
+    "en": "to ",
+    "zh": "售予 "
+  },
+  {
+    "key": "GUI_TRADE_TOTAL_NEGATIVE",
+    "en": "BALANCE RECEIVED:",
+    "zh": "净收入："
+  },
+  {
+    "key": "GUI_TRADE_TOTAL_NORMAL",
+    "en": "BALANCE PAID:",
+    "zh": "净支出："
+  },
+  {
+    "key": "GUI_TRADE_WANTED_ITEMS",
+    "en": "Other Wanted Items",
+    "zh": "其他求购物品"
+  },
+  {
+    "key": "GUI_TRADE_WINDOW_COLUMN_BUYING",
+    "en": "Buying",
+    "zh": "买入"
+  },
+  {
+    "key": "GUI_TRADE_WINDOW_COLUMN_ITEM",
+    "en": "Item (* means item is equipped)",
+    "zh": "物品（* 表示已装备）"
+  },
+  {
+    "key": "GUI_TRADE_WINDOW_COLUMN_PRICE",
+    "en": "Price",
+    "zh": "单价"
+  },
+  {
+    "key": "GUI_TRADE_WINDOW_COLUMN_STOCK",
+    "en": "Stock",
+    "zh": "库存"
+  },
+  {
+    "key": "GUI_TRADE_WINDOW_COLUMN_SUBTOTAL",
+    "en": "Subtotal",
+    "zh": "小计"
+  },
+  {
+    "key": "GUI_TRADE_XPDR_BUY_BTN",
+    "en": "BUY",
+    "zh": "购买"
+  },
+  {
+    "key": "GUI_TRADE_ZONELABEL",
+    "en": "Send items to barter zone",
+    "zh": "将物品送往交易区"
+  }
+]

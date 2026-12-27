@@ -1,0 +1,856 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Titan_Codeword",
+    "field": "strTitle",
+    "en": "Ask Where to find True West",
+    "zh": "询问真正的西方在哪里"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Titan_Codeword",
+    "field": "strDesc",
+    "en": "[us] surreptitiously [asks] [them] where to find true west.",
+    "zh": "[us]不动声色地问[them]，真正的西方在哪里？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Titan_Codeword_Reply_Success",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to follow the evening redness.",
+    "zh": "[us]告诉[them]，循着晚霞的红光走。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Titan_Codeword_Reply_Fail",
+    "field": "strDesc",
+    "en": "[us] [offers] a confused reaction to the question.",
+    "zh": "[us]听了一头雾水。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Xinhua_Codeword",
+    "field": "strTitle",
+    "en": "Ask If They Grow Nightshades",
+    "zh": "询问是否种过茄科植物"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Xinhua_Codeword",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [them-subj] [has] ever grown nightshades.",
+    "zh": "[us]问[them]，[them-subj]以前种过茄科植物吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Xinhua_Codeword_Reply_Fail",
+    "field": "strDesc",
+    "en": "[us] [seems] confused by the question and [offers] a confused answer.",
+    "zh": "[us]似乎没听明白，给了个含糊不清的回答。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Xinhua_Codeword_Reply_Success",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] only on borrowed soil.",
+    "zh": "[us]告诉[them]，只在借来的土里种过。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Cup",
+    "field": "strTitle",
+    "en": "Check for Dead Drop",
+    "zh": "寻找秘密联络点"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Cup",
+    "field": "strDesc",
+    "en": "[us] [looks] beneath a discarded coffee pouch near [them] to find a data card and a small tablet.",
+    "zh": "[us]掀起[them]旁边一个丢弃的咖啡袋，发现下面有一张数据卡和一枚小药片。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Cup",
+    "field": "strTooltip",
+    "en": "Look for instructions hidden at this kiosk.",
+    "zh": "在这座终端寻找藏起来的指令。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Xinhua",
+    "field": "strTitle",
+    "en": "Read Dead Drop Instructions",
+    "zh": "阅读秘密联络点的指令"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Xinhua",
+    "field": "strDesc",
+    "en": "Stuffed beneath the coffee kiosk you find a discarded drink pouch, just as your contact indicated. Inside there are two folded up napkins. Finding a quiet corner of the station, you unwrap the first. Inside it is a small data card. \r\n\r\nYou slot the card and set it to Ears Only. Your PDA flashes through an authentication process so swift you almost miss the start of the output.\r\n\r\n\"Good morning, comrade. Health and prosperity to you.\" A smooth synthetic voice speaks to your inner ear. Ring station spacers pass around you none the wiser. \r\n\r\n\"Parameters: target is an unknown Ceresian citizen working on behalf of the Galilean Counter Revolutionary Commission, also known as 'Cyanide Street', in and around Port Mojave, Ceres. In addition to being suspected of sharing valuable Xinhua intel with GalCon loyalists, the target is believed to be a former human trafficker guilty of crimes against humanity during the Galilean unrest.\r\n\r\n\"Target can be located via blackhat network infiltration or neutralised via executive action, depending on the agent's skills and discretion.\"",
+    "zh": "果然和接头人说的一样，咖啡终端底下塞着一个丢弃的饮料袋。袋子里有两张叠好的餐巾纸。你在空间站里找了个清静角落，展开第一张。里面包着一张小小的数据卡。 \n\n你插好卡，设成“仅限本人收听”。PDA 上闪过一道身份验证程序，快得让你险些错过了开头几句话。\n\n“早上好，同志。祝你健康，事业兴旺。”平滑流畅的合成语音在你内耳响起。环形空间站的太空人从你身边来来往往，浑然不觉。 \n\n“以下是任务概要。目标是一名身份不详的谷神星公民，为伽利略反革命委员会效力，活动范围在谷神星莫哈韦港及周边。该委员会又称‘氰化物街’。目标涉嫌向伽利略邦联的效忠者泄露新华的重要情报。另有理由相信，此人过去曾贩卖人口，并在伽利略动乱期间犯下反人类罪。\n\n“特工可根据自身技能和现场判断，选择通过黑客手段侵入网络，查明目标身份，或采取直接行动将目标清除。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua",
+    "field": "strTitle",
+    "en": "Wet Work Mission",
+    "zh": "暗杀任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua",
+    "field": "strDesc",
+    "en": "The synthetic voice continues.\r\n\r\n\"Retrieve the lethality kit included in this package and hide it on your person. It is one half of a toxic nerve agent. Another cell will identify and apply the first component of the nerve agent. It is your task to identify the target and apply the otherwise non-lethal second.\r\n\r\n\"To ensure accurate executive action, target must first be identified using a recently acquired Titanian code phrase. The target will respond to the Titanian codephrase, 'Where is true west?'\" The voice repeats the phrase twice more. \"Their response will be, 'Follow the evening redness.'\r\n\r\n\"Past Titan agent profiles indicate the target will likely have skills in engineering and various forms of trained subterfuge and persuasion. Psychological evaluations suggest GalCon intelligence seeks out strong-willed, dishonest, but otherwise gregarious personality types.\r\n\r\n\"With the target so identified, crush the included blister between your teeth and breathe. The nerve agent will strike them dead immediately. Exfil rapidly and as you see fit.\r\n\r\n\"Upon mission success, leave an after action report at the dead drop.\"",
+    "zh": "合成语音继续说道。\n\n“取出随包附送的致命药剂，藏在身上。它是一种神经毒剂的两种组分之一。另一个行动小组将负责辨认目标并施用第一种组分。你的任务是认准目标，施用第二种组分。单独使用时，第二种组分并不致命。\n\n“为确保行动准确无误，须先以近期取得的土卫六暗语确认目标身份。与目标接头时，使用土卫六的问句，‘真正的西方在哪里？’”那声音又把问句重复了两遍。“目标应回答，‘循着晚霞的红光走。’\n\n“根据以往掌握的土卫六特工档案，目标很可能精通工程技术，受过多种欺骗和说服技巧的训练。心理评估表明，伽利略邦联情报部门偏爱意志坚定、惯于说谎，却又十分合群的人。\n\n“按上述方法认准目标后，用牙齿咬破随附的药囊，呼出一口气。神经毒剂会让目标当场毙命。自行选择合适的方式，迅速撤离。\n\n“任务成功后，在秘密联络点留下一份行动报告。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua_Accept",
+    "field": "strTitle",
+    "en": "Wet Work Mission Accept",
+    "zh": "接受暗杀任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua_Accept",
+    "field": "strDesc",
+    "en": "You accept the wet work mission. ",
+    "zh": "你接受了暗杀任务。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua_Deny",
+    "field": "strTitle",
+    "en": "Wet Work Mission Deny",
+    "zh": "拒绝暗杀任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua_Deny",
+    "field": "strDesc",
+    "en": "You deny the Wet Work mission. For now.",
+    "zh": "你拒绝了暗杀任务。至少眼下不接。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Xinhua",
+    "field": "strTitle",
+    "en": "Break Lethal Blister",
+    "zh": "咬破致命药囊"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Xinhua",
+    "field": "strDesc",
+    "en": "[us] surreptitiously [introduces] a neurotoxin into [them-pos] body.",
+    "zh": "[us]不动声色地把一种神经毒素送进[them-pos]体内。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua_Return",
+    "field": "strTitle",
+    "en": "Debrief Successful Wet Work",
+    "zh": "汇报暗杀任务成功"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Xinhua_Return",
+    "field": "strDesc",
+    "en": "[us] [records] a debriefing of a successful wet work mission.",
+    "zh": "[us]录下了暗杀任务成功的行动报告。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Planter",
+    "field": "strTitle",
+    "en": "Check Dead Drop",
+    "zh": "查看秘密联络点"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Planter",
+    "field": "strDesc",
+    "en": "[us] [checks] the planter.",
+    "zh": "[us]检查了花盆。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Titan",
+    "field": "strTitle",
+    "en": "Check the Dead Drop",
+    "zh": "检查秘密联络点"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Titan",
+    "field": "strDesc",
+    "en": "You peer into the fronds of the planter, not knowing exactly what you're looking for. Down near the base, half buried in the soil, you see a small folded up piece of paper. You unfold it, and find a typewritten note: \r\n \r\n<i>TEMPORARY ASSET AUTHORISATION GRANTED\r\nVERIFICATION: Follow the evening redness.\r\nUNDERGROUND TARGET AT LARGE ON RING STATION.\r\n\r\nLATEST INTERCEPTS INDICATE XINHUA PASS PHRASE: Have you ever grown nightshades? RETURNS: Only in borrowed soil. \r\n\r\nLOCATE TARGET VIA PASS PHRASE AND TAG USING METHOD OF YOUR DISCRETION</i>\r\n\r\nThere are further instructions below.",
+    "zh": "你朝花盆里茂密的叶丛深处张望，自己也不清楚究竟要找什么。在靠近植株根部的地方，你看见一小片叠起来的纸，半截埋在土里。你把纸展开，上面打着几行字。 \n \n<i>已批准临时线人授权\n核验暗语　循着晚霞的红光走。\n潜伏目标仍在环形空间站活动。\n\n据最新截获的消息，新华的接头问句为“你种过茄科植物吗？”答句为“只在借来的土里种过。” \n\n用暗语找出目标，自行选择方式加以标记。</i>\n\n下面还有进一步的指令。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan",
+    "field": "strTitle",
+    "en": "Wet Work Mission",
+    "zh": "暗杀任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan",
+    "field": "strDesc",
+    "en": "More text above a tiny silver capsule taped to the paper. The text reads:\r\n\r\n<i>WET WORK DIRECTIVE APPROVED\r\n\r\nUPON DISCOVERY OF TARGET, BREAK BETWEEN MOLARS AND BLOW FOR MIN FIVE SECONDS. RETURN VERIFICATION HERE</i>\r\n\r\nYou stare at the tiny pill, trying not to think about what would happen if you accidentally swallowed it.",
+    "zh": "一枚小小的银色胶囊被胶带粘在纸上，上方还写着几行字。\n\n<i>暗杀指令已获批准\n\n发现目标后，用臼齿咬破胶囊，吹气至少五秒。将完成任务的凭证送回此处。</i>\n\n你盯着那颗小药丸，努力不去想万一不小心吞了它会怎么样。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan_Accept",
+    "field": "strTitle",
+    "en": "Wet Work Mission Accept",
+    "zh": "接受暗杀任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan_Accept",
+    "field": "strDesc",
+    "en": "You accept the wet work mission. ",
+    "zh": "你接受了暗杀任务。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan_Deny",
+    "field": "strTitle",
+    "en": "Wet Work Mission Deny",
+    "zh": "拒绝暗杀任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan_Deny",
+    "field": "strDesc",
+    "en": "You deny the wet work mission, for now.",
+    "zh": "你暂时拒绝了暗杀任务。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Titan",
+    "field": "strTitle",
+    "en": "Break Lethal Tablet",
+    "zh": "咬碎致命药片"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Poison_Agent_Titan",
+    "field": "strDesc",
+    "en": "[us] [breaks] the lethal tablet and surreptitiously [introduces] a neurotoxin into [them-pos] body.",
+    "zh": "[us]咬碎药片，不动声色地将致命的神经毒素送入[them-pos]体内。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan_Return",
+    "field": "strTitle",
+    "en": "Debrief Successful Wet Work",
+    "zh": "汇报暗杀任务成功"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Wet_Work_Titan_Return",
+    "field": "strDesc",
+    "en": "[us] [records] a debriefing of a successful wet work mission.",
+    "zh": "[us]录下了暗杀任务成功的行动报告。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua",
+    "field": "strTitle",
+    "en": "Black Hat Mission (Requires Hacking)",
+    "zh": "黑帽任务（需要黑客技术）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua",
+    "field": "strDesc",
+    "en": "\"Agents with the requisite technical experience can elect to hack the GCRD member manifest on a Port Mojave terminal. Upon access, scan the manifest in search of login credential 'SixDeuce82934', matched against recent suspicious logins in the Ring Station network.\"\r\n\r\nL: AceNine4938\r\nPW: Fade495%#$Helix\r\n\r\n\"Upon mission success, return to the dead drop for debriefing.\"",
+    "zh": "“具备相应技术经验的特工，可以选择在莫哈韦港的一台终端上侵入 GCRD 成员名册。取得访问权后，搜索名册中的登录名‘SixDeuce82934’。我们已在环形空间站网络近期的可疑登录记录中发现了这个名字。”\n\n登录名　AceNine4938\n密码　Fade495%#$Helix\n\n“任务成功后，返回秘密联络点汇报。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua_Accept",
+    "field": "strTitle",
+    "en": "Black Hat Mission Accept",
+    "zh": "接受黑帽任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua_Accept",
+    "field": "strDesc",
+    "en": "You accept the Black Hat mission.",
+    "zh": "你接受了黑帽任务。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua_Deny",
+    "field": "strTitle",
+    "en": "Black Hat Mission Deny",
+    "zh": "拒绝黑帽任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua_Deny",
+    "field": "strDesc",
+    "en": "You deny the Black Hat mission. For now.",
+    "zh": "你拒绝了黑帽任务。至少眼下不接。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua_Debrief",
+    "field": "strTitle",
+    "en": "Debrief Successful Black Hat",
+    "zh": "提交黑帽任务报告"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Xinhua_Debrief",
+    "field": "strDesc",
+    "en": "[us] [records] a debriefing of a successful Black Hat mission.",
+    "zh": "[us]录下行动报告，确认黑帽任务已完成。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave",
+    "field": "strTitle",
+    "en": "Hack Government Records",
+    "zh": "侵入政府档案库"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave",
+    "field": "strDesc",
+    "en": "[us] [hacks] the [them] and [us-gains] access to the GCRD network. The username SixDeuce82934 is included in the manifest.",
+    "zh": "[us]侵入[them]，取得了 GCRD 网络的访问权。名册里确实有用户名 SixDeuce82934。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Mojave_Reply",
+    "field": "strDesc",
+    "en": "[us] [uses] [them] to unearth some promising research memos via the local authority terminal access: progress reports sent between local Mojave research teams and high-level diplomats in the Titan network. The top brass seems extremely interested in what is happening here. But why?",
+    "zh": "[us]通过[them]，借当地执法部门终端的权限翻出几份颇有价值的研究备忘录。那是莫哈韦本地研究团队与土卫六网络上的高级外交官相互传送的进度报告。上头那些大人物似乎对这里正在发生的事极感兴趣。可这是为什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Start",
+    "field": "strTitle",
+    "en": "Black Hat Mission (Requires Hacking)",
+    "zh": "黑帽任务（需要黑客技术）"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Start",
+    "field": "strDesc",
+    "en": "BLACK HAT DIRECTIVE APPROVED\r\n\r\nUSE LOCAL TERMINAL AND PASSCODE \"silverTwelve8344\" TO ACCESS SERVER FILE \"atmoScans.log\" SEEKING LOGINS BY TARGET. RETURN VERIFICATION HERE",
+    "zh": "黑帽行动指令已获批准\n\n使用本地终端和口令“silverTwelve8344”查阅服务器上的“atmoScans.log”文件，寻找目标的登录记录。将核验结果送回此处。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Accept",
+    "field": "strTitle",
+    "en": "Black Hat Mission Accept",
+    "zh": "接受黑帽任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Accept",
+    "field": "strDesc",
+    "en": "You accept the Black Hat mission.",
+    "zh": "你接受了黑帽任务。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Deny",
+    "field": "strTitle",
+    "en": "Black Hat Mission Deny",
+    "zh": "拒绝黑帽任务"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Deny",
+    "field": "strDesc",
+    "en": "You deny the Black Hat mission. For now.",
+    "zh": "你拒绝了黑帽任务。至少眼下不接。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Debrief",
+    "field": "strTitle",
+    "en": "Debrief Successful Black Hat",
+    "zh": "汇报黑帽任务成功"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "Plot_Ceres_Clandestine_Interventions_Dead_Drop_Black_Hat_Titan_Debrief",
+    "field": "strDesc",
+    "en": "[us] [records] a debriefing of a successful Black Hat mission.",
+    "zh": "[us]录下了黑帽任务成功的行动报告。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Ring_Station",
+    "field": "strTitle",
+    "en": "Hack Government Records",
+    "zh": "侵入政府档案库"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "PLOT_Ceres_Clandestine_Interventions_Terminal_Hack_Ring_Station",
+    "field": "strDesc",
+    "en": "[us] [uses] the [them] and [us-hacks] into the 'atmoScans.log' file to discover multiple logins by the target.",
+    "zh": "[us]通过[them]调出了受保护的“atmoScans.log”文件，在里面找到了目标的多条登录记录。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3Finale1",
+    "field": "strTitle",
+    "en": "The Hit",
+    "zh": "突袭"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3Finale1",
+    "field": "strDesc",
+    "en": "A runner catches up to you, out of breath and sweating with the gravity. \"[us-fullname]!\" she says in between gasps. \"We humbly request your presence aboard the <i>Yangtze-3</i>.\"\r\n\r\nThe <i>Yangtze</i> is a Xinhua warship that has been docked with Ceres for months, ostensibly conducting wargames and small-unit tactics drills for Coalition marines.\r\n\r\n\"Who are you?\" you ask, once the woman has stopped puffing. She's dressed in aggressively smart casual, with buzzed hair and a deceptively muscular build.\r\n\r\n\"Oh,\" she says. She conspicuously looks around to check no one is listening. \"Have you ever grown nightshades?\"\r\n\r\nYou look at her. \"You have to give me the counter-phrase,\" she says, much too loudly.\r\n\r\n\"Just take me to your leader,\" you say wearily.",
+    "zh": "一名传令员追上你，在重力下跑得汗流浃背，上气不接下气。“[us-fullname]！”她喘了几口气，断断续续地说，“恭请您莅临<i>长江-3 号</i>！”\n\n<i>长江号</i>是新华的一艘战舰，已在谷神星停靠了好几个月。据说是在为联盟的陆战队举行军事演习和小分队战术训练。\n\n“你是谁？”你等那女人喘匀了气才问。她穿了一身便装，偏把休闲打扮穿出了咄咄逼人的利落劲儿。头发剃得极短，身上的肌肉比乍看之下结实得多。\n\n“哦。”她说。她大张旗鼓地朝四下张望了一圈，确认没人偷听。“你种过茄科植物吗？”\n\n你看着她。“你得对下半句暗号。”她说。嗓门实在太大了。\n\n“直接带我去见你们头儿吧。”你疲惫地说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3Finale2",
+    "field": "strTitle",
+    "en": "Follow the clueless NCO",
+    "zh": "跟着这个摸不着头脑的士官走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3Finale2",
+    "field": "strDesc",
+    "en": "The clueless marine-cum-field agent trots ahead of you all the way to the restricted docks. There you are handed off to a series of Xinhua Navy crewmen, who each guide you a short distance until they hand you over like a baton: into the <i>Yangtze</i>'s bay, into the <i>Yangtze</i> itself, leaving you parked in the <i>Yangtze</i>'s mess hall for thirteen minutes. Finally a junior officer asks you to follow her to the wardroom. No-one seems to know what this is about.\r\n\r\nAn officer with three stars on their vac suit admits you both to the wardroom. They make a show of scanning your temporary shipboard ID and comparing it with your face. It's already over capacity, stone-faced Navy men and women waiting with subdued impatience, and you only get in with a lot of silent shuffling. Still, your junior officer as if by magic conjures an empty chair at the central table, and ushers you into it. The others around the table, sitting and standing two deep, spare you only a glance, if that.\r\n\r\nAt the far end of the wardroom, a bulging array of screens like an insectoid eye is awash with information.\r\n\r\nEvery twenty seconds or so, for no reason you can discern and with no pattern, the lights flicker.",
+    "zh": "这个稀里糊涂、兼差当外勤特工的陆战队员一路小跑在前头，把你领到管制泊区。接下来，新华海军的舰员一个接一个地接手。每人只带你走一小段，就像交接力棒似的，把你交给下一个人。先是进了<i>长江号</i>的停机舱，再进入<i>长江号</i>舰内，最后把你撂在<i>长江号</i>的食堂里晾了十三分钟。总算有个初级军官来，请你跟她去军官会议室。谁都像是不知道这趟折腾究竟是为了什么。\n\n一名真空服上缀着三颗星的军官放你们进了会议室，煞有介事地扫了扫你的临时登舰证，又对着你的脸核对了一番。室内早已人满为患。男女海军军官们个个板着脸，按捺着不耐烦等在那里。众人默不作声地挪腾了好一阵，你才挤得进去。可带路的初级军官竟像变戏法似的，在中央的桌旁变出把空椅子，请你坐下。桌边里一层坐着人，外一层站着人。他们至多瞥了你一眼，有的连一眼都没瞧。\n\n会议室另一头，一整面向外鼓起的屏幕阵列活像昆虫的复眼，海量信息在上面翻涌。\n\n每隔二十秒左右，灯光就闪一下。你看不出原因，也找不到什么规律。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleScreens",
+    "field": "strTitle",
+    "en": "Look at the screens",
+    "zh": "看向屏幕"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleScreens",
+    "field": "strDesc",
+    "en": "Half the screens show live camera feeds clustered together in one hemisphere. The other half show spectral imaging of the station, accompanied by long text outputs that surely could not be relevant within the limited time available to read them. The long table in front of you is overlaid with a fabric-screen displaying a schematic view of the station and its docked ships, including this one. It's pockmarked by green coloured circles denoting friend, red circles for foe, and grey for unknowns. There are a great deal of unknowns.\r\n\r\nYou scan the live feeds. It takes a second to comprehend, but they're spy cams from the POV of operatives in situ, half a dozen at least. Occasionally the screen jumps to a new perspective you've not yet seen. It's a dizzying demonstration of clandestine power. One of the camera feeds is from a street food vendor handing out fried scorpion on a stick. Two pose as a couple romantically entwined, faces pixellated to hide their identities. So many eyes here, there, everywhere, you think, palms itching. You'd never know.",
+    "zh": "一半屏幕集中在这只复眼的一侧，显示摄像机的实时画面。另一半上是空间站的光谱图像，旁边滚过大段文字。留给人读这些字的时间那么短，里头真能有什么用得上的东西吗？你面前的长桌上铺着一块织物屏幕，显示空间站及所有对接飞船的示意图，也包括你所在的这艘。图上密密麻麻全是圆圈。绿色代表友军，红色代表敌人，灰色代表不明目标。不明目标可真够多的。\n\n你扫视那些实时画面。过了一会儿你才看明白，这是现场行动人员身上的隐蔽摄像机拍下的第一人称画面，至少有六路。时不时地，屏幕就会跳到一个你还没见过的新视角。这场秘密力量的展示看得人头晕目眩。有一路画面来自街头小吃摊主，正往顾客手里递一串炸蝎子。还有两人假扮成亲热相拥的情侣，脸都打了马赛克，以免暴露身份。这么多双眼睛，这里，那里，到处都是。你想着想着，手心直发痒。平时谁能看得出来？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleListen",
+    "field": "strTitle",
+    "en": "Listen to the conversation",
+    "zh": "听听他们在谈什么"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleListen",
+    "field": "strDesc",
+    "en": "A woman in crisp civilian clothes stands to one side of the monitor array, holding the room in rapt attention as she speaks. In the dim LED blue you can just faintly see that she's sporting a shiner of a black eye. There are fresh scrapes medically stapled shut on her hands. \"Reminder that while the floor is open to questions, we are approaching zero hour. At zero hour, our analyst pool on the hardline will handle operational affairs, priority one, and the ship will go dark.\" Her voice is measured, collected. You think if the station's reactor went critical before your eyes, she'd coolly narrate the whole thing.\r\n\r\n\"The object,\" says an older man - balding, overweight, the only one in the room sporting a tobacco pipe, and therefore the Captain - \"is the informant on the station Concourse. What'd'you call'im? 'Mothman'?\"\r\n\r\n\"Correct,\" says the woman, whom you dub the Steward. \"He poses as a dilletante, a cultural journalist. It's cover for his role as a fence, trading rare earth metals with the opposition, including V-79. There's further background in your briefing packets.\"\r\n\r\n\"This is your dog and pony show.\" The Captain waves the pipe dismissively. \"I'm just playing host.\"",
+    "zh": "一名衣着挺括的便装女子站在监视屏阵列旁。她一开口，满屋的人都听得入了神。借着 LED 灯幽暗的蓝光，你隐约看出她一只眼睛四周乌青了一大片。手上还有几道新伤，刚用医用皮钉合拢。“提醒各位，虽然现在仍可提问，但行动开始的时间已经很近了。行动一开始，接入专线的分析组将以最高优先级处理行动事务，本舰随即进入通信静默。”她语调平稳，从容不迫。你觉得哪怕空间站的反应堆当着你们的面失控，她也能镇定地从头解说到尾。\n\n“目标，”一个年纪较大的男人开口了。秃顶，发福，还是屋里唯一叼着烟斗的人，那一定是舰长了。“就是空间站主通道上那个线人。你们管他叫什么来着？‘蛾人’？”\n\n“没错。”女人说。你在心里给她起了个绰号，叫“管事的”。“他对外自称是个风雅闲人，写文化报道的。实际上是个收赃的，跟对方做稀土金属买卖，交易品里包括 V-79。更详细的背景资料，各位的简报里都有。”\n\n“这出戏是你们的。”舰长不以为意地挥了挥烟斗。“我就借个场地，尽尽地主之谊。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman",
+    "field": "strDesc",
+    "en": "The Steward inclines her head to one side. Then: \"Mothman has entered the killzone. Again: Mothman is in the killzone.\" She looks up. \"General?\"\r\n\r\nEveryone looks to a four star general, head resting on two crooked hands. He speaks up for the first time, almost lazily. \"Astra.\"\r\n\r\nThe Steward repeats: \"Astra. All units, Astra, Astra, Astra.\" At once the POV monitors wink out. No signal input. They switch over to analysis summaries, trawling social media feeds.\r\n\r\n\"<i>Moving</i>,\" says a new voice, tense, from nowhere in particular. There must be a tightbeam link to a commander on the ground. That's all: the room is silent. \r\n\r\nThe lights flicker again.",
+    "zh": "管事的把头微微偏向一侧。片刻后，她说，“蛾人已进入火力区。重复，蛾人已进入火力区。”她抬起头。“将军？”\n\n所有人的目光都投向一位四星上将。他弯曲着两只手，托着脑袋。这是他第一次开口，语气近乎慵懒。“阿斯特拉。”\n\n管事的照着重复。“阿斯特拉。各单位注意，阿斯特拉，阿斯特拉，阿斯特拉。”第一人称视角的监视屏齐齐熄灭。无信号输入。随即画面一转，开始显示从社交媒体动态里筛出来的分析摘要。\n\n“<i>行动中。</i>”一个新声音不知从哪儿响起，绷得很紧。他们跟现场指挥官之间一定还有条窄波束通信线路。只此一句。满室无声。 \n\n灯光又闪了一下。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleNudge",
+    "field": "strTitle",
+    "en": "A nudge at your shoulder",
+    "zh": "有人轻碰你的肩膀"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleNudge",
+    "field": "strDesc",
+    "en": "A nudge at your shoulder almost makes you jump: it's the junior officer. He whispers. \"Tea, coffee?\" An unfathomable question.",
+    "zh": "肩上被人轻轻一碰，你差点跳起来。是位初级军官。他低声问，“茶，还是咖啡？”真是个让人怎么也想不明白的问题。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleTea",
+    "field": "strTitle",
+    "en": "Tea",
+    "zh": "茶"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleTea",
+    "field": "strDesc",
+    "en": "He places a pouch of chai tea in front of you and moves on.",
+    "zh": "他把一袋印度香料奶茶放到你面前，接着去问下一个人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleCoffee",
+    "field": "strTitle",
+    "en": "Coffee",
+    "zh": "咖啡"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleCoffee",
+    "field": "strDesc",
+    "en": "He places a pouch of coffee in front of you and moves on.",
+    "zh": "他把一袋咖啡放到你面前，接着去问下一个人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleIgnore",
+    "field": "strTitle",
+    "en": "Ignore him",
+    "zh": "不理他"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleIgnore",
+    "field": "strDesc",
+    "en": "You stare at each other mutely. He places a tall glass capsule of chilled water in front of you and moves on. \r\n\r\nDroplets bead on the side. It's sweating.",
+    "zh": "你们一声不吭地对视。他把一支细长的玻璃水囊放到你面前，里面装着冰水，随后便走开了。 \n\n水囊外壁凝起一颗颗小水珠。它也在冒汗。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman2",
+    "field": "strDesc",
+    "en": "\"Our team is moving into position.\" The Steward is fully in shadow, has become another voice in the darkness. You can see nothing more than her hands resting on the table only. Her long graceful fingers are covered in scars. \"We're about to see their diversion.\"\r\n\r\nSomething flickers on a CCTV feed of a convenience store. The feed takes prominence, occupying four monitors at once. There's a bright white flash, an explosion rendered in grayscale against the lit signage. Then little flashes around it, emanating from somewhere indistinct.\r\n\r\n\"<i>Blast doors!</i>\" says the voice on the ground. Harsh in the background are terrified screams and automatic gunfire. \"<i>I need a -</i>\" it cuts out. You watch the dots of friend-or-foe milling about on the schematic. From overhead it looks meaningless.\r\n\r\n\"So far, so good,\" says the Steward.\r\n\r\n\"This is good?\" says the Captain. He puffs on the pipe, revealing it to be a convincing electronic replica. \"It doesn't sound good.\"\r\n\r\n\"With respect, Captain,\" says the General, still hunched, \"if it were not good, we would hear nothing at all.\"\r\n\r\nThe statement precludes further discussion, even the Steward's sparse commentary. The wardroom lights flicker again.",
+    "zh": "“我们的人正在就位。”管事的整个人都隐进了阴影，成了黑暗中又一个只闻其声的人。你只能看见她搁在桌面上的双手。修长秀美的手指上布满了疤痕。“马上就能看见他们怎么引开对方的注意力了。”\n\n一家便利店的监控画面里有什么东西闪了一下。这路画面立即被放大，一口气占了四块屏幕。白光一闪，亮得刺眼。发光的店招前，灰白的画面里炸开一团火。紧接着，周围又亮起许多细小的闪光，看不出是从哪儿来的。\n\n“<i>防爆门！</i>”现场那个声音喊道。背景里，惊恐的尖叫和自动武器的枪声刺得人耳朵生疼。“<i>我需要一——</i>”通信断了。你看着示意图上标记敌我的小圆点乱成一团。居高临下看过去，根本看不出个所以然。\n\n“到目前为止，一切顺利。”管事的说。\n\n“这叫顺利？”舰长吸了口烟斗，你这才发现那是支足以乱真的电子仿制品。“听着可不像啊。”\n\n“恕我直言，舰长，”将军仍弓着身子，“要是不顺利，咱们什么也听不见。”\n\n这一句话堵住了所有人的嘴。连管事的那几句零星解说也没了。会议室的灯光又闪了一下。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman3",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman3",
+    "field": "strDesc",
+    "en": "The lull draws so long that you start to wonder if there isn't some kind of rhythm to the flicker. You find yourself counting the seconds between. 17, 22, 17. What does it mean? Reactor cycles? Something about the revolving station? \r\n\r\nYour paranoid fantasies are interrupted. A woman's smiling face, covered in grime, winks on to the monitors. \"Home free,\" says the face, and pans down to a bodybag at her feet. The wardroom exhales collectively, and there's scattered applause. A fistbump.\r\n\r\nThe Captain leans forward. \"This is a secure line, right?\" A nod from the Steward. \"Hey, kid. Good work down there. How are your people?\"\r\n\r\n\"Banged up, but we're good, sir.\" A magboot nudges the bodybag harder than necessary were she simply indicating. \"Our friend had some surprises ready for us. Nothing we couldn't handle.\" She wipes a layer of grime from her brow. \"We're going to move to our secondary exfil if it's all the same to you.\"\r\n\r\n\"We read you,\" says the Steward. \"Good luck. Out.\"",
+    "zh": "沉寂拖得太久，你开始怀疑这灯光的闪烁是不是有什么节奏。回过神时，你已经在数两次闪烁之间隔了多少秒。17，22，17。什么意思？反应堆的运行周期？跟空间站自转有关？ \n\n你的胡思乱想被打断了。屏幕一亮，出现一张满是污垢的女人的笑脸。“安全脱身。”那张脸说。镜头往下一转，对准了她脚边的一只裹尸袋。会议室里的人齐齐松了口气，响起零星的掌声。还有人碰了碰拳。\n\n舰长探身向前。“这条线路保密吧？”管事的点头。“嘿，姑娘。下面干得漂亮。你的人怎么样？”\n\n“磕磕碰碰免不了，不过都没事，长官。”一只磁力靴推了推裹尸袋。要是光想指给大家看，可用不着使这么大的劲。“咱们这位朋友给我们备了几份惊喜。都还应付得来。”她抹掉额头上一层污垢。“您要是没意见，我们就走备用撤离路线了。”\n\n“收到。”管事的说，“祝好运。通话完毕。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman4",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman4",
+    "field": "strDesc",
+    "en": "The screens return to the operating system's default background, the Xinhua insignia with the Navy dragon coiled around it. Behind you the officers file out, chatting, happy with the play. The house lights come up, and when you look for her, the Steward has already disappeared. You wait, not knowing what to do. Finally it's just you, the General, and the junior officer hovering at your shoulder.\r\n\r\nThe General sighs and shakes the tension from his hands. He leans back in his chair, and seems to notice you for the first time. His eyes slide to the ceiling, to the symmetrical navigation strips there. \"This was your idea, huh?\" he says, as if to himself. But he's talking to you.\r\n\r\nHis eyes slide back down to you. \"What the fuck,\" he says, \"are you still doing here?\"\r\n\r\nThe junior officer helps draw back your chair, and leads you out.",
+    "zh": "屏幕切回了操作系统的默认背景，海军的龙形标志盘绕着新华徽记。你身后，军官们说说笑笑地鱼贯而出，对这场戏很是满意。室内照明亮起，等你再去找那位管事的，她已经不见了。你不知道该做什么，只好等着。到最后，屋里就剩下你、将军，还有那位守在你肩旁的初级军官。\n\n将军叹了口气，甩了甩紧绷的双手。他往椅背上一靠，仿佛这才头一回注意到你。目光顺势溜上天花板，落在那几条对称的导向灯带上。“这主意是你出的，嗯？”听起来像在自言自语。可他是在跟你说话。\n\n他的目光又落回你身上。“那你他妈的，”他说，“还坐在这儿干什么？”\n\n初级军官帮你把椅子往后一拉，领你出了门。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman5",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman5",
+    "field": "strDesc",
+    "en": "The screens return to the operating system's default background, the Xinhua insignia with the Titan Navy dragon coiled around it. Behind you the officers file out, chatting, happy with the play. The house lights come up, and when you look for her, the Steward has already disappeared. You wait, not knowing what to do. Finally it's just you, the General, and the junior officer hovering at your shoulder.\r\n\r\nThe General sighs and shakes the tension from his hands. He leans back in his chair, and seems to notice you for the first time. His eyes slide to the ceiling, to the symmetrical navigation strips there. \"This was your idea, huh?\" he says, as if to himself. But he's talking to you.\r\n\r\nHis eyes slide back down to you. \"What the fuck,\" he says, \"are you still doing here?\"\r\n\r\nThe junior officer helps draw back your chair, and leads you out.",
+    "zh": "屏幕切回了操作系统的默认背景，土卫六海军的龙形标志盘绕着新华徽记。你身后，军官们说说笑笑地鱼贯而出，对这场戏很是满意。室内照明亮起，等你再去找那位管事的，她已经不见了。你不知道该做什么，只好等着。到最后，屋里就剩下你、将军，还有那位守在你肩旁的初级军官。\n\n将军叹了口气，甩了甩紧绷的双手。他往椅背上一靠，仿佛这才头一回注意到你。目光顺势溜上天花板，落在那几条对称的导向灯带上。“这主意是你出的，嗯？”听起来像在自言自语。可他是在跟你说话。\n\n他的目光又落回你身上。“那你他妈的，”他说，“还坐在这儿干什么？”\n\n初级军官帮你把椅子往后一拉，领你出了门。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman6",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman6",
+    "field": "strDesc",
+    "en": "A familiar face passes you at a bulkhead. Of all people, it's Francisco Ortega, dressed in military fatigues. \"I'll take [us-custom-characterGenderCond|him|her|them] from here, Lieutenant,\" he says. The lieutenant shrugs gratefully and disappears before someone can assign them any more busywork.\r\n\r\n\"Ortega?\" you ask. The stencilled name on his suit reads HARRISON.\r\n\r\n\"Don't,\" he says. \"Don't call me that here. I'm doing you a favour. Follow me.\"",
+    "zh": "舱壁旁，一张熟悉的脸与你擦身而过。居然是弗朗西斯科·奥尔特加，穿着一身作训服。“中尉，接下来由我带[us-custom-characterGenderCond|他|她|TA]走。”中尉如释重负地耸耸肩，趁着还没人再派杂活，赶紧消失了。\n\n“奥尔特加？”你问。他衣服上喷印的名字是 HARRISON。\n\n“别。”他说，“在这儿别那么叫我。我这是在帮你。跟我走。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman7",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman7",
+    "field": "strDesc",
+    "en": "He takes you on a path notably distinct from the maze you travelled to get here. You pass other military personnel who defer to Ortega, letting you past. He's tense, and it shuts down any questions about what's going on - something you're getting tired of asking all these people anyway.\r\n\r\nYou arrive in a cavernous bay filled with smaller craft attended by teams of engineers. He guides you along navigation lines to one such craft, which in addition to dedicated crewmen conducting a post-flight examination, has a tired looking squad of marines lounging nearby, waiting for debrief. You recognise some of their faces from the final call in the wardroom.\r\n\r\nYou look to Ortega. Intercepting your look, he passes you a PDA with a document open on it. \"Smile for the camera,\" he says, and walks ahead of you.\r\n\r\n\"Well done, marines!\" he says brightly to the squad, who come lazily to attention. \"At ease, we'll keep this brief ...\"\r\n\r\nThe document open on the PDA is titled <i>FOLLOW THESE INSTRUCTIONS OR WE'RE BOTH DEAD.txt</i>",
+    "zh": "他带你走的这条路，跟你来时绕过的那座迷宫显然大不一样。沿途遇见的军人都对奥尔特加毕恭毕敬，给你们让开了路。他绷着一张脸，你满肚子的疑问也只好咽回去。再说，逢人就问到底是怎么回事，连你自己也问腻了。\n\n你们来到一座大得出奇的停机舱。里面停满了小型飞船，一队队工程师正围着它们忙碌。他领着你沿导向线走到其中一艘跟前。除了专门负责飞行后检查的舰员，附近还歪歪斜斜坐着一小队疲惫的陆战队员，等着汇报任务。你认出了几张脸。会议室里的最后一次通信中，你见过他们。\n\n你看向奥尔特加。他迎上你的目光，递过来一台 PDA，屏幕上打开着一份文件。“对着镜头笑一笑。”他说着，走到了你前面。\n\n“干得漂亮，陆战队员们！”他兴高采烈地招呼道。队员们懒洋洋地立正。“稍息，咱们长话短说……”\n\nPDA 上打开的文件，标题是<i>照下面的指示办，不然咱俩都得死.txt</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman8",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman8",
+    "field": "strDesc",
+    "en": "TAKE THIS CASE TO THE SECURITY OFFICE CHECKPOINT ON CERES.\r\n\t\t\r\n\t\tCHECKPOINT IS ON THE ROOF LEVEL/THE MOUTH.\r\n\t\t\r\n\t\tDO NOT ALLOW THE CASE TO BE INSPECTED BY PERSONNEL THERE.\r\n\t\t\r\n\t\tYOU WILL BE CONTACTED ONCE PAST CHECKPOINT.\r\n\t\t\r\n\t\tHAND THE PDA BACK TO ME NOW. AND LEAVE.",
+    "zh": "把这个箱子送到谷神星安保办公室的检查站。\n\t\t\n\t\t检查站在顶层，也就是“巨口”。\n\t\t\n\t\t别让那里的人员检查箱子。\n\t\t\n\t\t通过检查站后，会有人联系你。\n\t\t\n\t\t现在，把 PDA 还给我。然后走人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman9",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman9",
+    "field": "strDesc",
+    "en": "You look up from the PDA. Ortega has a magged whiteboard and he's drawing big looping lines of enemy movements, narrating the op play-by-play. The marines are mostly paying attention.\r\n\r\nYou hover at his elbow and slot the PDA back into his grip, which he takes with a nod. Then he nods you toward one of the marines.\r\n\r\nUnder her arm, there's a grey-black case. You glance back at Ortega. He is ignoring you.\r\n\r\nYou approach the lead marine. Her eyes slide from the whiteboard to you.\r\n\r\nYou hold out your hand.\r\n\r\nAfter a moment, the marine hands the case to you.\r\n\r\nYou turn and walk away.",
+    "zh": "你从 PDA 上抬起头。奥尔特加面前多了块磁吸白板。他在上面画出一道道大弧线，标示敌人的动向，边画边复盘整场行动。陆战队员大多听得挺认真。\n\n你凑到他手边，把 PDA 塞回他手里。他点点头接了过去，又朝其中一名陆战队员偏了偏头，示意你过去。\n\n她胳膊底下夹着一只灰黑色的箱子。你回头瞟了眼奥尔特加。他没理你。\n\n你走近那位领队的陆战队员。她的目光从白板移到了你身上。\n\n你伸出手。\n\n片刻之后，她把箱子递给了你。\n\n你转身就走。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman10",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman10",
+    "field": "strDesc",
+    "en": "Each step proceeds robotically with the momentum of the last. Case tucked under one arm, light as anything in freefall, you wend your way back along the half-remembered route to the exit. All around you the Navy buzzes with activity, welding and loading and delivering and joking and arguing and lazing around bored.\r\n\r\n\"Hold up!\" you hear behind you.\r\n\r\nYou turn.\r\n\r\nThe lead marine catches up to you, serious expression on her face.\r\n\r\n\"Let me see that,\" she says.\r\n\r\n\"I'm supposed to have it,\" you blurt out.\r\n\r\n\"I know. Give it here,\" she says.\r\n\r\nWith no other way out, you hold it toward her.\r\n\r\nShe eyes it critically.\r\n\r\nShe produces a rag from a hip pocket and rubs a dull brown patch of gore from the top surface of the case.\r\n\r\n\"That was bugging me,\" she says. \"Now, how 'bout I buy you a drink?\" She winks.\r\n\r\n\"Oh,\" you say. \"Yep. Yes. Sure.\" The marine looks at you. \"What about,\" you say, clutching at straws, \"I meet you back here in fifteen minutes?\"\r\n\r\n\"Fifteen. Got it,\" says the marine. \"I'll be waiting.\"\r\n\r\nYou turn away again, trying not to hurry. She'll be waiting a long time.",
+    "zh": "你像台机器，借着上一步的惯性迈出下一步。箱子夹在一边胳膊下，失重时轻得跟什么似的。你凭着依稀记得的路线，七拐八绕往出口走。四周的海军官兵忙成一片，有人焊接，有人装货，有人送东西，有人说笑，有人争吵，也有人无聊地闲晃。\n\n“等一下！”身后有人喊。\n\n你转过身。\n\n那位领队的陆战队员追上了你，一脸严肃。\n\n“给我看看。”她说。\n\n“这东西本来就该归我拿。”你脱口而出。\n\n“我知道。拿过来。”她说。\n\n没别的办法，你只好把箱子递过去。\n\n她挑剔地打量着箱子。\n\n她从后裤兜里掏出块布，擦去箱盖上一块暗褐色的血污。\n\n“我看那块脏东西不顺眼半天了。”她说，“怎么样，我请你喝一杯？”她眨了眨眼。\n\n“哦。”你说，“行。好啊。当然。”陆战队员看着你。“要不，”你急中生智，拼命想抓住个借口，“十五分钟后，咱们还在这儿碰头？”\n\n“十五分钟。没问题。”她说，“我等你。”\n\n你再次转身离开，尽量不让自己走得太快。她这一等，可有得等了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman11",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3FinaleMothman11",
+    "field": "strDesc",
+    "en": "You disembark from the <i>Yangtze-3</i> unchallenged.\r\n\r\nWhat in God's name was that all about?",
+    "zh": "你离开了<i>长江-3 号</i>，一路无人盘问。\n\n刚才那一出到底是怎么回事？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale1",
+    "field": "strTitle",
+    "en": "The Follower",
+    "zh": "跟踪者"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale1",
+    "field": "strDesc",
+    "en": "Someone is following you.\r\n\r\nThe paranoia in Ceres space is rubbing off on you, or you might not have caught it. A silhouette drifts after you round every corner. You can see them distorted in the burnished walls; you snatch a glimpse when you pretend to consult your PDA for directions.\r\n\r\nYour shadow gets the fright of their life when you reach out from a pile of rugs (McArthur's Rugs For All Occasions And Surfaces!) and grab them by their shirt collar. They scream and holler, but they couldn't be more than four feet tall. You clip them across the chin and revolve them so they're facing you, unkempt hair flashing wildly. \"What gives, kid?\"\r\n\r\nThe fresh spawn of Ceres' breeding vats, or brothels, scowls at you and tries to hunch into his jacket, so that he can shrink out of it and leave you holding an empty and grubby Extra Small. You clip him round the temple this time. \"Stop that. Why are you following me? I won't ask again.\"\r\n\r\n\"'Sposed to give ya a message, <i>#$%#$</i>,\" the child spits at you. \"S'getoff me and lemme deliver.\"\r\n\r\n\"Fine. A message. I'm going to let you go now,\" you say. \"If my account's been skimmed after this I'm gonna space you and use your corpse for target practice. Copy?\"\r\n\r\nHe glowers at you, snot trailing from his nose. \"If you hurt me the Rockefellas will hunt you down.\"\r\n\r\n\"Yeah, to shake my hand and build me a statue.\" You plant the kid before you. \"Talk.",
+    "zh": "有人在跟踪你。\n\n谷神星这片空域里人人疑神疑鬼，你也染上了这毛病，否则还真未必能察觉。每拐过一个弯，总有一道影子跟在你身后飘过来。抛光的墙面上映出扭曲的人形。你假装掏出 PDA 查路线，趁机瞥了一眼。\n\n你从一堆地毯里伸出手来（麦克阿瑟地毯，什么场合都合适，什么地面都能铺！），一把揪住那条尾巴的衣领，把人吓得魂飞魄散。叫倒是叫得震天响，个头顶多才四英尺。你照着下巴给了一下，把人转过来面朝自己，一头乱发跟着四处飞扬。“怎么回事，小鬼？”\n\n这小子刚从谷神星的育婴槽里蹦出来没几年，也可能是从哪家妓院里蹦出来的。他瞪着你，缩起肩膀往外套里钻，打算来个金蝉脱壳，只给你手上留件脏兮兮的特小号童装。你又给了他一下，这回打在太阳穴旁。“老实点。干吗跟着我？我只问这一遍。”\n\n“有人叫我给你捎个口信，<i>#$%#$</i>，”小孩朝你啐道，“你倒是撒手啊，叫我怎么捎？”\n\n“行。捎口信。我这就放开你，”你说，“回头要是发现我账上少了钱，我就把你扔到太空里，拿你的尸体练枪。听明白没？”\n\n他恶狠狠地瞪着你，鼻涕挂了老长。“你敢动我，洛克菲勒帮追到天边也不会放过你。”\n\n“对，专程追来跟我握个手，再给我立座雕像。”你把小鬼往面前一搁。“说吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale2",
+    "field": "strTitle",
+    "en": "Follow him",
+    "zh": "跟着他走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale2",
+    "field": "strDesc",
+    "en": "The kid - who gives himself the unlikely name of 'Clay' - is a happy camper with a peach iced block and a gruel pouch to his name. It turns out he's to be both messenger and guide, and it seemed wise to build back some rapport. \r\n\r\nHe's been leading you away and down from Port Mojave, skirting the main caverns of Calico and its offshoots, and through access tunnels long untravelled by humans. John Wayne wants you to meet someone. \"And to prove it was him who said it, he said, 'tell [us-custom-characterGenderCond|his|her|their] sorry ass I'll dribble [us-custom-characterGenderCond|him|her|them] up and down a Breakout court if [us-custom-characterGenderCond|he doesn't|she doesn't|they don't] shut up and do what [us-custom-characterGenderCond|he's|she's|they're] told.'\" It has plausibility on its side.\r\n\r\n\"I grew up here,\" he says at one juncture, tossing aside the desiccated ice stick and starting on the gruel pouch.\r\n\r\n\"Ceres? I figured.\"\r\n\r\n\"No, dumbfuck,\" says Clay, and nods to the letters JS43a on the wall. \"Here.\" He means this corridor.\r\n\r\nAfter plenty of walking and nearly companionable banter, you're beginning to wonder exactly where you're going and how long it will be. As you're about to demand this information from Clay, not for the first but certainly the last time, he gives a piercing whistle. \"It's me! I've got the <i>foreigner</i>!\"\r\n\r\nA pile of trash on the floor shudders and stands up. It's a woman holding a stub shotgun, and she is too close for comfort. \"Ah,\" you say, nonplussed.\r\n\r\nShe's wearing ghillie camouflage made from covering a standard pressure suit in sterilised (thankfully) garbage, empty cartons and plastic wrappers. She doesn't quite level the shotgun your way, but she doesn't look happy.",
+    "zh": "一根蜜桃冰棍，一袋糊糊，就把这小鬼哄得眉开眼笑。他自称“克莱”，听着就像个假名。原来他除了传话还得给你带路，看来还是先跟他修复一下关系为妙。 \n\n他领着你离开莫哈韦港，一路往下，绕开卡利科城的主洞窟和一条条岔洞，钻进许久没人走过的检修隧道。约翰·韦恩想让你去见个人。“为了证明是他叫你去的，他还说，‘让[us-custom-characterGenderCond|他的|她的|TA的]那颗蠢脑袋记好了，[us-custom-characterGenderCond|他再不|她再不|TA再不]把嘴闭上，乖乖照吩咐去做，我就上突围球场，把[us-custom-characterGenderCond|他|她|TA]当球从这头运到那头，再把[us-custom-characterGenderCond|他|她|TA]运回来。’”听着还真像他会说的话。\n\n“我在这儿长大的。”走到一处岔口，他扔掉嗦得干干净净的冰棍棒，开始吸那袋糊糊。\n\n“谷神星？猜到了。”\n\n“才不是呢，傻逼。”克莱朝墙上的 JS43a 一扬下巴。“就这儿。”他说的是这条走廊。\n\n走了好长一段路，一路上你俩说说笑笑，简直像是朋友了。你开始琢磨，你们究竟要去哪儿，还得走多久。你正打算逼克莱说个明白，虽说这已经不是头一次，但你敢保证这绝对是最后一次了。就在这时，他打了声尖厉的口哨。“是我！我把那个<i>外国人</i>带来啦！”\n\n地上一堆垃圾抖了抖，站了起来。是个女人，手里端着一把短管霰弹枪，近得让人心里发毛。“啊。”你一时不知说什么好。\n\n她穿了身吉利服，用的是普通增压服，外头缀满了空纸盒、塑料包装袋之类的垃圾，幸好都消过毒。霰弹枪的枪口还差一点才对准你，可她看起来很不高兴。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale3",
+    "field": "strTitle",
+    "en": "Greet her?",
+    "zh": "打个招呼？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale3",
+    "field": "strDesc",
+    "en": "\"Are you the one I'm supposed to meet?\" you say, polite as you can manage. She ignores you.\r\n\r\n\"You were supposed to clear this with the duty watch,\" she says to Clay curtly. \"You set off fifteen earlybird alarms!\"\r\n\r\n\"He promised me ten dollars on delivery,\" Clay says. \"We had to change route cuz've Coalition patrols. S'not my fault.\" You didn't see any sign of patrols, but you've observed his uncanny sense of direction. If he says they were there, they probably were.\r\n\r\nThe trash-fighter slings her weapon over one shoulder, not happy about any of this. You swallow a sigh of relief, the only one feeling the tension. \"You'll get your ten dollars once you're at the meet and not before,\" she says. \"Someone has to go manually reset fifteen laser tripwires. Guess that's me.\" She stalks off the way you came.\r\n\r\nClay takes your hand and pulls you ahead. You reluctantly let yourself be pulled along. \"What the hell are you getting me into? Who are these guys?\"\r\n\r\n\"Duh,\" says Clay. He wrings the last drop out of his pouch and hands it to you empty. \"This is the Revolution.\"",
+    "zh": "“我要见的人就是你吗？”你尽量客客气气地问。她没理你。\n\n“你该先跟值班哨打声招呼，”她硬邦邦地对克莱说，“你触发了整整十五个预警器！”\n\n“他说好了，人带到就给我十块钱，”克莱说，“路上有联盟的巡逻队，我们只好改道。又不赖我。”你连巡逻队的影子都没瞧见，不过你领教过他那准得邪门的方向感。他说有，多半就有。\n\n这位垃圾堆里的战士把枪往肩上一甩，满脸都写着不痛快。你这口气松到一半又咽了回去，敢情紧张的只有你一个。“到了碰头的地方，你那十块钱自然会给你。早一秒都不行，”她说，“十五道激光绊线，总得有人一道道去手动复位。看来又是我。”她气冲冲地沿着你们来时的路走了。\n\n克莱牵起你的手就往前拽。你不情不愿地由他拽着走。“你到底把我卷进什么事里来了？这帮人是谁？”\n\n“这还用问？”克莱把袋里最后一滴糊糊挤进嘴，随手把空袋递给你。“这就是革命呀。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale4",
+    "field": "strTitle",
+    "en": "Join the Revolution",
+    "zh": "投身革命"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale4",
+    "field": "strDesc",
+    "en": "One sheer wall of the cavern is a fifteen foot tall piece of fabric: Stars and Stripes forever, baby. The flag is pulled taut by guidewires. The red white and blue are faded, and there's a conspicuous oily-brown stain on the lower half, but other than that it's not hard to recognise. \"What if someone wants to join who isn't American?\" you ask John Wayne, who's idly spinning on one of those antique office chairs, which has been bolted to the floor.\r\n\r\n\"Simple,\" says John. \"They can fuck off and start their own terrorist cell.\"\r\n\r\nThe cavern is oriented around the flag-wall, with banks of consoles facing it in rows. Some of the seats are occupied by Ceresian revolutionaries, an unremarkable group of men and women alike only in how much they radiate fatigue. All told, there are eight of you, including you and John Wayne.\r\n\r\n\"And all this old junk?\" You nod to the consoles, too big to be modern.\r\n\r\n\"Some genius before our time decided it should look like NORAD,\" says John Wayne. \"If you know what that is.\"\r\n\r\n\"I don't.\"\r\n\r\n\"Neither did they,\" he says, disgusted. \"Except from movies.\"",
+    "zh": "洞窟里有一面陡直的墙，整面墙就是一块十五英尺高的布。星条旗永不落，宝贝！几根拉索把旗面绷得笔挺。红白蓝三色已经褪了，下半截还有块扎眼的油褐色污渍，除此之外倒是很好认。“要是有人想加入，可又不是美国人呢？”你问约翰·韦恩。他正坐在一把老掉牙的办公椅上，百无聊赖地转着圈，椅子底座用螺栓固定在地板上。\n\n“简单，”约翰说，“叫他们滚蛋，自己搞个恐怖小组去。”\n\n整个洞窟的布置都围着这面旗墙，一排排控制台正对着它。几个座位上坐着谷神星的革命者，一群平平无奇的男男女女，唯一的共同点就是浑身上下都透着倦意。连你和约翰·韦恩算在内，这里一共八个人。\n\n“这些老古董又是怎么回事？”你朝控制台点点头。现在可没这么大的家伙了。\n\n“前辈里有个天才，非要把这儿弄得像北美防空司令部一样，”约翰·韦恩说，“前提是你知道那是什么地方。”\n\n“不知道。”\n\n“他们也不知道，”他一脸嫌弃地说，“也就在电影里见过。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale5",
+    "field": "strTitle",
+    "en": "Why am I here?",
+    "zh": "叫我来干什么？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale5",
+    "field": "strDesc",
+    "en": "\"Why have you brought me here, John?\"\r\n\r\nOne of the revolutionaries clears her throat. \"Yeah, I'd like to know that too.\" She's lounging against one of the consoles, arms crossed, blonde hair in a braid clipped to her back. A few loose strands wave in the microgravity. She's Korean-American, if you had to guess. \"Since I'm supposed to be in command.\"\r\n\r\n\"[us-firstname], meet Jane,\" says John.\r\n\r\n\"Jane?\"\r\n\r\n\"<i>Jane Fonda</i>,\" says the woman icily. \"He loves his stupid codenames.\"\r\n\r\nYou look between the two of them. \"John Wayne and Jane Fonda, okay,\" you say. \"I think something's going over my head.\"\r\n\r\n\"Yep!\" says John happily. \"Alright, listen up everyone! [us-firstname] here is going to help us win the war.\" Heads perk up at that, the first signs of life from the disgruntled militia you've seen.\r\n\r\n\"[us-custom-characterGenderCond|He is?|She is?|They are?]\" says Jane.\r\n\r\n\"I am?\" you echo her.\r\n\r\n\"Yep!\" repeats John. He picks up a remote from a console and points it at the flag. A long screen lowers across it, and he clicks through a display of briefing material.",
+    "zh": "“约翰，你把我弄到这儿来干什么？”\n\n一名革命者清了清嗓子。“是啊，我也想知道。”她双臂交叉，懒洋洋地倚在一张控制台上，金发编成一条辫子，夹在背后。几绺散发在微重力下悠悠飘荡。要你猜的话，她大概是韩裔美国人。“毕竟这儿按说归我指挥。”\n\n“[us-firstname]，认识一下，这位是简。”约翰说。\n\n“简？”\n\n“<i>简·方达</i>，”那女人冷冰冰地说，“他就爱起这种蠢代号。”\n\n你来回打量着两人。“约翰·韦恩和简·方达，行，”你说，“这儿头是不是有什么典故，我没听出来？”\n\n“没错！”约翰乐呵呵地说，“好啦，都听好了！咱们这位[us-firstname]要来帮咱们打赢这场仗。”一听这话，众人纷纷抬起了头。这帮满腹牢骚的民兵总算露出了一点活气。\n\n“[us-custom-characterGenderCond|他来？|她来？|TA来？]”简问。\n\n“我来？”你跟着问。\n\n“没错！”约翰又说了一遍。他从控制台上拿起一只遥控器，对准旗帜。一面长长的投影幕在旗帜前降下，他按动遥控器，一页页翻过简报资料。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale6",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale6",
+    "field": "strDesc",
+    "en": "\"This is what you've been preparing for,\" says John. \"Months, years, of training, planning, waiting: it all comes down to this.\"\r\n\r\nAn image of an ageing Asian man appears on the screen. Black and white, poorly framed, tight background and obscured foreground customary of a telephoto spy lens. He has a perennially unfashionable straight fringed hairstyle.\r\n\r\n\"This is Ben Choong,\" says John. \"The captain here has been scouring Ceres high and low for him. Even asked yours truly about it. Well, Ben knew me. Knew far more than anyone 'round here should. Maybe that's why a couple weeks ago he went missing.\"\r\n\r\nSecurity camera footage, grainy and stuttering along frame by frame, of a hallway familiar to you: the entrance to Choong's apartment on Ring Station. Four people in bulky clothes line up outside the door, faces obscured by unknown means, green squares drawn by the security system in an abortive attempt to ID them. Rather than guns, they prepare long telescoping batons. One of them kicks in the door. The group files inside, professionally swift.\r\n\r\n\"That's him getting his head kicked in by God-knows-who,\" John says, winking at you. \"Don't say I do nothin' for ya.\"",
+    "zh": "“你们一直在为这一刻做准备，”约翰说，“几个月，几年，训练、筹划、等待，成败就在此一举。”\n\n屏幕上出现了一个上了年纪的亚洲男人。黑白照片，构图很差，背景紧紧压在人物身后，前景又有东西挡着，一看就是用长焦镜头偷拍的。他剪了个齐刘海，一款从来没时髦过的发型。\n\n“这位是本·钟，”约翰说，“咱们这位船长为了找他，快把谷神星翻了个底朝天。连我本人都问到了。唉，本认识我。他知道的事，比这地方任何人该知道的都多得多。也许这就是他几个星期前失踪的原因。”\n\n接着是一段监控录像，满屏噪点，画面一帧一帧地往前跳。你认得那条走廊，那是环形空间站上钟的公寓门口。四个穿着臃肿的人在门外排成一列，不知用了什么手段遮住了面孔。安保系统在他们脸上画出一个个绿框，试图识别身份，却一无所获。他们没掏枪，各自抽出一根长长的伸缩警棍。其中一人一脚踹开房门。一行人鱼贯而入，动作迅速，训练有素。\n\n“瞧，这会儿正有一帮鬼知道是谁的家伙把他的脑袋往死里踹。”约翰朝你眨眨眼。“可别说我没帮你啊。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale7",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale7",
+    "field": "strDesc",
+    "en": "The assailants come back out the door dragging a body between two of them, arms linked under his shoulders. The camera's ID software enthusiastically identifies him as B. Choong. It isolates and enlarging the area within the green square overlay - face bloody, mouth agape, head lolling to one side - and pastes a transcript of his Ceres worker's license beside it.\r\n\r\n\"I asked around,\" says John, \"and I'm the kinda guy when I ask, people answer.\" His self-satisfied tone slips. \"Ordinarily, that is. Not for this man. Nobody's sayin' shit. Wasted my good thumbscrews.\"\r\n\r\nHe moves to the next slide.\r\n\r\nRing Station from five klicks out. A camera from the ship's bow. Front and centre: the biggest ship docked to the Ring, a warship of exorbitant tonnage.\r\n\r\n\"This is the <i>Yangtze-3</i>,\" he says. \"Our big beautiful bitch in the sky. We've been trying,\" he says to you, for your benefit, \"to flip someone higher than a midshipman for months now. No dice. Credit to the Martians, they know when to close ranks. 'Cept they fucked up, cos our Food Services guy confirmed it. They got a Lunar national on board. Got some special dietary needs. I reckon that's our guy.\"",
+    "zh": "那伙人又从门里出来了，其中两人一左一右把胳膊伸到一人的腋下，架着他往外拖。摄像头的识别软件这回倒是热心得很，立刻认出此人是 B. 钟。软件单独截取绿框内的画面，放大，一张满是鲜血的脸，嘴巴张着，脑袋无力地歪向一边。旁边还贴上了他那张谷神星工人执照的全部资料。\n\n“我四处打听了一圈，”约翰说，“我这人有个本事，只要我开口问，别人就会答。”他语气里那股得意劲儿泄了。“一般来说是这样。碰上这人的事就不灵了。谁他妈都不肯吭声。白糟蹋了我那副上好的拇指夹。”\n\n他切到下一张幻灯片。\n\n五公里外的环形空间站。画面来自一艘飞船的舰艏摄像头。正前方，镜头中央，是停靠在环形空间站上最大的一艘船，一艘吨位大得离谱的军舰。\n\n“这就是<i>长江-3 号</i>，”他说，“天上那位又大又漂亮的婊子。我们这几个月一直在想办法，”他转过来，特意给你解释，“想策反一个军衔比见习军官高点儿的。没戏。火星佬这点倒得佩服，知道什么时候该抱成团。可他们还是搞砸了，咱们在伙食部门的线人已经证实了。船上有个月球公民。饮食上有点特殊要求。我看就是咱们要找的人。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale8",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale8",
+    "field": "strDesc",
+    "en": "'Jane' has taken to polishing and oiling a pistol, taking it apart to poke it with a pipe cleaner. The small metallic clicks convey her disdain for the whole presentation louder than words would. She speaks up. \"You brought a foreigner into our safehouse, why, exactly? To use the overhead projector?\"\r\n\r\n\"No,\" says John. \"I needed you to see [us-custom-characterGenderCond|his|her|their] face. You and your team are going to board the <i>Yangtze</i>, liberate Ben Choong from the brig, and deliver him to [us-custom-characterGenderCond|his|her|their] ship. The <i>[us-shipname]</i>, unless I'm mistaken.\"\r\n\r\nSilence greets his words. It's an impossibly tall task, you think. Boarding an enemy ship, blind, and for what purpose? To aid you? But you realise the commandos' silence isn't dissent. They're studying the warship on the screen. They're considering it.",
+    "zh": "“简”已经开始给一把手枪擦拭上油了。她把枪拆开，拿根通条往里面捅。金属零件咔哒轻响，比什么话都更能表明她对这整场简报的不屑。她开了口。“你把一个外国人带进我们的安全屋，到底图什么？借投影仪用用？”\n\n“不是，”约翰说，“我得让你认清[us-custom-characterGenderCond|他的|她的|TA的]脸。你和你的小队要登上<i>长江号</i>，把本·钟从禁闭室里解救出来，再把人送到[us-custom-characterGenderCond|他的|她的|TA的]船上。要是我没记错，叫<i>[us-shipname]</i>。”\n\n话音落下，一片寂静。这任务根本不可能完成，你想。两眼一抹黑就要登上敌舰，图什么？帮你个忙？可你很快就明白了，这些突击队员沉默并非出于反对。他们正仔细打量着屏幕上的军舰。他们在考虑怎么干。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale9",
+    "field": "strTitle",
+    "en": "That's suicide",
+    "zh": "这等于送死"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale9",
+    "field": "strDesc",
+    "en": "\"That's suicide,\" you say. All heads turn to you: perhaps that was a little too honest and a little too quick. \"It's a suicide mission. Even if you've had months to prepare, unlimited supplies, no way you can just infiltrate and sneak back out from an enemy warship.\"\r\n\r\nBlank Ceresian faces watch you. Inscrutable Americans. John claps your shoulder. \"[us-firstname], a word in your ear?\"\r\n\r\nHe takes you aside. Jane musters the troops, cracking out instructions with the speed of someone used to command. \"Yeah, so, that's kind of a selling point for these types,\" says John, <i>sotto voce</i>. \"Don't get me wrong, they're smart, capable warriors and all. But they've been raised on a steady diet of tier one operator myths, Navy SEALS and Army Rangers tearing up Iraq and Venezuela and Vietnam. They don't really like a mission unless there's a chance they get to drape a flag over a coffin, know what I mean?\"\r\n\r\nYou look back at the revolutionaries. Not one of them is a day over twenty-five. \"That's a bit cynical,\" you say evenly. \"Isn't it?\"\r\n\r\n\"<i>When can their glory fade? O the wild charge they made!</i>\" he quotes at you. You grit your teeth. \"The world's a cynical place, compadre. Always has been. Better get used to it.\"",
+    "zh": "“这等于送死。”你说。所有人齐刷刷地转头看你。也许这话说得太直，也太快了点。“这就是叫你们去送死。就算有几个月的时间准备，要什么物资有什么物资，也不可能说潜进敌舰就潜进去，再神不知鬼不觉地溜出来。”\n\n谷神星人面无表情地看着你。真叫人猜不透，这些美国佬。约翰拍拍你的肩膀。“[us-firstname]，借一步说话？”\n\n他把你带到一旁。简正在集合队员，一道道指令又快又脆，听得出是发号施令惯了的人。“嗯，怎么说呢，这种事对他们这号人来说，恰恰还有点吸引力，”约翰<i>压低嗓门</i>说，“别误会，他们脑子好使，仗也打得漂亮，这都没话说。可他们从小听到大的，都是些顶尖特战精英的神话，什么海军海豹突击队啦、陆军游骑兵啦，在伊拉克、委内瑞拉、越南大杀四方。出趟任务，要是连个给棺材盖国旗的机会都没有，他们就提不起劲儿。懂我的意思吧？”\n\n你回头看看那些革命者。没一个超过二十五岁。“你这么看人，未免有点刻薄了吧，”你不动声色地说，“是不是？”\n\n“<i>何时能消退，他们的荣光？啊，那场冲锋何等狂放！</i>”他冲你吟了句诗。你咬紧牙关。“这世道就这么刻薄，伙计。从来如此。趁早习惯吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale10",
+    "field": "strTitle",
+    "en": "Keep your trap shut",
+    "zh": "管好自己的嘴"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale10",
+    "field": "strDesc",
+    "en": "You wonder if any of them are going to protest the ludicrous mission parameters, but none do. Instead, the revolutionaries start to break down the problem, occasionally asking a logistical question or two of John. From the capabilities they discuss, it's apparent this assault on the <i>Yangtze</i> has been considered, even planned for, sometime in the near past.\r\n\r\nNo one bats an eye that the objective of the mission has changed to the extraction of a person of interest.",
+    "zh": "你还在想，这么荒唐的任务安排，总该有人站出来说两句吧。一个也没有。革命者们已经开始把难题逐个拆开，偶尔问约翰一两个后勤方面的问题。从他们谈起的兵力和装备来看，显然就在不久前，他们就考虑过要突袭<i>长江号</i>，搞不好连方案都拟好了。\n\n现在任务目标改成了把某个重要人物救出来，竟没一个人觉得奇怪。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale11",
+    "field": "strTitle",
+    "en": "Return to Port Mojave",
+    "zh": "返回莫哈韦港"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale11",
+    "field": "strDesc",
+    "en": "Clay takes you back the winding ways to the Port. He's chuffed by a fullish stomach, ten dollars in his pocket, and another ten on its way.\r\n\r\n\"What do you think of them?\" you ask him, pausing for a break in a disused vent shaft. \"The 'Revolutionaries'.\"\r\n\r\nClay seems to think about it for a bit. \"I'unno,\" is all he has to say. Maybe you gave him too much credit.",
+    "zh": "克莱领你沿着七拐八绕的小路回港。肚子填了个七八分饱，兜里揣着十块钱，眼看又有十块就要到手，他美得很。\n\n“你觉得他们怎么样？”你们在一条废弃的通风井里歇脚时，你问他，“那些‘革命者’。”\n\n克莱好像认真想了想。“不知道哇。”就这么一句。也许你把他看得太高了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale12",
+    "field": "strTitle",
+    "en": "Wait for the Revolution",
+    "zh": "等待革命"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale12",
+    "field": "strDesc",
+    "en": "You return to your ship. Fifteen stressful hours pass, watching the <i>Yangtze</i> on your scope and waiting to see any telltale signs of sabotage or alert.\r\n\r\nThe first is an emergency broadcast from Ring Station. \"<i>All ships, all ships Ceres-local</i>,\" says an unusually hurried ATC operator. \"<i>Be advised, </i>Yangtze-3<i> has initiated emergency undock, again, the </i>Yangtze<i> is undocking from the Ring. No flight plan. We do not know the vector. All ships, all ships, sanitise your inbound or outbound vectors. Look out the window if you have to. ATC out.</i>\"\r\n\r\nYou watch as the massive warship decouples from Ring Station. Ships for hundreds of kilometres around pull back, or break from their plan, no doubt stressing the ATC further. Some docked ships follow the <i>Yangtze</i>'s example, deciding that whatever the warship is doing is something they should do too. They all get bespoke emergency warnings.\r\n\r\nHard to say what's going on. Perhaps the team boarded through the station and they fear reinforcements. There's another significant possibility -\r\n\r\nNew contacts appear outbound from the <i>Yangtze</i>. Lifeboats, escape pods.\r\n\r\nThe scope's glare protection kicks in as the screen whites out. Something on the <i>Yangtze</i> just went nuclear. \"Holy shit,\" you say. \"Holy shit!\"\r\n\r\nWhen the scopes can see again, the ship is in pieces. Surgically scuttled, it looks like, rather than a critical explosion. The blast originated a few hundred kilometres from the Ring. Whoever was in control of the <i>Yangtze</i> did their best to spare the station, putting as much distance between them as possible. Even so, you watch as the first wave of debris passes through the Ring.\r\n\r\nThe station is hardened against attack. A nuclear fragmentation grenade on their front doorstep is testing that. No doubt people on board will be killed, but the Ring will survive. Even the most hardened revolutionary wouldn't want a space station to shred itself under its own momentum around their planetoid.",
+    "zh": "你回到自己的船上。接下来的十五个小时，你一直绷紧神经，盯着探测屏上的<i>长江号</i>，等着看有没有什么迹象表明舰上遭了破坏，或是拉响了警报。\n\n最先传来的是环形空间站的紧急广播。“<i>所有船只，谷神星本地所有船只</i>，”空管员的语速快得反常，“<i>请注意，</i>长江-3 号<i>已启动紧急脱离程序。重复一遍，</i>长江号<i>正在脱离环形空间站。未提交飞行计划，航向不明。所有船只，所有船只，请确认进出港航线上没有障碍。实在不行就往窗外看一眼。空管通话完毕。</i>”\n\n你眼看着那艘庞大的军舰与环形空间站解除对接。方圆数百公里内的船只纷纷后撤，或是偏离了预定航线，空管员想必更忙了。有几艘停在站上的船也跟着<i>长江号</i>有样学样，认定不管那艘军舰在干什么，自己最好也照办。这几艘船都收到了空管逐一点名发来的紧急警告。\n\n很难说究竟发生了什么。也许小队是从空间站登的舰，舰上怕他们还有增援。还有一种可能性也很大——\n\n屏幕上出现了新的信号，正在远离<i>长江号</i>。救生艇，逃生舱。\n\n屏幕骤然一片雪白，探测器的防眩光装置启动了。<i>长江号</i>上有什么东西发生了核爆。“我操，”你说，“我操！”\n\n等探测器恢复视野，那艘船已经四分五裂了。看起来像是精心布置的自沉爆破，炸得干净利落，不像是反应堆失控。爆心距环形空间站有几百公里。不管当时掌控<i>长江号</i>的是谁，都已经尽力拉开双方的距离，好让空间站免遭波及。即便如此，你还是眼看着第一波残骸穿过了环形空间站。\n\n空间站专门做过防御加固。如今家门口炸了颗核装药的破片手榴弹，正好考验一下加固的成效。站里肯定会有人丧命，但空间站撑得住。哪怕再铁石心肠的革命者，也不愿看到一座绕着自家小行星旋转的空间站在自身的惯性下被撕成碎片。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale13",
+    "field": "strTitle",
+    "en": "Link up with the survivors",
+    "zh": "接应幸存者"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p3.json",
+    "id": "CeresP3TitanFinale13",
+    "field": "strDesc",
+    "en": "A few minutes later, there's a knock at the door, so to speak. One of the lifeboats comes perilously close to your ship, and won't respond to hails.\r\n\r\nYou dock with it, although it feels more like catching a ball before it can hit the ground. The interior is obscured by a mist of blood. \"Hello?\" you say over the intercom. It's ghoulish, but a pertinent question: \"Anyone alive in there?\"\r\n\r\nThere's no way around it: you admit the cloud of blood aboard your ship. A body comes with it, staring sightlessly at you through her vac suit: Jane. The blood is hers, pumping freely through holes in her neck and side.\r\n\r\nOne of her hands has a death grip on a large grey box. There's no sign of her comrades, nor of the man they were sent to retrieve.",
+    "zh": "几分钟后，有人来敲门了。姑且算是敲门吧。一艘救生艇险些撞上你的船，怎么呼叫都没有回应。\n\n你跟它对接了。说是对接，感觉更像在球落地前一把将它抄住。艇里弥漫着一团血雾，什么也看不清。“喂？”你对着通话器说。接下来这句话问得有些瘆人，却也切中要害。“里面还有活人吗？”\n\n别无他法，你只得把这团血雾放进船来。跟着飘进来的还有一具尸体，隔着真空服的面罩，一双失神的眼睛直盯着你。是简。血都是她的，正从她脖子和腰侧的几个窟窿里一股股往外涌。\n\n她一只手还死死攥着一个灰色的大箱子。不见她的战友，也不见他们奉命去救的那个男人。"
+  }
+]

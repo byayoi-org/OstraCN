@@ -1,0 +1,478 @@
+[
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginia",
+    "field": "strTitle",
+    "en": "Virginia, Titan",
+    "zh": "土卫六，弗吉尼亚市"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginia",
+    "field": "strDesc",
+    "en": "Virginia is the capital city of Titan, moon of Saturn, an offworld territory of the United States. Titan is known for its technological superiority, the abundance of its natural resources, and its aggressive foreign policy.",
+    "zh": "弗吉尼亚市是土卫六的首府。土卫六是土星的一颗卫星，属于美国的地外领地，以领先的科技、丰富的自然资源和咄咄逼人的外交政策闻名。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaStats",
+    "field": "strTitle",
+    "en": "Virginia Statistics",
+    "zh": "弗吉尼亚市概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Presidential republic\n<b>Head of state:</b> Governor-General Harrison 'Harry' Parr\n<b>Sovereignty:</b> De jure owned by the Old United States, de facto independent\n<b>Location:</b> Titan, Saturn\n<b>Established:</b> 2025/2031\n<b>Major ports:</b> Cassini spaceport\n<b>Industries:</b> Volatiles, shipbuilding\n<b>Currency:</b> USD\n<b>Population estimate:</b> 8,000,000\n<b>Languages:</b> English\n<b>Religions:</b> Christianity",
+    "zh": "<b>政体：</b> 总统制共和国\n<b>国家元首：</b> 总督哈里森·“哈里”·帕尔\n<b>主权：</b> 法理上归旧美国所有，事实上独立\n<b>位置：</b> 土星，土卫六\n<b>建立时间：</b> 2025/2031 年\n<b>主要港口：</b> 卡西尼太空港\n<b>产业：</b> 挥发性物质开采、造船\n<b>货币：</b> USD\n<b>估计人口：</b> 8,000,000\n<b>语言：</b> 英语\n<b>宗教：</b> 基督教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaHistory",
+    "field": "strTitle",
+    "en": "Virginia History",
+    "zh": "弗吉尼亚市历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaHistory",
+    "field": "strDesc",
+    "en": "The United States sent the manned mission Kronos-1 to Titan in 2025 after the completion of the Armstrong Space Elevator. The Kronos arrived in 2026 after an eight month voyage and established Othrys Base. Kronos 2 and 3 followed in 2027 and 2029. In 2031, the Discovery Fleet arrived at Titan with the intention of building Othrys into a permanent settlement, Virginia.\n\nTitan's growth throughout the colony rush is popularly attributed to a nationwide reaffirmation of American exceptionalism, and the realisation of an intergenerational promise of space travel particular to Americans since the first Moon landing. A double digit growth of the US GDP in 2032 was linked to the promise of the space colony, as well as then-recent revival of rust belt states like Michigan.\n\nTitan's prosperity continued for decades after the US downturn, but ended with the advent of Kessler Syndrome. The effect of the event on Titan has been compared to the effect of the September 11 terrorist attacks on the United States. It marked the shift to a new foreign policy, the Taylor doctrine, which argued for the need to police Trans-Neptunian space to ensure Titan's survival. The Titanian Congress passed emergency laws reforming its military, making Titan one of the few offworld colonies to maintain a standing military.",
+    "zh": "美国的“克罗诺斯-1”号载人飞船于 2025 年启程前往土卫六，彼时阿姆斯特朗太空电梯刚刚建成。经过八个月的航行，“克罗诺斯”号于 2026 年抵达，建立了奥特里斯基地。此后，“克罗诺斯”2 号和 3 号分别于 2027 年和 2029 年接踵而至。2031 年，发现舰队抵达土卫六，计划把奥特里斯建成一座永久定居点，即弗吉尼亚市。\n\n人们普遍认为，殖民热潮中土卫六的蓬勃发展，得益于美国上下重拾对“美国例外论”的信念。自首次登月以来，几代美国人心中那个独有的太空旅行之梦也终于成真。美国国内生产总值（GDP）在 2032 年实现了两位数增长。人们将此归功于太空殖民地的光明前景，以及密歇根等铁锈带各州在不久前的复苏。\n\n美国经济陷入低迷之后，土卫六仍繁荣了几十年，直到凯斯勒效应爆发。有人把这场灾难对土卫六的影响，比作九月 11 日恐怖袭击对美国的影响。自此，土卫六的外交政策转向了“泰勒主义”。这一学说主张，为了土卫六的生存，必须在海王星轨道以外的空间维持治安。土卫六国会通过紧急法案改革军队，使土卫六成为少数拥有常备军的地外殖民地之一。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaTechnology",
+    "field": "strTitle",
+    "en": "Virginia Technology",
+    "zh": "弗吉尼亚市科技"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaTechnology",
+    "field": "strDesc",
+    "en": "Titan ships and habitats are state of the art, and the wealth of scientific and engineering acumen on Virginia and other Titan-controlled colonies exceeded the rest of the System until very recently. The United States military-industrial complex - multinational military contractors like Langdon-Phillips, Weber Tools & Oil, and Smartlink, as well as NASA's Outer Space Command - made Titan its offworld headquarters.",
+    "zh": "土卫六的飞船和居住站都采用最先进的技术。直到不久前，弗吉尼亚市和土卫六管辖的其他殖民地在科研与工程技术方面的实力仍领先于太阳系各地。美国军工联合体把地外总部设在了土卫六。成员既有兰登-菲利普斯、韦伯工具与石油公司、智联等跨国军工承包商，也有美国国家航空航天局（NASA）下属的外太空司令部。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaAnthem",
+    "field": "strTitle",
+    "en": "Virginia: Twilight's Last Gleaming",
+    "zh": "弗吉尼亚市：暮色中的最后一抹余晖"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIVirginiaAnthem",
+    "field": "strDesc",
+    "en": "A founding myth in an idealistic meter.\n\nTo the garden out of season came the pilgrims from the stars,\nWeak of arm but blessed with reason, planting disassembled spars.\n\nWhat became of quiet dreaming, honest toil by early light,\nShall at last, in twilight's gleaming, all-declaim a nation's might.\n\nArtificial wilderness, a paradise as yet unmade,\nBy degrees has borne an heiress, furrows free of soil or spade.\n\nNew Virginia, New Dominion, farthest flung of satellites,\nRaised aloft by waxen pinion, guarded by angelic flights.\n\nOn the seventh day we rested, harvest home and flocks abed,\nCareless with a faith untested, underneath a sky like lead.\n\nIn the darkness of the future lay an evil serpentine,\nCoiled in the holy suture, there to strike our palatine\n\nCataclysm! Genocide! A trillion souls consigned to hell!\nTrapped beneath the vulgar hide of Hecate's chtonic spell!\n\nNone foresaw the avalanche, the whizzing shrapnel fusillade,\nStripping leaves from trunk to branch and casting Earth in deadly shade.\n\nNone foresaw the aberration, freed at last from rule of law,\nCast the sheep as wolves within our shelters built of thatch and straw.",
+    "zh": "一则建国神话，和着理想主义的韵律。\n\n朝圣者从群星来，错过花园好时光，\n臂膀虽弱智慧足，拆下桅杆种成行。\n\n昔日静夜里的梦想，黎明时分的辛劳，\n终将在暮色余晖中，齐声颂扬国家的强盛。\n\n人手开辟的荒野，尚未建成的乐园，\n沟垄间无土也无铲，却渐渐孕育出一位继承人。\n\n新弗吉尼亚，新的自治领，远在天边的卫星，\n蜡封的羽翼托你高飞，天使列队护你前行。\n\n第七日我们歇息，五谷归仓羊归圈，\n铅灰天幕下无忧无虑，信念尚未历经考验。\n\n未来的幽暗里，邪恶如蛇潜伏，\n盘踞在神圣的接缝间，伺机袭击我们的王侯。\n\n浩劫！灭族！万亿生灵被打入地狱！\n赫卡忒的冥府魔咒，披着凡俗的外衣将他们囚禁！\n\n谁料碎片如雪崩，呼啸齐射似弹雨，\n从树干到枝梢剥尽绿叶，给地球披上致命的阴翳。\n\n谁料这场异变，终于挣脱法度的羁绊，\n在我们用茅草和麦秸搭起的家里，让绵羊扮起了豺狼。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKILabyrinth",
+    "field": "strTitle",
+    "en": "The Labyrinth, Mars Subsurface",
+    "zh": "火星地下，迷宫区"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKILabyrinth",
+    "field": "strDesc",
+    "en": "The Labyrinth, also known as 'The Lab', is an impoverished city located in the Noctis Labyrinthus. Formerly a processing camp for illegal immigrants to Tharsis, Labyrinth is today divided by factional violence, a legacy of its revolutionary beginnings. Unusually for Martian colonies, the majority of Labyrinth is above the surface. It uses the steep canyons of the Noctis Labyrinthus, and in many places, a specialized black lichen to reduce radiation exposure. Most Labyrinth structures are temporary housing which has by necessity become permanent, so makeshift repairs like patch jobs, citizen-implemented wiring, and impromptu excavation are commonplace.",
+    "zh": "迷宫区坐落在夜迷宫，是座贫困的城市，俗称“迷宫”（The Lab）。这里原是收容非法移民的处理营，收押那些偷渡到塔尔西斯的人。如今城中各派武斗不休，割据一方，这是建城之初那场革命留下的祸根。和火星上大多数殖民地不同，迷宫区的大部分城区都在地表以上。居民借夜迷宫陡峭的峡谷遮挡辐射，许多地方还用上了一种特殊的黑色地衣。城里大多是临时搭起的住所，迫于生计，住着住着就成了永久建筑。随手打的补丁、居民自己拉的电线、临时凿出的洞穴，在这里随处可见。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKILabyrinthStats",
+    "field": "strTitle",
+    "en": "The Labyrinth Statistics",
+    "zh": "迷宫区概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKILabyrinthStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Disputed\n<b>Head of state:</b> Disputed\n<b>Sovereignty:</b> Disputed - de jure owned by Tharsis Landing\n<b>Location:</b> Noctis Labyrinthus, Mars\n<b>Established:</b> Settled 2033. City incorporated 2041.\n<b>Major ports:</b> Terminal, maglev station; Royal Carriers, launch facility (privately owned)\n<b>Industries:</b> Clothing, electronics\n<b>Currency:</b> USD, CNY\n<b>Population estimate:</b> 2,000,000\n<b>Languages:</b> English, Portuguese\n<b>Religions:</b> Catholicism",
+    "zh": "<b>政体：</b> 有争议\n<b>国家元首：</b> 有争议\n<b>主权：</b> 有争议，法理上归塔寺津所有\n<b>位置：</b> 火星，夜迷宫\n<b>建立时间：</b> 2033 年开始定居，2041 年正式建市\n<b>主要港口：</b> 磁悬浮终点站、皇家运输公司发射场（私人所有）\n<b>产业：</b> 服装、电子产品\n<b>货币：</b> USD、CNY\n<b>估计人口：</b> 2,000,000\n<b>语言：</b> 英语、葡萄牙语\n<b>宗教：</b> 天主教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKILabyrinthHistory",
+    "field": "strTitle",
+    "en": "The Labyrinth History",
+    "zh": "迷宫区历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKILabyrinthHistory",
+    "field": "strDesc",
+    "en": "In 2033, Tharsis opened the Noctis Regional Processing Facility at the then-terminus of the maglev line in the Noctis Labyrinthus. Over the next two years of expansion and construction, 50,000 illegal immigrants in Tharsis and nearby Martian colonies were relocated to Noctis Facility for processing and incarceration, ostensibly until deportation to Earth could be arranged. These 50,000 were later dubbed The First Intake. Though the costs of deportation realistically prevented it from happening, tens of thousands more 'illegals' were identified, captured, and sent to Noctis Facility under this pretense.\n\nIndependence movements in Noctis gained popularity among the inmates, which by 2040 numbered in the hundreds of thousands. A prolonged campaign of both nonviolent and violent resistance began. Four successive wardens of Noctis either resigned or fell victim to violence in Noctis. In 2041, representatives of Tharsis entered negotiations with resistance leaders to grant the Noctis Facility its independence. The winner of the first open elections was the Humanist Movement. This triggered another period of instability as they were believed to be sympathetic to Tharsis, and their opposition made formal allegations of electoral fraud.",
+    "zh": "2033 年，塔尔西斯当局在夜迷宫设立了诺克提斯地区处理中心。那里当时是磁悬浮线路的终点站。在随后两年的扩建期间，塔尔西斯及火星邻近殖民地的 50,000 名非法移民被迁往中心，接受审查和羁押。官方的说法是，等安排妥当就把他们遣返回地球。这 50,000 人后来被称为“首批收容者”。实际上，遣返的费用高得根本没人负担得起，可当局仍以此为由，又查出、逮捕并送来了数万名“非法分子”。\n\n诺克提斯的独立运动逐渐赢得了在押人员的支持。到了 2040 年，中心里已经关押了数十万人。一场漫长的抗争就此展开，和平抵抗和暴力对抗交替上演。诺克提斯接连四任典狱长不是辞职，就是在当地的暴力冲突中遇害。2041 年，塔尔西斯派出代表，与抵抗运动领袖商谈准许诺克提斯地区处理中心独立的事宜。“人文主义运动”赢得了首次公开选举。人们认为他们倾向于塔尔西斯，反对派又正式指控他们选举舞弊，于是当地再度陷入动荡。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLanding",
+    "field": "strTitle",
+    "en": "Tharsis Landing, Mars",
+    "zh": "火星，塔寺津"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLanding",
+    "field": "strDesc",
+    "en": "Tharsis Landing (Tasijin, 塔寺津) is the oldest and most populous city-state of Mars. On the surface it appears to be a few shielded dwellings in clusters often tens of kilometres apart, but beneath that lies the majority of the city itself, threaded through a series of long, thin lava tubes under Tharsis Plateau and Arsia Mons. Tharsis and Hangzhou Orbital are together the economic heart of the Inner System.",
+    "zh": "塔寺津（Tharsis Landing，Tasijin）是火星上历史最悠久、人口最多的城邦。从地表看，这里似乎只有零星几簇带防护设施的住房，彼此往往相隔数十公里。城市的主体却藏在地下，沿着塔尔西斯高原与阿尔西亚山下方一条条细长的熔岩管道蜿蜒伸展。塔寺津与杭州宫共同构成了内太阳系的经济中心。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingStats",
+    "field": "strTitle",
+    "en": "Tharsis Landing Statistics",
+    "zh": "塔寺津概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Socialist republic\n<b>Head of state:</b> Administrator Lao Deng\n<b>Sovereignty:</b> De jure Xinhua, de facto independent.\n<b>Location:</b> Tharsis plateau, Mars\n<b>Established:</b> 2029\n<b>Major ports:</b> Port Yangshan (Yangshan Gang, 洋山港)\n<b>Industries:</b> Telecommunications, consumer electronics, pharmaceuticals, entertainment\n<b>Currency:</b> XNY\n<b>Population estimate:</b> 12,000,000\n<b>Languages:</b> Mandarin, English\n<b>Religions:</b> Buddhism, Christianity",
+    "zh": "<b>政体：</b> 社会主义共和国\n<b>国家元首：</b> 行政长官老邓（Lao Deng）\n<b>主权：</b> 法理上归新华所有，事实上独立\n<b>位置：</b> 火星，塔尔西斯高原\n<b>建立时间：</b> 2029 年\n<b>主要港口：</b> 洋山港（Port Yangshan，Yangshan Gang）\n<b>产业：</b> 电信、消费电子、制药、娱乐\n<b>货币：</b> XNY\n<b>估计人口：</b> 12,000,000\n<b>语言：</b> 普通话、英语\n<b>宗教：</b> 佛教、基督教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingHistory",
+    "field": "strTitle",
+    "en": "Tharsis Landing History",
+    "zh": "塔寺津历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingHistory",
+    "field": "strDesc",
+    "en": "Tharsis Landing was incorporated in 2029 at the completion of the first major construction milestone of the Xiafan Guanjun fleet, which was led by Kung Yin. Eighteen months prior, Tharsis was a dig site, its population living in prefabbed bubbles on the surface while working to expand the subterranean lava tube network. The bulkheads of the first pressurised tunnel were erected in 2029 in what is now Xinhua Square. Administrator Kung died in 2030 from the effects of overwork and prolonged radiation exposure, and many parts of Tharsis were named to honour his memory.\n\nTharsis expanded rapidly throughout the next decade, but even so development often did not keep up with immigration. To combat the problem of unlawful immigration and homelessness, Tharsis established the Noctis Regional Processing Facility in 2033. Public opinion supported the decision even after the Offworld Newsgroup uncovered evidence of the harsh living conditions and brutal treatment of immigrants. Groups like Citizens For Tharsis' Survival congregated in Tharsis streets with slogans like 来得好!不然离开通过气闸!, (láidé hǎo! bùrán líkāi tōngguò qì zhá!, \"come properly! or leave through the airlock!\"). The historic animosity between Tharsis and Labyrinth continues in the present day.\n\nTharsis' economic power increased dramatically with the completion of the space elevator at Arsia Mons in 2042. Tharsis' population, industrial output, relative living standards, and freedom of movement on- and offworld made it attractive to business. Many inner city lines underwent gentrification as businesses moved in, bringing an influx of wealthy immigrants and displacing citizens into new ghettoes.\n\nIn 2079 Tharsis celebrates its 50th year with a Golden Week (黄金周) of national holidays.",
+    "zh": "2029 年，龚寅（Kung Yin）率领的 Xiafan Guanjun 舰队完成了首项重大建设工程，塔寺津由此正式建市。仅仅十八个月前，这里还只是一片挖掘工地。居民住在地表的预制气泡舱里，在地下开拓相互连通的熔岩管道。第一条加压隧道的舱壁于 2029 年竖立起来，地点就在如今的新华广场。2030 年，龚长官因过度劳累和长期受到辐射而去世。塔寺津有不少地方为纪念他而命名。\n\n此后十年间，塔寺津急速扩张，但城市建设仍时常赶不上移民涌入的速度。为应对非法移民和无家可归的问题，塔寺津于 2033 年设立了诺克提斯地区处理中心。即使地外新闻集团披露了移民生活条件恶劣、遭受残酷虐待的证据，公众依然支持这项决定。“捍卫塔寺津生存公民团”等组织走上街头，高喊“来得好！不然离开通过气闸！”（láidé hǎo! bùrán líkāi tōngguò qì zhá!），意思是“要来就走正道，否则就从气闸舱出去！”塔寺津和迷宫区的宿怨延续至今。\n\n2042 年，阿尔西亚山太空电梯竣工，塔寺津的经济实力随之大增。庞大的人口、可观的工业产出、相对优越的生活水平，以及在火星内外来去自如的便利条件，吸引了众多企业。企业进驻后，市中心的许多街区，或称“线区”，开始高档化。富有的移民纷至沓来，原先的居民则被挤进了新形成的贫民区。\n\n2079 年，塔寺津以全国放假的“黄金周”庆祝建市 50 周年。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingDevelopment",
+    "field": "strTitle",
+    "en": "Tharsis Landing Infrastructure and Development",
+    "zh": "塔寺津的基础设施与城市发展"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingDevelopment",
+    "field": "strDesc",
+    "en": "Tharsis runs through a network of lava tubes which generations of Martian colonists have extended, sealed, pressurised, and made habitable. Enormous bulkheads stand at kilometre intervals in order to preserve the rest of the city should any one section become exposed to the thin Martian atmosphere. Skylights, large holes in the roof of the lava tubes, are covered with hardened plastic windows. Originally planned by the Chinese government, long stretches of the tunnels are reminiscent of the Soviet block housing common to modern China. Identical rows of prefabbed tenement houses made of basalt fiber, sulfur concrete, and glass (three of the most accessible building materials on Mars) are interspersed with public squares and metro stations.\n\nMany central suburbs (or 'lines') were remade by private money as Tharsis grew in importance, tenements torn down and replaced by single-level siheyuan, traditional courtyard residences, and hutongs, long grids of alleys formed between the courtyards. Though the city has expanded horizontally rather than vertically, spaces for large buildings akin to skyscrapers ('subscrapers') have been dug into the cavern floor.\n\nThe Tharsis Metro, a mass transit system, links the lava tubes. Air travel is possible but reserved for drone cargo and emergency services, and is restricted from some lines because of unregulated and undocumented services like power lines, irrigation, and illegal adits or surface vents. The easiest and cheapest way to get around is the Metro, or by shared bicycle. Human guides run pedicabs, making a living from knowing the places not listed on official maps.\n\n<b>Tharsis Suburbs:</b>\nSuburbs of Tharsis include, but are not limited to:\n\n<b>Nanxian:</b> central district\n<b>Heifei:</b> central commercial district, noted for syndicate violence\n<b>Xinzhen:</b> outer line, ghettoised by refugee overcrowding and prone to bad air\n<b>Zhoukou:</b> outer line, one of many excavation development sites",
+    "zh": "塔寺津沿着四通八达的熔岩管道延伸。几代火星殖民者不断开凿、密封这些管道，向其中加压，才让这里适合人类居住。管道里每隔一公里就立着一道巨大的舱壁。万一某一段破损，直接暴露在火星稀薄的大气中，城市的其余部分仍可保全。熔岩管顶上的大洞俗称“天窗”，上面覆盖着强化塑料窗板。早期规划出自中国政府之手，大段隧道里的住房让人想起现代中国常见的苏式住宅楼。预制公寓一排排整齐划一，间或点缀着公共广场和地铁站。公寓采用玄武岩纤维、硫磺混凝土和玻璃建成，这三样都是火星上最容易就地取材的建材。\n\n随着塔寺津的地位日益重要，私人资本出资改造了许多中心街区，也就是当地所说的“线区”。公寓楼被拆除，取而代之的是单层的传统院落式住宅，也就是四合院。院落之间一条条狭长的小巷纵横交错，形成了胡同。城市主要沿水平方向扩张，不过人们也在洞底向下挖出了大片空间，用来建造类似摩天大楼的“入地大楼”。\n\n塔寺津地铁是连接各条熔岩管道的公共交通系统。城里也能通航，但只限无人机货运和应急服务。在有些线区，电线、灌溉管道等设施未经监管，也没有图纸记录，此外还有私挖的平硐和通往地表的通风口，因此这些地方限制飞行。出行最省钱省事的办法是乘地铁或骑共享单车。还有人蹬着三轮车给乘客当向导，靠熟悉官方地图上没标出的地方谋生。\n\n<b>塔寺津街区：</b>\n以下是塔寺津的部分街区。\n\n<b>南线（Nanxian）：</b> 中心区\n<b>合肥（Heifei）：</b> 中央商务区，以帮派暴力闻名\n<b>新镇（Xinzhen）：</b> 外围线区，大量难民涌入，拥挤不堪，已沦为贫民区，空气质量经常恶化\n<b>周口（Zhoukou）：</b> 外围线区，众多开挖建设中的地段之一"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingOrganizedCrime",
+    "field": "strTitle",
+    "en": "Tharsis Landing Organised Crime",
+    "zh": "塔寺津的有组织犯罪"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITharsisLandingOrganizedCrime",
+    "field": "strDesc",
+    "en": "It is an open secret that the Snakeheads, originally an international human smuggling operation, control the Tharsis underworld. The earliest criminal presence in the city, it used its lack of opposition to begin running other conventional criminal activities like counterfeiting and drug trafficking alongside its original vocation. An attempt by the Triads of Old Earth to take control of the city in the 50s, the 'Dragon Invasion', brought the underworld's struggle into open warfare. Members of both groups were publicly assassinated in daylight street warfare, including the Sarah Ma Lin teahouse shooting and the Zhuangzi Building siege.",
+    "zh": "最初靠跨国偷渡生意起家的“蛇头帮”掌控着塔寺津的地下世界，这早已是公开的秘密。作为城里最早的犯罪组织，蛇头帮趁着无人竞争，在本行之外又做起了制假、贩毒等传统的犯罪勾当。50 年代，旧地球的三合会企图夺取这座城市，史称“恶龙入侵”。这场争斗让地下世界的暗战演变为公开火并。双方在光天化日之下展开巷战，当街暗杀对方成员，莎拉·马林（Sarah Ma Lin）茶馆枪击案和庄子大厦围攻战都发生在这一时期。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStation",
+    "field": "strTitle",
+    "en": "Ring Station, near Ceres in the Belt",
+    "zh": "小行星带谷神星附近，圈站"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStation",
+    "field": "strDesc",
+    "en": "Ring Station (Quanzhan, 圈站) is a large centrifugal habitat in near-Ceres space, and the administrative centre of the Coalition for Ceres Resource Extraction. Its sphere of influence includes Calico City, a settlement on Ceres' surface. The CCRE maintains the Belt's mining operations, its member entities being the thirty largest mining corporations in the region. Smaller corporations must apply for associate status, approved on a case-by-case basis.",
+    "zh": "圈站（Ring Station，Quanzhan）是谷神星附近空域的一座大型旋转式居住站，也是谷神星资源开采联盟（CCRE）的行政中心。其势力范围还包括谷神星地表的定居点卡利科城。联盟由当地最大的三十家矿业公司组成，负责维持小行星带的采矿作业。规模较小的企业须申请准成员资格，由联盟逐一审批。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationStats",
+    "field": "strTitle",
+    "en": "Ring Station Statistics",
+    "zh": "圈站概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Corporate oligarchy\n<b>Head of state:</b> Speaker Qiangguo Wei\n<b>Sovereignty:</b> Independent\n<b>Location:</b> Near-Ceres space\n<b>Established:</b> 2029\n<b>Major ports:</b> Zhonghuamen Terminal (Gate of China, 中华门), The Ring; Port Mojave, Calico City\n<b>Industries:</b> Mining, smelting, metallurgy, ore refinement\n<b>Currency:</b> XNY\n<b>Population estimate:</b> 600,000\n<b>Languages:</b> Mandarin, English, Tagalog, Arabic\n<b>Religions:</b> Buddhism, Christianity, Atheism, Islam",
+    "zh": "<b>政体：</b> 企业寡头制\n<b>国家元首：</b> 议长魏强国（Qiangguo Wei）\n<b>主权：</b> 独立\n<b>位置：</b> 谷神星附近空域\n<b>建立时间：</b> 2029 年\n<b>主要港口：</b> 圈站的中华门总站（Zhonghuamen）、卡利科城的莫哈韦港\n<b>产业：</b> 采矿、熔炼、冶金、矿石精炼\n<b>货币：</b> XNY\n<b>估计人口：</b> 600,000\n<b>语言：</b> 普通话、英语、他加禄语、阿拉伯语\n<b>宗教：</b> 佛教、基督教、无神论、伊斯兰教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationHistory",
+    "field": "strTitle",
+    "en": "Ring Station History",
+    "zh": "圈站历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationHistory",
+    "field": "strDesc",
+    "en": "Ring station was constructed in 2029 by Ceres Resource Extraction, an early space mining corporation established before modern spaceflight, which at the time was considered wholly speculative. However, as China and the United States' successes on Mars and Titan changed public opinion on the future of humanity in space, there came the perception that private exploitation of the untapped resources in the solar system would follow. With the advantage of seeming established, the CRE was able to finance the construction of Ring Station. A longstanding public misconception that an asteroid's wealth of platinum would crash Earth's market price for it was realized in 2032, albeit with minor details changed, when the first CRE shipment caused a market panic over nickel and cobalt.\n\nThe CRE was abruptly forced out of business by a cartel of its competitors in 2037 who coveted the resources of Ceres, and resented the CRE's success. In one of the first recorded acts of space piracy, the mining cartel seized Ring Station, as well as several of its ships; for the CRE, whose entire value lay in those assets, this was a devastating blow. The cartel renamed itself the CCRE, or the Coalition for Ceres Resource Extraction, and renegotiated contracts with the former CRE employees remaining on Ring Station. Perhaps wary of its own tactics being used against it, the CCRE began hiring private military companies to guard Ceres and Ceresian ships, a practise it continues in the current day.\n\nIn the 40s and 50s, the CCRE turned some of the manufacturing capacity of Ring Station towards building its own replacement, as the outdated habitat was becoming unsafe and prone to leaks. The second Ring Station was built around the first, and is approximately one third larger in diameter. It was designed by architect Gideon Pruitt to represent the efficiency and professionalism of the CCRE. The bright white colour, shape, and the cartel's reputation for creating wealth led to the new station's often derisive nickname, 'The Mint'.\n\nSeveral Ring Station-based PMCs were hired by Jovian corporations to retake Ganymede during the Ganymede Coup. In part because of this, and the suspicion that Jovian and Belt centers of capital would be naturally sympathetic, tensions between the Galilean Confederacy and Ring Station have grown pronounced in the decades following the Coup. Furthermore, both entities consider each other to be the proxy of larger, distant powers—the Confederacy for the interests of Titan and the CCRE for the interests of Mars, ie. Tharsis and Hangzhou.",
+    "zh": "圈站由谷神星资源开采公司于 2029 年建成。这家早期太空矿业公司在现代航天技术诞生前就已成立，当时人们普遍认为它纯属投机。然而，中国和美国在火星及土卫六取得的成功，改变了公众对人类太空前景的看法。越来越多的人相信，私营企业很快也会着手开发太阳系里尚未开采的资源。谷神星资源开采公司（CRE）靠着那副老牌企业的派头，筹到了兴建圈站的资金。长期以来，公众一直误以为一颗小行星蕴藏的铂就足以令地球上的铂价崩盘。到了 2032 年，这个预言竟以略有不同的方式应验了。CRE 运回的第一批货物在镍、钴市场上引发了恐慌。\n\n一群觊觎谷神星资源、眼红 CRE 成功的竞争对手结成卡特尔，在 2037 年突然将 CRE 挤垮。这个矿业集团夺取了圈站和 CRE 旗下的几艘飞船。这是有记录以来最早的太空海盗行径之一。CRE 的全部身家都押在了这些资产上，因此遭受了毁灭性打击。矿业集团将自己改名为谷神星资源开采联盟（CCRE），与仍留在圈站的前 CRE 员工重新商定合同。或许是怕别人以其人之道还治其人之身，联盟开始雇用私营军事公司保卫谷神星及其船只，这一做法延续至今。\n\n到了 40 年代和 50 年代，老旧的居住站越来越不安全，时常发生泄漏。联盟于是调拨了圈站的部分制造产能，用来建造下一代圈站。第二座圈站环绕第一座而建，直径比原来大约三分之一。建筑师吉迪恩·普鲁伊特希望通过设计彰显联盟的高效与专业。新站通体亮白，外形又颇特别，加上这个卡特尔素有生财之名，人们便给新站起了个常带讥讽意味的绰号，叫“铸币厂”。\n\n木卫三政变期间，木星系的企业曾雇用数家总部设在圈站的私营军事公司，试图夺回木卫三。这段经历，加上人们怀疑木星系与小行星带的资本中心天然就会相互支持，使得政变后的几十年里，伽利略邦联和圈站的关系明显趋于紧张。双方还都认为对方是远方大国的代理人。圈站认定邦联为土卫六谋利，邦联则认为联盟代表火星，也就是塔尔西斯和杭州宫的利益。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationGovernment",
+    "field": "strTitle",
+    "en": "Ring Station Government",
+    "zh": "圈站政府"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationGovernment",
+    "field": "strDesc",
+    "en": "The CCRE is an oligarchy of the 30 biggest regional corporations. This status is determined by the Ceres Bureau of Business Valuation, one of its few independent branches of government. 'The Thirty' each choose a delegate to represent their interests in the Coalition. The delegates elect the Speaker for the Coalition, and negotiate and debate Coalition policy which, in theory, should benefit all the participants equally, or at least, in aggregate, preference none. Votes are typically blind and the sessions are in camera. In practise, this means that informal deals, voting blocs, and trading favours are commonplace in the Coalition government.",
+    "zh": "谷神星资源开采联盟（CCRE）由本地区最大的 30 家企业共同把持。哪些公司能跻身这一行列，取决于谷神星企业估值局的评定。该局是联盟政府中少数独立机构之一。“三十强”各选派一名代表，在联盟中维护自身利益。代表们选举联盟议长，协商并辩论联盟的政策。理论上，政策应使所有成员均等受益，至少从整体上看不应偏袒任何一方。表决一般采用无记名投票，会议也不对外公开。实际结果是，私下交易、结盟投票和交换人情在联盟政府里司空见惯。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationCalicoCity",
+    "field": "strTitle",
+    "en": "Ring Station: Calico City",
+    "zh": "圈站：卡利科城"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRingStationCalicoCity",
+    "field": "strDesc",
+    "en": "Calico City is a settlement on and under the surface of Ceres. Though it lies within Coalition territory, Calico City officially exists in classical anarchy, lacking representation within the Coalition, a government of its own, a constitution, official laws, and a legitimate civilian police force. Attempts by Calico citizens to organise politically are prevented by the Coalition through its union busters, and organised violence or rioting is stopped by Coalition marines. Power and authority tend to concentrate in large, wealthy families; these families operate in a form of modern tribalism, which shares similarities with Mafias, corporations, and aristocracies.\n\nAt its inception, Calico City was likened to a frontier town of the Old West, set within a mining shaft of the Old West. Today, though the frontier element remains in spirit, the settlement's physical and social growth has made the comparison awkward. In short, Calico's prolonged arrested development by the Coalition has led to many of the tools of society and government to become second nature, ingrained within its citizens. Successful citizens of Calico are considered highly emotionally and socially aware, with a good memory for people and faces, as offending the wrong family on Calico can have disastrous repercussions. Offworld visitors to Calico tend to find the elaborate, unspoken social mores of Calico difficult to navigate, especially around topics like courtship, obligation, or promises, which are practically sacred.\n\nPerhaps ironically, though the Coalition's intent was to keep Calico in a state which would favour the production of cheap labor for its mines, using Calicoans has become markedly more expensive along with their cultural evolution thanks to their unique requirements and frequent difficulties in foreign environments.",
+    "zh": "卡利科城是一座横跨谷神星地表与地下的定居点。尽管地处联盟领土之内，卡利科城在制度上却处于典型的无政府状态。城里既没有派驻联盟的代表，也没有自己的政府、宪法、成文法律或合法的民事警察队伍。每当市民试图组织政治活动，联盟便派出专门对付工会的人手加以阻挠，若有成规模的暴力行动或骚乱，则由联盟陆战队出面镇压。权力与威望往往集中在几个富有的大家族手里。这些家族实行一种现代部落制度，兼有黑手党、公司和贵族世家的特点。\n\n卡利科城初建时，有人把它比作一座建在美国西部老矿井里的边陲小镇。如今，开拓边疆的气质虽依然留存，城市的规模和社会形态却早让这个比喻显得不再贴切。联盟长期压制卡利科城的发展，结果，许多本该由社会和政府承担的职能，已化作居民习以为常的处世本领。在卡利科城混得开的人，往往极善于察言观色、通晓人情世故，认人记脸的本事也格外好。毕竟，在这里得罪了不该得罪的家族，后果可能不堪设想。来自其他星球的访客常常摸不透城里繁复又不成文的社交规矩，尤其是涉及求爱、人情债和承诺这些几乎神圣不可侵犯的事时。\n\n颇具讽刺意味的是，联盟本想让卡利科城一直充当矿场廉价劳力的来源。可随着当地文化逐渐成形，卡利科人有了独特的需求，到了外地又常常水土不服，雇用他们的成本反而显著上升。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofiev",
+    "field": "strTitle",
+    "en": "Prokofiev, Mercury",
+    "zh": "水星，普罗科菲耶夫"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofiev",
+    "field": "strDesc",
+    "en": "Prokofiev Penal Colony is a combined mining station and maximum security correctional facility located on the surface of the planet Mercury. The prison is infamous for its brutal conditions and impossibility of escape, in large part due to Mercury's inhospitable climate.",
+    "zh": "普罗科菲耶夫流放地坐落在水星地表，既是一座采矿站，也是一所戒备等级最高的监狱。这里的生存条件极其残酷，囚犯几乎不可能逃脱，因而臭名昭著。这在很大程度上要归因于水星恶劣的气候。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievStats",
+    "field": "strTitle",
+    "en": "Prokofiev Statistics",
+    "zh": "普罗科菲耶夫概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievStats",
+    "field": "strDesc",
+    "en": "<b>Government:</b> Autocracy (prison state)\n<b>Head of state:</b> Warden Isabella Braña\n<b>Sovereignty:</b> Owned by Prokofiev Penal Colony LLC, a Hangzhou-based corporation\n<b>Location:</b> Mercury, Prokofiev crater\n<b>Established:</b> 2039\n<b>Major ports:</b> Qincheng (秦城)\n<b>Industries:</b> Imprisonment, mining\n<b>Currency:</b> XNY, Sigs (digital prison scrip)\n<b>Population estimate:</b> 8,000\n<b>Languages:</b> Mandarin, English\n<b>Religions:</b> Christianity",
+    "zh": "<b>政体：</b> 专制政体（监狱国家）\n<b>国家元首：</b> 典狱长伊莎贝拉·布拉尼亚\n<b>主权：</b> 归总部设在杭州宫的普罗科菲耶夫流放地有限责任公司（LLC）所有\n<b>位置：</b> 水星，普罗科菲耶夫撞击坑\n<b>建立时间：</b> 2039 年\n<b>主要港口：</b> 秦城（Qincheng）\n<b>产业：</b> 监狱运营、采矿\n<b>货币：</b> XNY、Sigs（监狱电子代币）\n<b>估计人口：</b> 8,000\n<b>语言：</b> 普通话、英语\n<b>宗教：</b> 基督教"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievHistory",
+    "field": "strTitle",
+    "en": "Prokofiev History",
+    "zh": "普罗科菲耶夫历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievHistory",
+    "field": "strDesc",
+    "en": "Prokofiev Penal Colony was established in 2039 after the termination of Tharsis' special relationship with Labyrinth. Conditions during construction were brutal: nearly one third of the workforce were seriously injured or killed over the course of the year.\n\nIn 2055, the prisoners' mining fleet finished the excavation of Milestone 1, a site intended for private colonisation. The PPC advertised the site on offworld markets, where the prospectus failed to attract interest. Undeterred, the PPC directed the prisoners to start work on Milestone 2, a second colony site, and Milestone 3, an underground railroad connecting 1, 2, and the prison facility. At the present day, work continues on both of these projects.\n\nThe prison experienced its first and only breakout attempt in 2060. A cell block's doors malfunctioned, allowing five of the eight occupants to don emergency EVA suits and make the perilous journey through vacuum to Prokofiev's launchpad. Unable to find transport offworld, three returned to their cells, while two stayed in the hope that a craft would land. None did, and the escapees died of asphyxiation.",
+    "zh": "塔尔西斯与迷宫区的特殊关系终结后，普罗科菲耶夫流放地于 2039 年成立。施工条件极为恶劣，仅仅一年间，就有将近三分之一的工人重伤或丧命。\n\n2055 年，囚犯驾驶的采矿船队完成了“里程碑 1 号”的开挖工作。这里原定供私人开发殖民地之用。普罗科菲耶夫流放地公司（PPC）在地外市场上广做宣传，招商书却无人问津。公司并未气馁，又指示囚犯开工建设第二处殖民地选址“里程碑 2 号”，以及一条名为“里程碑 3 号”的地下铁路，用来连接 1 号、2 号和监狱。时至今日，这两项工程仍在进行。\n\n2060 年，监狱发生了迄今唯一一次越狱事件。某监区的门锁发生故障，里面八名囚犯中的五人趁机穿上应急舱外宇航服（EVA），冒险穿过真空地带，抵达普罗科菲耶夫发射台。由于找不到能离开水星的交通工具，三人返回牢房，另两人留下来，盼着会有飞船降落。始终没有船来，两名越狱者最终窒息而亡。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievSecurity",
+    "field": "strTitle",
+    "en": "Prokofiev Security",
+    "zh": "普罗科菲耶夫的戒备措施"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievSecurity",
+    "field": "strDesc",
+    "en": "The first layer of Prokofiev's security is Mercury's inhospitable conditions. At the equator, a Mercurian day is nearly sixty Earth days, and the sun is over six times more powerful. Temperatures reach over 500 degrees Celsius and at night drop below -150. At Prokofiev crater the temperature remains below 0. It is unlikely that a settlement could withstand the conditions outside the polar regions.\n\nIncoming prisoners arrive via secure barges to Qincheng Station, a trading outpost and holding facility sitting in polar orbit. Once enough have arrived that a standard intake is reached, or a resupply is needed at Prokofiev, a landing craft detaches from the station and ferries its payload to the surface landing facility. Prokofiev's ballet Romeo and Juliet is played for the prisoners, in particular the section 'Dance of the Knights', which is repeated on departure and on arrival. The landing craft is autonomous and has no thrust capabilities beyond the bare minimum needed to guide itself to the landing site, where it is decommissioned and scrapped for parts used to maintain the station. Craft capable of achieving orbit land every six months to rotate correctional officers.\n\nBlocks hold 16 prisoners and are named in the hexadecimal convention, from block 0x0 to block 0x1FF. The prison is a panopticon. The prison advertises '100 cameras for every inmate', including several mounted on the prisoner's clothing. Correctional duties are conducted remotely from the warden's facility. Individual prisoners are subdued by sedatives or pain-inducers delivered through an autoinjector all prisoners must wear. For large-scale disobedience, the staff can also temporarily lower the oxygen in the air mixture of affected areas, triggering lethargy, hypoxia, and fainting.\n\nThe mean life expectancy of a prisoner in Prokofiev is six years. Surviving the first year, when the mortality rate is highest, improves life expectancy considerably.",
+    "zh": "普罗科菲耶夫的第一道防线就是水星恶劣的自然环境。在赤道上，水星的一天长达近六十个地球日，日照强度是地球的六倍多。气温最高超过 500 摄氏度，夜间则降至 -150 摄氏度以下。普罗科菲耶夫撞击坑里的温度常年低于 0 摄氏度。在两极地区之外，恐怕没有定居点经受得住这么严酷的环境。\n\n新囚犯由戒备森严的驳船押送至秦城空间站。这座空间站位于极地轨道上，兼作贸易前哨和临时羁押设施。每当囚犯凑够一批，或普罗科菲耶夫需要补给时，就会有一艘登陆艇脱离空间站，将人员和物资送到地表着陆场。途中会为囚犯播放普罗科菲耶夫的芭蕾舞剧《罗密欧与朱丽叶》，其中的《骑士之舞》在出发和抵达时都要再放一遍。登陆艇全程自主飞行，推力仅够引导自身飞抵着陆点。抵达后就地报废拆解，零件用来维护采矿站。能重返轨道的飞船每半年才会降落一次，用来轮换狱警。\n\n每个监区关押 16 人，按十六进制编号，从 0x0 到 0x1FF。整座监狱采用全景敞视式布局，号称“每名囚犯配备 100 台摄像机”，其中几台就装在囚服上。狱警在典狱长办公区远程执行监管工作。所有囚犯都必须佩戴自动注射器，狱警可以通过它施用镇静剂或致痛剂，制服个别囚犯。若发生大规模抗命事件，狱方还可暂时降低事发区域混合空气中的氧气含量，使人困倦、缺氧乃至昏厥。\n\n囚犯入狱后平均还能活六年。第一年的死亡率最高，熬过这一年，预期剩余寿命就会大幅增加。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievNotableInmates",
+    "field": "strTitle",
+    "en": "Prokofiev: Notable Inmates",
+    "zh": "普罗科菲耶夫：知名囚犯"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIProkofievNotableInmates",
+    "field": "strDesc",
+    "en": "The inmates at Prokofiev tend to fall in to one of two categories: hyper-violent repeat offenders transferred from other prisons, and political or white collar criminals being made example of by their powerful enemies.\n\n<b>Sarah Jane Goldsman:</b> Venusian serial killer, recycled her victims in a private beet farm\n<b>Mao Shehui:</b> domestic terrorist from Tharsis, planned to destroy the maglev\n<b>Evgeniy Koroviev:</b> ship's captain and pirate, sold victims into slavery in Belter colonies\n<b>Anthony Ah Sam:</b> a Tharsis businessman turned drug mule for 'Super', illegal combat stimulant\n<b>Franklin Wu:</b> a high rank Snakehead caught openly bribing Daniel Lee, a Hangzhou businessman\n<b>Daniel Lee:</b> influential Hangzhou businessman, bribe recipient\n<b>Anna Potts-Lee and Michael Potts-Lee:</b> daughter and son of Daniel Lee, jailed by familial relationship\n<b>Sergei Kurylenko:</b> Ceresian pro-Breakout athlete, charged with crimes against the state\n<b>Spiros Stratou:</b> Venusian motivational speaker, charged with 'corrupting the youth'\n<b>Pai-fu Chan:</b> Tharsis spree-shooter with an estimated fatality count of over one hundred\n<b>Juan Cuervos:</b> a Venusian security expert charged with undercutting the market",
+    "zh": "普罗科菲耶夫的囚犯大致分为两类。一类是从其他监狱转来的极端暴力惯犯，另一类是被权势滔天的仇家拿来杀一儆百的政治犯或白领罪犯。\n\n<b>莎拉·简·戈德斯曼：</b> 金星连环杀手，在一家私人甜菜农场将受害者的遗体回收利用\n<b>毛社辉（Mao Shehui）：</b> 塔尔西斯本土恐怖分子，曾策划摧毁磁悬浮线路\n<b>叶夫根尼·科罗维耶夫：</b> 船长兼海盗，把受害者卖到小行星带的殖民地当奴隶\n<b>安东尼·阿森：</b> 塔尔西斯商人，后来成了替人运送非法战斗兴奋剂“超能”（Super）的毒骡\n<b>富兰克林·吴：</b> 蛇头帮高层，公然向杭州宫商人丹尼尔·李行贿时被当场抓获\n<b>丹尼尔·李：</b> 杭州宫有影响力的商人，收受贿赂\n<b>安娜·波茨-李和迈克尔·波茨-李：</b> 丹尼尔·李的女儿和儿子，因亲属关系受牵连入狱\n<b>谢尔盖·库里连科：</b> 谷神星职业突围运动员，被控犯有危害国家罪\n<b>斯皮罗斯·斯特拉图：</b> 金星励志演说家，被控“腐蚀青年”\n<b>陈柏福（Pai-fu Chan）：</b> 塔尔西斯连环枪击案凶手，估计造成逾百人死亡\n<b>胡安·奎尔沃斯：</b> 金星安保专家，被控低价扰乱市场"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBismertnaya",
+    "field": "strTitle",
+    "en": "Bismertnaya Vodka",
+    "zh": "不朽伏特加"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBismertnaya",
+    "field": "strDesc",
+    "en": "Bismertnaya is a brand of wheat vodka. The brand was created by the Soyuzneft oil company when it began supplying the Russian Armed Forces in 2024.\n\n\n<b>Product:</b> Vodka\n<b>Manufacturer:</b> Soyuzneft ('United Oil')\n<b>Country of origin:</b> Old Russian Federation\n<b>Produced in:</b> Old Russia, Sobolev Base\n<b>Ticker symbol:</b> SOYN\n\n<b>Slogans:</b>\nbud' geroyem! (be a hero!)\nvasha zdarovya! (To your health!)",
+    "zh": "“不朽”是一款以小麦酿制的伏特加。2024 年，联盟石油公司开始向俄罗斯武装部队供酒，这个品牌也由此诞生。\n\n\n<b>产品：</b> 伏特加\n<b>制造商：</b> 联盟石油（Soyuzneft，意为“联合石油”）\n<b>原产地：</b> 旧俄罗斯联邦\n<b>生产地：</b> 旧俄罗斯、索博列夫基地\n<b>股票代码：</b> SOYN\n\n<b>广告语：</b>\nbud' geroyem!（当个英雄！）\nvasha zdarovya!（为你的健康干杯！）"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBismertnayaHistory",
+    "field": "strTitle",
+    "en": "Bismertnaya Vodka History",
+    "zh": "不朽伏特加的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBismertnayaHistory",
+    "field": "strDesc",
+    "en": "The continued downsizing of the Russian Armed Forces throughout the 2020s caused uncertainty as many corporate partners lost business or moved on. After its success in accessing Russia's shale oil deposits, Soyuzneft grew to fill these vacancies, primarily by designing and supplying the fuel for Russia's Mobile Soldier Program (Programma Peredvishni Soldatov / Программа передвижных солдатов). It also bargained for other concessions, such as the exclusive right to supply liquor in state facilities such as army bases. Outside Russia it was dismissively nicknamed 'Red Label' because of its association with Russian enlisted personnel.\n\nIn the colonisation rush Soyuzneft and Bismertnaya followed the Russian Space Force to its first colony, the Sobolev Mine on 16 Psyche in the Belt. Though mining at Sobolev has slowed in the face of larger and cheaper operations around Jupiter, Bismertnaya's brand and product spread across the Belt, and today the distillery at Sobolev is an industry almost as large as the mine it was intended to support.",
+    "zh": "2020 年代，俄罗斯武装部队持续缩编，许多合作企业丢了订单或另谋出路，前景变得难以预测。成功开采俄罗斯的页岩油后，联盟石油逐渐壮大，填补了这些空缺。其主要业务是为俄罗斯“机动士兵计划”（Programma Peredvishni Soldatov / Программа передвижных солдатов）研制并供应燃料。公司还谈下了其他特许经营权，包括独家向军事基地等国有设施供酒。由于“不朽”与俄军普通士兵关系密切，在俄罗斯境外，人们略带轻蔑地管它叫“红标”。\n\n殖民热潮中，联盟石油和不朽伏特加跟随俄罗斯太空军来到其第一处殖民地，也就是小行星带中的 16 号灵神星上的索博列夫矿场。面对木星附近规模更大、成本更低的采矿作业，索博列夫的开采速度已经放缓。不朽伏特加的名声和产品却传遍了小行星带。如今，索博列夫的酿酒厂几乎和当初要为之服务的矿场一样大了。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBlackBullKape",
+    "field": "strTitle",
+    "en": "Black Bull Kape",
+    "zh": "黑牛咖啡"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBlackBullKape",
+    "field": "strDesc",
+    "en": "Black Bull Kape is a Filipino brand of coffee, a regional variety known as 'kapeng barako'. Its popularity spread across the System in tandem with Filipino fast food. Off world, Barako blend coffees compete with Robusta blends, while Arabica is less common due to its fragility. Barako is known for its strong taste and pungent aroma.\n\n<b>Product:</b> Coffee\n<b>Manufacturer:</b> Black Bull Kape Incorporated\n<b>Country of origin:</b> Philippines\n<b>Ticker symbol:</b> BLKB\n\n<b>Slogans:</b>\n\n\nCoffee with a kick.\nWhen you're seeing red, drink black.\nGet charged by the bull.\nHomestyle kape.\nGrab ang mga toro sa pamamagitan ng mga sungay!",
+    "zh": "黑牛咖啡（Black Bull Kape）是菲律宾的咖啡品牌，选用当地称为“kapeng barako”的巴拉科咖啡。它随着菲律宾快餐一同风靡整个太阳系。在地外市场上，巴拉科拼配咖啡与罗布斯塔拼配咖啡分庭抗礼，阿拉比卡咖啡则因植株娇弱而较为少见。巴拉科以浓烈的口感和扑鼻的香气闻名。\n\n<b>产品：</b> 咖啡\n<b>制造商：</b> 黑牛咖啡股份有限公司\n<b>原产地：</b> 菲律宾\n<b>股票代码：</b> BLKB\n\n<b>广告语：</b>\n\n\n一杯够劲的咖啡。\n眼看要上火？来杯黑的。\n让黑牛给你充电。\n家乡味，老咖啡。\n抓住牛角，迎难而上！"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBlackBullKapeHistory",
+    "field": "strTitle",
+    "en": "Black Bull Kape History",
+    "zh": "黑牛咖啡的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBlackBullKapeHistory",
+    "field": "strDesc",
+    "en": "Space colonisation allowed Black Bull Kape to expand beyond its local operations. The Philippines' history of migrant workers meant the nation was well prepared to adapt to off world labor conditions. An early influx of Filipinos in off world labor markets meant Filipino cuisine became the norm on many stations, and the fast food market adopted this trend elsewhere. Black Bull Kape was able to translate its early success providing coffee for these companies into opening its own coffee chain.\n\n<b>Marketing:</b>\n\nBlack Bull Kape's logo is an anthropomorphic, muscular black bull. The word barako has several meanings in Filipino, denoting stud animals and manliness, which the brand name plays upon.\n\nBlack Bull Kape's marketing strategy is widely considered anticompetitive. In addition to pursuing market saturation with its chain stores, Black Bull solicits franchisors in markets it is unable to penetrate. Its relationship with franchisees is often tenuous, leading to a lack of standards and variation in quality. Black Bull's official position is that it offers freedom for franchisees to cater to local customs.",
+    "zh": "太空殖民让黑牛咖啡有机会把生意做到本土以外。菲律宾人历来常赴海外务工，因此很快就适应了地外的工作环境。地外劳务市场早期涌入了大批菲律宾人，菲律宾菜由此成为许多空间站的日常饮食，其他地区的快餐业也跟上了这股潮流。黑牛咖啡起初靠为这些快餐企业供应咖啡站稳了脚跟，随后开起了自己的连锁咖啡店。\n\n<b>营销：</b>\n\n黑牛咖啡的标志是一头肌肉发达、直立如人的黑色公牛。在菲律宾语里，barako 一词有好几层含义，既能指配种用的雄性动物，也有男子气概的意思。品牌名正是借此一语双关。\n\n黑牛咖啡的营销策略普遍被认为有碍公平竞争。除了用自营连锁店铺满市场外，遇到无法打入的市场，黑牛还会寻求当地的特许经营合作方。公司和加盟商的联系往往很松散，导致各店缺乏统一标准，品质参差不齐。黑牛的官方说法是，这是为了让加盟商能自由迎合当地习俗。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBreakout",
+    "field": "strTitle",
+    "en": "Breakout",
+    "zh": "突围赛"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBreakout",
+    "field": "strDesc",
+    "en": "Breakout is a hybrid contact sport and team-based martial art playable in a microgravity environment, most often with five players a side. The objective is to touch a ball to a free floating target at either end of the court. A team can score a field goal by connecting the ball with the target defended by the opposition during play.\n\nPerhaps because of its competition with the system's other premiere sport, Freefall Fighting Championship (3FC), professional breakout has few illegal contact rules. The use of martial arts techniques or brute force to neutralise other players is encouraged. In most matches, the action and positioning required to block the opposing teams from scoring prevents the match from becoming a total brawl; however there are several notable matches in the sport's history which became exactly that.\n\nThere are two professional breakout leagues: the Outer Space Breakout League, OSBL, and the Mars Breakout League, MBL. Besides minor rule variations between the two, MBL is exclusively played in the 0.38 Gs of Martian surface gravity.<b>Origin:</b> Ceres",
+    "zh": "突围赛把身体对抗类运动和团体格斗结合起来，在微重力环境下进行，通常每队五人。球场两端各有一个自由漂浮的目标，比赛的目的就是让球碰到目标。比赛进行中，哪一队能把球打到对方防守的目标上，哪一队就得分。\n\n或许是为了和太阳系另一大顶级赛事自由落体格斗锦标赛（3FC）争夺观众，职业突围赛很少限制身体接触。赛场上甚至鼓励用武术技巧或蛮力让对手失去战斗力。大多数比赛中，双方忙着抢位、拦截，防止对手得分，倒也不至于演变成一场大混战。不过，在这项运动的历史上，确实有几场出了名的比赛打成了群架。\n\n突围赛有两大职业联赛，分别是外太空突围联赛（OSBL）和火星突围联赛（MBL）。除了规则略有差异外，火星突围联赛还有一大特点，所有比赛都在火星地表 0.38 G 的重力条件下进行。 <b>发源地：</b> 谷神星"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBreakoutHistory",
+    "field": "strTitle",
+    "en": "Breakout History",
+    "zh": "突围赛的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBreakoutHistory",
+    "field": "strDesc",
+    "en": "Breakout was designed in 2033 by three engineers: Santino 'Sonny' Ricci, Tara Schneider, and Phạm Mai Linh. While working in a scrum team on the excavation of Ceres, the engineers devised a way to entertain themselves during their break. Accounts vary between the creators, but the generally accepted version of events is that Sonny and Schneider attempted to play one-on-one basketball in a free cargo bay while Linh observed, gave feedback, and suggested rules alterations. It was Linh's fascination with the burgeoning 3FC culture that led to the use of martial arts to control contact in zero gravity, particularly with judo and other grappling techniques. By the end of the week, other teams on the station had formed a round-robin tournament adopting the trio's rules. The second such tournament featured five players a side and was streamed across Ceres.\n\nThe Mercer Entertainment Group approached the three creators in 2036, offering a promotional deal and a widely publicised showmatch to introduce Breakout to a wider audience. Sonny and Schneider accepted and went on to create the Outer Space Breakout League, a System-wide professional association for the sport. Controversially, Phạm Mai Linh refused the offer due to the loss of creative control over developing the sport for broadcast. She would eventually create the Mars Breakout League in 2042 in partnership with the Chinese Ministry of Sport at Tharsis Landing.",
+    "zh": "2033 年，三位工程师桑蒂诺·“桑尼”·里奇、塔拉·施奈德和范梅玲发明了突围赛。当时他们在谷神星开挖工程的同一个敏捷工作组工作，想找点乐子打发工间休息时间。关于这项运动的起源，三位创始人各有说法。流传最广的版本是，桑尼和施奈德在一处空货舱里试着单挑打篮球，范梅玲在一旁观察、点评，提议修改规则。当时 3FC 文化方兴未艾，范梅玲深受吸引，于是引入武术，尤其是柔道等擒抱技法，来控制失重状态下的身体碰撞。那一周还没过完，站里的其他工作组就按三人订的规则办起了循环赛。第二届比赛改为每队五人，并在整个谷神星直播。\n\n2036 年，默瑟娱乐集团找上三位创始人，提出签订推广协议，为一场表演赛大张旗鼓地宣传，让更多人认识突围赛。桑尼和施奈德接受了提议，后来创办了面向整个太阳系的职业赛事组织“外太空突围联赛”。范梅玲不愿为了迎合转播需求而交出决定这项运动发展方向的权力，拒绝了这份协议，一度引起争议。2042 年，她最终与设在塔寺津的中国体育部合作，创办了火星突围联赛。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBreakoutTeams",
+    "field": "strTitle",
+    "en": "Breakout Teams",
+    "zh": "突围联赛球队"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIBreakoutTeams",
+    "field": "strDesc",
+    "en": "There are fourteen teams in the Mars Breakout League (MBL), which mostly hail from large settlements. The Outer Space Breakout League (OSBL) has fewer at just nine, perhaps due to the difficulty and expenses associated with maintaining an interplanetary sports team. However, the sport is typically much more ingrained in local station culture. Off-world minor leagues are common, especially the Ceres Minor League, which is often likened to old college basketball.\n\n<b>Notable Teams:</b>\n\n<b>The Tharsis Timber Wolves</b> have won the MBL championship eight years in total, and for the past two years in a row. At the end of this dominant showing, key players like Anna 'The Freeze' Gosteva entered retirement or jumped ship to other teams.\n<b>The Gods of Olympus</b> are considered 'the best team never to win a championship'. Cursed with second place twelve times in the sport's 30+ year history, their professionalism and skill have nevertheless made them fan favourites.\n<b>The New Xian Dragons</b> have more brutality fouls than any two other teams combined.\n<b>The Ceres Rioters</b> are locked in an internecine struggle for popularity and players with Ceres' other major team, the Shooters. Their animosity is mirrored by fans on the station. The rivalry casts dividing lines through neighbourhoods, friendships, even families.\n<b>The Ganymede Warriors</b> are last year's pennant winners of the OSBL. Their win comes after an excessive doping scandal decimated the team's previous roster. The return to form is seen by longtime fans as proof of the team's enduring spirit, and past indiscretions are already being forgotten.",
+    "zh": "火星突围联赛（MBL）共有十四支球队，大多来自大型聚居地。外太空突围联赛（OSBL）只有九支球队，或许是因为维持一支跨行星参赛的队伍既费钱又费力。不过，在各个空间站，突围赛往往更深入当地人的日常生活。地外各地的小联盟十分常见，其中尤以谷神星小联盟闻名，常有人拿它和旧时的大学篮球赛相提并论。\n\n<b>知名球队：</b>\n\n<b>塔尔西斯森林狼队</b>累计八次夺得 MBL 总冠军，过去两年更是连续夺冠。这段称霸赛场的日子结束后，安娜·“冰封”·戈斯捷娃等主力球员相继退役或跳槽到其他球队。\n<b>奥林匹斯众神队</b>被誉为“从没拿过冠军的最强队伍”。在突围赛 30 多年的历史里，他们仿佛中了只能屈居亚军的魔咒，足足十二次拿到第二名。但凭着专业素养和出众的球技，他们依旧深受球迷喜爱。\n<b>新西安龙队</b>的暴力犯规次数，比其他任意两支球队加起来还多。\n<b>谷神星暴徒队</b>和谷神星另一支劲旅射手队为了争夺球迷和球员，斗得两败俱伤。空间站里的两派球迷也同样水火不容。街坊邻里、亲朋好友，甚至一家人都会为此分成两派。\n<b>木卫三勇士队</b>是上一届 OSBL 冠军旗得主。夺冠之前，一场滥用兴奋剂的丑闻让球队原有的阵容几乎损失殆尽。老球迷把这次重振雄风看作球队精神长盛不衰的证明，过去那些不光彩的事已经渐渐被人淡忘。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDamaskRose",
+    "field": "strTitle",
+    "en": "Damask Rose",
+    "zh": "大马士革玫瑰"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDamaskRose",
+    "field": "strDesc",
+    "en": "Damask Rose is a brand of sativa-strain marijuana manufactured and distributed by The Green Energy Company. It is the leading brand of marijuana off world due to its history, quality, and affordability.\n\n<b>Product:</b> Marijuana\n<b>Manufacturer:</b> The Green Energy Company\n<b>Country of origin:</b> Old United States\n<b>Variants:</b> Unicorn Dream (indica strain)\n<b>Produced in:</b> Old United States, Tharsis Landing, Newcal\n<b>Sold in:</b> Inner System, Old Earth\n<b>Ticker symbol:</b> DAMA\n\n<b>Slogans:</b>\n\nSmoke a rose\nDrift away\nThe flower of the oasis",
+    "zh": "大马士革玫瑰是由绿色能源公司生产和经销的长叶大麻品牌。凭借悠久的历史、上乘的品质和亲民的价格，它成为地外最畅销的大麻品牌。\n\n<b>产品：</b> 大麻\n<b>制造商：</b> 绿色能源公司\n<b>原产地：</b> 旧美国\n<b>衍生品种：</b> 独角兽之梦（印度大麻品种）\n<b>生产地：</b> 旧美国、塔寺津、新加州\n<b>销售地：</b> 内太阳系、旧地球\n<b>股票代码：</b> DAMA\n\n<b>广告语：</b>\n\n点一支玫瑰\n飘然而去\n绿洲之花"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDamaskRoseHistory",
+    "field": "strTitle",
+    "en": "Damask Rose History",
+    "zh": "大马士革玫瑰的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDamaskRoseHistory",
+    "field": "strDesc",
+    "en": "After the gradual relaxation of marijuana prohibition by the United States in 2012, independent growers and small businesses flourished, especially on the West Coast. Large-scale investment caused a rift between traditional growers and well-funded startups. The Growers Alliance of California began as a co-operative to protect the interests of growers, but soon expanded into distribution, sales, and medical research. In 2034 The Growers Alliance of California became The Green Energy Company. At the same time the company launched its flagship brand, Damask Rose, a pure sativa strain bred for adverse growing conditions.\n\nThe Green Energy Company committed to the foundation of the Tharsis Landing colony on Mars, and again for the Newcal aerostat on Venus. The company's off world headquarters were designed by architect Shubha Vaidyar. The distinctive building is shaped in five overlapping layers to resemble a rose, lit by eighty thousand red lights distributed across the exterior. It has been dubbed 'The Rosebud' by Tharsis residents.",
+    "zh": "2012 年，美国开始逐步放宽大麻禁令，独立种植户和小企业蓬勃发展，西海岸尤为如此。大笔投资的涌入让传统种植户和资金雄厚的初创企业之间出现了裂痕。加利福尼亚种植者联盟起初是一家保护种植户利益的合作社，但很快就把业务扩展到了分销、零售和医学研究。2034 年，加利福尼亚种植者联盟改组为绿色能源公司，同时推出了旗舰品牌“大马士革玫瑰”。这是一种为适应恶劣生长环境而培育的纯种长叶大麻。\n\n绿色能源公司参与了火星塔寺津殖民地的创建，后来又投身金星新加州浮空城的建设。公司的地外总部由建筑师舒芭·瓦伊迪亚尔设计。整座建筑造型独特，五层结构像玫瑰花瓣般层层相叠，外墙上分布着八万盏红灯。塔寺津居民给它起了个绰号，叫“玫瑰花蕾”。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDamaskRoseMarketing",
+    "field": "strTitle",
+    "en": "Damask Rose Marketing Controversy",
+    "zh": "大马士革玫瑰的营销争议"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDamaskRoseMarketing",
+    "field": "strDesc",
+    "en": "In an expose first featured on OWNG's Wilcox, the bulk of the money spent by The Green Energy Company on Damask Rose's marketing was revealed to have been spent sponsoring celebrities, politicians, and even industry leaders to smoke or consume Damask Rose brand marijuana in public. Large media events were held or co-opted by the company to promote the drug. In particular, the Three Day Blowout was first conceived by TGEC marketing representatives, even though it is likely most of the attendees were unaware of the festival's origins. Actress Valeria Valencia, who received five million kuai over three years without disclosing her relationship with TGEC, claimed not to have altered her behaviour in any way.",
+    "zh": "地外新闻集团（OWNG）的《威尔科克斯》栏目率先披露，绿色能源公司为大马士革玫瑰投入的营销经费，大部分都用来资助名人、政客甚至行业领袖在公开场合吸食或食用这个品牌的大麻。公司还自行举办或借用大型媒体活动推广大麻。其中，“三日狂欢节”最早就由绿色能源公司（TGEC）的营销人员策划，但大多数参与者恐怕都不知道这个节日的由来。女演员瓦莱丽娅·瓦伦西亚在三年内收取了五百万块钱，却从未披露她与 TGEC 的关系。她声称自己从未因此改变过任何行为。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDNDCola",
+    "field": "strTitle",
+    "en": "DND Cola",
+    "zh": "DND 可乐"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDNDCola",
+    "field": "strDesc",
+    "en": "Do Not Drink Cola is an energy drink, the namesake brand of the DND Group. It is the most popular energy drink, and the second most popular carbonated beverage sold in the System. It is known for its innovative marketing strategy that leverages health risks instead of downplaying them. It is widely consumed by shift workers and long haulers.\n\n<b>Type:</b> Energy drink\n<b>Manufacturer:</b> DND Group\n<b>Country of origin:</b> Sweden\n<b>Variants:</b> DND-Toxic, DND-Lemon\n<b>Produced in:</b> Suzhou Orbital; Daedalia Planum\n<b>Key people:</b> Annika Engstrom (CEO)\n<b>Ticker symbol:</b> DNDR\n\n<b>Slogans:</b>\nDo not drink this cola.\nUnfit for human consumption.\nWarning: Highly Dangerous.\nOnly Use In Case of Emergency",
+    "zh": "DND 可乐（Do Not Drink Cola，意为“别喝可乐”）是 DND 集团旗下的同名能量饮料。在太阳系出售的饮品中，它是最受欢迎的能量饮料，也是人气排名第二的碳酸饮料。它靠独特的营销手法闻名，专门拿健康风险当卖点。轮班工人和长途货运船员经常饮用这款饮料。\n\n<b>类型：</b> 能量饮料\n<b>制造商：</b> DND 集团\n<b>原产地：</b> 瑞典\n<b>衍生品种：</b> DND 毒性版（DND-Toxic）、DND 柠檬味（DND-Lemon）\n<b>生产地：</b> 苏州宫、代达利亚高原\n<b>主要人物：</b> 安妮卡·恩斯特伦（首席执行官，CEO）\n<b>股票代码：</b> DNDR\n\n<b>广告语：</b>\n别喝这款可乐。\n不宜供人饮用。\n警告：极度危险。\n仅限紧急情况下使用"
+  }
+]

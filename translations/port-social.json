@@ -1,0 +1,786 @@
+[
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerStart",
+    "field": "strTitle",
+    "en": "Address Port Authority Clerk",
+    "zh": "和港务局办事员搭话"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerStart",
+    "field": "strDesc",
+    "en": "[us] [says] hello to the desk clerk.",
+    "zh": "[us]向柜台后的办事员打了个招呼。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeWanted",
+    "field": "strTitle",
+    "en": "Recognize Wanted Criminal",
+    "zh": "认出通缉犯"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeWanted",
+    "field": "strDesc",
+    "en": "[us] recognizes [them] as a wanted criminal and tells them to leave the premises immediately.",
+    "zh": "[us]认出[them]是通缉犯，勒令对方立即离开。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledge",
+    "field": "strTitle",
+    "en": "Acknowledge Patron",
+    "zh": "招呼来客"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledge",
+    "field": "strDesc",
+    "en": "[us] [glances] at [them] and [says], 'how can I help you?'",
+    "zh": "[us]瞥了[them]一眼，问道：“有什么能帮你的吗？”"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeAngry",
+    "field": "strTitle",
+    "en": "Acknowledge Patron Angrily",
+    "zh": "气呼呼地接待来客"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeAngry",
+    "field": "strDesc",
+    "en": "[us] [stares] daggers into [them] and [says] nothing.",
+    "zh": "[us]恶狠狠地瞪着[them]，一言不发。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeHappy",
+    "field": "strTitle",
+    "en": "Acknowledge Patron Happily",
+    "zh": "热情地招呼来客"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeHappy",
+    "field": "strDesc",
+    "en": "[us] [looks] up at [them] and [offers] a warm smile before asking how [us-subj] can help.",
+    "zh": "[us]抬头看向[them]，热情地笑了笑，问[us-subj]有什么可以帮忙的。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeBusy",
+    "field": "strTitle",
+    "en": "Blow Off Patron Busily",
+    "zh": "以太忙为由打发来客"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeBusy",
+    "field": "strDesc",
+    "en": "[us] [sighs] and [tells] [them] [us-subj] [has] seen one too many patrons lately and that [them] will have to come back later.",
+    "zh": "[us]叹了口气，告诉[them]，[us-subj]最近接待的人实在太多了，得请[them]晚点再来。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeSecondFail",
+    "field": "strTitle",
+    "en": "Blow Off Patron You've Seen",
+    "zh": "打发刚接待过的来客"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeSecondFail",
+    "field": "strDesc",
+    "en": "[us] [sighs] and [tells] [them] [us-subj] [doesn't] have the patience to keep dealing with [them-obj] right now.",
+    "zh": "[us]叹了口气，告诉[them]，[us-subj]眼下没耐心再跟[them-obj]打交道了。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeSelfImportant",
+    "field": "strTitle",
+    "en": "Blow off Patron Autonomy",
+    "zh": "打发来客（自主性）"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeSelfImportant",
+    "field": "strDesc",
+    "en": "[us] [sighs] and [tells] [them] [us-subj] [is] too busy to talk right now and that [them-obj] will have to come back another time.",
+    "zh": "[us]叹了口气，告诉[them]，[us-subj]现在忙得没空说话，请[them-obj]改天再来。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeFriend",
+    "field": "strTitle",
+    "en": "Acknowledge Patron Friend",
+    "zh": "认出来客是朋友"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerAcknowledgeFriend",
+    "field": "strDesc",
+    "en": "[us] [looks] up from [us-pos] terminal and [recognizes] [them] instantly. ",
+    "zh": "[us]从[us-pos]终端前抬起头，一眼就认出了[them]。 "
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherFriendFavor",
+    "field": "strTitle",
+    "en": "Ask Friend for Favor",
+    "zh": "请朋友帮个忙"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherFriendFavor",
+    "field": "strDesc",
+    "en": "[us] [asks] if [them] can do them a solid and waive the docking fee this one time.",
+    "zh": "[us]问[them]能不能帮个忙，就这一次，免了这笔对接费。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherFriendFavorSuccomb",
+    "field": "strTitle",
+    "en": "Succumb: Ask For a Break",
+    "zh": "同意通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherFriendFavorSuccomb",
+    "field": "strDesc",
+    "en": "[us] [smiles] and says [us-subj] [is] happy to let a friend undock without paying the fee. Just don't go yapping to management about it.",
+    "zh": "[us]笑着说，[us-subj]很乐意让朋友免缴对接费，直接离港。可别到管理层那儿张扬这事。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherFriendFavorResist",
+    "field": "strTitle",
+    "en": "Resist: Ask For a Break",
+    "zh": "拒绝通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherFriendFavorResist",
+    "field": "strDesc",
+    "en": "[us] [makes] a pained expression and [says] as much as [us-subj] would love to help, management has been all over [us-pos] back lately and [us-subj] just can't make it happen this time.",
+    "zh": "[us]面露难色，说[us-subj]也很想帮忙，可最近上头对[us-pos]工作盯得很紧，[us-subj]这次真办不到。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerJoke",
+    "field": "strTitle",
+    "en": "Try to Make Them Laugh",
+    "zh": "试着逗对方笑"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerJoke",
+    "field": "strDesc",
+    "en": "[us] [makes] an amusing observation about the surroundings.",
+    "zh": "[us]就周围的情景说了句俏皮话。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerJokeLaugh",
+    "field": "strTitle",
+    "en": "Laugh at Joke",
+    "zh": "被笑话逗乐"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerJokeLaugh",
+    "field": "strDesc",
+    "en": "[us] [cracks] a smile and [responds] with banter in kind.",
+    "zh": "[us]咧嘴一笑，也开了个玩笑作为回应。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerJokeNotLaugh",
+    "field": "strTitle",
+    "en": "Ignore Joke",
+    "zh": "无视笑话"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityManagerJokeNotLaugh",
+    "field": "strDesc",
+    "en": "[us] [stops] working and [stares] at [them] for what feels like an eternity.",
+    "zh": "[us]放下手头的活，盯着[them]看了好久，久得像过了一个世纪。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityConnect",
+    "field": "strTitle",
+    "en": "Fabricate an Urgent Mission",
+    "zh": "编造紧急任务"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityConnect",
+    "field": "strDesc",
+    "en": "[us] [describes] a harrowing and time-sensitive predicament which requires the use of their ship.",
+    "zh": "[us]描述了一桩惊险万分、刻不容缓的难题，非得马上用船才能解决。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityConnectFail",
+    "field": "strTitle",
+    "en": "Ignore Connection",
+    "zh": "无动于衷"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityConnectFail",
+    "field": "strDesc",
+    "en": "[us] [is] unmoved by [them-pos] urgency.",
+    "zh": "[us]对[them-pos]急事无动于衷。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityConnectSucceed",
+    "field": "strTitle",
+    "en": "Make Connection",
+    "zh": "引起共鸣"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityConnectSucceed",
+    "field": "strDesc",
+    "en": "[us] [appears] captivated by [them-pos] story. [us-subj] [wishes] there was something [us-subj] could do to help.",
+    "zh": "[us]似乎被[them-pos]故事深深吸引住了。[us-subj]很想帮忙，只盼着[us-subj]能做点什么。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityBluffAuthority",
+    "field": "strTitle",
+    "en": "Pretend You Are Important",
+    "zh": "假装是大人物"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityBluffAuthority",
+    "field": "strDesc",
+    "en": "[us] [asks] if [them] [knows] who [them-subj] [is] talking to.",
+    "zh": "[us]问[them]知不知道[them-subj]在跟谁说话。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityBluffAuthorityFail",
+    "field": "strTitle",
+    "en": "Assert Personal Authority",
+    "zh": "摆明自己的立场"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityBluffAuthorityFail",
+    "field": "strDesc",
+    "en": "[us] [says] no, [us-subj] [has] no idea who [them-subj] [is].",
+    "zh": "[us]说不知道，[us-subj]根本不清楚[them-subj]是谁。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityBluffAuthoritySucceed",
+    "field": "strTitle",
+    "en": "Succumb to Threat",
+    "zh": "向威胁低头"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityBluffAuthoritySucceed",
+    "field": "strDesc",
+    "en": "[us] [apologizes] and [assures] [them] that this is a matter that can be resolved quickly.",
+    "zh": "[us]连忙道歉，向[them]保证这事很快就能解决。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherAskForBreak",
+    "field": "strTitle",
+    "en": "Ask For a Break",
+    "zh": "请求通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherAskForBreak",
+    "field": "strDesc",
+    "en": "[us] [asks] if [us-subj] can have a break just this one time.",
+    "zh": "[us]问[us-subj]能不能破例一次，免交这笔费用。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherAskForBreakSuccumb",
+    "field": "strTitle",
+    "en": "Succumb: Ask For a Break",
+    "zh": "同意通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherAskForBreakSuccumb",
+    "field": "strDesc",
+    "en": "[us] [smiles] and says what the hell, it's a dead-end job anyway, and then absolves your docking fee.",
+    "zh": "[us]笑着说，管它呢，反正这份工作也没什么前途，随手就免了你的对接费。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherAskForBreakResist",
+    "field": "strTitle",
+    "en": "Resist: Ask For a Break",
+    "zh": "拒绝通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherAskForBreakResist",
+    "field": "strDesc",
+    "en": "[us] [says] if they gave every comedian around here a break [us-subj] would lose [us-pos] job. [us] [asks] [them] to pay their fee if they want to leave the station.",
+    "zh": "[us]说要是每个来这儿讲笑话的人都能得到通融，[us-subj]早就丢了[us-pos]饭碗了。[us]提醒[them]，要离站就得先缴费。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherPromise",
+    "field": "strTitle",
+    "en": "Promise to Pay Later",
+    "zh": "保证下次补交"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherPromise",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] to waive the docking fee so that [us-subj] can address [us-pos] urgent mission. [us] [promises] that [us-subj] will pay the fee next time they dock.",
+    "zh": "[us]请求[them]先免了对接费，好让[us-subj]赶去处理[us-pos]紧急任务。[us]保证[us-subj]下次对接时一定补交。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherPromiseSuccumb",
+    "field": "strTitle",
+    "en": "Succumb: Ask For a Break",
+    "zh": "同意通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherPromiseSuccumb",
+    "field": "strDesc",
+    "en": "[us] [narrows] their eyes, [glances] over their shoulder, and [says] [us-subj] will waive the docking fee in this one case.",
+    "zh": "[us]眯起眼睛，回头瞥了一眼，说[us-subj]可以免了这笔对接费，下不为例。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherPromiseResist",
+    "field": "strTitle",
+    "en": "Resist: Ask For a Break",
+    "zh": "拒绝通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherPromiseResist",
+    "field": "strDesc",
+    "en": "[us] [declines] and [says] that if [us-subj] broke the rules everytime someone was in crisis, nobody would ever pay the docking fee.",
+    "zh": "[us]拒绝了，说要是每次有人遇上急事，[us-subj]都破例通融，那就没人会交对接费了。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherReportToManager",
+    "field": "strTitle",
+    "en": "Threaten to Call Manager",
+    "zh": "威胁要叫经理来"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherReportToManager",
+    "field": "strDesc",
+    "en": "[us] [says] that if [them] can't sort out this mistaken charge then [us-subj] will have to call in a Manager who can.",
+    "zh": "[us]说要是[them]处理不了这笔收错的费用，[us-subj]就只好找个能处理的经理来了。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherReportToManagerSuccumb",
+    "field": "strTitle",
+    "en": "Succumb: Ask For a Break",
+    "zh": "同意通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherReportToManagerSuccumb",
+    "field": "strDesc",
+    "en": "[us] [sighs] and [says] there is no reason to call the manager. [us] [says] you can undock one time but your fee will remain on the books until you pay it off.",
+    "zh": "[us]叹了口气，说犯不着找经理。[us]说这次可以让你先脱离对接，不过这笔费用会一直记在账上，直到你结清为止。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherReportToManagerResist",
+    "field": "strTitle",
+    "en": "Resist: Ask For a Break",
+    "zh": "拒绝通融"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityFinisherReportToManagerResist",
+    "field": "strDesc",
+    "en": "[us] [says] [them] [is] welcome to find a manager and come back when [them-subj] [does].",
+    "zh": "[us]说[them]尽管去找经理，等[them-subj]找到了再回来。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityPrivacyFail",
+    "field": "strTitle",
+    "en": "Tell Them to Get Lost",
+    "zh": "叫对方走开"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityPrivacyFail",
+    "field": "strDesc",
+    "en": "[us] [says] that if [them] isn't here to pay a fee then it is time to move on so [us-subj] can get back to work.",
+    "zh": "[us]说[them]要不是来缴费的，就请让开，好让[us-subj]继续工作。"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityAutonomyFail",
+    "field": "strTitle",
+    "en": "Assert Authority",
+    "zh": "表明决定权"
+  },
+  {
+    "file": "interactions/interactions_port_authority.json",
+    "id": "SOCPortAuthorityAutonomyFail",
+    "field": "strDesc",
+    "en": "[us] [says] that docking fees are rendered according to [us-pos] own discretion and that in [them-pos] case the decision is final.",
+    "zh": "[us]说收不收对接费全凭[us-pos]判断。至于[them-pos]这笔费用，已经定了，没得商量。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro",
+    "field": "strTitle",
+    "en": "Convince to Follow",
+    "zh": "说服对方跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro",
+    "field": "strDesc",
+    "en": "[us] asks [them] if they would follow them for a moment.",
+    "zh": "[us]问[them]愿不愿意跟着走一趟。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow",
+    "field": "strTitle",
+    "en": "Agree to Discuss Following",
+    "zh": "愿意商量是否跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow",
+    "field": "strDesc",
+    "en": "[us] says maybe but needs further convincing.",
+    "zh": "[us]说也不是不行，不过还得给个更有说服力的理由。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_Friendly",
+    "field": "strTitle",
+    "en": "Agree to Discuss Following a Friend",
+    "zh": "考虑跟朋友走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_Friendly",
+    "field": "strDesc",
+    "en": "[us] offers an enthusiastic greeting and says they might be able to follow a friend like [them].",
+    "zh": "[us]热情地打了声招呼，说要是[them]这样的朋友，倒是可以考虑跟着走一趟。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_Enemy",
+    "field": "strTitle",
+    "en": "Agree to Discuss Following an Enemy",
+    "zh": "考虑跟仇人走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_Enemy",
+    "field": "strDesc",
+    "en": "[us] recoils and asks why they would ever go somewhere with you.",
+    "zh": "[us]往后一缩，问凭什么要跟你走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_Criminal",
+    "field": "strTitle",
+    "en": "Agree to Discuss Following a Criminal",
+    "zh": "考虑跟罪犯走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_Criminal",
+    "field": "strDesc",
+    "en": "[us] says they aren't in the habit of following criminals but is willing to hear [them] out.",
+    "zh": "[us]说自己平时可不会跟着罪犯走，不过愿意先听听[them]怎么说。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_HygieneBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Following Someone Filthy",
+    "zh": "考虑跟邋遢的人走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_HygieneBad",
+    "field": "strDesc",
+    "en": "[us] recoils from [them] and asks why they would ever follow someone so filthy.",
+    "zh": "[us]一脸嫌弃地躲开[them]，问为什么要跟这么脏的人走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_PhysioBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Following an Injured Person",
+    "zh": "考虑跟伤者走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Allow_PhysioBad",
+    "field": "strDesc",
+    "en": "[us] says if [them] is going anywhere it should be a Med Bay.",
+    "zh": "[us]说[them]要是真想去哪儿，那也该是医务舱。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Deny_Enemy",
+    "field": "strTitle",
+    "en": "Refuse to Follow Enemy",
+    "zh": "拒绝跟仇人走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Deny_Enemy",
+    "field": "strDesc",
+    "en": "[us] says [them] is the last person they'd ever want to follow.",
+    "zh": "[us]说最不愿意跟着走的人就是[them]。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Deny_Criminal",
+    "field": "strTitle",
+    "en": "Refuse to Follow Criminal",
+    "zh": "拒绝跟罪犯走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Deny_Criminal",
+    "field": "strDesc",
+    "en": "[us] says they would never trust a criminal enough to follow them.",
+    "zh": "[us]说绝不会轻信一个罪犯，更不会跟着走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Deny_PhysioBad",
+    "field": "strTitle",
+    "en": "Refuse to Follow Physio Bad",
+    "zh": "拒绝跟随（身体不适）"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Intro_Deny_PhysioBad",
+    "field": "strDesc",
+    "en": "[us] says their body is in no shape to go anywhere.",
+    "zh": "[us]说自己现在这副身子骨，哪儿也去不了。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Fail_Avoid",
+    "field": "strTitle",
+    "en": "Stall for Time",
+    "zh": "拖延时间"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Fail_Avoid",
+    "field": "strDesc",
+    "en": "[us] says they haven't even brought up the best part yet...",
+    "zh": "[us]说最精彩的部分还没讲呢……"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Fail_Hard_DcAutonomyGood",
+    "field": "strTitle",
+    "en": "Refuse to Follow Liberated",
+    "zh": "拒绝跟随（无拘无束）"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Fail_Hard_DcAutonomyGood",
+    "field": "strDesc",
+    "en": "[us] says they decide where to go and when and has no intention of following someone around just because they asked.",
+    "zh": "[us]说什么时候去哪儿都由自己决定，别人开口叫跟着走，自己就得跟着走吗？"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Fail_Hard_DcSecurityBad",
+    "field": "strTitle",
+    "en": "Refuse to Follow Scared",
+    "zh": "拒绝跟随（害怕）"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Fail_Hard_DcSecurityBad",
+    "field": "strDesc",
+    "en": "[us] shrinks away, clearly terrified, and refuses to follow.",
+    "zh": "[us]吓得直往后缩，说什么也不肯跟着走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security",
+    "field": "strTitle",
+    "en": "Insist that Following is Perfectly Safe",
+    "zh": "坚持说跟着走绝对安全"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security",
+    "field": "strDesc",
+    "en": "[us] insists that where they are going there is no danger whatsoever.",
+    "zh": "[us]再三保证，要去的地方一点危险都没有。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Follow",
+    "zh": "答应跟着走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security_Allow",
+    "field": "strDesc",
+    "en": "[us] says sure, [them] seems trustworthy enough.",
+    "zh": "[us]说好啊，[them]看起来挺靠得住的。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STK_SOCFollowCommandAllowSecurity",
+    "field": "strTitle",
+    "en": "Agree to follow",
+    "zh": "同意跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STK_SOCFollowCommandAllowSecurity",
+    "field": "strDesc",
+    "en": "[us] agrees to follow [them].",
+    "zh": "[us]同意跟着[them]走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse Follow for Now",
+    "zh": "暂时拒绝跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says they don't feel safe enough to follow, but is willing to keep talking.",
+    "zh": "[us]说跟着走还不太放心，不过愿意再聊聊。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse to Follow",
+    "zh": "拒绝跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Security_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says they don't feel safe enough to follow and that this conversation is over.",
+    "zh": "[us]说跟着走不够安全，没什么好谈的了。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy",
+    "field": "strTitle",
+    "en": "Tell Them They Have No Choice in the Matter",
+    "zh": "告诉对方没得选"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy",
+    "field": "strDesc",
+    "en": "[us] says [them] is following whether they like it or not.",
+    "zh": "[us]说[them]不管愿不愿意，都得跟着走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Follow",
+    "zh": "答应跟着走"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy_Allow",
+    "field": "strDesc",
+    "en": "[us] says they clearly have no choice in the matter.",
+    "zh": "[us]说看来自己没得选了。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STK_SOCFollowCommandAllowAutonomy",
+    "field": "strTitle",
+    "en": "Agree to follow",
+    "zh": "同意跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STK_SOCFollowCommandAllowAutonomy",
+    "field": "strDesc",
+    "en": "[us] agrees to follow [them].",
+    "zh": "[us]同意跟着[them]走。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse Follow for Now",
+    "zh": "暂时拒绝跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] questions your authority, but is willing to keep talking.",
+    "zh": "[us]质疑你凭什么发号施令，不过愿意再聊聊。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse to Follow",
+    "zh": "拒绝跟随"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Gambit_Autonomy_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says they decide where to go and when and that this conversation is over.",
+    "zh": "[us]说什么时候去哪儿都由自己决定，没什么好谈的了。"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Exit",
+    "field": "strTitle",
+    "en": "Never Mind",
+    "zh": "算了"
+  },
+  {
+    "file": "interactions/interactions_stk_follow.json",
+    "id": "STKFollow_Exit",
+    "field": "strDesc",
+    "en": "[us] says they are no longer interested in talking about going anywhere with you.",
+    "zh": "[us]说没兴趣再谈要不要跟你走了。"
+  }
+]

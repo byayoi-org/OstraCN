@@ -1,0 +1,779 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "InspectBraincase",
+    "field": "strTitle",
+    "en": "Inspect",
+    "zh": "仔细查看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "InspectBraincase",
+    "field": "strDesc",
+    "en": "The case is finished in a dark matte. Its only deformities are a seam and an embossed Renbao logo in one corner.\r\n\r\nThe seam opens at a touch. The two halves separate like bookcovers, angling out and down to rest on the surface below.\r\n\r\nOne half holds a white shell with the shape of a brain, a hardened plastic layer which nevertheless seems flimsy, unfit for purpose. An electrician's nightmare of cables connect to the shell's upper hemisphere, flowing out like hair and disappearing into the housing below. Cables, 'tubes' really, plug into the shell at the base, presumably to deliver slurries of oxygen and sugar, and whatever else human brains need to subsist.\r\n\r\nBesides the obvious comparison (shaped as it is like the brain inside), the shell brings to mind ancient marine life, the first trilobite to venture from the sea to the land. The little telltale LEDs going on-off - its eyes blinking in the sunlight. The case hums, and glugs whenever an internal reservoir resettles.\r\n\r\nThe other half of the unfolded braincase is a hollow depression, a resting place for the shell. Underneath it there are finely printed instructions in ten languages. They outline emergency care for someone untrained in the case's handling. The parts you can read mostly say to find someone who <i>is</i> trained in its handling, but there seems to be detail enough for you to operate it in a pinch.",
+    "zh": "匣子表面是深色的哑光涂层，除了中间一道缝和角落里压印的仁宝标志，别处都平平整整。\n\n轻轻一碰，缝就开了。匣子分成两半，像书的封面封底一样向两边翻开，落在底下的台面上。\n\n匣子的一侧嵌着个白色的脑形外壳，用的是硬化塑料，可看着还是单薄，叫人怀疑能不能派上用场。从外壳的上半球引出一大堆电缆，乱得能让电工做噩梦，像头发似的披散下来，没入底下的机座。外壳底部也插着几根线，其实该叫管子，想来是用来输送营养浆液，里面掺着氧气、糖，还有维持人脑生存所需的其他东西。\n\n这层壳当然像极了里面包着的脑子。可再看一眼，倒更像某种远古海洋生物，像第一只壮着胆子爬上陆地的三叶虫。一颗颗小小的 LED 指示灯忽明忽灭，是它在阳光下眨着眼睛。匣子嗡嗡作响，每当里面的储液囊重新落稳，就咕嘟响上几声。\n\n脑匣摊开后，另一侧露出个凹槽，刚好容下那层外壳。凹槽下方用十种语言印着密密麻麻的小字，简要说明没受过操作训练的人在紧急情况下该怎么照料它。你能看懂的那部分，翻来覆去都是叫你找个<i>受过</i>训练的人来。不过，剩下的细节看起来也够你应急时自己操作了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "InspectBraincase",
+    "field": "strTooltip",
+    "en": "Handle with care.",
+    "zh": "小心轻放。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase1",
+    "field": "strTitle",
+    "en": "Make contact with the brain inside",
+    "zh": "试着联系匣中的大脑"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase1",
+    "field": "strDesc",
+    "en": "The case is compatible with an off-the-shelf Renbao induction rig, a simple mesh of electrodes you slip over your head like a balaclava. It's an effort of will to ignore the background noise of the ship, the ambient warmth of your body, the occasional brush of clothes on your skin - an effort that, once made, becomes thoughtless, instinctive. The red-brown interior of your eyelids is overwritten with purer black, and after a moment, the Renbao logo.\r\n\r\n\"Hello?\" you speak into the void of the operating system. \"Testing, testing, hello.\" You become aware of your own avatar, and that you inhabit it: a 3D model with a poor quality scan of your own face, and a skeletal body mesh roughly based on your own proportions. You note the fine hairs on your arms, which your real body happens to lack - the exhausting reality of default settings catering to Earthers. \"Mr Choong? Ben?\"\r\n\r\nNo one joins you to contemplate the slowly orbiting Renbao logo. You rip off the electrodes. Briefly two realities jostle for primacy in the same v-buffer, black squares checkboarding the ship wall. You consult the manual, a dogeared booklet that fell out of the braincase lid. O-kay. Apparently there's a complicated process to setup a digital handshake between the braincase and your rig, and a troubleshooting appendix three times longer than the instructions themselves. You sigh, and get to work.",
+    "zh": "这只匣子能接市面上随处可买的仁宝感应头套。说是头套，其实就是一张简单的电极网，像戴蒙面帽一样往头上一套就行。你得费好大劲，才能忽略飞船的嗡鸣、身上的暖意，还有衣服偶尔蹭过皮肤的触感。可一旦做到了，又成了一种无须多想的本能。眼皮背后的红褐色被一片更纯粹的黑覆盖了。片刻后，仁宝的标志浮现出来。\n\n“喂？”你朝操作系统里那片虚空喊道，“试音，试音，听得见吗？”你意识到自己有了个虚拟化身，而你就在这副躯壳里。那是个 3D 模型，脸是你自己的，扫描得很粗糙，身体则是个大致照着你身材比例搭起来的骨骼网格。你注意到手臂上细细的汗毛，偏偏你真正的身体上根本不长这些。默认设置总是照着地球人来的，真叫人心累。“钟先生？本？”\n\n没人来陪你一道欣赏缓缓绕圈的仁宝标志。你一把扯下电极。一时间，两个现实挤在同一个视频缓冲区里争着上屏，船舱壁上黑方块交错排开，像个棋盘。你翻了翻从脑匣盖子里掉出来的说明书，那本小册子已经卷了角。好——吧。原来要让脑匣和头套完成数字握手，得走一套挺复杂的设置流程。后头排查故障的附录，篇幅足有操作说明的三倍。你叹了口气，开始干活。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase1.5",
+    "field": "strTitle",
+    "en": "Troubleshoot hardware drivers",
+    "zh": "排查硬件驱动问题"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase1.5",
+    "field": "strDesc",
+    "en": "It's a less painful solve than it might have been. It takes fifteen minutes, split between puzzling out incantations for the command line, and risking a headache every time you need to quickly switch between the rig and the manual. At two separate junctures, you're convinced that there's a fundamental hardware mismatch and no amount of trial and error will solve it. Experienced spacer that you are, wunderkind troubleshooter of hardware and software alike, you push past these moments because you have no other choice.\r\n\r\nYou double and triple-check the final command: <i>rbc do let ports1n proxok handshake || cat<< \"Hello?\"</i>",
+    "zh": "解决起来倒没想象中那么遭罪。总共花了十五分钟，一会儿得参悟命令行里那些咒语，一会儿又得冒着头疼的风险，在头套和说明书之间飞快地来回切换。有两回，你都认定这两件硬件打根儿上就不兼容，再怎么试也没用。可你是什么人，久经考验的太空老手，排查软硬件故障的少年天才。你两回都挺了过去，因为你别无选择。\n\n你把最后一条命令核对了一遍又一遍。<i>rbc do let ports1n proxok handshake || cat<< \"Hello?\"</i>"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase1.75",
+    "field": "strTitle",
+    "en": "Run the command",
+    "zh": "执行命令"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase1.75",
+    "field": "strDesc",
+    "en": "The black runs. Patches of near-black reveal themselves, dripping like slime down a wall. Traces of white knit together. The void becomes falling snow.\r\n\r\nA log cabin swims into focus from out of the dark, windows dimly lit. It's cold, the air sharp on an in-breath. You start shivering.\r\n\r\nAn Asian man in his fifties leans against a door jamb, smoking a cigarette, firelight at his back. He sports a classic bowl cut, his fringe a perfect line across his forehead. \"Ben Choong?\" you gasp, the question mangled by cold sneaking past your lips and into your lungs.\r\n\r\n\"Speaking,\" he says. \"What is it now?\"\r\n\r\n\"Ah - it, ah -\" the sensory overload precludes speech. You hug yourself for warmth, aware that your real body is perfectly temperate. This body you're also in has other ideas.\r\n\r\nChoong looks as if he is trying hard not to roll his eyes at you. \"You'd better come inside,\" he says. When your legs threaten to fail you, he loops an arm under yours and assists you across the threshold.",
+    "zh": "黑暗流动起来。一块块略浅的黑浮出底色，像黏液一样顺着墙往下淌。丝丝缕缕的白交织在一起。虚空化作漫天落雪。\n\n一座小木屋从黑暗中浮现，轮廓渐渐清晰，窗里透出昏黄的光。天好冷，一吸气，空气就扎得人生疼。你开始发抖。\n\n一个五十来岁的亚裔男人倚着门框抽烟，身后炉火摇曳。他顶着个标准的锅盖头，刘海在额头上齐刷刷地切出一条直线。“本·钟？”你抽着气问道。寒气从唇间钻进肺里，这几个字都变了调。\n\n“是我。”他说，“这次又怎么了？”\n\n“呃——是，那个——”一下子涌来的感觉太多，你根本说不出话。你抱紧双臂取暖，明明知道自己真正的身体冷暖正合适。可眼下这副同样属于你的身体，显然不这么想。\n\n钟似乎正竭力忍住冲你翻白眼的冲动。“你还是进来吧。”他说。眼看你的腿就要撑不住了，他伸手从你的腋下绕过，搀着你跨过了门槛。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "Braincase2",
+    "field": "strDesc",
+    "en": "\"I don't have time for this,\" you say, warm enough to trust your tongue again. \"Ben Choong. I need your help.\"\r\n\r\nHe visibly recalibrates. \"That's a first,\" he says. \"I don't see how I could possibly help anyone. Every secret I've ever known, I've divulged. Every confidence betrayed. There's nothing more you people can take from me.\"\r\n\r\nYou infer his meaning, though it takes a second. \"I'm not here to interrogate you,\" you say slowly. \"I think we may need to start over. I found you - your brain - \" What even is the situation? How to describe your current relationship? \"I'm ... taking care of it, for the moment. Whatever I can do for you, I will. But I need your help. You have information vital to the war effort.\" The cliched line rolls off your tongue like a cheap knockoff on a factory line, all the more unsatisfying that it happens to be true.\r\n\r\nChoong can't hide the glimmer of hope that sparks in his eyes. It dies immediately, doused in pessimism. \"Ridiculous,\" he says. \"I truly don't know what you think this will wheedle out of me. It's a poor effort, a threadbare deception.\"\r\n\r\n\"My name is [us-fullname].\" You try to project sincerity. Strange that it doesn't come naturally. \"I'm [us-age] years old. I'm from [us-homeworld]. I'm a ship captain.\"\r\n\r\n\"I'm nothing more than a brain in a jar; I have no way to verify anything you tell me,\" says Ben Choong. \"How can you expect me to believe anything you say?\"",
+    "zh": "“我没时间耗了。”身上暖和了些，你总算敢相信舌头能听使唤了。“本·钟。我需要你帮忙。”\n\n他显然得重新想想这是怎么回事。“这倒是头一回。”他说，“我实在想不出我还能帮上谁的忙。我知道的秘密全都吐了，托付给我的事也全都出卖了。你们再也没什么能从我这儿拿走的了。”\n\n你愣了一下才听懂他话里的意思。“我不是来审你的。”你慢慢地说，“我想我们可能得从头来过。我找到了你——你的大脑——”这到底算怎么回事？该怎么形容你们眼下的关系呢？“暂时……由我照看。有什么能为你做的，我一定做。不过我需要你的帮助。你掌握的情报对战局至关重要。”这句老掉牙的台词顺溜地从你嘴里滑了出来，像流水线上滑下来的一件廉价仿冒品。偏偏说的还是真话，更让人觉得不是滋味。\n\n钟眼里闪过一丝藏不住的希望，转瞬便被悲观浇灭了。“荒唐。”他说，“我实在不知道，你指望拿这套说辞从我嘴里哄出什么来。也太不上心了，这种破绽百出的老把戏。”\n\n“我叫[us-fullname]。”你尽力让自己显得诚恳。怪了，这种事居然还得用力。“我今年[us-age]岁。来自[us-homeworld]。是个飞船船长。”\n\n“我不过是个缸中之脑。你告诉我的事，没一件是我能核实的。”本·钟说，“你凭什么指望我相信你说的任何一句话？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongHistory",
+    "field": "strTitle",
+    "en": "Ask him about his history",
+    "zh": "问问他的身世"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongHistory",
+    "field": "strDesc",
+    "en": "He begins without any more prompting. His words are confident, but hasty. He seems to have gone over this history many times before, enough to have an answer prepared and ready.\r\n\r\n\"I was born on Earth,\" he says, \"which I don't remember at all. I was shipped up the beanstalk to Luna when I was a child, with my parents, who worked on a base. I have one memory of Earth: riding in the back seat of a car when it was raining. I remember the red lights of the cars ahead shimmering through the windshield.\"\r\n\r\nThis image doesn't coalesce for you - a shield for wind? - before he moves on. \"My parents died when I was young, a few years apart, and I became the property of a BNW creche. I excelled in school, mostly in humanities, and got the grades to enter Voltaire University. I was a terrible rego miner,\" he says, grinning shamefacedly. \"The creche was happy to see the back of me. I studied, graduated, was rewarded with a bunch of important letters after my name.\"",
+    "zh": "不用你再催，他便开了口。话说得笃定，语速却很快。看样子他已经把这段往事讲过许多遍，早就备好了一套随时能拿出来的说辞。\n\n“我出生在地球，”他说，“对那儿一点印象都没有。小时候我跟着父母一起，顺着那根‘豆茎’搭太空电梯上了月球。他们在一座基地工作。地球倒有一件事我还记得。那天下着雨，我坐在汽车后座上。隔着挡风玻璃，前面一辆辆车的红灯在雨里晃啊晃。”\n\n你还没能在脑子里拼出这幅画面——拿块玻璃挡风？——他就接着往下说了。“我很小的时候父母就先后去世了，中间隔了几年。后来我就成了刚劲新世界旗下一家育幼院的财产。我在学校成绩拔尖，尤其是人文学科，分数也够上伏尔泰大学。可要说开采岩屑，我这矿工当得实在是差劲。”他有些难为情地咧嘴笑了。“育幼院巴不得我走呢。我念书，毕业，得了好大一串了不得的字母，挂在名字后头当奖赏。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongResearch",
+    "field": "strTitle",
+    "en": "Ask him about his research",
+    "zh": "问问他的研究"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongResearch",
+    "field": "strDesc",
+    "en": "\"Pretend I don't know anything about what you've done,\" you say. \"What was so important about your research?\"\r\n\r\nHe nods gamely, as if he's heard this exact 'clean-slate, start-from-the-start' line of questioning before. \"There is a substance,\" he says, \"and don't ask me anything about it because I swear I can't answer the technicalities. But it has exotic properties of some kind. I don't understand them. It's magic rock, to someone like me. And it exists in our solar system.\"\r\n\r\n\"The Belters called it 'void opal', because in solid form it's opalescent, and - you get it. I suppose I'm directly responsible for alerting the powers-that-be to its existence. That's the short version.\" He looks at you for encouragement, sees incomprehension, and starts on the medium length version.\r\n\r\n\"When I was living with the Belters - I lived with many tribes, but the one in question called themselves New Colchis - I discovered they had a secret. Not by design, but in practice. They simply didn't talk to outsiders about it, and traded with Inners for air and water without ever bringing it up. I'm sure they would've happily told anyone, had anyone thought to ask.\"",
+    "zh": "“就当我对你干过的事一无所知。”你说，“你的研究到底重要在哪儿？”\n\n他很配合地点点头，仿佛早就听过这一模一样的问法，什么都不算数，一切从头说起。“有这么一种物质，”他说，“别问我有关它的问题，技术上的东西我发誓我答不出来。总之，它有某些奇异的性质。我不懂。对我这种人来说，那就是块有魔法的石头。它就在咱们太阳系里。”\n\n“小行星带人管它叫‘虚空欧泊’，因为它在固态时会泛出欧泊那样的彩光，而且……你懂的。要说当权者是怎么知道有这么个东西的，我想我得负直接责任。这是长话短说。”他望着你，等着你给点鼓励，见你一脸茫然，便又挑了个不长不短的讲法。\n\n“我跟小行星带人一起生活的时候，发现他们有个秘密。我住过好多部族，这回说的这一支自称新科尔基斯。他们倒没刻意保密，实际上却成了秘密。他们就是不跟外人谈这事，跟内太阳系人换空气和水的时候也从不提起。我敢说，当时要是有谁想起来问一声，他们一定会很乐意告诉那个人。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPrison",
+    "field": "strTitle",
+    "en": "Ask why this was done to him",
+    "zh": "问他为何遭此毒手"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPrison",
+    "field": "strDesc",
+    "en": "\"Your research into the Belters,\" you say. \"Was that how you wound up in ... in your situation?\"\r\n\r\n\"As an excavated brain, you mean?\" He enjoys your discomfort. He must have had time to come to terms with his existential lot.\r\n\r\n\"Yes,\" you say. \"Your situation.\"\r\n\r\n\"To tell you the truth, I can only speculate,\" he says. He cocks his head. \"You could jack out and ask your handlers, who would have a better idea than me.\"",
+    "zh": "“你对小行星带人的研究，”你说，“就是因为那个，你才落到……落到现在这步田地的？”\n\n“你是说，成了一颗被挖出来的脑子？”他看你尴尬，倒是挺开心。想必他已经有足够的时间，接受自己如今这副存在的模样了。\n\n“对。”你说，“你现在这步田地。”\n\n“老实说，我也只能猜。”他偏了偏头。“你大可以断开连接，去问问你的上司。他们该比我更清楚。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau",
+    "field": "strDesc",
+    "en": "Dr. Choong waits expectantly for your question.",
+    "zh": "钟博士一脸期待，等你开口。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapes",
+    "field": "strTitle",
+    "en": "Ask him about the videotapes",
+    "zh": "问问他录像带的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapes",
+    "field": "strDesc",
+    "en": "\"What do you know,\" you say, unable to keep the gravitas out of your voice, \"about VHS?\"\r\n\r\n\"Literally nothing,\" he says. \"What are you talking about?\"\r\n\r\n\"Videotapes. Cassettes. Little black boxes full of film.\" Your questions reach further as his expression fails to comprehend.\r\n\r\n\"Can I use a search engine?\" he asks, a touch afraid, as if fearing the consequences for not knowing.\r\n\r\nYou sigh. \"Go ahead.\"\r\n\r\nHe conjures a window at his eye level and dutifully inputs 'VHS'. He scrolls past images, text descriptions, analysis. \"I think I've seen this before,\" he says, tapping and enlarging one of the simpler images.\r\n\r\nA hopeful note: \"You have?\"\r\n\r\n\"Sometimes it's used as a save icon instead of a disk,\" he says, relieved. \"Yes, I've definitely seen it used as a save icon.\"\r\n\r\nFrustration has you pinch the bridge of your nose, both in this reality and the one previous.",
+    "zh": "“你对 VHS，”你怎么也压不住嗓音里那股郑重劲儿，“了解多少？”\n\n“一丁点儿都不了解。”他说，“你在说什么？”\n\n“录像带。盒式磁带。里面装满胶片的小黑盒子。”见他还是一脸不解，你问得越来越没边儿。\n\n“我能用搜索引擎吗？”他问，语气里透着一丝害怕，仿佛担心答不上来会有什么下场。\n\n你叹了口气。“用吧。”\n\n他在眼前唤出一扇窗口，规规矩矩地输入了‘VHS’。图片、文字说明、分析文章在他指下滚过。“我好像见过这个。”他点开其中一张简单些的图片，把它放大。\n\n你的声音里多了一线希望。“你见过？”\n\n“有时候他们不用软盘，拿这个当保存图标。”他如释重负。“对，我绝对见过有人拿它当保存图标。”\n\n你懊恼地捏住鼻梁。这个现实里的你和上一个现实里的你，都做了同一个动作。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesExtra1",
+    "field": "strTitle",
+    "en": "Speculate the tapes were made for Choong",
+    "zh": "猜测有人想用录像带报复他"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesExtra1",
+    "field": "strDesc",
+    "en": "\"I'm left wondering why someone made the tapes. Were they a personal attack on you? Did you know anyone, was there anyone in your life, with some kind of vendetta against you?\"\r\n\r\n\"Let me see,\" Choong says blithely, \"besides whoever tortured me to death, resurrected me, and continued to torture me in a cheap digital afterlife? No, nobody springs to mind.\"",
+    "zh": "“我还是想不通，为什么有人要做这些带子？是针对你个人的报复吗？你认不认识什么人，或者说你这辈子有没有遇到过什么人，跟你结下了深仇大恨？”\n\n“容我想想，”钟语气轻快，“除了把我折磨到死，又把我复活过来，接着在这个廉价的数字来世里继续折磨我的那帮人？没有，一时想不起还有谁。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesExtra2",
+    "field": "strTitle",
+    "en": "Speculate the tapes were made by God, or an alien",
+    "zh": "猜测制作者是神或外星人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesExtra2",
+    "field": "strDesc",
+    "en": "\"I had hoped talking to you would clear this up,\" you say, realising there are no easy answers forthcoming. \"But I have more questions than I started with. The tapes have no <i>providence</i>.\"\r\n\r\nChoong looks unsympathetic, and doesn't reply. You muse further. \"Providence, I suppose, is what it's all about. Did your religious Belters ever get up to something like this? Or their deity? Did it ever tell them, 'I will make cryptic videotapes, yea, and verily will I seed them in a cosmic junkyard?'\"\r\n\r\nYour joking tone glances off Choong. \"Their relationship with their God was personal,\" he says, \"and they wouldn't discuss what He said to them with one another, much less me.\"",
+    "zh": "“我本来指望跟你谈谈，就能把这事弄清楚。”你说，意识到现成的答案是等不到了。“结果疑问反倒比来时更多了。这些带子，<i>天知道</i>是哪儿来的。”\n\n钟看起来一点儿也不同情你，没答话。你继续琢磨。“也许还真只有老天知道。你认识的那些信教的小行星带人，有没有搞过这一类的名堂？或者说，他们的神呢？祂有没有跟他们说过，‘吾将制下玄奥难解之录像带。诚然，吾必将其播撒于宇宙废船场中’？”\n\n钟对你的玩笑无动于衷。“他们跟神之间的事，属于各人隐私。”他说，“神跟他们说了什么，他们彼此之间都不谈，更别说告诉我了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesExtra3",
+    "field": "strTitle",
+    "en": "Speculate the tapes were made by military intelligence",
+    "zh": "猜测制作者来自军事情报部门"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesExtra3",
+    "field": "strDesc",
+    "en": "\"Whoever had access to your footage would have been the same people who got you the first time,\" you say. \"That much is clear. Xinhua, I assume.\"\r\n\r\n\"It makes sense,\" he says. \"I was abducted on Luna, and despite the Lunar-Martian split there's some trace loyalty remaining. Believe it or not, I saw exceedingly few people in all that time. The people I did see may well have been Xinhuan.\"\r\n\r\n\"It doesn't make sense,\" you break in, \"because why would they make it at all?\"\r\n\r\n\"You're too far ahead,\" he says. \"Xinhua needn't have made anything. Sensitive information is traded, lost, hacked, leaked, stolen, all the time. Xinhua in particular is vulnerable to bribery. Someone else could've got their hands on it. A defector, maybe, who went from Xinhua to the CIA on Titan.\"\r\n\r\n\"It doesn't make any sense for Titan to have made it, either,\" you say stubbornly.\r\n\r\n\"You have the right of it,\" he agrees.",
+    "zh": "“能拿到你拍的那些影像的人，肯定就是当初抓你的人。”你说，“这点很清楚。我猜是新华。”\n\n“说得通。”他说，“我是在月球上被绑走的。月球跟火星虽说分了家，多少还剩下点忠心。信不信由你，那么长的时间里，我总共也没见过几个人。见到的那几个很可能都是新华人。”\n\n“说不通，”你打断他，“因为他们干吗要做这种东西？”\n\n“你跳得太快了。”他说，“新华未必做过什么带子。敏感情报被人拿来交易、弄丢、黑走、泄露、窃取，这些事无时无刻不在发生。新华尤其经不住贿赂。资料完全可能落到了别人手里。没准儿是个叛逃者，从新华投奔了土卫六的中情局。”\n\n“换成土卫六做这东西，也一样说不通。”你固执地说。\n\n“这你说得对。”他赞同道。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau2",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau2",
+    "field": "strDesc",
+    "en": "Dr. Choong waits expectantly for your next question.",
+    "zh": "钟博士望着你，等你接着问。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSmiley",
+    "field": "strTitle",
+    "en": "Ask him if he knows Smiley",
+    "zh": "问他认不认识笑脸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSmiley",
+    "field": "strDesc",
+    "en": "\"Have you ever been to K-Leg? Did you ever meet anyone from the AV Club?\"\r\n\r\n\"No, and no.\"\r\n\r\n\"And you've never met anyone calling themselves Smiley,\" you say flatly, \"who had a penchant for disguising themselves.\"\r\n\r\n\"I've never met anyone going by that name,\" he agrees, \"and if someone were disguising themselves, I don't see how I'd know that.\" Once again Choong looks around at the pseudo virtual environment you share, as if testing its authenticity. \"In my situation, as you call it, I'm doubly incapable. For all I know, you are Smiley. For all <i>you</i> know, <i>I</i> am Smiley.\"\r\n\r\n\"Maybe we're both Smiley,\" you say acidly. Was he this much a pedant before he became a software emulation? \"We've both forgotten our true identities, and we're chasing our tail in circles.\"\r\n\r\n\"It sounds insane, yes.\" Ben smiles. Luckily, you detect none of the superior know-it-all-ness in his expression that you've come to dread. \"But that's the kind of insane thing this Smiley character might do, based on what you've told me.\"\r\n\r\n\"I'm going to move on from this line of inquiry.\"\r\n\r\n\"By all means.\"",
+    "zh": "“你去过 K-Leg 吗？见过影音社的人吗？”\n\n“没去过，没见过。”\n\n“所以你也没见过一个自称笑脸，”你语调平板，“又特别喜欢乔装打扮的人。”\n\n“我没见过有人用这个名字，”他表示同意，“至于乔装打扮，人家要是真乔装了，我怎么会知道？”钟又环顾了一下你们共处的这片仿真环境，仿佛想试试它有几分真实。“落到你所谓的‘这步田地’，我就更没法知道了。说不定你就是笑脸。对<i>你</i>而言，说不定<i>我</i>就是笑脸。”\n\n“说不定咱俩都是笑脸。”你挖苦道。这人还没变成一套仿真软件之前，说话就这么咬文嚼字吗？“咱俩都忘了自己的真实身份，正围着自己的尾巴打转呢。”\n\n“听起来是挺疯的，没错。”本笑了。谢天谢地，那张脸上没有半点你已经怕了的、仿佛天下只有他什么都懂的优越感。“不过照你的说法，这种疯事倒真像是笑脸这号人能干出来的。”\n\n“我打算换个话题了。”\n\n“请便。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongMilitary",
+    "field": "strTitle",
+    "en": "Ask him about the military applications",
+    "zh": "问问这项研究的军事用途"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongMilitary",
+    "field": "strDesc",
+    "en": "\"You said before that the New Colchians had discovered something the military wanted,\" you say. \"What was it?\"\r\n\r\nChoong blinks. He has a distinctive blink, both eyes really hard at once. \"I'd have thought that was obvious, if you're familiar with my footage.\"\r\n\r\n\"Clean slate rules,\" you remind him. \"No stupid questions.\"\r\n\r\n\"Fine,\" he says, \"but only if you accept stupid answers in kind. That being, the answer is teleportation.\"\r\n\r\n\"Teleportation.\"\r\n\r\n\"From my lips to God's ears,\" he insists, \"without passing through an intervening medium. You saw the video, didn't you? Girl goes in, door closes, machine hums, door opens, no more girl. Where is she? Somewhere else. <i>Quod erat demonstrandum</i>.\"\r\n\r\n\"It was real?\"\r\n\r\n\"Of course it was real,\" he says impatiently, \"or you wouldn't be here, and more importantly, I wouldn't be here.\"\r\n\r\n\"It's not possible,\" you say. Choong looks at you. \"It's not physically possible.\"\r\n\r\n\"Then we're done. Can I go home?\" he asks darkly. \"Put me in a new body, make me the world's first total body transplant.\"",
+    "zh": "“你之前说新科尔基斯人发现了军方想要的东西。”你说，“是什么？”\n\n钟眨了眨眼。他眨眼的样子很特别，两只眼睛同时用力一闭。“我还以为你既然看过我拍的东西，这答案就很明显了。”\n\n“说好了一切从头来。”你提醒他，“问什么都不算蠢问题。”\n\n“行，”他说，“那你也得接受同样蠢的答案。答案就是瞬间传送。”\n\n“瞬间传送。”\n\n“从我的嘴直达上帝的耳朵，”他坚持道，“中间不经过任何介质。你看过录像，对吧？姑娘进去，门关上，机器嗡嗡响，门打开，姑娘没了。她在哪儿？在别处。<i>证毕</i>。”\n\n“那是真的？”\n\n“当然是真的。”他不耐烦地说，“不然你就不会在这儿，更重要的是，我也不会在这儿。”\n\n“这不可能。”你说。钟看着你。“从物理上讲不可能。”\n\n“那咱们就谈完了。我能回家了吗？”他阴沉着脸问，“给我安到一副新身体上去，让我做世界上第一个接受全身移植的人。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTeleportation",
+    "field": "strTitle",
+    "en": "Ask him about teleportation",
+    "zh": "问问瞬间传送的原理"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTeleportation",
+    "field": "strDesc",
+    "en": "\"Teleportation, though,\" you repeat. \"How does it work? Doesn't it violate relativity? Causality?\"\r\n\r\n\"I don't know,\" he says slowly, as if to a slow-witted child. \"I'm an anthropologist, not a theoretical physicist.\"\r\n\r\n\"It violates common sense.\"\r\n\r\n\"Oh, absolutely,\" he agrees. \"Along with the God-rock, it's the single most important discovery in recorded history. It demands a reassessment of common sense itself.\"\r\n\r\n\"Occam's razor, then,\" you say. \"It must be a hoax.\"\r\n\r\nChoong eyes you, as would a teacher to a precocious student overstepping. \"Put that away, you'll hurt yourself.\" He puts up a hand, forestalling any more on the subject. \"I don't care to talk about this. I've been over it more times than I can count. My best guess is, they discovered functional teleportation. Take it or leave it. If you're of a mind to do it already, send me to the pain room.\"",
+    "zh": "“可那是瞬间传送啊。”你重复道，“怎么做到的？这不违反相对论吗？因果律呢？”\n\n“我不知道。”他一字一句地说，像在跟个脑子不大灵光的小孩说话。“我是个人类学家，理论物理可不是我的专业。”\n\n“这违反常识。”\n\n“哦，绝对违反。”他赞同道，“它跟那块神石并列，是有史以来最重要的发现。它要求我们重新审视常识本身。”\n\n“那就用奥卡姆剃刀。”你说，“这肯定是场骗局。”\n\n钟打量着你，像老师打量一个聪明过头、不知深浅的学生。“快把剃刀收起来，当心割着自己。”他抬手示意你到此为止。“这个话题我没兴趣再谈了。来来回回说了多少遍，我自己都数不清。我能给出的最佳推测就是，他们发现了切实可用的瞬间传送技术。信不信由你。你要是早就打定了主意，那就送我去痛苦室吧。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTeleportation2",
+    "field": "strTitle",
+    "en": "Ask about the destination of the teleportation",
+    "zh": "问问瞬间传送的目的地"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTeleportation2",
+    "field": "strDesc",
+    "en": "\"When this Belter girl went into the sarcophagus,\" you ask, testing the structural limit of a dubious addition to your reality, \"where did she come out?\"\r\n\r\n\"No idea,\" Choong says promptly.\r\n\r\n\"So how do you -,\"\r\n\r\n\"<i>- know that it was teleportation?</i>\" Choong mimics your question. Seems he's heard it before. \"I don't. It's an article of faith. However you slice it, if she wasn't in that box, by definition, she teleported out of it.\"\r\n\r\n\"I suppose the Colchians claimed she went to Heaven,\" you say.\r\n\r\n\"Her name was Ketevan,\" he says mildly, \"and no, they didn't. There was no Heaven in their theology. Common in modern religion - Gods, yes. Hell, of course. Heaven, no. A world full of cynics has no time for Heaven.\"\r\n\r\n\"Then where?\"\r\n\r\n\"They said, and this was the entire point of the exercise,\" he says, with the air of someone reciting a flimsy pretext, \"that Keti had gone <i>to God</i>. That she was one with God. Transubstantiation, if you like, rather than teleportation.\"\r\n\r\n\"They sent that poor girl to join with God?\"\r\n\r\n\"Yes, and many others,\" he says. \"Anyone who wanted to go, really.\"",
+    "zh": "“这个小行星带姑娘进了人形棺以后，”你试探着问，想看看这桩刚闯进你现实里的怪事，经得住几分推敲，“是从哪儿出来的？”\n\n“不知道。”钟答得干脆。\n\n“那你怎么——”\n\n“<i>——知道那是瞬间传送？</i>”钟模仿你的语气接完了问题。看来他以前就听过。“我不知道。靠信。怎么说呢，只要她不在箱子里了，按定义，她就是从里面传送出去了。”\n\n“我猜科尔基斯人说她上了天堂。”你说。\n\n“她叫克特万。”他温和地说，“还有，他们没这么说。他们的教义里没有天堂。现代宗教大多如此。神，有。地狱，当然有。天堂，没有。满世界都是愤世嫉俗的人，哪有工夫理会天堂。”\n\n“那她去哪儿了？”\n\n“据他们说，这也是整个仪式的目的所在，”他的口气像在背诵一个蹩脚的借口，“凯蒂<i>到神那里去了</i>。她与神合而为一了。你也可以说，这与其叫瞬间传送，不如叫实体转化。”\n\n“他们把那个可怜的姑娘送去跟神合为一体了？”\n\n“是啊，还送走了许多别的人。”他说，“其实，谁想去都可以。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappeared",
+    "field": "strTitle",
+    "en": "Ask him about the disappeared",
+    "zh": "问问那些消失的人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappeared",
+    "field": "strDesc",
+    "en": "\"They volunteered to get into an eldritch sarcophagus,\" you say. \"They wanted to become one with God.\"\r\n\r\n\"Wouldn't you?\" he shoots back. Something tells you his heart isn't in it. \"Consider it. I don't know your religion - I could make an educated guess, but I won't - but you must understand why they'd do it, even if you're not religious. Consider the hypothetical from first principles. God is real, the Creator of our Universe, and He offers you the choice to become One With Him. Assume that entails immortality, omniscience, changing your participation in reality from that of a mortal subject to that of a supernatural force. Would you say yes?\"",
+    "zh": "“他们自愿钻进一具邪门的人形棺里。”你说，“他们想跟神合为一体。”\n\n“换你，你不想吗？”他立刻反问。可你总觉得他自己也不大信这一套。“你想想看。我不知道你信什么教。我倒是可以有根据地猜一猜，不过还是算了。就算你不信教，也一定能理解他们为什么这么做。咱们从最基本的前提来想。假设神真实存在，祂是我们这个宇宙的造物主，如今祂给你一个选择，让你有机会与祂合而为一。再假设这就意味着永生，意味着无所不知，意味着从今往后，你将以一种超自然力量的身份参与这个现实世界，再也无须以一介凡人之身受它摆布。你会答应吗？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappearedReply1",
+    "field": "strTitle",
+    "en": "Reply no, that's weird",
+    "zh": "不愿意，这也太古怪了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappearedReply1",
+    "field": "strDesc",
+    "en": "\"I've never been a God before,\" you say. \"I don't know if I'd like it. Did He offer a trial period, a try-before-you-buy?\"\r\n\r\n\"Religion is never big on guarantee, as a rule,\" he says. \"Most of them make a virtue out of it.\"",
+    "zh": "“我以前没当过神。”你说，“还不知道自己喜不喜欢呢。祂给试用期吗？先试后买那种？”\n\n“宗教嘛，一般都不大爱作担保。”他说，“大多数还把这当成了美德。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappearedReplyBack1",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappearedReplyBack1",
+    "field": "strDesc",
+    "en": "\"I would at least consider it,\" he says, \"and I'm as atheistic as they come. On the other hand, the Belters were a young community cut off from the rest of their species, further altered by an exotic psychoactive agent. For them it was a no-brainer. They were happy to do it. It was a joyous occasion.\" \r\n\r\nNo, his heart definitely isn't in it. He's arguing for the sake of it, because he can't help but pitch in for the opposite view.",
+    "zh": "“我起码会考虑一下，”他说，“而我可是个彻头彻尾的无神论者。反过来看看那群小行星带人。他们的社群刚形成没多久，就跟其他人类断了联系，又受到一种奇异的精神活性物质影响。对他们来说，这事根本不用想。他们乐意得很。那是件大喜事。” \n\n没错，他自己绝对没信几分。他就是为了抬杠而抬杠，总忍不住要替另一方说两句。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappearedReply2",
+    "field": "strTitle",
+    "en": "Reply no, that's too vague",
+    "zh": "不愿意，这条件太含糊了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDisappearedReply2",
+    "field": "strDesc",
+    "en": "\"There's no way in hell I'm taking that deal without knowing more,\" you say. \"Be God? It could mean literally anything.\"\r\n\r\n\"For some, I can imagine that being a plus,\" he says. \"Not everyone is happy with their lot.\"",
+    "zh": "“就这么点儿说法，打死我也不答应这笔交易。”你说，“当神？这话怎么解释都行。”\n\n“我倒能想象，对有些人来说，这恰恰是个好处。”他说，“并非人人都对自己的处境满意。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevan",
+    "field": "strTitle",
+    "en": "Ask him about Ketevan",
+    "zh": "问问克特万的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevan",
+    "field": "strDesc",
+    "en": "\"Tell me about Ketevan,\" you say, \"the girl who became one with God.\"\r\n\r\n\"What about her?\" he asks politely.\r\n\r\nIf there is a reason this man has been tortured to death and back, it is surely this, you reflect. For it is obvious that he is preparing to become evasive, preparing to deceive, even if he has tried and failed time and time before. Though represented by this software-dream projection of his body, he cannot help but send unconscious signals through it.\r\n\r\nWhat a tragedy for Dr. Benjamin Choong, that he be born a terrible liar.\r\n\r\n\"How did you meet?\"\r\n\r\n\"Probably in a refectory,\" he says, squinting, \"The main social hubs, shared eating spaces, that kind of thing.\"\r\n\r\n\"You knew each other.\"\r\n\r\n\"Oh, in a sense,\" he says, \"by sight. We saw each other around. You got to know everyone in those tight-knit communities.\"\r\n\r\n\"You knew her by sight,\" you repeat. \"So what, you invented the name 'Ketevan'?\"\r\n\r\n\"I knew her name.\" He stares at the table between you. \"I knew everyone's name. I'm good with names.\"\r\n\r\n\"An academic, good with names,\" you say drily. \"What's my name, Ben? I told you right after we met.\"\r\n\r\nHe opens his mouth. And shuts it again. His gaze is squarely down.\r\n\r\n\"I'm [us-fullname]. I'm a ship captain from K-LEG. I'm not your jailer.\"\r\n\r\nHe chooses not to reply, nor to look up.",
+    "zh": "“跟我讲讲克特万吧。”你说，“那个与神合而为一的姑娘。”\n\n“她怎么了？”他客客气气地问。\n\n你心想，这人活活给折磨死了，死了又被救回来接着受折磨，要说有什么缘由，肯定就是眼前这个。他摆明了准备打马虎眼、撒谎骗人，哪怕从前每试一次就栽一次。他这副身体，不过是软件织就的梦里的一道投影，可连这道投影都免不了把他无意识的小动作传出来。\n\n对本杰明·钟博士来说，生来就这么不会撒谎，真是一场悲剧。\n\n“你们是怎么认识的？”\n\n“大概是在食堂吧。”他眯起眼睛，“平常大家聚得最多的地方，一起吃饭的地方，诸如此类。”\n\n“你们认识。”\n\n“哦，算是吧。”他说，“脸熟。抬头不见低头见的。他们那些社群，人与人走得那么近，到头来谁都认得谁。”\n\n“你跟她脸熟。”你重复道，“那怎么着，‘克特万’这名字是你编的？”\n\n“我知道她的名字。”他盯着你们之间的桌子。“所有人的名字我都知道。我很会记名字。”\n\n“一个很会记名字的学者。”你干巴巴地说，“本，我叫什么？咱们刚见面我就告诉你了。”\n\n他张开嘴。又闭上了。两眼直勾勾地朝下看。\n\n“我叫[us-fullname]。是个从 K-LEG 来的飞船船长。我不是看押你的狱卒。”\n\n他没接话，也没抬头。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanLying",
+    "field": "strTitle",
+    "en": "Tell him he's lying about Ketevan",
+    "zh": "指出他提到克特万时撒了谎"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanLying",
+    "field": "strDesc",
+    "en": "\"I think you're lying to me,\" you say, \"about this woman. I don't know how exactly.\"\r\n\r\n\"Do your worst,\" he says. The words are defiant, even though they come from a man who could be reasonably mistaken for a ghost.\r\n\r\nYou stand up and walk to the fire. Stretching your legs helps to think, though of course it also reminds you that your legs are curled beneath you on the floor of your ship.\r\n\r\n\"Is this a lie you've told before?\" you ask him. No reply.\r\n\r\n\"I can't imagine I'm the first person to realise that,\" you say to the fire. A log shifts a little, and it sparks eagerly. \"You must have clammed up, and they would have pressured you.\" The fire is much more interested in your ideas than Ben.\r\n\r\n\"Did you break?\" you say to the man, silent and still in his chair. \"Have you already broken? How many times? And why try it to keep silent, even now?\" He says nothing.\r\n\r\n\"It's -\" you catch yourself, a sentence halfway out the door. <i>It's going to be easier if you're honest with me.</i> A cliche straight out of a movie. But that's the difficulty. What can you tell this man? <i>There's no point lying. Look where you are. I'm actually on your side!</i> All these cliches had sounded farcical until this very second, now that they are bizarrely applicable; and cliches are all you have, because you have not the first idea how to talk to a prisoner, how to get them to reveal what they know, how to win their trust.\r\n\r\nThat's the trouble. He expects that you're going to start torturing him yourself, and if he really doesn't believe you, what will you do?",
+    "zh": "“说起那个女人，你就没跟我说实话。”你说，“至于哪句是假的，我还没弄清楚。”\n\n“有什么手段尽管使出来。”他看着跟个幽灵似的，嘴倒还挺硬。\n\n你起身走到炉火旁。活动活动双腿有助于思考，当然，这也提醒了你，你的两条腿眼下还蜷在自己屁股底下，搁在飞船地板上。\n\n“这谎话你以前也说过吗？”你问他。没有回答。\n\n“我想我不会是头一个看出来的人。”你对炉火说。一根木柴稍稍挪了个位置，热情地迸出一串火星。“你肯定就此闭口不言了，他们想必会给你施压。”比起本，炉火对你的想法可感兴趣多了。\n\n“你扛住了吗？”你问那个坐在椅子里默不作声、一动不动的人。“还是早就撑不住了？有过多少回？都到这时候了，为什么还非得守口如瓶？”他一声不吭。\n\n“你要是——”半句话刚出了口，你就刹住了。<i>你要是跟我说实话，能少受点儿罪。</i>活脱脱从电影里搬出来的一句老台词。可难就难在这儿。面对这个人，你能说什么呢？<i>撒谎有什么用？看看你都成什么样了。我真的跟你是一边的！</i>这些陈词滥调直到上一秒听起来还滑稽透顶，偏偏到了这一秒，又都适用得出奇。而你能拿出的也只有这些套话，因为你压根儿不知道该怎么跟一个囚犯交谈，怎么让他把知道的事说出来，怎么赢得他的信任。\n\n麻烦就在这儿。他认定接下来你也要亲自动手折磨他了。如果他当真不肯相信你，你会怎么做？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress1",
+    "field": "strTitle",
+    "en": "Press him about Ketevan",
+    "zh": "继续打听克特万的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress1",
+    "field": "strDesc",
+    "en": "\"I want to know more about Ketevan,\" you say plainly. \"Because you don't want to tell me.\"\r\n\r\nHe quirks his eyebrows, saying nothing. A mute parry - 'good for you'.\r\n\r\n\"She's the sole Belter you've named. She must've been important.\"\r\n\r\nNo reply.",
+    "zh": "“你越不想提克特万，”你直截了当地说，“我就越想听。”\n\n他一挑眉，没说话。那神情分明是在回敬你，行啊，你倒真有一套。\n\n“你说了那么多小行星带人，只提过她一个人的名字。她一定很重要。”\n\n没有回答。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress2",
+    "field": "strTitle",
+    "en": "Press him about Ketevan",
+    "zh": "追问她对他有多重要"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress2",
+    "field": "strDesc",
+    "en": "\"Important to you, perhaps.\"\r\n\r\nNo reply.",
+    "zh": "“也许，她对你格外重要。”\n\n没有回答。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress3",
+    "field": "strTitle",
+    "en": "Press him about Ketevan",
+    "zh": "试探两人是否相爱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress3",
+    "field": "strDesc",
+    "en": "\"Maybe you were in love.\"\r\n\r\nNo reply.",
+    "zh": "“说不定你们相爱过。”\n\n没有回答。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress4",
+    "field": "strTitle",
+    "en": "Press him about Ketevan",
+    "zh": "试探他浪漫的一面"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress4",
+    "field": "strDesc",
+    "en": "\"Under the surface, I'll bet you're a romantic at heart.\"\r\n\r\nNo reply.",
+    "zh": "“别看你这副样子，我敢打赌，你骨子里还挺浪漫的。”\n\n没有回答。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress5",
+    "field": "strTitle",
+    "en": "Press him about Ketevan",
+    "zh": "质疑他和研究对象的关系"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress5",
+    "field": "strDesc",
+    "en": "\"Are researchers supposed to fall in love with their subjects?\"\r\n\r\nNo reply, but a palpable hit: he's affronted, angry.",
+    "zh": "“研究人员爱上自己的研究对象，合适吗？”\n\n他还是没答话。这下可戳中了痛处。你看得出，他觉得受了侮辱，已经动了真火。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress6",
+    "field": "strTitle",
+    "en": "Hone in on the problematic angle",
+    "zh": "追问这是否有违伦理"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress6",
+    "field": "strDesc",
+    "en": "\"No, probably not. That would've been an ethical dilemma.\"\r\n\r\nNo reply. He looks away, brimming with murderous anger.",
+    "zh": "“恐怕不合适吧。光是伦理这一关就难过。”\n\n没有回答。他撇过头去，眼里的怒火简直能杀人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress7",
+    "field": "strTitle",
+    "en": "<i>Really</i> press him about Ketevan",
+    "zh": "<i>狠狠</i>戳一戳他的痛处"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongKetevanPress7",
+    "field": "strDesc",
+    "en": "\"Especially since you were a fancypants academic, pulled himself up by his bootstraps, smartest kid in creche, and she was a dumb-as-rocks tribal gaga for God.\"\r\n\r\nHis body jerks, hands flexing, as if compelled to leap up and throttle you to death. The impulse has been carefully trained out of him.\r\n\r\nAt last he speaks, jaw visibly clenched. \"Do you have a point?\"\r\n\r\nYou shake your head. \"Stop me if I get one wrong,\" you say.",
+    "zh": "“尤其是你这么个了不起的大学者，全凭自己爬上来的，育幼院里最聪明的孩子。她呢，一个蠢得跟石头似的部落丫头，为了神魂儿都丢了。”\n\n他身子猛地一抽，十指一屈一伸，仿佛恨不得跳起来把你活活掐死。这股冲动，早有人费尽心思替他调教掉了。\n\n他终于开口了，看得出牙关还咬得死紧。“你到底想说什么？”\n\n你摇摇头。“哪句说错了，你就打断我。”你说。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureDetails",
+    "field": "strTitle",
+    "en": "Ask how they tortured him",
+    "zh": "问他们是怎么折磨他的"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongTortureDetails",
+    "field": "strDesc",
+    "en": "\"Your captors,\" you say, \"who I stress are not me, we're not associated, I'm itinerant. What did they do to you?\"\r\n\r\nChoong is shocked out of silence. \"You want me to explain how I was tortured? Are you fucking kidding?\"\r\n\r\n\"No, no,\" you say. He's so uncharitable. \"I was just curious!\"\r\n\r\n\"If you really are 'just' curious,\" he says, \"I think it shows unbelievably poor taste. And if not, read the fucking manual.\"\r\n\r\nThere probably are relevant instructions in the manual.",
+    "zh": "“抓你的人，”你说，“我再强调一次，抓你的不是我，我跟他们没关系，我就是四处跑船的。他们对你做了什么？”\n\n钟惊得再也没法沉默下去。“你要我给你讲讲我是怎么受刑的？你他妈在跟我开玩笑吗？”\n\n“不，不是，”你说。他怎么老把人往坏处想。“我只是好奇！”\n\n“你要真是‘只是’好奇，”他说，“那我只能说，你这人的趣味之低级简直令人难以置信。要是另有打算，就去读那本该死的说明书。”\n\n说明书里怕是还真写着该怎么操作。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongReciprocate",
+    "field": "strTitle",
+    "en": "Tell him about your life",
+    "zh": "跟他讲讲你这些年的经历"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongReciprocate",
+    "field": "strDesc",
+    "en": "\"Maybe it would help if I convinced you I'm on the level,\" you say. \"That I am who I say I am.\"\r\n\r\n\"I'm listening,\" he says.\r\n\r\nYou tell him about K-LEG, the little asteroid in the middle of nowhere. Growing up in the shadow of the shipbreaker's yard, learning from the get-go that your value was pretty much in direct proportion to your facility with your tools. Looking at the dot of Old Earth, another colourful dot in the starry sea, and wondering how clear water could turn it blue.\r\n\r\nAt some point you lose track of your own story. It becomes a confusing sequence of ships, people, and spacefaring minutiae. \"... that's about it.\" He nods seriously.\r\n\r\n\"Come on,\" you say, \"would a spy really make up all of that just to appear trustworthy?\"\r\n\r\nHe shakes his head. \"It's tautological. A spy would have to make up something to appear trustworthy, such as all that, and more.\"\r\n\r\n\"Help me out,\" you say. \"What could I say to get you to trust me?\"\r\n\r\n\"You don't understand,\" he says. \"You truly don't. No matter what you say, I have to distrust it. Even if it sounds true, even if it would be convenient, even if I'd want it to be true very very much, formally speaking, I can't believe anything you say because you have complete control over my perception of reality. Look up the 'Cartesian demon', if you like.\"\r\n\r\nIncredible: he's actually prescribing secondary reading. You can take the man out of the university ... \"But I'm not doing that!\" you say. \"I'm not tricking you.\"\r\n\r\n\"And I want that to be true,\" he says sadly. \"I really do. For what it's worth, you've led quite an interesting life. I hope it's turning out how you wanted.\"",
+    "zh": "“也许我得先让你相信，我说的都是真话。”你说，“我说我是谁，我就是谁。”\n\n“我听着呢。”他说。\n\n你跟他讲起 K-LEG，那颗前不着村后不着店的小行星。讲你在拆船场的阴影下长大，打小就明白，一个人值多少钱，差不多就看他手里的工具使得有多溜。讲你遥望旧地球，茫茫星海中又一粒有颜色的小点儿，怎么也想不通，水明明是透明的，怎么就能把它染成蓝色。\n\n讲到后来，你自己都不知道讲到哪儿了。飞船，人，太空航行中的鸡毛蒜皮，一件接一件，乱成一团。“……差不多就这些。”他郑重其事地点点头。\n\n“拜托，”你说，“一个间谍犯得着就为了让自己显得可信，编出这么一大堆东西吗？”\n\n他摇摇头。“你这是同义反复。间谍要想显得可信，就得编点什么出来，比如你刚才说的这一大堆，兴许还得更多。”\n\n“给我指条路吧。”你说，“我得说什么，你才肯相信我？”\n\n“你没明白。”他说，“你真的没明白。不管你说什么，我都必须持怀疑态度。哪怕听起来像真的，哪怕相信了会省很多事，哪怕我非常、非常希望那是真的，严格说来，我也不能相信你说的任何一句话，因为我所感知到的现实完全在你掌控之中。感兴趣的话，可以去查查‘笛卡尔的恶魔’。”\n\n真绝了，他居然还给你布置起了课外阅读。人是离开大学了，可这当教授的习气……“可我没那么干！”你说，“我没在骗你。”\n\n“我也希望你说的是真的。”他难过地说，“真心希望。也不知道这话对你有没有意义，你这辈子过得挺有意思的。希望往后的日子也能如你所愿。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau3",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau3",
+    "field": "strDesc",
+    "en": "Dr. Choong waits expectantly for your next question.",
+    "zh": "钟博士满怀期待，等着你问下一个问题。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWar",
+    "field": "strTitle",
+    "en": "Alert Choong to the stakes viz a viz: war",
+    "zh": "告诉他列强即将开战"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWar",
+    "field": "strDesc",
+    "en": "\"You need to know what we're up against,\" you say. \"The Great Powers are on the eve of open warfare.\"\r\n\r\n\"No,\" he says, \"the Great Powers would never.\"\r\n\r\n\"This is important,\" you say impatiently. \"I'm serious.\"\r\n\r\n\"You look serious.\" He makes a visible effort to tolerate it. \"Fine. Say what you have to say.\"\r\n\r\nYou give a rundown of the deteriorating situation between Ceres and Jupiter, seasoned with a few personal anecdotes you've experienced along the way. Ceres being overrun with agents of dubious loyalty. Ships disappearing. Military buildups reported around Mars and Saturn.\r\n\r\n\"Ceres might try to repeat the attack on Ganymede, or worse, an attack on Titan. Titan could demolish Ring Station without a second thought. Xinhua and the US are being drawn into open conflict with one another. It's all bad.\"\r\n\r\n\"This is nothing new,\" says Choong calmly. \"In fact, it's right on schedule.\"",
+    "zh": "“得让你知道外面出了什么事。”你说，“列强就快撕破脸，正式开战了。”\n\n“不会吧，”他说，“列强怎么可能干这种事。”\n\n“这事很要紧。”你不耐烦地说，“我是认真的。”\n\n“我看得出来。”他似乎也在强忍着不耐烦。“行。有什么话就说吧。”\n\n你把谷神星和木星之间日益恶化的局势大致讲了一遍，穿插了几段你一路上的亲身经历。谷神星到处都是不知究竟为谁效命的特工。飞船接连失踪。有消息说火星和土星周围都在集结兵力。\n\n“谷神星可能会再打一次木卫三，更糟的话，甚至可能进攻土卫六。土卫六要是想把圈站夷为平地，眼睛都不用眨一下。新华和美国正一步步被拖进一场正面冲突。没一件好事。”\n\n“没什么新鲜的。”钟平静地说，“跟预计的时间分毫不差。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanation",
+    "field": "strTitle",
+    "en": "Demand to know what schedule he's referring to",
+    "zh": "追问他为何早有预料"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanation",
+    "field": "strDesc",
+    "en": "\"'On schedule?'\" you repeat. \"You knew this was coming?\"\r\n\r\n\"Yes,\" he says. \"This war in potentia has been modelled in detail since the 50s. It should've happened sooner, but we got lucky.\"\r\n\r\n\"You can model a war?\" \r\n\r\nChoong raises a hand again, an annoying habit of his. \"It's settled, in the academic community, that the System is in decline. Terminal decline. The writing's been on the wall since we lost Earth.\"\r\n\r\nA cold chill creeps down the back of your neck. He sounds so confident, so calm, completely at odds with the terrifying sentiment. Haunting his words is a spectre of decades of furious, desperate debate, and all that has been collated, synthesised, and presented as fact.\r\n\r\nYou swallow. \"You sound like a doomer on a social feed,\" you say. They're a dime a dozen.\r\n\r\nHe both nods and shakes his head, a noncommittal back-and-forth. \"I'm sure plenty of them are former colleagues. BNW didn't like the idea. If your paper wasn't happy enough they'd blackball you. Then you had plenty of free time to argue with OSINT nutters.\"\r\n\r\n\"So they're <i>right</i>? What do you mean, decline?\"\r\n\r\nChoong blinks his distinctive both-eyed blink, like a genteel reptilian. \"I mean in every field of academic inquiry, in every way we organise our social critique, we see that the building blocks to keep a human alive in space are disappearing.\" He holds up a hand and checks off his fingers. \"Food, water, oxygen. Our breadbaskets aren't producing enough food. Our volatiles aren't processed with enough speed. Medicine, the amount of novel ailments discovered in colonisation aren't even properly categorised, let alone understood. Security, society, all fragmenting. Two superpowers are tooling up to decide who's king of a bunch of rocks. They needn't bother. Famine will do their work all the quicker.\"\r\n\r\n\"Uh huh,\" you say, the dutiful skeptic. \"So how long have we got? Ten years? Five?\"\r\n\r\nChoong purses his lips. \"What's today's date?\"\r\n\r\nYou tell him. He does a quick calculation in his head. \"Six months.\"\r\n\r\n\"Six?!\" you all-but choke on the word.\r\n\r\n\"Six if we're being optimistic. Our subsistence - excuse me, our means of producing life-sustaining goods - barely contributed to a vast reserve banked from Earth. From the second they went up, to the days they came tumbling down, the Earth elevators worked day and night ferrying us food and water and people and oxygen and, you get the picture, for twenty years. Twenty. Years. It was our cornucopia, our horn of plenty. We were profligate with it. No one expected -\" he swallows. He blinks and moves on.\r\n\r\n\"Since then, our consumption has always been a considerable net negative. You can't really expect a handful of Quonset huts on Titan or Mars to provide for all the millions exiled from the garden of Eden. Offworld industries are, always were, paper tigers; propaganda. Once our Earth surplus runs out, well ...\"\r\n\r\n\"You, you ...\" You struggle for a rejoinder. He waits patiently, a sad little smile on his face. \"... you can't be serious.\" Is that the best you've got? It's the best you've got.\r\n\r\n\"It's like I said,\" he continues, unperturbed. \"We lost Mother Earth.\" Mother Earth, you note, not Old Earth, like the System brands it. \"Oh, the effort out here has been valiant, admirable in its own way - our tangle of outposts, colonies - some of those Martian films weren't half bad - but our number is up.\"",
+    "zh": "“跟预计的时间分毫不差？”你重复道，“你早知道会有这么一天？”\n\n“对。”他说，“从 50 年代起，就有人为这场可能爆发的战争建立了详尽的模型。照理说早该打起来了，可我们运气好。”\n\n“战争也能拿来建模型？” \n\n钟又抬起一只手，他这毛病实在讨厌。“整个太阳系都在衰退，这在学术界早有定论。衰退已到末期。打我们失去地球的那天起，就已经能看出今天的结局了。”\n\n一股寒意顺着你的后颈往下爬。他说得那么笃定，那么平静，跟话里那层可怕的意思全然不相称。字句背后，仿佛还徘徊着几十年来那些激烈而绝望的争论的幽魂。如今那一切都已汇集成册，归纳整理，作为事实摆在了你面前。\n\n你咽了口唾沫。“你听起来活像社交平台上那些末日论者。”你说。那种人一抓一大把。\n\n他又是点头又是摇头，不置可否。“我敢说，这里头有不少是我以前的同事。刚劲新世界不爱听这个。论文写得不够喜庆，他们就会把你封杀出局。接下来你就有大把空闲，去跟那些痴迷开源情报的疯子吵架了。”\n\n“这么说，他们是<i>对的</i>？你说的衰退是什么意思？”\n\n钟又用他那独特的方式双眼齐眨，像只彬彬有礼的爬行动物。“我的意思是，无论研究哪个学科，无论从什么角度剖析我们的社会，我们看到的都是同一件事。维持人类在太空中生存的基本条件，正在一样样消失。”他举起手，扳着指头数。“食物，水，氧气。产粮区种不出足够的粮食。挥发物的处理速度跟不上需求。医学上，殖民过程中发现的种种新疾病，连分类都还没分清，更别说弄懂了。治安，社会，全都在分崩离析。两个超级大国正厉兵秣马，要决出谁能在一堆石头上称王。何必费这个事呢。饥荒替他们干起来可快多了。”\n\n“啊哈。”你尽职尽责地表示怀疑。“所以我们还剩多久？十年？五年？”\n\n钟抿了抿嘴。“今天几号？”\n\n你告诉了他。他心算了一下。“六个月。”\n\n“六个月？！”这几个字差点把你噎死。\n\n“往乐观了说，六个月。咱们的生计——抱歉，我是说咱们生产生活必需品的手段——给地球留下的那笔庞大储备添的数，少得可怜。地球上的太空电梯，从建成那一刻起，直到一座座轰然倒塌的那天，日夜不停地给咱们运食物、水、人、氧气，还有……你懂的。足足运了二十年。整整。二十。年。那就是咱们的聚宝盆，取之不尽的丰饶之角。咱们挥霍起来也从不手软。谁也没料到——”他咽了口唾沫。眨眨眼，接着往下讲。\n\n“从那以后，咱们的消耗一直远远超过补给。你总不能真指望土卫六或者火星上那几间拱顶铁皮棚子，养活被逐出伊甸园的几百万人。地外工业就是纸老虎，从来都是。拿来做宣传的。等咱们把地球留下的老本耗光了，那可就……”\n\n“你，你……”你绞尽脑汁想反驳他。他耐心地等着，脸上挂着一丝伤感的微笑。“……你在开玩笑吧。”就憋出这么一句？就憋出这么一句。\n\n“我说过了，”他不为所动地继续说道，“咱们失去了地球母亲。”你留意到了，他说的是“地球母亲”，太阳系各处给它贴的那个“旧地球”的标签，到他这儿就揭掉了。“哦，咱们在外头确实拼尽了全力，有些地方也着实令人敬佩。那一大堆盘根错节的前哨站、殖民地，还有火星拍的那些电影，有几部还真挺不错。可咱们气数已尽了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd",
+    "field": "strTitle",
+    "en": "Ask how the end will come",
+    "zh": "追问物资耗尽的后果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd",
+    "field": "strDesc",
+    "en": "\"What will happen in six months?\" you ask. \"When we run out of supplies. We starve?\"\r\n\r\n\"No,\" he says. \"The war will come sooner than that. With it, new emergency powers, reorganisation of the economy. Rationing. They will stretch out the reserves as long as they can. The war will touch everyone, everything, and steadily reduce the scope of the problem - fewer mouths eat less. That will buy another few years for the victor.\"",
+    "zh": "“那六个月后呢？”你问，“物资耗光了，咱们都得饿死？”\n\n“不。”他说，“在那之前仗就会打起来。一开战，政府就会拿到新的紧急权力，重组经济，实行配给制。他们会想尽办法让储备多撑一阵。战火一烧开，谁也躲不过去。可咱们要解决的难题也会跟着一天比一天小。吃饭的嘴少了，吃下去的东西自然也少了。胜者靠这个还能再撑几年。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd_1",
+    "field": "strTitle",
+    "en": "And then?",
+    "zh": "打赢了仗呢？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd_1",
+    "field": "strDesc",
+    "en": "\"And then?\"\r\n\r\n\"The wartime footing will never be relaxed, even without an opponent,\" he says, rubbing his temple. \"Nor will the rationing. They will try to redirect public attention to the vanishing remnants of the loser, but we would expect central authority to degrade further. No matter how repressive a ruler gets, they cannot control a starving populace.\"",
+    "zh": "“打赢了仗呢？”\n\n“就算没了对手，战时体制也不会解除。”他揉着太阳穴说，“配给制也会一直维持下去。他们会想方设法让民众盯着败军那点日渐凋零的残部。可按我们的推算，中央政府的威信还会继续下滑。统治者手段再狠，也管不住饿肚子的百姓。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd_1_1",
+    "field": "strTitle",
+    "en": "And then?",
+    "zh": "那接下来呢？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd_1_1",
+    "field": "strDesc",
+    "en": "\"And then?\"\r\n\r\n\"Solar trade, already disrupted by the war, will cease, and the tenuous cultural identities of the United States and/or Xinhua will dissolve completely, replaced by frightened regional authorities. A bit like K-LEG,\" he adds. \"Everywhere will become K-LEG. A tiny fiefdom ruled by a despot.\"",
+    "zh": "“那接下来呢？”\n\n“太阳系各地的贸易本就被战争搅得一团糟，到时候会彻底断绝。美国也好，新华也好，谁要是还在，原本就脆弱的文化认同也会彻底瓦解，取而代之的是一群惶惶不可终日的地方当局。有点像 K-LEG，”他补了一句，“到处都会变成 K-LEG。巴掌大的一块领地，一个暴君说了算。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd_1_1_1",
+    "field": "strTitle",
+    "en": "And then?",
+    "zh": "最后呢？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInformWarDemandExplanationEnd_1_1_1",
+    "field": "strDesc",
+    "en": "\"And then?\"\r\n\r\n\"And then we starve,\" he says. \"One by one, our little lights in the darkness will flicker out.\"",
+    "zh": "“最后呢？”\n\n“再然后，我们就要挨饿等死了。”他说，“黑暗里，我们那一点点微光，会一盏接一盏地熄灭。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPleaWar",
+    "field": "strTitle",
+    "en": "Dismiss the apocalypse",
+    "zh": "不相信末日将至"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPleaWar",
+    "field": "strDesc",
+    "en": "\"There must be something we can do,\" you say. \"That someone can do. Things can't end.\"\r\n\r\n\"You pretend that they won't,\" Choong says, false and bright. \"And do what you were going to do anyway. After all, human civilisation has never ended before. It's crazy to think that it would now.\"\r\n\r\n\"That's it?\" you say incredulously. \"Embrace fatalism?\"\r\n\r\n\"I did my best to move the social needle,\" he says. \"Look what happened to me.\"",
+    "zh": "“我们总能做点什么吧。”你说，“总有人能做点什么吧。怎么能就这么完了呢。”\n\n“你就当一切都不会完。”钟的声音轻快得很假。“该干什么就干什么。毕竟人类文明以前又没灭绝过。觉得偏偏这回就要灭绝了，那才是疯了呢。”\n\n“就这样？”你难以置信地说，“认命？”\n\n“为了让社会的走向稍有转变，我已经尽了全力。”他说，“你看看我的下场。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSarcophagus",
+    "field": "strTitle",
+    "en": "Ask about the sarcophagus",
+    "zh": "问问人形棺的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSarcophagus",
+    "field": "strDesc",
+    "en": "\"The golden sarcophagus,\" you say. \"What was it?\"\r\n\r\n\"A human effigy,\" he says, warming to the subject. \"Their idol, an object of worship.\"\r\n\r\n\"And a mode of transport.\"\r\n\r\n\"I doubt we'll ever see its like in a secondhand dealership,\" he says drily, \"but yes. That also.\"",
+    "zh": "“那具黄金人形棺，”你说，“到底是什么？”\n\n“一尊人像。”说到这个，他来了兴致。“他们的神像，供他们顶礼膜拜的圣物。”\n\n“还是一件交通工具。”\n\n“咱们这辈子恐怕都别指望能在二手船行里见着同款了。”他干巴巴地说，“不过对，也是交通工具。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSarcophagus2",
+    "field": "strTitle",
+    "en": "Ask about the sarcophagus' origins",
+    "zh": "问问人形棺的来历"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSarcophagus2",
+    "field": "strDesc",
+    "en": "\"Where did it come from?\" you ask eagerly. \"They didn't find it buried in an asteroid too, did they?\"\r\n\r\n\"I expect, given the negative phrasing, you thought I'd make fun of you for proposing something so absurd,\" he says.\r\n\r\n\"It crossed my mind.\"\r\n\r\n\"Well, I apologise for giving you that impression,\" he says with sincerity. \"I think it's a very good question, with a complicated answer.\"\r\n\r\n\"So ... did they?\"\r\n\r\n\"No. They made it themselves.\" He smiles, enjoying some private joke. \"But after what I've told you about the hallucinogenic substance, it's not so unreasonable to imagine aliens secreting mystical artefacts across our solar system. Perhaps on Earth, too, at Giza, or Palenque.\"\r\n\r\nYou fight back a sigh. \"Does it get more complicated than that?\"\r\n\r\n\"Yes, it does,\" he continues. \"I believe the idea for the sarcophagus was conceived through that shared hallucination. They built it, yes, but it was a colossal undertaking, not the whim of one leader or priest, and certainly not the product of one man's labour.\"\r\n\r\n\"A fab on Titan or Mars could spin that up in a day or two,\" you say, on solid ground for once. \"And most of that time budget would be spent in CAD.\"\r\n\r\n\"A valid argument, but not sound,\" he says, and he's terribly happy to say it. \"You're missing something. The entire piece was gold.\"",
+    "zh": "“哪儿来的？”你急切地问，“总不至于也是从哪颗小行星里挖出来的吧？”\n\n“听你用这种否定的口气问，”他说，“我猜，你是觉得自己提了个这么荒唐的说法，我准会拿你开涮。”\n\n“是有这么想过。”\n\n“那我得道歉，给你留下了这种印象。”他说得很诚恳。“我觉得这个问题问得非常好，答案也很复杂。”\n\n“所以……是挖出来的吗？”\n\n“不是。他们自己造的。”他微微一笑，仿佛在品味一个只有自己才懂的笑话。“不过，我都跟你讲了那种致幻物质的事，再去想象有外星人在太阳系四处藏下神秘的器物，也不算多么离谱。搞不好地球上也有，在吉萨，或者帕伦克。”\n\n你忍住一声叹息。“还有更复杂的吗？”\n\n“有。”他接着说，“我相信，人形棺的构想就诞生于那场集体幻觉。他们是亲手造了它，可那是个浩大的工程，绝非某个首领或祭司一时的心血来潮，更不可能是哪个人凭一己之力造出来的。”\n\n“土卫六或者火星上随便找家制造厂，一两天就能赶出来。”总算说到你在行的了。“这工夫大半还得花在用 CAD 画图上。”\n\n“推理有效，前提却有问题。”能说出这句话，简直让他乐坏了。“你漏了一点。那东西从里到外全是金子。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSarcophagusGold",
+    "field": "strTitle",
+    "en": "Ask about gold",
+    "zh": "问问黄金的事"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongSarcophagusGold",
+    "field": "strDesc",
+    "en": "\"Gold gold?\"\r\n\r\n\"Gold gold,\" he confirms. \"Elemental gold.\"\r\n\r\nThree thousand years ago, that was an irresponsible allocation of resources. It still is today. \"Why?\"\r\n\r\n\"I have no idea!\" He's overjoyed with the mystery. \"It's something I've always wondered about. It took them months to find a sufficiently rich asteroid, explore it, and extract what they needed, all the while continuing to meet obligations to their creditors. The project might have bankrupted them, especially without a return.\"\r\n\r\nIt was always natural to assume it simply had a gold exterior, not that it was totally composed of the metal. \"It was their vessel for teleportation,\" you say. \"Perhaps that was why.\"\r\n\r\n\"I'm a layman metallurgist,\" he says, \"but I'm certain that gold alone doesn't confer the power of teleportation.\"",
+    "zh": "“金子？真金子？”\n\n“真金子。”他肯定地说，“单质金。”\n\n搁在三千年前，这就叫胡乱糟蹋资源。搁到今天也一样。“为什么？”\n\n“我一点儿头绪都没有！”这桩谜团让他喜不自胜。“我一直都想知道是为什么。他们花了好几个月才找到一颗含金量足够高的小行星，勘探矿藏，提炼出所需的黄金，期间还得照常给债主还钱。这项工程弄不好能叫他们破产，尤其是连个回报都没有。”\n\n你一直想当然地以为，人形棺只在外面镀了层金，哪儿想到整具都是用金子铸的。“那是他们用来瞬间传送的载具。”你说，“也许就是这个缘故。”\n\n“冶金这方面，我是外行。”他说，“不过有一点我敢肯定，光凭金子，没法叫东西有瞬间传送的本事。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskAboutGod",
+    "field": "strTitle",
+    "en": "Ask if the Colchian God is an extraterrestrial",
+    "zh": "问他科尔基斯人的神是不是外星人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAskAboutGod",
+    "field": "strDesc",
+    "en": "\"Do you think it's aliens, then?\" No point beating around the bush. \"Instead of secreting artefacts throughout the system, they secreted their magic rock around the place. Same difference.\"\r\n\r\nChoong leans back in his chair, and stares at the ceiling. He interlocks his fingers, and for a moment, says nothing, deep in thought. \"... Dr. Choong?\" you ask, after a while.\r\n\r\n\"Sorry,\" he says, blinking and returning to the present. \"It's a question I've turned over in my mind for a long time. Decades. My considered opinion: ascribing extraterrestrial means to the New Colchians' actions does go a long way to explaining how unlikely they are, but, well,\" he sticks a finger in his ear, somehow contriving it to be thoughtful. \"I think it merely kicks the can down the road.\"\r\n\r\n\"Meaning?\"\r\n\r\n\"It delays real answers.\"\r\n\r\n\"Right.\"",
+    "zh": "“那你觉得是外星人干的吗？”也没必要拐弯抹角了。“他们没在太阳系各处藏什么器物，藏的是那些有魔法的石头。大差不差。”\n\n钟往椅背上一靠，盯着天花板。他十指交扣，沉思不语。过了好一会儿，你才试探着叫了一声。“……钟博士？”\n\n“抱歉。”他眨了眨眼，回过神来。“这个问题我翻来覆去地想了很久。几十年了。深思熟虑之后，我的看法是，假定新科尔基斯人借助了外星人的手段，的确能在很大程度上解释他们怎么会做成这么不可思议的事。可是，唔，”他伸出一根手指掏起了耳朵，居然连掏耳朵都能掏得一副若有所思的模样。“我觉得，这不过是把问题往后推了推。”\n\n“什么意思？”\n\n“让我们更晚才能找到真正的答案。”\n\n“懂了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInsistAliens",
+    "field": "strTitle",
+    "en": "Insist it's aliens",
+    "zh": "坚持认为是外星人干的"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInsistAliens",
+    "field": "strDesc",
+    "en": "\"But,\" you say, \"they say their God talked to them. They developed a working teleportation device. That's not by random chance. How could an alien not be behind it?\"\r\n\r\n\"An alien could be behind it,\" he says, and in his voice you can hear the pedagogic gears begin to turn. \"It simply doesn't answer anything important, like why it would tell them to do it, or how. We can't see this alien of yours,\" he says, 'of yours', as if this is your wild fancy. \"We can't touch it, hear it, or observe it in any way, and we only know of it through secondhand testimony. I don't know how or why everything has happened the way it did,\" he says, trying to make it sound like a concession, \"but, speaking metaphysically, saying 'an alien did it' is the same conclusion as 'God did it' or 'a wizard did it'. It's not important.\"\r\n\r\nThat's you told. You sit back, considering him, rather than his words. The teacher voice he puts on, is that something he brings out whenever he's arguing disingenuously? A persona he adopts to conceal his true feelings? It's a compelling trick, to bog you down in argumentation, but something tells you he didn't experience everything he did and come out the other side without deciding for himself one way or the other.",
+    "zh": "“可是，”你说，“他们说他们的神跟他们说过话。他们造出了一台真能用的瞬间传送装置。这怎么也不能是瞎猫撞上死耗子吧。背后怎么可能没有外星人？”\n\n“背后当然可能有外星人。”听这口气，他脑子里那套教书的齿轮又开始转了。“只是这样一来，要紧的问题还是一个都没回答。比如它为什么要叫他们这么做，又是怎么告诉他们的。你这位外星人，咱们看不见，”他说，‘你这位’，说得好像这一切全是你异想天开。“摸不着，听不到，无论用什么手段都观测不到。我们对它的认识全都来自转述。事情究竟是怎么发生的，为什么偏偏这样发生，我不知道，”他说，努力让这话听起来像是自己让了一步，“可从形而上学的角度来讲，说‘外星人干的’，跟说‘神干的’或者‘巫师干的’，得出的结论一模一样。这不重要。”\n\n这下领教了。你往后一靠，琢磨起他这个人来，倒没怎么琢磨他说的那些话。那副为人师表的腔调，是不是每逢言不由衷、又要跟人争辩的时候，他就会拿出来用？一副用来遮掩真心的面具？叫你陷进没完没了的论证里出不来，这招确实厉害。可你总觉得，这一切他都亲身经历过了，怎么也不可能到头来心里连个定论都没有。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInsistAliens2",
+    "field": "strTitle",
+    "en": "Press him on the supernatural",
+    "zh": "追问他对超自然现象的看法"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongInsistAliens2",
+    "field": "strDesc",
+    "en": "\"You're playing games with me,\" you say. He looks at you levelly. It's how you might imagine the captain of an enemy ship, as you come about, revealing to their scopes an underbelly bristling with weapons running hot. Contact.\r\n\r\n\"You said you believe they've discovered a technology that contradicts all of physics,\" you say, resisting the urge to fidget. \"Now you pretend to be disinterested in how they did it.\"\r\n\r\n\"Uninterested,\" he says automatically.\r\n\r\n\"Whatever!\" you snap, wondering how things got to this point. \"This phenomenon you claimed to witness, whatever it is, it's obviously supernatural. Why won't you admit that?\"\r\n\r\n\"There's no such thing,\" he says.\r\n\r\n\"Excuse me?\"\r\n\r\n\"There's no such thing as the supernatural, by definition,\" he says. \"I don't mean to provoke you, but you have to allow me this point. 'Natural' encompasses all things that exist. 'Supernatural' describes things that do not, cannot, exist. If something exists, it is natural. If something does not exist, it is supernatural. Witnessing something and calling it supernatural is a category error, whether or not you can explain it.\"\r\n\r\nMore word games. \"Do you believe the New Colchians discovered teleportation by accident,\" you say carefully, hoping to pin him with a yes-or-no. \"Or not?\"\r\n\r\nHe spreads his hands. \"I don't know.\" \r\n\r\nThis is as close as you can get to a win: you're sure that he's lying.",
+    "zh": "“你在跟我耍花招。”你说。他平静地迎着你的目光。你想象中的敌舰舰长大概也会这么看着你，就在你调转船身，让对方的探测屏上赫然现出你的船腹，现出上面密布的一排排蓄势待发的武器时。短兵相接。\n\n“你说，你相信他们发现了一项跟整个物理学相矛盾的技术。”你强忍住坐立不安的冲动。“可现在一说到他们是怎么做到的，你又装出一副不以为然的样子。”\n\n“是‘不以为意’。”他想也不想地纠正道。\n\n“随便吧！”你厉声说道，想不通事情怎么会闹到这一步。“你声称自己亲眼目睹的现象，甭管它是什么，显然都是超自然的。你为什么就是不肯承认？”\n\n“没这种东西。”他说。\n\n“你说什么？”\n\n“按定义，超自然的东西并不存在。”他说，“我无意激怒你，不过这一点你得承认。‘自然’涵盖一切存在的事物。‘超自然’形容的是那些不存在、也不可能存在的事物。一样东西存在，它就属于自然。一样东西不存在，它就是超自然的。亲眼见到一样东西，又管它叫超自然现象，不管你能不能解释它，都犯了范畴错误。”\n\n又来玩文字游戏。“你认为新科尔基斯人是偶然发现瞬间传送的吗？”你字斟句酌地问，想逼他给个非此即彼的回答。“是，还是不是？”\n\n他摊开双手。“我不知道。” \n\n能赢到这一步，已经是极限了。你敢肯定，他在撒谎。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau4",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongPlateau4",
+    "field": "strDesc",
+    "en": "Dr. Choong stares, eyes empty of emotion.",
+    "zh": "钟博士直直地盯着你，眼里看不出一丝情绪。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesDemo",
+    "field": "strTitle",
+    "en": "Show him the videotapes",
+    "zh": "把录像带给他看"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongVideotapesDemo",
+    "field": "strDesc",
+    "en": "You describe to him your story of finding a videotape in a derelict spaceship, drifting millions of kilometres from anywhere. He listens, nodding, not really understanding.\r\n\r\nFinally when it comes to the videos themselves, you have a bright idea.\r\n\r\n\"Wait here,\" you say.\r\n\r\n\"I'm not going anywhere,\" he says, a shade reproachful.",
+    "zh": "你跟他讲起自己找到录像带的经过。那艘废船孤零零地漂在太空里，方圆几百万公里都前不着村后不着店。他边听边点头，其实没怎么听明白。\n\n终于讲到录像本身时，你灵机一动。\n\n“在这儿等我。”你说。\n\n“我还能去哪儿。”他的话里带着一丝埋怨。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseKetevan",
+    "field": "strTitle",
+    "en": "He's lying about Ketevan",
+    "zh": "质疑他和克特万的关系"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseKetevan",
+    "field": "strDesc",
+    "en": "\"You had an illicit relationship with Ketevan,\" you say. \"That much is clear. But why would you be embarrassed or defensive about it when it happened decades ago? Because that's just a ruse. You must have moved on. She's probably dead, or -\" and how to put the alternative? You shrug. \"Or an angel or something. No doubt you've tied up your interrogators in knots for years pretending to hold on to that.\"\r\n\r\nHe's perfectly still - which is a dead giveaway. He seems to realise it himself after a moment. He takes a deep breath, and resettles in his chair. \"I don't see how it concerns you,\" he says, \"or anyone else, for that matter. What do you want, the poetry I wrote her? A knife carving in the hull, 'B+K'?\"\r\n\r\n\"You're doing it again,\" you say evenly, \"pretending it's the love affair you're protecting.\" He doesn't reply, and the only sound is the howling wind.",
+    "zh": "“你跟克特万有过一段见不得光的关系。”你说，“这点很清楚。可都过去几十年了，提起这事你为什么还会难为情，还要处处提防？因为那都只是个幌子。你肯定早就放下了。她多半已经死了，要么——”另一种可能该怎么说呢？你耸耸肩。“要么成了天使之类的。你假装还放不下那段感情，准是把审你的人绕得团团转，一绕就是好几年。”\n\n他一动不动，反倒露了底。过了一会儿，他自己似乎也意识到了。他深吸一口气，在椅子里换了个坐姿。“我看不出这跟你有什么关系。”他说，“话说回来，跟别人又有什么关系？你想要什么，我写给她的情诗？还是拿刀刻在船壳上的‘B+K’？”\n\n“你又来了。”你平平静静地说，“又装成你拼命想护住的就是这段恋情。”他没有回答，只有外头的风在呼啸。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseReligion",
+    "field": "strTitle",
+    "en": "He's lying about the Colchians' religion",
+    "zh": "质疑他对科尔基斯人信仰的说法"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseReligion",
+    "field": "strDesc",
+    "en": "\"I don’t believe that you don’t believe in the supernatural,\" you say. \"However you define it. However you rationalise it. I think you know more about the Colchian God, whatever it was.\"\r\n\r\n\"Okay, it was an alien. Happy?\" He smirks.\r\n\r\n\"Not really, no.\" You look in your coffee cup. It’s long been empty. Shouldn’t it refill itself automatically, in a place like this? \"Your whole life has been empirical observation. A claim that contradicts physical laws isn’t something you could equivocate about: 'oh, well maybe it’s real and nobody ever figured it out’. Then you dress up the contradiction with meaningless philosophy.\"\r\n\r\n\"Sophistry,\" he supplies the word for you. Then, after a second, \"which, um, isn’t something I’m doing.\"",
+    "zh": "“你说你不信有超自然现象，这话我可不信。”你说，“随你怎么定义，怎么自圆其说。科尔基斯人的那个神，不管它到底是什么，你知道的肯定不止这些。”\n\n“行吧，是个外星人。满意了？”他嘴角一扬。\n\n“还真不满意。”你低头看了看咖啡杯，早就空了。这种地方，咖啡难道不该自动续杯吗？“你一辈子都在靠观察求证。碰上个违背物理定律的说法，你怎么可能含糊一句‘哦，没准儿是真的，只是一直没人弄明白’，再扯一堆空洞的哲学道理，把这矛盾糊弄过去？”\n\n“诡辩。”他替你找到了这个词。过了一秒，他又补了一句，“那个，呃，我可没在诡辩。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseGeneral",
+    "field": "strTitle",
+    "en": "He's lying by omission",
+    "zh": "指出他有所隐瞒"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseGeneral",
+    "field": "strDesc",
+    "en": "\"I dunno, man,\" you say. \"You're not being honest somehow. There's a chunk missing from all of this. I can feel it. You know what it is, and you're not talking.\"\r\n\r\n\"I'm talking,\" he says, an edge of desperation to his voice, as if he's mentally preparing himself for more pain. \"I'm doing nothing but.\"",
+    "zh": "“我也说不上来，老兄。”你说，“总觉得你没把话说全。这事还缺了很关键的一环，我能感觉到。你知道缺的是什么，就是不肯说。”\n\n“我在说啊。”他声音里透着一丝绝望，像是已经做好了再受一轮折磨的准备。“打从你来，我就没停过。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseWar",
+    "field": "strTitle",
+    "en": "He's lying about the end of humanity",
+    "zh": "质疑他预言的人类末日"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseWar",
+    "field": "strDesc",
+    "en": "\"I've never heard of this Earth surplus before today,\" you say. \"And even if it's real, I've never seen signs it's running out.\"\r\n\r\nHe frowns, and shakes his head like he can't believe what he's hearing. \"You grew up on a rock floating in the middle of nothing,\" he says viciously, accessing an untapped well of condescension. \"Everything you ever ate, drank, or breathed, was shipped to you at a massive expense. You have no idea what you're talking about, no idea how tenuous your life really is.\"\r\n\r\n\"I'm a ship's captain now,\" you say proudly. \"I don't need anyone for anything.\"\r\n\r\nHis mouth actually falls open, an expression you've read about but never seen. \"You're as doomed as I am,\" he says, after snapping it shut.",
+    "zh": "“今天以前，我压根没听说过地球留下的这笔储备。”你说，“就算真有，我也没看出它快耗光了。”\n\n他皱着眉摇摇头，好像不敢相信自己的耳朵。“你打小就住在一块石头上，孤零零地飘在太空里。”他恶狠狠地说。你这才领教到，原来他还能这么瞧不起人。“你这辈子吃的每一口饭，喝的每一口水，吸的每一口气，都是别人花了天大的代价运到你跟前的。你根本不知道自己在说什么，更不知道自己这条命有多悬。”\n\n“我现在可是船长了。”你骄傲地说，“我什么事都不用靠别人。”\n\n他居然张大了嘴。目瞪口呆，这词你在书上读过，亲眼见到还是头一回。他猛地闭上嘴。“你跟我一样，都死定了。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseVideotapes",
+    "field": "strTitle",
+    "en": "He's lying: he made the videotapes",
+    "zh": "认定那些录像带是他做的"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongAccuseVideotapes",
+    "field": "strDesc",
+    "en": "\"I don't know why, or how,\" you say, \"but you must have made the videotapes. Perhaps to lure people to you. Perhaps as an escape attempt. After all, it worked: I'm here.\"\r\n\r\n\"It took me a second to remember what the hell you're talking about,\" he says. \"This is the first I've heard about your stupid tapes. Zero marks, see me after class.\"",
+    "zh": "“我不知道为什么，也不知道你是怎么办到的，”你说，“可那些录像带肯定是你做的。也许是为了引人来找你。也许是为了逃出去。反正你的目的达到了。我这不就来了吗？”\n\n“我还愣了一下，才想起来你他妈在说什么。”他说，“你那些破带子的事，我今天还是头一回听说。零分，下课来找我。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDontCareLying",
+    "field": "strTitle",
+    "en": "Say you don't care if he's lying",
+    "zh": "告诉他你不在乎真假"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_bc.json",
+    "id": "ChoongDontCareLying",
+    "field": "strDesc",
+    "en": "\"I think, in your situation,\" you say, \"anyone could be forgiven for lying. Putting your brain in this device was cruel, and bizarre.\"\r\n\r\n\"No argument here,\" he says.\r\n\r\n\"That's all I wanted to say. Whatever your secrets may be, you're entitled to them, if nothing else.\"\r\n\r\n\"Forgive me,\" he says tonelessly. \"But I couldn't care less what you think.\"",
+    "zh": "“我觉得，换了谁落到你这步田地，”你说，“就算撒了谎，也情有可原。把你的大脑装进这台设备，既残忍又荒唐。”\n\n“这我没意见。”他说。\n\n“我想说的就这些。你有什么秘密都好，哪怕别的权利全给剥夺了，至少你还有权保守自己的秘密。”\n\n“恕我直言，”他毫无起伏地说，“你怎么想，我一点儿也不在乎。”"
+  }
+]

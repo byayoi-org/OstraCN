@@ -1,0 +1,357 @@
+[
+  {
+    "key": "JOB_COURIER_TXT1_01",
+    "en": "to complete a hostage exchange",
+    "zh": "以便完成一次人质交换"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_02",
+    "en": "to present as a gift to a prominent diplomat",
+    "zh": "好把它当作礼物送给一位显赫的外交官"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_03",
+    "en": "to use as evidence in an upcoming prosecution ",
+    "zh": "准备在即将开庭的一桩公诉案中用作证据"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_04",
+    "en": "to sell to a buyer in the area",
+    "zh": "好转卖给这一带的一位买家"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_05",
+    "en": "to use as leverage in a future negotiation",
+    "zh": "以便在日后的谈判中用作筹码"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_06",
+    "en": "for undisclosed reasons",
+    "zh": "具体原因未透露"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_07",
+    "en": "because it belonged to them a long time ago",
+    "zh": "因为很久以前它就属于收件人"
+  },
+  {
+    "key": "JOB_COURIER_TXT1_08",
+    "en": "before it falls into the wrong hands ",
+    "zh": "以免它落入坏人手中"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_01",
+    "en": "scheduled to testify as a witness in an upcoming AyoSec truth and reconciliation hearing.",
+    "zh": "原定在阿尤提米瓦安保即将举行的真相与和解听证会上出庭作证。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_02",
+    "en": "organizing ship breakers to go on strike against Ayotimiwa.",
+    "zh": "正在组织拆船人罢工，抗议阿尤提米瓦。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_03",
+    "en": "a lab worker who was recently exposed to a swarm of experimental nanobots.",
+    "zh": "是实验室工作人员，最近接触过一群试验性纳米机器人。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_04",
+    "en": "a heavy gambler in the world of Breakout.",
+    "zh": "是突围赛赌盘上出了名的豪赌客。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_05",
+    "en": "a known associate of Harbourmaster Adeyemi.",
+    "zh": "和港务长阿德耶米有来往，这事人尽皆知。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_06",
+    "en": "involved in a price fixing scheme for food and water imports stationwide.",
+    "zh": "卷入了一场操纵全站进口食品和饮用水价格的阴谋。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_07",
+    "en": "a retired law enforcement officer.",
+    "zh": "是退休执法人员。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_08",
+    "en": "threatening to run an insurgent political campaign on behalf of the unions.",
+    "zh": "扬言要代表工会参选，挑战现有政治势力。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_09",
+    "en": "head of an advanced forgery outfit.",
+    "zh": "是一个技术高超的造假团伙的头目。"
+  },
+  {
+    "key": "JOB_DEADBODY1_TXT1_10",
+    "en": "a beloved lounge singer with seemingly few enemies.",
+    "zh": "是位深受欢迎的酒廊歌手，似乎没什么仇家。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_01",
+    "en": "failed to make multiple payments to their benefactor.",
+    "zh": "已经好几次没按时向金主交钱了。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_02",
+    "en": "started a forgergy operation without giving someone above them a taste.",
+    "zh": "做起了造假生意，却没给上头的人分一杯羹。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_03",
+    "en": "has grown a little too friendly with an AyoSec officer.",
+    "zh": "跟一名阿尤提米瓦安保警员走得有点太近了。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_04",
+    "en": "donated to the wrong candidate in an upcoming election.",
+    "zh": "在即将举行的选举中，给不该支持的候选人捐了钱。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_05",
+    "en": "spent a little too much alone time with someone else's spouse.",
+    "zh": "跟别人的配偶单独相处的时间有点太长了。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_06",
+    "en": "tried to blackmail them.",
+    "zh": "曾试图敲诈委托人。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_07",
+    "en": "was caught planning a hostile takeover of a major department within the Ayotimiwa structure.",
+    "zh": "被发现正密谋强行夺取阿尤提米瓦一个重要部门的控制权。"
+  },
+  {
+    "key": "JOB_HEAVY1_TXT1_08",
+    "en": "cheated in a high stakes poker game.",
+    "zh": "在一场赌注很大的牌局上出了老千。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_01",
+    "en": "blackmail them.",
+    "zh": "敲诈对方。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_02",
+    "en": "head off their ambitions within the Ayotimiwa Corporation.",
+    "zh": "断了对方在阿尤提米瓦公司往上爬的念头。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_03",
+    "en": "elicit information about a competitor to Ayotimiwa Corp.",
+    "zh": "套出阿尤提米瓦公司某个竞争对手的情报。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_04",
+    "en": "develop them as an asset in a future investigation.",
+    "zh": "把对方发展成线人，为日后的调查做准备。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_05",
+    "en": "leverage their relationship with a local crime boss.",
+    "zh": "利用对方与当地一名黑帮老大的关系。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_06",
+    "en": "elicit information about a network of smugglers.",
+    "zh": "套出一个走私团伙的情报。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_07",
+    "en": "elicit information about a network of hackers.",
+    "zh": "套出一个黑客团伙的情报。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_08",
+    "en": "elicit information about a network of forgers.",
+    "zh": "套出一个造假团伙的情报。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_09",
+    "en": "elicit information about an illegal RCS racing league.",
+    "zh": "套出一个非法 RCS 竞速联盟的情报。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_10",
+    "en": "eliminate the possibility that they might run for office.",
+    "zh": "让对方彻底失去竞选公职的机会。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_11",
+    "en": "create a smear campaign in an upcoming election.",
+    "zh": "在即将举行的选举中策划一场抹黑行动。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_12",
+    "en": "pump them for information about their producer friend at Peacock Pictures.",
+    "zh": "打听对方一位朋友的底细，那人在孔雀影业当制片人。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_13",
+    "en": "smear them to the press.",
+    "zh": "向媒体爆料，抹黑对方。"
+  },
+  {
+    "key": "JOB_HONEYPOT_TXT1_14",
+    "en": "gather insider information about the Breakout league.",
+    "zh": "搜集突围联赛的内幕消息。"
+  },
+  {
+    "key": "JOB_POWERITEM_TXT1_01",
+    "en": "a live deep learning algorithm that predicts and manages system-wide air traffic against incoming debris and micrometeorites.",
+    "zh": "一套实时处理数据的深度学习算法，能预测和调度整个太阳系的航班，帮助飞船避开迎面而来的碎片和微流星体。"
+  },
+  {
+    "key": "JOB_POWERITEM_TXT1_02",
+    "en": "a dragnet that monitors ship communications in real time and plugs them into a natural language processor with the goal of producing a Turing complete comms AI for a prototype Testudo vessel.",
+    "zh": "一套监听系统，能实时监控飞船间的通信，将通信内容输入自然语言处理器，最终目标是为特斯图多的一艘原型船开发出一款图灵完备的通信 AI。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_01",
+    "en": "has failed to file his ship mortgage to Ogiso's Register for ten consecutive shifts.",
+    "zh": "已连续十个班次未向奥吉索船籍登记处申报自己的飞船抵押贷款。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_02",
+    "en": "filed an insurance claim on a racing vessel which was recently discovered to be intentionally destroyed.",
+    "zh": "为一艘竞速船申请过保险赔偿，最近查明这艘船是被人故意毁掉的。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_03",
+    "en": "is wanted for questioning in connection to a string of burglaries throughout local stations.",
+    "zh": "因附近多个空间站接连发生入室盗窃案，正被警方追查，需到案接受问询。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_04",
+    "en": "is suspected of leaking Ayotomiwa propietary intel to a competitor in Titan Shipyards.",
+    "zh": "涉嫌把阿尤提米瓦的专有情报泄露给土卫六造船厂的一家竞争对手。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_05",
+    "en": "is an expert in forged documents and has been requested as lead expert in an upcoming prosecution against a major forgery operation.",
+    "zh": "是伪造文书方面的专家，已受邀在一桩即将开庭的大型团伙造假案中担任首席专家证人。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_06",
+    "en": "has been subpoenaed for documents related to a catastrophic failure of the transit line that resulted in at least one death.",
+    "zh": "已收到传票，须提交与一起交通线路重大故障有关的文件。那起事故造成至少一人死亡。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_07",
+    "en": "is a known smuggler.",
+    "zh": "是个出了名的走私贩。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_08",
+    "en": "is rumored to be in a romantic entanglement with actor Benedict Lam of Peacock Pictures.",
+    "zh": "据传与孔雀影业的演员本尼迪克特·林有一段感情纠葛。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_09",
+    "en": "is rumored to be in a romantic entanglement with the lead Breakout player for the The Tharsis Timberwolves, Anna \"The Freeze\" Gostava.",
+    "zh": "据传与塔尔西斯森林狼队的突围赛头号球星安娜·“冰封”·戈斯捷娃有一段感情纠葛。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_10",
+    "en": "is supposed to be dead, according to legal work recently filed as part of a claim to Ogiso's Register.",
+    "zh": "按说已经死了。最近有人向奥吉索船籍登记处提出索赔时提交的法律文件上就是这么写的。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_11",
+    "en": "is rumored to have developed a working prototype for a hyper efficient intake regulator that creates clean, potable water as a waste product.",
+    "zh": "据说造出了一台能正常运转的超高效进气调节器样机，产生的废料竟是干净的饮用水。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_12",
+    "en": "has been regularly running supplies to a squatter flotilla in the vicinity of 1036 Ganymed.",
+    "zh": "一直定期给 1036 号小行星伽倪墨得附近的一支非法定居者船队运送补给。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_13",
+    "en": "assaulted a law enforcement officer three days ago while intoxicated in the Mescaform Bar.",
+    "zh": "三天前在梅斯卡福姆酒吧喝醉后袭击了一名执法人员。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_14",
+    "en": "has been aiding and abetting a network of hackers targeting Ayotimiwa executives.",
+    "zh": "一直在帮助和唆使一个黑客团伙对付阿尤提米瓦的高管。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_15",
+    "en": "recently started a riot in the Mescaform Bar.",
+    "zh": "最近在梅斯卡福姆酒吧挑起了一场骚乱。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_16",
+    "en": "recently started a fight in The Old Emporium after The New Xian Dragons defeated the Ganymede Warriors for the OBSL pennant.",
+    "zh": "最近在新西安龙队击败木卫三勇士队、夺得 OBSL 冠军旗后，在老商场挑起了一场斗殴。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_17",
+    "en": "is part of the organizing committee for an illegal fight club being run in abandoned Bay E4.",
+    "zh": "是一个非法搏击俱乐部的筹委会成员。俱乐部设在废弃的 E4 舱。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_18",
+    "en": "is suspected of mislabeling crates during salvage runs to the OKLG Boneyard.",
+    "zh": "涉嫌在前往 OKLG 废船场回收物资时故意给货箱贴错标签。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_19",
+    "en": "witnessed a spacer dismantling key station infrastructure with the intent to sell it on the Black Market.",
+    "zh": "曾目睹一名太空人为了拿到黑市上卖钱，拆卸空间站的关键基础设施。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_20",
+    "en": "crashed a ship into a local station and is fleeing prosecution for damages.",
+    "zh": "驾驶飞船撞上了附近一座空间站，正为逃避损害赔偿诉讼而四处躲藏。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_21",
+    "en": "is reported to have offered a bribe to the Port Authority.",
+    "zh": "据报曾试图向港务局行贿。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_22",
+    "en": "has been flagged for illegal salvage operations.",
+    "zh": "因非法回收作业被列入了重点关注名单。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_23",
+    "en": "is rumored to be an ace RCS pilot in the illegal racing league and currently wanted in connection for piracy in local space.",
+    "zh": "据说是非法竞速联赛中的王牌 RCS 飞行员，目前因涉嫌参与附近空域的海盗活动而遭通缉。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_24",
+    "en": "is a known hacker with suspected ties to Martha's Army.",
+    "zh": "是个知名黑客，疑与玛莎军团有来往。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_25",
+    "en": "is fleeing Martian authorities.",
+    "zh": "正在躲避火星当局的追捕。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_26",
+    "en": "is fleeing Jovian authorities.",
+    "zh": "正在躲避木星当局的追捕。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_27",
+    "en": "is fleeing Titan authorities.",
+    "zh": "正在躲避土卫六当局的追捕。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_28",
+    "en": "is fleeing Lunar authorities.",
+    "zh": "正在躲避月球当局的追捕。"
+  },
+  {
+    "key": "JOB_RECON_TXT1_29",
+    "en": "is fleeing Venusian authorities.",
+    "zh": "正在躲避金星当局的追捕。"
+  }
+]

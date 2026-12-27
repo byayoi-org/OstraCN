@@ -1,0 +1,914 @@
+[
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "BoopTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Boop",
+    "zh": "strTitle|戳一下"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "BoopTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] boops [them] for [3rd].",
+    "zh": "strDesc|[us]替[3rd]戳了[them]一下。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "BoopTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Turn In Boop",
+    "zh": "strTitle|向委托人交差"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "BoopTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] turns in boop [them] for [3rd].",
+    "zh": "strDesc|[us]向[them]交差，说已经戳过[3rd]了。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTAyoCorpSnitchTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Ask About Being Summoned",
+    "zh": "strTitle|询问广播传唤的原因"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTAyoCorpSnitchTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [mentions] the P.A. summons that directed [us-obj] to contact [them].",
+    "zh": "strDesc|[us]提起刚才的广播，说广播里叫[us-obj]来找[them]。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTAyoCorpSnitchTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Subtly Plant Device",
+    "zh": "strTitle|悄悄安放装置"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTAyoCorpSnitchTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [feigns] nearly colliding with [them]. An apology and a few angry gestures later, and [3rd-pos] request is complete.",
+    "zh": "strDesc|[us]假装没看路，险些撞上[them]。一方连声道歉，另一方气得直比画。[3rd-pos]委托就这样办妥了。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedBreakerBEGTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Ask About Being Called",
+    "zh": "strTitle|询问来电缘由"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedBreakerBEGTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [asks] [them] what has got them so spooked.",
+    "zh": "strDesc|[us]问[them]，是什么事把人吓成这样。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedBreakerBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Convince To Back Off",
+    "zh": "strTitle|劝对方收手"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedBreakerBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [uses] the social tactics at [us-pos] disposal to convince [3rd] to lay off [them] for a while.",
+    "zh": "strDesc|[us]凭[us-pos]三寸不烂之舌，说服[them]暂时放过[3rd]。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedManagerBEGTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Ask About Being Called",
+    "zh": "strTitle|询问来电缘由"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedManagerBEGTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [asks] [them] what has got [them-obj] so spooked.",
+    "zh": "strDesc|[us]问[them]，到底是什么把[them-obj]吓成这样。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedManagerBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Deliver Message of Threat",
+    "zh": "strTitle|转达威胁"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedManagerBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [uses] the social tactics at [us-pos] disposal to convince [3rd] to lay off [them].",
+    "zh": "strDesc|[us]使出[us-pos]看家本领，劝[them]别再纠缠[3rd]。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedLEOBEGTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Ask About Being Called",
+    "zh": "strTitle|询问来电缘由"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedLEOBEGTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [asks] [them] why [them-subj] [seems] so upset.",
+    "zh": "strDesc|[us]问[them]，[them-subj]怎么这么不安。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedLEOBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Scare Into Backing Off",
+    "zh": "strTitle|威胁对方收手"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedLEOBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [tells] [them] to lay off or else more pain is coming.",
+    "zh": "strDesc|[us]警告[them]，再不收手，有的是苦头吃。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimBEGTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Ask About Being Called",
+    "zh": "strTitle|询问来电缘由"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimBEGTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [asks] [them] why [them-subj] called.",
+    "zh": "strDesc|[us]问[them]，[them-subj]打电话来有什么事。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Scare Into Backing Off",
+    "zh": "strTitle|威胁对方收手"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [tells] [them] to bury the insurance fraud report or else.",
+    "zh": "strDesc|[us]警告[them]把骗保报告压下去，否则后果自负。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimMIDTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Ask About Being Called",
+    "zh": "strTitle|询问来电缘由"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimMIDTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [asks] [them] why [them-subj] called.",
+    "zh": "strDesc|[us]问[them]，[them-subj]打电话来有什么事。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimMIDTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Investigate Dead Body",
+    "zh": "strTitle|调查尸体"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedCrimMIDTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [recognizes] [them-pos] body as someone [3rd] used to spend time with. A former lover, or at least a very close friend.",
+    "zh": "strDesc|[us]认出了[them-pos]尸体。死者以前常和[3rd]在一起，或许是旧情人，至少也是至交好友。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedPrisonerCellmateBEGTarget",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Consult with Former Cellmate",
+    "zh": "strTitle|找昔日狱友谈谈"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedPrisonerCellmateBEGTarget",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [asks] [them] why [them-subj] called after so long.",
+    "zh": "strDesc|[us]问[them]，[them-subj]怎么隔了这么久才打来。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Scare Into Backing Off",
+    "zh": "strTitle|威胁对方收手"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTWrongfullyAccusedPrisonerCellmateBEGTurnIn",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [tells] [3rd] to stop harassing [them] or else.",
+    "zh": "strDesc|[us]警告[them]别再骚扰[3rd]，否则后果自负。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ01a",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Choice A",
+    "zh": "strTitle|选项 A"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ01a",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] says to [them], \"I choose Option A\".",
+    "zh": "strDesc|[us]对[them]说：“我选 A。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ01a",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|This text explains this choice in more sumptuous detail so players know what they're getting into.",
+    "zh": "strTooltip|这里会更详细地解释这个选项，让玩家清楚选择它意味着什么。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ01b",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Choice B",
+    "zh": "strTitle|选项 B"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ01b",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] says to [them], \"I choose Option B\".",
+    "zh": "strDesc|[us]对[them]说：“我选 B。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ01b",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|This text explains this choice in more sumptuous detail so players know what they're getting into.",
+    "zh": "strTooltip|这里会更详细地解释这个选项，让玩家清楚选择它意味着什么。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ02a",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Choice 2A",
+    "zh": "strTitle|选项 2A"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ02a",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] says to [them], \"I choose Option A\".",
+    "zh": "strDesc|[us]对[them]说：“我选 A。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ02a",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|This text explains this choice in more sumptuous detail so players know what they're getting into.",
+    "zh": "strTooltip|这里会更详细地解释这个选项，让玩家清楚选择它意味着什么。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ02b",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Choice 2B",
+    "zh": "strTitle|选项 2B"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ02b",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] says to [them], \"I choose Option B\".",
+    "zh": "strDesc|[us]对[them]说：“我选 B。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ02b",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|This text explains this choice in more sumptuous detail so players know what they're getting into.",
+    "zh": "strTooltip|这里会更详细地解释这个选项，让玩家清楚选择它意味着什么。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ03a",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Final Choice A",
+    "zh": "strTitle|最终选项 A"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ03a",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] says to [them], \"I choose Option A\".",
+    "zh": "strDesc|[us]对[them]说：“我选 A。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ03a",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|This text explains this choice in more sumptuous detail so players know what they're getting into.",
+    "zh": "strTooltip|这里会更详细地解释这个选项，让玩家清楚选择它意味着什么。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ03b",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Final Choice B",
+    "zh": "strTitle|最终选项 B"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ03b",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] says to [them], \"I choose Option B\".",
+    "zh": "strDesc|[us]对[them]说：“我选 B。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceXYZ03b",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|This text explains this choice in more sumptuous detail so players know what they're getting into.",
+    "zh": "strTooltip|这里会更详细地解释这个选项，让玩家清楚选择它意味着什么。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam01",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Banter about Sports",
+    "zh": "strTitle|聊聊体育"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam01",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [smiles] at [them] and [us-welcomes] banter about sports.",
+    "zh": "strDesc|[us]冲[them]一笑，很乐意聊聊体育。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam01Reply",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Discuss Breakout Teams",
+    "zh": "strTitle|聊聊突围赛的球队"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam01Reply",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [is] eager to rave about Breakout teams, players, and current events with [them]. Outer League only, obviously.",
+    "zh": "strDesc|[us]迫不及待地想跟[them]畅聊突围赛的球队、球员和最近的赛况。当然，只聊外太阳系联赛。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02a",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Rave about Ganymede Warriors",
+    "zh": "strTitle|力挺木卫三勇士队"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02a",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [says] to [them], \"Warriors through it all.\" The team carries the hopes of all who crave second chances.",
+    "zh": "strDesc|[us]对[them]说：“风雨同舟，勇士到底！”所有渴望有机会重来一次的人，都把希望寄托在了这支队伍身上。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02a",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your preference for The Ganymede Warriors.\nThe team of enduring spirit and resilience, returning as champions after doping scandals.",
+    "zh": "strTooltip|表明你支持木卫三勇士队。\n这支球队百折不挠，挺过了兴奋剂丑闻，重返冠军宝座。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02b",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Rave about Ceres Shooters",
+    "zh": "strTitle|力挺谷神星射手队"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02b",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [says] to [them], \"Shooters, first and finest.\" The team raises nostalgia for the sports invention decades ago.",
+    "zh": "strDesc|[us]对[them]说：“射手元老，永远最好！”这支球队让人怀念几十年前这项运动刚诞生的岁月。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02b",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your preference for The Ceres Shooters.\nA safe choice: The old guard, tracing an alleged pedigree to the sport's founders.",
+    "zh": "strTooltip|表明你支持谷神星射手队。\n稳妥之选。这支老牌劲旅据说能把队史一路追溯到这项运动的创始人。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02c",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Rave about Ceres Rioters",
+    "zh": "strTitle|力挺谷神星暴徒队"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02c",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [says] to [them], \"Rioters or bust.\" The team lifts the spirits of the System's underdogs and bold risk-takers of all walks of life.",
+    "zh": "strDesc|[us]对[them]说：“非暴徒队不可！”这支球队让太阳系里所有不被看好的人，以及各行各业敢冒险的人都精神振奋。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02c",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your preference for The Ceres Rioters.\nThe cult favorite underdogs, the Shooters' nightmare, the upset proposition, the anti-establishment option.",
+    "zh": "strTooltip|表明你支持谷神星暴徒队。\n不被看好却有一批死忠粉，既是射手队的噩梦，也是爆冷的热门。就爱跟权威对着干？选他们准没错。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02d",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Rave about 3FC Instead",
+    "zh": "strTitle|转而力捧 3FC"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02d",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [opines] that Breakout is baby's play compared with a real sport like Freefall Fighting Championship.",
+    "zh": "strDesc|[us]认为，跟自由落体格斗锦标赛这种真正的运动比起来，突围赛简直是小孩子过家家。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanBreakoutTeam02d",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your dislike for Breakout altogether compared with the System's other primary sport: Freefall Fighting Championship (3FC).",
+    "zh": "strTooltip|表明你压根儿不喜欢突围赛，更青睐太阳系另一大体育赛事——自由落体格斗锦标赛（3FC）。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes01",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Banter about Smokes",
+    "zh": "strTitle|聊聊香烟"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes01",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [gives] [them] [us-pos] attention and [us-welcomes] banter about cigarette brands.",
+    "zh": "strDesc|[us]把[us-pos]注意力转向[them]，乐意聊聊香烟牌子。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes01Reply",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Discuss Cigarette Brands",
+    "zh": "strTitle|讨论香烟品牌"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes01Reply",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [raises] the age-old spacer debate over the best brand of smokes: Viceroys or Damask Rose?",
+    "zh": "strDesc|[us]抛出了太空人争论多年的老问题。到底哪个牌子的烟最好抽，总督还是大马士革玫瑰？"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02a",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Prefer Sungura Viceroys",
+    "zh": "strTitle|偏爱松古拉总督牌"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02a",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [extols] to [them] the virtues of Viceroys, \"Viceroy's orders. Sweeter than oxygen.\"",
+    "zh": "strDesc|[us]向[them]盛赞总督牌香烟：“总督有令。比氧气还甜。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02a",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your preference for Sungura Viceroy's smokes\n\nA classic choice: unfiltered tobacco Viceroy's are a staple for hard-working spacers throughout the System.",
+    "zh": "strTooltip|表明你偏爱松古拉总督牌香烟\n\n经典之选。总督牌香烟用的是烟草，不带过滤嘴。太阳系各地的太空人辛苦工作之余，都少不了这一口。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02b",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|Prefer Damask Rose",
+    "zh": "strTitle|偏爱大马士革玫瑰"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02b",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [extols] to [them] the virtues of Damask Rose \"Smoke a rose. Drift away.\".",
+    "zh": "strDesc|[us]向[them]盛赞大马士革玫瑰：“点一支玫瑰。飘然远去。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02b",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your preference for Damask Rose smokes.\n\nYou know what you like: the preferred cannabis brand in the System, Green Energy Company's flagship product.",
+    "zh": "strTooltip|表明你偏爱大马士革玫瑰香烟。\n\n你很清楚自己的口味。这是太阳系最受青睐的大麻品牌，也是绿色能源公司的旗舰产品。"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02c",
+    "field": "aOverrideValues",
+    "index": 0,
+    "en": "strTitle|\"I don't smoke.\"",
+    "zh": "strTitle|“我不抽烟。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02c",
+    "field": "aOverrideValues",
+    "index": 1,
+    "en": "strDesc|[us] [says] to [them], \"Smoking isn't really my thing.\".",
+    "zh": "strDesc|[us]对[them]说：“我不太喜欢抽烟。”"
+  },
+  {
+    "file": "interaction_overrides/interaction_overrides.json",
+    "id": "PLOTChoiceFanSmokes02c",
+    "field": "aOverrideValues",
+    "index": 2,
+    "en": "strTooltip|Express your preference for not smoking.",
+    "zh": "strTooltip|表明你不抽烟。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "BoopStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] [messages] [us], asking for a boop of [3rd].",
+    "zh": "strDesc|[them]给[us]发来消息，想请人去戳[3rd]一下。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "BoopTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] should tell [them] that [3rd] was booped.",
+    "zh": "strDesc|[us]该回去告诉[them]，已经戳过[3rd]了。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "BoopTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] triggers boop plot beat 2, with target [3rd] and contact [them].",
+    "zh": "strDesc|[us]办完了委托的第 2 步，把戳过[3rd]的事告诉了[them]。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "AyoCorpSnitchStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|The station's loudspeaker crackles: \"[us-fullname], please report to Port Authority [them-surname] in Azikiwe Commercial at your earliest convenience.\"",
+    "zh": "strDesc|空间站的喇叭里传来一阵噼啪声：“[us-fullname]，请尽快到阿齐基韦商业区，向港务局的[them-surname]报到。”"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "AyoCorpSnitchTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 1,
+    "en": "strDesc|[them] [hands] over what looks like a tracking device. [them-subj] nonchalantly [instructs] [us] to plant it on [3rd] without [3rd-pos] notice.",
+    "zh": "strDesc|[them]递过来一个看着像追踪器的东西。[them-subj]若无其事地吩咐[us]把它放在[3rd]身上，别引起[3rd-pos]注意。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "AyoCorpSnitchTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|The device is planted, but [us] [wonders] what this may mean for [3rd]. And for [us-obj]. On this rock, Ayotimiwa holds the power to both bless and curse.",
+    "zh": "strDesc|装置已经放好了。[us]却忍不住琢磨，这对[3rd]来说意味着什么？对[us-obj]自己呢？在这块石头上，阿尤提米瓦想赐福给谁、降祸给谁，都是一句话的事。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "AyoCorpSnitchCancel",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] [cancels] planting a bug on [3rd] for [them]",
+    "zh": "strDesc|[us]放弃了替[them]在[3rd]身上装窃听器的计划。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedBreakerBEGStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] [takes] a call from [them] who asks for a meeting soon. [them-subj] [seems] terrified.",
+    "zh": "strDesc|[us]接到[them]的电话，对方想尽快见个面。[them-subj]听起来吓坏了。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedBreakerBEGTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 1,
+    "en": "strDesc|[them] [is] white as a sheet. [them-subj] [says] someone high up in AyoSec named [3rd] is accusing [them-obj] of being a smuggler involved in some kind of bogus part scanning outfit. [them] [asks] [us] to go talk to [3rd] and straighten things out.",
+    "zh": "strDesc|[them]脸色煞白。[them-subj]说，阿尤提米瓦安保有个叫[3rd]的高层，指控[them-obj]参与走私，跟一个在零件扫描上做手脚的团伙有关。[them]请[us]去找[3rd]谈谈，把误会澄清。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedBreakerBEGTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[3rd] is convinced to lay off [them] for the time being, but [3rd-insists] that [3rd-subj] [wonders] whether [them-subj] might have been involved in smuggling after all.",
+    "zh": "strDesc|[3rd]被说服了，答应暂时放过[them]，却坚称[3rd-subj]心里还是犯嘀咕，没准[them-subj]真跟走私有牵连。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedManagerBEGStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] [takes] a call from [them], a high level corporate manager, who asks for a meeting soon. [them-subj] [seems] terrified.",
+    "zh": "strDesc|[us]接到公司高管[them]的电话，对方想尽快见一面。[them-subj]听起来吓坏了。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedManagerBEGTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 1,
+    "en": "strDesc|[them] is nervous. [them-subj] [says] an Ayotimiwa colleague named [3rd] is wrongfully accusing [them-obj] of orchestrating a hostile takeover of the Food Processing department. [them] [asks] [us] to go scare [3rd] into abandoning [3rd-pos] scheme.",
+    "zh": "strDesc|[them]很紧张。[them-subj]说，阿尤提米瓦有个叫[3rd]的同事，诬陷[them-obj]策划强行夺取食品加工部的控制权。[them]请[us]去吓唬吓唬[3rd]，好让对方放弃[3rd-pos]盘算。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedManagerBEGTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[3rd] is sufficiently terrified and agrees to abandon [3rd-pos] plot against [them]. Before [us] [leaves], [3rd] [says] [them] might not be telling the whole truth about the Food Processing department.",
+    "zh": "strDesc|[3rd]吓得够呛，答应放弃[3rd-pos]计划，不再对付[them]。临走时，[us]听[3rd]说，食品加工部的事，[them]未必全说了实话。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedLEOBEGStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] [takes] a call from [them], a law enforcement officer with fear in their voice. [them-contractWould] like a meeting with [us-obj] as soon as possible.",
+    "zh": "strDesc|[us]接到执法人员[them]的电话，听得出对方声音里透着恐惧。[them-subj]想尽快跟[us-obj]见一面。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedLEOBEGTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 1,
+    "en": "strDesc|[them] claims a fellow officer named [3rd] is accusing them of selling goods from the evidence locker on the black market. [them] asks [us] to go rough up [3rd] and convince [3rd-obj] to stop spreading such nasty rumors.",
+    "zh": "strDesc|[them]说，有个叫[3rd]的同僚指控自己把证物柜里的东西拿去黑市卖。[them]请[us]去教训[3rd]一顿，说服[3rd-obj]别再散播这种恶毒的谣言。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedLEOBEGTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[3rd] is in sufficient agony. [3rd-subj] [agrees] to stop [3rd-pos] crusade against [them]. Before [us] [leaves], [3rd] asks [us] why [us-contractWould] be so quick to trust a known liar like [them].",
+    "zh": "strDesc|[3rd]已经吃够了苦头。[3rd-subj]同意停止[3rd-pos]行动，不再追着[them]不放。[us]临走前，[3rd]问[us]，像[them]这种出了名的骗子，[us-subj]怎么这么轻易就信了。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedCrimBEGStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] takes a call from [them], an ex-con who insists on speaking in person very soon. They seem cagey, nervous, eager to get off comms.",
+    "zh": "strDesc|[us]接到[them]的电话。这位有前科的来电者坚持要尽快当面谈，说话遮遮掩掩，神情紧张，急着挂断通信。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedCrimBEGTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 1,
+    "en": "strDesc|[them] says they are in a tight spot. An Ayotimiwa contracted Ogiso agent named [3rd] is accusing them of filing an insurance claim on a recently destroyed racing vessel that was in someone else's name. [them] asks [us] to go talk to them and set the record straight.",
+    "zh": "strDesc|[them]说自己惹上了麻烦。奥吉索有个跟阿尤提米瓦签了约的代理人叫[3rd]，指控自己替一艘最近损毁的竞速船索赔，而那艘船登记在别人名下。[them]请[us]去找那人谈谈，把事情说清楚。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedCrimBEGTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[3rd] relents to the pressure. They agree to retract the investigation into [them], but insists that there is more to the story than meets the eye.",
+    "zh": "strDesc|[3rd]迫于压力做出了让步，同意撤销对[them]的调查，却坚持事情远没有表面上那么简单。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedCrimMIDStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] takes a call from [them], the Ogiso manager who accused [3rd] of fraud. They say they'd like to talk and that it is urgent.",
+    "zh": "strDesc|[us]接到奥吉索经理[them]的电话，就是之前指控[3rd]诈骗的那位。对方想谈谈，说是有急事。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedCrimMIDTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 2,
+    "en": "strDesc|[them] says they located the former owner of the ship that your little criminal friend filed a claim for, someone named [3rd]. They're dead. If you don't believe [them] you can go to [3rd]'s ship and see for yourself.",
+    "zh": "strDesc|[them]说，你那位道上的朋友拿去索赔的那艘船，原船主找到了，叫[3rd]。人已经死了。不信[them]的话，可以去[3rd]的船上亲眼看看。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedCrimMIDTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|So [them] was telling the truth all along. Turns out [3rd] is a liar.",
+    "zh": "strDesc|原来[them]一直说的都是真话。撒谎的是[3rd]。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedPrisonerCellmateBEGStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[us] takes a call from [them], their former cellmate. [them] wants to meet soon, in person. They seem nervous, scared even.",
+    "zh": "strDesc|[us]接到昔日狱友[them]的电话。[them]想尽快当面谈谈，听起来十分紧张，甚至有些害怕。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedPrisonerCellmateBEGTarget",
+    "field": "aOverrideTriggerIAValues",
+    "index": 1,
+    "en": "strDesc|[them] looks bad. Bruised, cut and disheveled. They say an arrogant AyoSec LEO named [3rd] has targeted them and is insisting that [them] has returned to their former life of crime. [3rd] says the harassment won't stop until [them] pays a protection fee, which keeps going up. They want you to go talk to the cop, straighten him out any way you can.",
+    "zh": "strDesc|[them]看上去很糟，衣衫不整，身上又是淤青又是伤口。听说阿尤提米瓦安保有个叫[3rd]的执法人员，气焰嚣张，盯上了这位老狱友，一口咬定[them]重操旧业，又犯了法。[3rd]放话说，除非[them]交保护费，否则就没完，而这笔钱还在不断加码。老狱友想请你去跟那警察谈谈，不管用什么办法，让他老实点。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "WrongfullyAccusedPrisonerCellmateBEGTurnIn",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[3rd] relents to the pressure. They agree to stop demanding payments from [them], but continue to insist [them] is involved in criminal networks from their past.",
+    "zh": "strDesc|[3rd]迫于压力让了步，答应不再找[them]要钱，却仍然坚持说[them]跟过去的犯罪团伙还有牵连。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] messages, asking [us] to come talk to them and choose between options.",
+    "zh": "strDesc|[them]发来消息，请[us]过去谈谈，做个选择。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZ01a",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] presents [us] with a 2nd choice.",
+    "zh": "strDesc|[them]让[us]做第 2 次选择。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZ01b",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] presents [us] with a 2nd choice.",
+    "zh": "strDesc|[them]让[us]做第 2 次选择。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZ02a",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] presents [us] with a 3rd choice.",
+    "zh": "strDesc|[them]让[us]做第 3 次选择。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZ02b",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] presents [us] with a 3rd choice.",
+    "zh": "strDesc|[them]让[us]做第 3 次选择。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZ03a",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] presents [us] with no further choices.",
+    "zh": "strDesc|[them]没再给[us]别的选项。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceXYZ03b",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] presents [us] with no further choices.",
+    "zh": "strDesc|[them]没再给[us]别的选项。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceFanBreakoutTeamStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] gestures at [us]. Looks like [them-subj] [them-wants] to banter.",
+    "zh": "strDesc|[them]朝[us]打了个手势。看来[them-subj]想聊几句。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceFanSmokesStart",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] [gestures] at [us]. Looks like [them-subj] [them-wants] to banter.",
+    "zh": "strDesc|[them]朝[us]打了个手势。看来[them-subj]想聊几句。"
+  },
+  {
+    "file": "plot_beat_overrides/plot_beat_overrides.json",
+    "id": "ChoiceFanSmokes01",
+    "field": "aOverrideTriggerIAValues",
+    "index": 0,
+    "en": "strDesc|[them] [asks] [us] which smokes are superior: Sungura Viceroys or Damask Rose? The age-old rivalry rears it's head.",
+    "zh": "strDesc|[them]问[us]，哪种烟更好抽，松古拉总督牌还是大马士革玫瑰？这场老争论又来了。"
+  }
+]

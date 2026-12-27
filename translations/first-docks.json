@@ -1,0 +1,247 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockDerelict",
+    "field": "strTitle",
+    "en": "First Derelict",
+    "zh": "第一艘废船"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockDerelict",
+    "field": "strDesc",
+    "en": "For a moment, the two linked ships seem to hang motionless in the dark, while your sensors scan the vessel for data, you close your eyes and imagine the fortune that could await you on the other side.\n\nPerhaps you've found a racing skiff: a nimble vessel with a lightweight hull pushed around by a top-of-the-line RCS package and a four can Miura \"Hydra\" Intake Regulator. Or maybe you've stumbled on a multi-cabin pleasure yacht: an elite catamaran complete with a full bar and corridors adorned with yards of crimson and cream Van Hummel interiors.\n\nOr maybe it's just a dead freighter. A decades-old Testudo hauler packed with trash and sporting a giant hole where the reactor used to be. This is a junkyard, after all.",
+    "zh": "有那么一瞬间，两艘对接的飞船仿佛一动不动地悬在黑暗里。传感器正扫描对面的船，收集数据。你闭上眼，想象着舱门那头会有怎样一笔横财等着你。\n\n说不定是艘竞速艇。轻巧的船体，顶配的姿控推进系统，再加上三浦“九头蛇”四罐式进气调节器，开起来灵活得很。又或许你撞见了一艘带好几间客舱的豪华双体游艇。酒吧里好酒一应俱全，走廊一眼望去，尽是范·胡梅尔那深红配乳白的软装。\n\n也有可能就是艘趴窝的货船。几十年船龄的特斯图多运输船，装了一肚子垃圾，原本安反应堆的地方只剩一个大窟窿。这里毕竟是废船场。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockDerelictContd",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockDerelictContd",
+    "field": "strDesc",
+    "en": "Whatever it is, you've got access to it now, and a bit of time before Ayosec security goons harrass you.\n\nIf you're a salvager, maybe you'll smash and grab rare parts to fence back at OKLG? Cut out whatever you can quickly for a buck. Or with a license, trade a bit of profit for less pressure and more resale reliability.\n\nIf you're a mechanic, you could fix it up. Make it fly. Derelicts go for a discount at the ship broker, and any sweat equity you put into it after you buy it is yours to keep. You could even resell it when you're done for a tidy profit.\n\nOr, if you're an outlaw, you could always just steal it. Sometimes it can feel pretty good to stay one step ahead of Ayotimiwa's corporate security goons, if you're willing to give up docking it at patrolled ports.",
+    "zh": "不管是什么船，你现在都能进去了。趁阿尤提米瓦安保那帮打手还没来找茬，你还有点时间。\n\n要是你靠回收为生，不妨砸开舱门，抢几件稀罕零件回 OKLG 销赃。什么拆得快就切什么，捞一笔就走。或者办张许可证，少赚一点，心里踏实些，出手也更有保障。\n\n要是你懂修船，还能把它修好，让它重新飞起来。飞船经纪人手里的废船卖得便宜。买下来以后，你流的每滴汗都能给自己的船增值。等修好了再转手，还能赚上一笔。\n\n要是你压根不把法律当回事，那就干脆把船偷走。只要肯放弃把它停进有巡逻队的港口，回回都赶在阿尤提米瓦那帮公司打手前头溜走，有时还真挺痛快。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockFlotilla",
+    "field": "strTitle",
+    "en": "Flotilla",
+    "zh": "船队"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockFlotilla",
+    "field": "strDesc",
+    "en": "From the outside, the Flotilla looks like an impossible place: a hodgepodge of dead ships welded together at odd angles, entire hulls recognizable and intact, as if a dark star collapsed and sucked half the Boneyard into a single doomed point.\n\nInside it's a twisting warren of corridors leading to cabins of varying, vague, and ever shifting purpose. Trash and shadows gather in every corner. Figures dart and huddle and lie in heaps. A distinct melange of odors lend the place an air of the tawdry exotic: food, cigarettes, ozone, urine, perfume.\n\nApparently it all started with a humble salvage pod and a pissed off spacer. Accounts differ as to whether she was dodging criminals or law enforcement or simple docking fees, but in any case, she flew her little Ryokka TU-77a about three thousand clicks outside of 1036 Ganymed, welded it to the side of a reactor-powered Testudo Myna, and parked there for good.\n\nHer tantrum wouldn't have mattered if it weren't for a clever bit of engineering. She managed to hack together a controller for her RCS package that perfectly mimicked the oblong, years-long orbit of Ganymed. Soon after that, a heavy hitter in the criminal underworld caught wind of a spot outside the prying eyes of Ayotimiwa Security, moved his outfit onboard, and the rest is history. Sordid, bloody, vile history.\n\nNow, years on, the Flotilla has ripened into a refuge for criminals, thieves, freedom fighters, the insane. It's become a catch-all for anyone who refuses to hack it in the dead-end labor grind Ayotimiwa sponsors on OKLG station. There are no cops. No docking fees. A scrap trade for hull parts keeps the economy humming, along with a weapons broker, various drug dealers, and the odd humanitarian.\n\nStill, despite all this, there's something to admire about the Flotilla, and the desperate people aboard it. Unlike OKLG, where everyone has their hand in each other's pocket, the spacers here are bound by something stronger than a contract.\n\nThe simple fact is that they share needs that can only be met by relying on one another. The need to eat, the need to sleep, the need to breathe. There's a certain pride to living here, an enduring knowledge that despite the fact that you might get stabbed in the liver, at least you won't die wearing an Ayotimiwa t-shirt.",
+    "zh": "从外头看，船队这地方简直不该存在。报废的飞船横七竖八地焊在一起，许多船身还完好无损，一眼就能认出原来的模样。仿佛一颗暗星坍缩，把半个废船场都吸进了同一个万劫不复的点。\n\n进到里面，走廊弯弯绕绕，通往一间间用途各异的舱室。至于每间到底是干什么的，谁也说不准，反正总在变。角落里堆着垃圾，积着阴影。人影在过道里窜来窜去，有的挤成一团，有的横七竖八躺成一堆。饭菜、香烟、臭氧、尿臊和香水混成一种独特的气味，给这里添了几分俗艳的异域风情。\n\n听说这一切都始于一艘不起眼的回收舱和一名怒气冲冲的女船员。有人说她在躲罪犯，有人说她在躲警察，还有人说她纯粹是不想交停靠费。总之，她开着那艘小小的凉花 TU-77a，飞到离 1036 号小行星伽倪墨得约三千公里的地方，把它焊在一艘靠反应堆供能的特斯图多“八哥”侧面，就此停下，再没挪窝。\n\n要不是她在工程上有两下子，她发这通脾气也闹不出什么动静。她给姿控推进系统攒了个控制器，居然能分毫不差地跟着伽倪墨得跑完那条长椭圆轨道，一圈就是好几年。没过多久，一个黑道大佬听说有这么个地方，阿尤提米瓦安保的眼线够不着，就把整帮人马都搬了上来。后来的事，大家都知道了。一段肮脏、血腥、卑劣的历史。\n\n许多年过去，船队成了罪犯、小偷、自由斗士和疯子的避风港。凡是不愿在 OKLG 空间站替阿尤提米瓦卖一辈子苦力、熬到死也没个出头之日的人，这里都收。没有警察。没有停靠费。买卖拆下来的船体零件，足够撑起这里的生计。还有个军火商，几个毒贩，偶尔也来个搞人道援助的。\n\n即便如此，船队和船上这群走投无路的人，总有些地方值得敬佩。在 OKLG，人人都惦记着从别人兜里掏钱。在这里，维系太空人彼此之间关系的东西，比合同牢靠得多。\n\n道理很简单。他们有些共同的需要，只有靠彼此才能满足。要吃饭，要睡觉，要呼吸。住在这里自有一份骄傲。你心里始终清楚，就算哪天让人一刀捅穿了肝，至少死的时候身上不会穿着阿尤提米瓦的文化衫。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCTutorialBridge",
+    "field": "strTitle",
+    "en": "The Derelict Bridge",
+    "zh": "废船驾驶舱"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCTutorialBridge",
+    "field": "strDesc",
+    "en": "A rush of gas escapes the bridge as you force the door open.\n\nOnce upon a time this hot little number ferried Panmen to Qiantangmen, Mars L4 to L5 and back, forty-eight people a pop, all the while rated for just thirty-two. A whole fleet of 'em just like it ran that relay on gas blasts so fine and cheap they were hardly there at all.\n\nBut in time, the operation evolves or dies. Mars is coming up in the worlds. Their workhorses turn into old nags, are sent out to pasture, here, in K-LEG, awaiting the tender mercies of a full shipbreaker's crew in an Ayo main bay.\n\nK-LEG receives one ship a week, every week, from anywhere and everywhere in the system. It has for almost fifty years. With a full head of steam, Ayotimiwa can just about process one ship a week. Following exigencies of labor and best laid plans, there are now hundreds of ships in a backlog so long and convoluted that they would never see another human soul, let alone the inside of the breaker's yard.\n\nThat's where you come in.",
+    "zh": "你强行撬开舱门，一股气流从驾驶舱里冲了出来。\n\n从前，这艘漂亮的小快船跑的是盘门到钱塘门的航线，在火星 L4 和 L5 之间来回穿梭。核定载客三十二人，一趟能塞四十八个。当年有一整支这样的船队轮班跑这条线。推进器每回只轻轻喷那么一丁点气，省得几乎可以忽略不计。\n\n可做生意这事，不跟着时代变就得关门。火星如今在各大星球里越来越有头有脸。当年那些能拉快跑的好马熬成了老马，就送来 K-LEG 这片牧场养老，等着阿尤提米瓦主船坞里一整队拆船工来好好伺候。\n\n每星期都有一艘船从太阳系的某个角落送到 K-LEG，周周如此，快五十年了。阿尤提米瓦开足马力，一星期也就勉强拆得完一艘。计划再周全，也难免碰上人手紧缺。现在积压的废船已有几百艘，排期又长又乱，照这么等下去，它们连个活人都见不着，更别说进拆船场了。\n\n这就轮到你出场了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCTutorialHallway",
+    "field": "strTitle",
+    "en": "Hallway Hidden",
+    "zh": "走廊隐藏区域"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCTutorialHallway",
+    "field": "strDesc",
+    "en": "Player entered the hidden zone to trigger the hallway tutorial.",
+    "zh": "玩家进入隐藏区域，触发了走廊教程。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVNCA",
+    "field": "strTitle",
+    "en": "Newcal (New California) Aerostat",
+    "zh": "新加州（新加利福尼亚）浮空城"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVNCA",
+    "field": "strDesc",
+    "en": "For those who have spent their lives in the hollow, darkened corridors of spacecraft far from the warmth of Sol, the Newcal aerostat presents itself as a paradise.\n\nCosmopolitan crowds meander through a cavernous space warmed by sunlight passing through a seemingly endless stretch of transparent walls and ceilings. Beyond the glass, a stunning array of clouds and caustic atmospheric gasses flash and gather in a shifting ombre of blue, pink, and orange. The internal atmosphere, perfectly calibrated to maximize both human comfort and aerostat buoyancy, encircles you like a warm, dry sheet, and carries within it a subtle aroma of flowers and herbs.",
+    "zh": "对那些一辈子远离太阳的温暖、在飞船空荡幽暗的走廊里讨生活的人来说，新加州浮空城就是天堂。\n\n来自四面八方的人在宽阔得如同巨洞的大厅里漫步。透明的墙壁和穹顶一眼望不到头，阳光透进来，四下里一片暖洋洋。玻璃外，大片云层与腐蚀性气体时聚时散，流光闪烁，蓝、粉、橙三色渐次交融，变幻得令人屏息。城里的空气经过精心调配，既要让人住得尽可能舒服，又要让浮空城获得尽可能大的浮力。它像一床温暖干爽的薄被裹住你，还捎来一丝淡淡的花草香。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVNCAContd",
+    "field": "strTitle",
+    "en": "Newcal (New California) Aerostat",
+    "zh": "新加州（新加利福尼亚）浮空城"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVNCAContd",
+    "field": "strDesc",
+    "en": "Commissioned by the United States after a series of experimental aerostats failed in design, Newcal was finally finished in 2049, and is the only Venusian aerostat system large enough to be considered a major metropolitan area. While originally a US colony, Newcal officially declared its independence from the Old United States in 2059, after the NCN Stevie Nicks was mistakenly shot down by automated defenses in Earth Low Orbit. The acting government of Newcal continues to claim that at the time of the incident the US command structure was compromised.\n\nThe city consists of several modular aerostat regions, including among others a high-end shopping district called San Diego and a new advanced aerostat called Los Angeles, currently under construction and slated to be complete in 2083. Since gaining independence Newcal has advanced into a robust parallel information and service economy driven primarily by influencers seeking corporate sponsorships by visiting shops and restaurants where they advocate their patrons on the social media platform Rin Ren.",
+    "zh": "一连几座试验性浮空城都因设计问题而失败后，美国委托建造了新加州。工程终于在 2049 年竣工。时至今日，它仍是金星唯一大到足以称作大都市的浮空城群。新加州起初是美国殖民地。NCN“史蒂维·尼克斯号”被近地轨道的自动防御系统误击摧毁。此后，新加州于 2059 年正式宣布脱离旧美国，独立建国。新加州临时政府至今仍坚持认为，事发时美国的指挥体系出了问题。\n\n这座城市由数个模块化浮空城区组成，其中有名叫圣迭戈的高档购物区，还有一座名叫洛杉矶的先进浮空城，正在施工，预计 2083 年完工。独立以来，新加州的信息业和服务业并肩发展，生意红火。最大的推手是那些四处找企业赞助的网红。他们走访商店和餐馆，再到社交平台 Rin Ren 上为金主卖力吆喝。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVLA01",
+    "field": "strTitle",
+    "en": "Los Angeles Service Dock Unlocked",
+    "zh": "已解锁洛杉矶作业泊位"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVLA01",
+    "field": "strDesc",
+    "en": "The Los Angeles construction district greets you with rebar, tools, catwalks, and sulfur-tinged haze. LA is the NewCal's newest district awaiting completion and integration into the city aerostat proper.\n\nOf course, as with every corporate project, construction is behind schedule and over budget.\n\nProgress is also hindered by jealous factions from Encantado and Cloudbreak who pay lucratively for illicit deliveries of the new construction tech. They justify the sponsorship of a booming sabotage trade by claiming the tech was all developed from data stolen from the older aerostats in the first place.\n\nWith a discarded construction tech ID and a fritzy wall panel, you manage to override the Los Angeles Construction Zone service dock, granting you future direct ship access via comms uplink.\n\nNewCal PD and Air Navy may not like it, but you can now dock directly for easier access and exfiltration.",
+    "zh": "迎接你的是洛杉矶施工区的钢筋、工具、架空走道，还有一层带着硫黄味的薄雾。洛杉矶是新加州最新的城区，等竣工后就能并入浮空城主体。\n\n当然，跟所有公司项目一样，工期拖了，预算也超了。\n\n恩坎塔多和破云浮空城里有些眼红的势力，肯出大价钱找人把新建筑技术偷运出去，也给工程拖了后腿。破坏工程的买卖在他们资助下做得风生水起。他们倒也理直气壮，咬定这些技术本来就是用从老牌浮空城偷来的资料开发的。\n\n凭着一张被人丢弃的施工技术员证件和一块时灵时不灵的墙面控制板，你成功接管了洛杉矶施工区的作业泊位。往后在船上接通通信上行链路，就能直接申请停靠。\n\n新加州警察局和空中海军可能不太乐意，不过你现在可以直接对接了。进来方便，脱身也容易。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG",
+    "field": "strTitle",
+    "en": "K-Leg",
+    "zh": "K-Leg 空间站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG",
+    "field": "strDesc",
+    "en": "The door to K-Leg station slides open and you're greeted by the familiar aroma of station vendor fare: spot prawn stir fry in suya curry, kebab of chicken in a yaji spice rub, Szechuan beef with pink peppercorn. Your head knows that the meat is aquaponic or lab grown or worse, but your heart tells you that anything prepared by human hands is better than Trenchers chow.\n\nTired looking spacers circulate between the bunks, the refuel kiosk and the breaker yard, moving in and out of the gossamer haze of cigarette smoke that is a permanent fixture on the station. The smokes are Sungara Viceroys, the breaker brand of choice. Folks here will chain-smoke them unfiltered no matter how many times Ayotimiwa execs fine them for overworking the CO2 scrubbers.\n\nYour new ship is waiting in port, not far from the kiosk hub and scrap shops. Once you find it you can finally undock from this rock. If you want to strip ships for salvage, all you need are the hand tools you own. But you'll need a welder to start remodeling and repairing hulls.\n\nEither way, if you're lucky, you can finally start making a living. Something beyond the corporate sponsored ratrace of breaking ships for daily wage. A life you can call your own.",
+    "zh": "K-Leg 空间站的舱门滑开，熟悉的小摊香气扑面而来。苏亚咖喱炒斑点虾，抹了亚吉香料的烤鸡肉串，还有撒着粉红胡椒粒的川味牛肉。脑子告诉你，这些肉要么来自鱼菜共生养殖池，要么是实验室里长出来的，没准来路更糟。可心里有个声音说，只要是人亲手做的，怎么都比 Trenchers 口粮强。\n\n满脸倦容的太空人往来于铺位、加油终端和拆船场之间，在站里终年不散的薄薄烟雾中时隐时现。他们抽的是松古拉出品的总督牌香烟，拆船人的最爱。甭管阿尤提米瓦的高管以 CO2 净化器负荷过重为由罚他们多少回，这帮人照样一根接一根地抽，专挑没滤嘴的。\n\n你的新船就在港里等着，离终端大厅和废品店不远。找到它，你终于可以解除对接，离开这块石头了。想从废船上拆东西卖，手头这些工具就够用。要是打算改装、修补船体，还得弄台焊机。\n\n不管选哪条路，运气好的话，你总算能靠自己谋生了。再也不用为了一天的工钱，挤在公司那条没完没了的拆船流水线上。往后的日子，自己说了算。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_BIZ",
+    "field": "strTitle",
+    "en": "Azikiwe Commercial",
+    "zh": "阿齐基韦商业区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_BIZ",
+    "field": "strDesc",
+    "en": "Stepping off the tram at K-Leg's commercial district, the difference is immediately apparent. It's not nicer, but...maybe less worn-out? Like less people come here. Or at least less rough and tumble types.\n\nThe main point of interest here is the Port Authority office. A place every captain inevitably becomes familiar with, as they navigate the web of red tape surrounding spaceport operations.\n\nUsually, you'll find at least a few pilots and ship owners slouched in line here, down on their luck, and hoping for a break.\n\nThe longer the line, the more likely that the \"nice\" clerk is on duty today.",
+    "zh": "你在 K-Leg 商业区下了站内列车，立刻就察觉到这里有点不同。说不上有多好，不过……好像没那么破旧？来的人似乎少些。至少粗手粗脚的人少些。\n\n这里最值得留意的是港务局办公室。每一位船长迟早都得跟这里混熟，毕竟太空港的繁文缛节织成了一张大网，谁都得在里头找路。\n\n通常总有几个时运不济的飞行员和船主在这里耷拉着肩膀排队，巴望着能碰上点好运。\n\n队排得越长，今天值班的就越可能是那位“好说话”的办事员。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_BIZ02",
+    "field": "strTitle",
+    "en": "Ship Broker, Medical Kiosk, and Colony Embassies",
+    "zh": "飞船经纪人、医疗终端与殖民地大使馆"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_BIZ02",
+    "field": "strDesc",
+    "en": "This district also offers spacers with funds to spare plenty of lavish means to part with their windfalls.\n\nThe <b>Ship Broker</b> offers mortgages on pre-owned vessels as well as derelicts from the Boneyard stock.\n\nThe <b>Van Buren Self-Care kiosk</b> offers medical products and treatments for acute and chronic ailments.\n\n<b>Embassies for distant colonies</b> allow application for permanent resident visas, coveted for tax discounts and improved legal treatment.\n\nUnfortunately, the decade since the loss of Earth to the ablative cascade of '59 has rendered colony interaction increasingly rare and informal, and legal status highly coveted, let alone full citizenship.\n\nLegal status often confers local benefits such as cargo trade discounts and rights to purchase private housing and docking.",
+    "zh": "要是有哪个太空人刚发了笔横财，手头宽裕，这片街区也有的是让人一掷千金的去处。\n\n<b>飞船经纪人</b>提供按揭贷款，二手飞船和废船场里积压的废船都能贷款购买。\n\n<b>范布伦自我调理终端</b>提供治疗急慢性疾病的医疗用品和疗程。\n\n<b>远方殖民地的大使馆</b>受理永久居留签证申请。这种签证能减免税费，还能让你享有更好的法律待遇，人人都想要。\n\n可惜，自从 ’59 年的太空碎片连环碰撞让人类失去地球，十年来，殖民地之间的往来越来越少，也越来越不讲正式手续。光是合法身份就足够让人眼红了，更别说完整的公民权。\n\n有了合法身份，通常就能在当地享受一些优待，比如货物交易折扣，以及购买私人住房和泊位的权利。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_BIZ02",
+    "field": "strTooltip",
+    "en": "Learn about Ship Broker, Medical Kiosk, and Colony Embassies",
+    "zh": "了解飞船经纪人、医疗终端与殖民地大使馆"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_MES",
+    "field": "strTitle",
+    "en": "K-Leg",
+    "zh": "K-Leg 空间站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_MES",
+    "field": "strDesc",
+    "en": "The red neons cast heavy shadows in the Old Emporium, K-Leg's only leisure district. The OE is a relic of a former world, a portal to the halcyon days of the wildcat Nigerian colony before Earth's ablation cascade gutted the economy. Spacers come here to escape the bureaucratic grind, to imagine a world without bosses, to split a chilled bottle of Bismertnaya even when they can't afford to.\n\nA dozen meters away from the shuttle stop you see a knot of revelers gathered in the warm light of the Mescaform bar. Laughter and conversation float through Mescaform in a melange of English, Mandarin, and even Yoruba. That last one might be a sign Ayo managers are mixing it up with the common folk.\n\nWhatever the language, the warm organics of human voices in close proximity is a welcome departure from the hollow echo of comm chatter.",
+    "zh": "红色霓虹在老商场里投下浓重的阴影。这里是 K-Leg 唯一的休闲区，也是旧世界的遗迹。走进这里，仿佛就能回到这座尼日利亚殖民地野蛮生长的好时光。那时，地球轨道上的太空碎片还没连环相撞，把经济也一并撞垮。太空人来这里躲一躲没完没了的官僚差事，想象一个没有老板的世界，哪怕兜里没钱，也要凑一瓶冰镇的“不朽”伏特加分着喝。\n\n离接驳站十来米的地方，一群寻欢客聚在梅斯卡福姆酒吧暖融融的灯光里。笑声和谈话声飘荡在酒吧里，英语、普通话，甚至还有约鲁巴语。听到最后那种语言，没准是阿尤提米瓦的经理们也来与民同乐了。\n\n说的是什么话倒在其次。听惯了通信频道里空洞的回响，能在这么近的地方听见温暖而真切的人声，实在叫人舒坦。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_MES01",
+    "field": "strTitle",
+    "en": "Mescaform",
+    "zh": "梅斯卡福姆"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockOKLG_MES01",
+    "field": "strDesc",
+    "en": "One of the faces in the crowd is The Fixer. They're a known quantity in the station community, K-Leg's portal to a system-wide, ever shifting Black Market whose appetite for used ship parts and other rare salvage can never be sated.\n\nShouldn't be too hard to get The Fixer talking. Just mention you have something to trade and they're likely to be interested.",
+    "zh": "人群中有一位黑市掮客，站里的熟面孔。要从 K-Leg 搭上遍布太阳系、行情瞬息万变的黑市，就得靠这位牵线。二手飞船零件和其他稀罕的回收货，那头有多少都吃得下。\n\n想让掮客开口应该不难。只要提一句手上有货想出，对方多半就来兴趣了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBCER",
+    "field": "strTitle",
+    "en": "Calico City, Ceres",
+    "zh": "谷神星，卡利科城"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBCER",
+    "field": "strDesc",
+    "en": "Coasting into Port Mojave reminds you of a cartoon you once saw of a worm burrowing into an apple. The port is in a deep hole in the face of Ceres, and dozens of ships cling to the bore surface like desperate insects. The blinding glare of the grey regolith disappears as you pass the lip, replaced with the dancing green-red-blue neon of drone advertisement swarms.\r\n\r\nDisembarked, you take the small intestine of passageways through the docks into the greater colon of passageways that is immigration control. It is all unnervingly tidy and clean. There is no rubbish, and once you start to look, you can't see anyone littering. They don't even indulge in habits that lead to litter, like smoking, or eating a hotdog in between gesturing with it for emphasis. Instead, everyone lines up and waits patiently to be processed. Weird.\r\n\r\nThe immigration agents are unusually attentive and polite. Faster than you would've ever guessed, you're outside the terminal's sliding doors and into more open space than you've ever seen in your life. Calico City was carved out of huge natural caves, which were themselves carved by aeons of cryovolcanic ice. Now they're full of tall (or long?) spindly buildings, steel frames easily defying the vague insistence of gravity. Calico City <i>is</i> a city, perhaps the first you've visited to earn the label.",
+    "zh": "滑进莫哈韦港时，你想起以前看过的一部动画片，一条虫子正往苹果里钻。港口坐落在谷神星表面一个深不见底的大洞里，几十艘飞船像拼命求生的虫子，死死扒在洞壁上。刚越过洞口，灰白岩屑反射的刺眼强光便消失了，取而代之的是成群广告无人机舞动的绿、红、蓝三色霓虹。\n\n下船后，你穿过码头里小肠般弯弯绕绕的通道，汇入移民检查区那一截宽得多的大肠。这里整洁得让人心里发毛。地上一点垃圾都没有，等你留心去看，连个乱扔东西的人都找不着。就连那些容易弄出垃圾的习惯，大家也一概没有。比如抽烟，或者边吃热狗边拿它比划着强调自己的观点。人们只管排好队，耐心等着办手续。怪哉。\n\n移民官出奇地周到有礼。你做梦也没想到，才这么一会儿工夫，就已经走出了航站楼的滑门。眼前的空间开阔得平生未见。亿万年来，冰火山喷出的冰雕琢出巨大的天然洞穴，人们又在洞穴里凿出了卡利科城。如今洞里满是又高（或者该说又长？）又细的建筑，那点若有若无的引力，钢骨架根本不放在眼里。卡利科城<i>真是</i>一座城市。你去过的地方里，这也许是头一个当得起这称呼的。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBCRS",
+    "field": "strTitle",
+    "en": "Quanzhan, Ring Station",
+    "zh": "环形空间站，圈站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBCRS",
+    "field": "strDesc",
+    "en": "Ring Station's main concourse is an unbroken tube running the edge of the toroid. Every segment was built with the psychoengineering principle of 'time to shop', optimising the interval between your arrival and your money's departure. Planck time, if not quicker.\r\n\r\nPiercing white LEDs strobe overhead. Humanoid advertisements loom over the crowds, heckling and entreating throngs of cashed up asteroid miners to enter the brothels, buy this weed or that amphetamine, or lose it all on penny stocks.\r\n\r\nIt's no wonder the station's travel risk assessment talks, backhanded and <i>sotto voce</i>, about a rising incidence of schizophrenia among frequent visitors.",
+    "zh": "环形空间站的主通道是一根首尾相连的管子，绕着圆环的边缘走了一整圈。每一段都遵循一条叫作“购物时间”的心理工程学原则，力求把你抵达和你的钱离开之间的间隔压到最短。差不多一个普朗克时间吧，没准更短。\n\n头顶的 LED 灯频频闪出刺眼的白光。巨大的人形广告俯视人群，时而叫嚷，时而央求，招呼那些刚发了财的小行星矿工成群结队地进妓院，买这种大麻、那种安非他命，或是在低价股上把钱赔个精光。\n\n难怪空间站的旅行风险评估报告里也拐弯抹角、<i>压低了嗓门</i>提了一句，常来这里的旅客当中，精神分裂症的发病率正在上升。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBWVN",
+    "field": "strTitle",
+    "en": "Weaver's Needle",
+    "zh": "织工之针"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBWVN",
+    "field": "strDesc",
+    "en": "You step on to the strange vessel, wondering what it could possibly be doing so far away from OKLG.\n\nLooking around you realize that, much like a decaying relationship, the ship was clearly built with love but is now in dire need of TLC. You recognize the bones of a Testudo Heavy Tug, but it's been heavily modified. Several coats of a cloying yellow-gold have been applied to all the floors and walls, some more recently than others. The ground is littered with cigarette butts, rocky debris, and half-eaten Nacho Fiesta Trenchers.\n\nDown the central corridor you hear a percussive banging that serves as the backbeat to an a capella melody belted at enthusiastic volume. You strain to make out the words:\n\n\"Fire on the mountain! <i>*BANG*</i>\n\"Static in the black!\" <i>*BANG.*</i>\n\"That bright seam calls, so I obey, and I'm never goin back!\" <i>*BANG BANG!*</i>\n\nYou pause for a moment and consider the wisdom of interrupting someone so deeply involved in their flow. The song does call to you in a spirit of optimism, however. It's hard not to be charmed by it.\n\n\"Folks'll call you crazy.\" <i>*BANG*</i>\n\"But they ain't glimpsed the gold!\" <i>*BANG*.</i>\n\"I'll tap the vein that buys me Mars and that's where I'll grow old!\" <i>*BANG BANG*</i>",
+    "zh": "你踏上这艘古怪的飞船，心想它跑到离 OKLG 这么远的地方，到底在干什么？\n\n环顾四周，你发现这艘船就像一段快走到头的感情，当初显然倾注了不少心血，如今却急需有人好好疼爱一番。看骨架是艘特斯图多重型拖船，不过改动相当大。地板和墙壁都刷了好几层腻得发齁的金黄色油漆，有些地方像是刚刷过。地上到处是烟头、碎石，还有吃了一半的“玉米片盛宴”口味 Trenchers 口粮。\n\n中央走廊深处传来一阵有节奏的敲击声。有人正扯着嗓子，兴高采烈地清唱，那敲击声恰好给歌声打着拍子。你竖起耳朵，努力听清歌词。\n\n“山上火光亮！”<i>*砰*</i>\n“暗处杂音响！”<i>*砰。*</i>\n“矿脉闪闪唤我去，回头想也休想！”<i>*砰砰！*</i>\n\n你停下脚步，琢磨着人家唱得这么投入，这时候打扰是不是不太明智。不过歌里那股对好日子的盼头也在招呼着你。还真让人没法不喜欢。\n\n“人家笑你狂。”<i>*砰*</i>\n“他们哪见过金光！”<i>*砰*。</i>\n“挖出金矿买火星，白发苍苍也不还乡！”<i>*砰砰*</i>"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBCRS1",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockBCRS1",
+    "field": "strDesc",
+    "en": "There are living agents working the crowds, too. Attractive young men and women hover at the entrance of every outlet, desperate to rope a passerby into a personality-conversion sale. The commission is low, but the alternative is starvation, so they follow you as far as you'll let them. \r\n\r\nOne follows you a full three minutes down the concourse, hoping desperately to spritz you with a perfume bottle. You threaten to call station security; they inform you hopefully about the group discount. Disgusted, you duck behind a loading trolley piled high with water bottles and condoms, and hitch a ride.\r\n\r\nYou hop off at a part of the concourse you don't recognise, which is indistinguishable from all the parts you do.",
+    "zh": "人堆里还有活生生的推销员。每家店门口都徘徊着俊男靓女，拼命想拉个路人，做成一单人格改造的买卖。提成少得可怜，可开不了单就得挨饿。所以只要你不拦着，他们能一路跟到底。\n\n有个人沿主通道跟了你足足三分钟，一门心思想拿香水瓶往你身上喷一下。你威胁要叫空间站安保，对方眼睛一亮，赶紧给你介绍起团购优惠。你烦得够呛，闪到一辆堆满瓶装水和避孕套的运货推车后面，顺势搭了个便车。\n\n你在一段认不出来的通道上跳下车。这里跟你认得的那些地段一模一样。"
+  }
+]

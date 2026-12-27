@@ -1,0 +1,2410 @@
+[
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro",
+    "field": "strTitle",
+    "en": "Discuss Favors",
+    "zh": "商量帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors",
+    "zh": "同意谈谈帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Different",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Enemy",
+    "zh": "愿与其他阵营成员商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Dislikes",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Enemy",
+    "zh": "愿与敌对阵营成员谈帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Likes",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Ally",
+    "zh": "愿与友方阵营成员谈帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Same",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Ally",
+    "zh": "愿与同阵营成员商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Friendly",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Friend",
+    "zh": "愿与朋友谈帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Enemy",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Enemy",
+    "zh": "愿与仇人谈帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Criminal",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Criminal",
+    "zh": "愿与罪犯谈帮忙的事"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_HygieneBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Filthy",
+    "zh": "同意商谈（对方很脏）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_PhysioBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Physio Bad",
+    "zh": "同意商谈（对方身体不适）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_TraitUs_Blank",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Us Has Blank Trait",
+    "zh": "同意商谈（空白特质）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Blank_IgnoreCooldown",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Us Ignoring Cooldown",
+    "zh": "同意商谈（忽略冷却）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAchievementGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Triumphant",
+    "zh": "同意商谈（得意）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAchievementBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Useless",
+    "zh": "同意商谈（挫败）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAltruismGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Selfless",
+    "zh": "同意商谈（无私）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAltruismBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Greedy",
+    "zh": "同意商谈（贪心）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAutonomyGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Liberated",
+    "zh": "同意商谈（自由自在）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAutonomyBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Oppressed",
+    "zh": "同意商谈（受压迫）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcContactGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Limelight",
+    "zh": "同意商谈（备受瞩目）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcContactBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Neglected",
+    "zh": "同意商谈（受冷落）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcEsteemGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Celebrated",
+    "zh": "同意商谈（受赞扬）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcEsteemBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Humiliated",
+    "zh": "同意商谈（受辱）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcFamilyGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Cherished",
+    "zh": "同意商谈（受珍视）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcFamilyBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Outcast",
+    "zh": "同意商谈（被排斥）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcIntimacyGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Loved",
+    "zh": "同意商谈（沉浸爱河）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcIntimacyBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Desperate",
+    "zh": "同意商谈（渴求亲密）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcMeaningGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Zealous",
+    "zh": "同意商谈（干劲十足）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcMeaningBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Ennui",
+    "zh": "同意商谈（倦怠）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcPrivacyGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Solitude",
+    "zh": "同意商谈（独处）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcPrivacyBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Badgered",
+    "zh": "同意商谈（不堪其扰）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSecurityGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Calm",
+    "zh": "同意商谈（平静）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSecurityBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Scared",
+    "zh": "同意商谈（害怕）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSelfRespectGood",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Dignified",
+    "zh": "同意商谈（有尊严）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSelfRespectBad",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Worthless",
+    "zh": "同意商谈（自觉无用）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Drunk",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Drunk",
+    "zh": "同意商谈（醉酒）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Enemy",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors with Enemy",
+    "zh": "拒绝与仇人商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Friendly",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors with Friend",
+    "zh": "拒绝与朋友商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Different",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors with Different Faction",
+    "zh": "拒绝与其他阵营成员商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Dislikes",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Enemy",
+    "zh": "拒绝与敌对阵营成员商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Likes",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Ally",
+    "zh": "拒绝与友方阵营成员商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Same",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors with Faction Ally",
+    "zh": "拒绝与同阵营成员商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Criminal",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors with Criminal",
+    "zh": "拒绝与罪犯商谈"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Cooldown",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Cooldown",
+    "zh": "拒绝商谈（冷却中）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_PhysioBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Physio Bad",
+    "zh": "拒绝商谈（身体不适）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_TraitUs_Blank",
+    "field": "strTitle",
+    "en": "Agree to Discuss Favors Us Has Blank Trait",
+    "zh": "拒绝商谈（空白特质）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Blank_IgnoreCooldown",
+    "field": "strTitle",
+    "en": "Deny to Discuss Favors ignoring cooldown",
+    "zh": "拒绝商谈（忽略冷却）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAchievementGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Triumphant",
+    "zh": "拒绝商谈（得意）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAchievementBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Useless",
+    "zh": "拒绝商谈（挫败）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAltruismGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Selfless",
+    "zh": "拒绝商谈（无私）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAltruismBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Greedy",
+    "zh": "拒绝商谈（贪心）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAutonomyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Liberated",
+    "zh": "拒绝商谈（自由自在）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAutonomyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Oppressed",
+    "zh": "拒绝商谈（受压迫）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcContactGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Limelight",
+    "zh": "拒绝商谈（备受瞩目）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcContactBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Neglected",
+    "zh": "拒绝商谈（受冷落）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcEsteemGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Celebrated",
+    "zh": "拒绝商谈（受赞扬）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcEsteemBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Humiliated",
+    "zh": "拒绝商谈（受辱）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcFamilyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Cherished",
+    "zh": "拒绝商谈（受珍视）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcFamilyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Outcast",
+    "zh": "拒绝商谈（被排斥）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcIntimacyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Loved",
+    "zh": "拒绝商谈（沉浸爱河）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcIntimacyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Desperate",
+    "zh": "拒绝商谈（渴求亲密）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcMeaningGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Zealous",
+    "zh": "拒绝商谈（干劲十足）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcMeaningBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Ennui",
+    "zh": "拒绝商谈（倦怠）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcPrivacyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Solitude",
+    "zh": "拒绝商谈（独处）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcPrivacyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Badgered",
+    "zh": "拒绝商谈（不堪其扰）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSecurityGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Calm",
+    "zh": "拒绝商谈（平静）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSecurityBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Scared",
+    "zh": "拒绝商谈（害怕）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSelfRespectGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Dignified",
+    "zh": "拒绝商谈（有尊严）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSelfRespectBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Worthless",
+    "zh": "拒绝商谈（自觉无用）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Avoid",
+    "field": "strTitle",
+    "en": "Stall for Time",
+    "zh": "拖延时间"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAchievementGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Triumphant",
+    "zh": "拒绝商谈（得意）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAchievementBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Useless",
+    "zh": "拒绝商谈（挫败）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAltruismGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Selfless",
+    "zh": "拒绝商谈（无私）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAltruismBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Greedy",
+    "zh": "拒绝商谈（贪心）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAutonomyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Liberated",
+    "zh": "拒绝商谈（自由自在）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAutonomyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Oppressed",
+    "zh": "拒绝商谈（受压迫）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcContactGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Limelight",
+    "zh": "拒绝商谈（备受瞩目）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcContactBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Neglected",
+    "zh": "拒绝商谈（受冷落）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcEsteemGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Celebrated",
+    "zh": "拒绝商谈（受赞扬）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcEsteemBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Humiliated",
+    "zh": "拒绝商谈（受辱）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcFamilyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Cherished",
+    "zh": "拒绝商谈（受珍视）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcFamilyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Outcast",
+    "zh": "拒绝商谈（被排斥）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcIntimacyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Loved",
+    "zh": "拒绝商谈（沉浸爱河）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcIntimacyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Desperate",
+    "zh": "拒绝商谈（渴求亲密）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcMeaningGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Zealous",
+    "zh": "拒绝商谈（干劲十足）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcMeaningBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Ennui",
+    "zh": "拒绝商谈（倦怠）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcPrivacyGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Solitude",
+    "zh": "拒绝商谈（独处）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcPrivacyBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Badgered",
+    "zh": "拒绝商谈（不堪其扰）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSecurityGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Calm",
+    "zh": "拒绝商谈（平静）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSecurityBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Scared",
+    "zh": "拒绝商谈（害怕）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSelfRespectGood",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Dignified",
+    "zh": "拒绝商谈（有尊严）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSelfRespectBad",
+    "field": "strTitle",
+    "en": "Refuse to Discuss Favors Worthless",
+    "zh": "拒绝商谈（自觉无用）"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism",
+    "field": "strTitle",
+    "en": "Beg for a Favor",
+    "zh": "恳求帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family",
+    "field": "strTitle",
+    "en": "We Gotta Work Together",
+    "zh": "我们得齐心协力"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy",
+    "field": "strTitle",
+    "en": "It is too dangerous.",
+    "zh": "太危险了"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy",
+    "field": "strTitle",
+    "en": "You Need Human Interaction.",
+    "zh": "你得找人搭把手"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld",
+    "field": "strTitle",
+    "en": "Connect on Shared Homeworld.",
+    "zh": "用同乡情拉近关系"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar",
+    "field": "strTitle",
+    "en": "Compare Scar",
+    "zh": "比比伤疤"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf",
+    "field": "strTitle",
+    "en": "Present Beauty",
+    "zh": "展示美貌"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer",
+    "field": "strTitle",
+    "en": "Compare Scar",
+    "zh": "比比伤疤"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew",
+    "field": "strTitle",
+    "en": "Talk Work",
+    "zh": "聊工作"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf",
+    "field": "strTitle",
+    "en": "Present Cruelty",
+    "zh": "展示狠劲"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf",
+    "field": "strTitle",
+    "en": "Talk About Installed Part",
+    "zh": "聊刚装好的部件"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf",
+    "field": "strTitle",
+    "en": "Talk About Recently Uninstalled Part",
+    "zh": "聊刚拆下的部件"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf",
+    "field": "strTitle",
+    "en": "Talk About Recently Repaired Part",
+    "zh": "聊刚修好的部件"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf",
+    "field": "strTitle",
+    "en": "Talk About Recently Restored Part",
+    "zh": "聊刚翻新的部件"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf",
+    "field": "strTitle",
+    "en": "Discuss News on Screen",
+    "zh": "聊屏幕上的新闻"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf",
+    "field": "strTitle",
+    "en": "Mention Object of Admiration",
+    "zh": "谈论对方欣赏的东西"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf",
+    "field": "strTitle",
+    "en": "Discuss Recent Food",
+    "zh": "聊刚吃的食物"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf",
+    "field": "strTitle",
+    "en": "Discuss Recent Beverage",
+    "zh": "聊刚喝的饮料"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf",
+    "field": "strTitle",
+    "en": "Present XXX",
+    "zh": "展示 XXX"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf_Allow",
+    "field": "strTitle",
+    "en": "Agree To Do Favor",
+    "zh": "答应帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf_Fail_Soft",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf_Fail_Hard",
+    "field": "strTitle",
+    "en": "Refuse To Do Favor",
+    "zh": "拒绝帮忙"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Chitchat_RNG",
+    "field": "strTitle",
+    "en": "Mention Article About Doing Favors",
+    "zh": "提起一篇谈互助的文章"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Chitchat_Social_Item",
+    "field": "strTitle",
+    "en": "Share Story About Doing Favors",
+    "zh": "分享帮人忙的经历"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Chitchat_Trait",
+    "field": "strTitle",
+    "en": "Describe Importance of Team Favors",
+    "zh": "说明团队互助的重要性"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Exit",
+    "field": "strTitle",
+    "en": "Never Mind",
+    "zh": "算了"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro",
+    "field": "strDesc",
+    "en": "[us] says hello to [them], can we talk about favors?",
+    "zh": "[us]说：“你好，[them]，能聊聊帮忙的事吗？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, let's talk about favors.",
+    "zh": "[us]说：“行，说说要帮什么忙吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Different",
+    "field": "strDesc",
+    "en": "[us] says we're not the same faction. But fine, let's talk favors.",
+    "zh": "[us]说：“咱俩阵营不同。不过行吧，说说要帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Dislikes",
+    "field": "strDesc",
+    "en": "[us] says ugh, I don't like your faction. But fine, let's talk favors.",
+    "zh": "[us]说：“唉，我可不喜欢你们那一派。算了，说吧，要帮什么忙？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Likes",
+    "field": "strDesc",
+    "en": "[us] says I like your faction! Sure, let's talk favors.",
+    "zh": "[us]说：“我挺喜欢你们那一派的！当然可以，说吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Faction_Same",
+    "field": "strDesc",
+    "en": "[us] says good to see a fellow faction! Sure, let's talk favors.",
+    "zh": "[us]说：“碰上自己人真好！当然可以，说说要帮什么忙吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Friendly",
+    "field": "strDesc",
+    "en": "[us] says oh hey, great to see you! Sure, let's talk favors.",
+    "zh": "[us]说：“哟，好久不见，见到你真高兴！说吧，要帮什么忙？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Enemy",
+    "field": "strDesc",
+    "en": "[us] says ugh, you? Fine, let's talk favors.",
+    "zh": "[us]说：“啧，怎么是你？行吧，说说要帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Criminal",
+    "field": "strDesc",
+    "en": "[us] says you're a criminal, but that won't stop me from talking favors with you.",
+    "zh": "[us]说：“你是个罪犯，不过这不妨碍我听听你要我帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_HygieneBad",
+    "field": "strDesc",
+    "en": "[us] says god you're filthy. But okay, we can talk favors.",
+    "zh": "[us]说：“天哪，你也太脏了。好吧，说说要帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_PhysioBad",
+    "field": "strDesc",
+    "en": "[us] says you look like you need an ambulance, not a favor.",
+    "zh": "[us]说：“我看你得叫辆救护车，找我帮忙哪够啊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_TraitUs_Blank",
+    "field": "strDesc",
+    "en": "[us] says I have the blank trait, so I will discuss favors.",
+    "zh": "[us]说：“我有空白特质，所以愿意谈谈帮忙的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Blank_IgnoreCooldown",
+    "field": "strDesc",
+    "en": "[us] says I don't care what I said before, so I will discuss favors.",
+    "zh": "[us]说：“管我之前怎么说的呢，现在可以谈谈帮忙的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAchievementGood",
+    "field": "strDesc",
+    "en": "[us] says I've been nailing everything today, so sure, let's talk favors!",
+    "zh": "[us]说：“我今天干什么都顺，当然行！说吧，要帮什么忙？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAchievementBad",
+    "field": "strDesc",
+    "en": "[us] says I've been screwing up everything today, so I'm eager to try and succeed at a favor.",
+    "zh": "[us]说：“我今天干什么都砸，正想帮人办成件事呢。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAltruismGood",
+    "field": "strDesc",
+    "en": "[us] says I can't help doing favors for everone lately, so why change that now?",
+    "zh": "[us]说：“我最近见谁都忍不住帮一把，今天也别破例了吧？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAltruismBad",
+    "field": "strDesc",
+    "en": "[us] says I haven't been very helpful lately, so I want to do someone a favor.",
+    "zh": "[us]说：“我最近都没怎么帮过人，正想出点力。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAutonomyGood",
+    "field": "strDesc",
+    "en": "[us] says I'm doing whatever I want today, so let's talk favors!",
+    "zh": "[us]说：“我今天想干什么就干什么，来，聊聊你要我帮的忙！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcAutonomyBad",
+    "field": "strDesc",
+    "en": "[us] says people keep telling me what to do, so this better not be a big favor.",
+    "zh": "[us]说：“这阵子人人都来指使我，你这忙最好别太大。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcContactGood",
+    "field": "strDesc",
+    "en": "[us] says everyone's talking to me today, but fine. Let's talk favors.",
+    "zh": "[us]说：“今天谁都来找我说话。行吧，说说要帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcContactBad",
+    "field": "strDesc",
+    "en": "[us] says yay! Someone's talking to me! Let's talk about favors, and don't leave any detail out.",
+    "zh": "[us]说：“太好了！终于有人跟我说话了！快讲讲你要我帮什么忙，一个细节都别漏。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcEsteemGood",
+    "field": "strDesc",
+    "en": "[us] says people have been so nice to me lately! Let's talk about favors.",
+    "zh": "[us]说：“最近大家对我可好了！来，说说要帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcEsteemBad",
+    "field": "strDesc",
+    "en": "[us] says people have been stepping all over me lately, maybe doing a favor will help?",
+    "zh": "[us]说：“最近人人都踩在我头上。帮人个忙，说不定能好点？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcFamilyGood",
+    "field": "strDesc",
+    "en": "[us] says I know people have my back here, so I am well-equipped to have this favor discussion.",
+    "zh": "[us]说：“我知道这儿有人给我撑腰。谈帮忙的事，我有底气。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcFamilyBad",
+    "field": "strDesc",
+    "en": "[us] says nobody here cares about me, so maybe doing you a favor will make an ally.",
+    "zh": "[us]说：“这里没人把我当回事。也许帮你一把，我就能多一个盟友。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcIntimacyGood",
+    "field": "strDesc",
+    "en": "[us] says sorry, I was daydreaming about my bae. What is this about favors?",
+    "zh": "[us]说：“抱歉，刚才正想着我家那位呢。你说要帮什么忙来着？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcIntimacyBad",
+    "field": "strDesc",
+    "en": "[us] says I'm always ready to talk favors with a fine piece of space meat like you.",
+    "zh": "[us]说：“像你这么个太空尤物想找我帮忙，我随时奉陪。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcMeaningGood",
+    "field": "strDesc",
+    "en": "[us] says everything's running smoothly, so sure, I have time to talk about favors.",
+    "zh": "[us]说：“一切都挺顺利，我有空，当然可以聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcMeaningBad",
+    "field": "strDesc",
+    "en": "[us] says nothing really matters, so maybe doing you a favor will make it make sense.",
+    "zh": "[us]说：“反正什么都没意义。也许帮你一把，我就能想明白了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcPrivacyGood",
+    "field": "strDesc",
+    "en": "[us] says it has been so long since someone bothered me. Sure, let's talk favors.",
+    "zh": "[us]说：“好久没人来烦我了。行啊，聊聊吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcPrivacyBad",
+    "field": "strDesc",
+    "en": "[us] says I wish I could get a moment's peace, maybe if I do this favor you'll leave me alone.",
+    "zh": "[us]说：“我真想清静一会儿。是不是帮了你这个忙，你就能放过我了？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSecurityGood",
+    "field": "strDesc",
+    "en": "[us] says I'm sure everything will be fine if we talk about favors.",
+    "zh": "[us]说：“谈谈帮忙的事嘛，肯定出不了什么岔子。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSecurityBad",
+    "field": "strDesc",
+    "en": "[us] says I am scared out of my mind right now, but maybe doing you a favor will protect me?",
+    "zh": "[us]说：“我现在吓得魂都快没了。要是帮你这个忙，你能护着我吗？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSelfRespectGood",
+    "field": "strDesc",
+    "en": "[us] says I'm ready to take on anything, so sure, let's talk favors.",
+    "zh": "[us]说：“我现在什么都接得住。好啊，说说要帮什么忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_DcSelfRespectBad",
+    "field": "strDesc",
+    "en": "[us] says I feel useless, so maybe doing a favor will make me feel better.",
+    "zh": "[us]说：“我觉得自己真没用，帮个忙也许能好受点。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Allow_Drunk",
+    "field": "strDesc",
+    "en": "[us] says et me shteady the room, then I can dishcush favorsh with both of yoush.",
+    "zh": "[us]说：“先、先让我扶稳这屋子，再跟你们俩……聊聊帮、帮忙的事儿。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Enemy",
+    "field": "strDesc",
+    "en": "[us] says ugh, you? No way I'm talking favors with you.",
+    "zh": "[us]说：“啧，又是你？我才不跟你谈什么帮忙的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Friendly",
+    "field": "strDesc",
+    "en": "[us] says friends shouldn't discuss such things.",
+    "zh": "[us]说：“朋友之间就别谈这种事了吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Different",
+    "field": "strDesc",
+    "en": "[us] says we're not the same faction? So no, I'm not talking favors with you.",
+    "zh": "[us]说：“咱俩又不是一个阵营的，帮忙的事免谈。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Dislikes",
+    "field": "strDesc",
+    "en": "[us] says ugh, I don't like your faction. So no, I'm not talking favors with you.",
+    "zh": "[us]说：“啧，我不喜欢你们那一派。帮忙的事免谈。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Likes",
+    "field": "strDesc",
+    "en": "[us] says I like your faction, but we are not talking about favors.",
+    "zh": "[us]说：“你们那一派我倒是喜欢，可帮忙的事就别提了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Faction_Same",
+    "field": "strDesc",
+    "en": "[us] says even though we share a faction, we won't talk favors.",
+    "zh": "[us]说：“就算咱俩是自己人，帮忙的事也免谈。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Criminal",
+    "field": "strDesc",
+    "en": "[us] says I don't do favors for criminals.",
+    "zh": "[us]说：“我不给罪犯帮忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Cooldown",
+    "field": "strDesc",
+    "en": "[us] says I told you I don't want to talk about favors right now.",
+    "zh": "[us]说：“我说过了，现在不想谈什么帮忙的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_PhysioBad",
+    "field": "strDesc",
+    "en": "[us] says I am in terrible shape here, so no, we can't talk about favors!",
+    "zh": "[us]说：“我自己都快撑不住了，哪有心思谈帮忙！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_TraitUs_Blank",
+    "field": "strDesc",
+    "en": "[us] says I have the blank trait, so I will not discuss favors.",
+    "zh": "[us]说：“我有空白特质，所以不想谈帮忙的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_Blank_IgnoreCooldown",
+    "field": "strDesc",
+    "en": "[us] says I do not care about cooldowns, and I will not discuss favors.",
+    "zh": "[us]说：“管它冷不冷却，我就是不想谈。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAchievementGood",
+    "field": "strDesc",
+    "en": "[us] says I've already done so much today, so I'm taking a break.",
+    "zh": "[us]说：“今天已经干得够多了，我要歇会儿。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAchievementBad",
+    "field": "strDesc",
+    "en": "[us] says I've been screwing up everything today, so no, I'd probably only screw your favor up, too.",
+    "zh": "[us]说：“我今天干什么都砸。算了吧，你的事八成也得让我搞砸。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAltruismGood",
+    "field": "strDesc",
+    "en": "[us] says I've been doing favors for everone lately, so I'm done.",
+    "zh": "[us]说：“最近谁的忙我都帮，够了，到此为止。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAltruismBad",
+    "field": "strDesc",
+    "en": "[us] says I haven't been very helpful lately, and can't do any favors.",
+    "zh": "[us]说：“最近我没怎么帮上忙，现在也帮不了你。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAutonomyGood",
+    "field": "strDesc",
+    "en": "[us] says I'm doing whatever I want today, and I have better things to do.",
+    "zh": "[us]说：“我今天爱干什么就干什么。我还有更要紧的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcAutonomyBad",
+    "field": "strDesc",
+    "en": "[us] says people keep telling me what to do, so this stops now. Nope!",
+    "zh": "[us]说：“一个个都来指使我，到此为止。没门！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcContactGood",
+    "field": "strDesc",
+    "en": "[us] says everyone's talking to me today, and I already have too much going on. Sorry.",
+    "zh": "[us]说：“今天人人都来找我说话，我已经忙不过来了。抱歉。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcContactBad",
+    "field": "strDesc",
+    "en": "[us] says nobody wants to just talk with me. It's always favor this. Favor that. So, nope!",
+    "zh": "[us]说：“就没人肯陪我随便聊聊。每回都是帮这个，帮那个。没门！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcEsteemGood",
+    "field": "strDesc",
+    "en": "[us] says people have been so nice to me lately! So I don't need to do favors anymore.",
+    "zh": "[us]说：“最近大家对我可好了！我已经不用再帮谁的忙了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcEsteemBad",
+    "field": "strDesc",
+    "en": "[us] says people have been stepping all over me lately, so I don't feel like talking about favors.",
+    "zh": "[us]说：“最近人人都踩在我头上，我可没心情谈帮忙的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcFamilyGood",
+    "field": "strDesc",
+    "en": "[us] says I know people have my back here, so I don't need to do anyone favors right now.",
+    "zh": "[us]说：“这里有人给我撑腰，我眼下用不着帮谁的忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcFamilyBad",
+    "field": "strDesc",
+    "en": "[us] says nobody here cares about me, so why should I do anyone a favor?",
+    "zh": "[us]说：“这里没人把我当回事，我凭什么帮别人？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcIntimacyGood",
+    "field": "strDesc",
+    "en": "[us] says sorry, I'm too busy daydreaming about my bae.",
+    "zh": "[us]说：“抱歉，光顾着想我家那位了，实在没空。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcIntimacyBad",
+    "field": "strDesc",
+    "en": "[us] says I'm too horny to think about this right now.",
+    "zh": "[us]说：“我现在满脑子都是床上那点事，哪有心思想别的。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcMeaningGood",
+    "field": "strDesc",
+    "en": "[us] says everything's running smoothly, so I don't want to mess that up by doing any favors.",
+    "zh": "[us]说：“好不容易一切顺利，我可不想为了帮谁的忙节外生枝。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcMeaningBad",
+    "field": "strDesc",
+    "en": "[us] says nothing really matters, so why bother?",
+    "zh": "[us]说：“反正什么都没意义，何必费心呢？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcPrivacyGood",
+    "field": "strDesc",
+    "en": "[us] says it has been so long since someone bothered me, and I don't want to change that now.",
+    "zh": "[us]说：“难得这么久没人来烦我，我还想再清静一阵。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcPrivacyBad",
+    "field": "strDesc",
+    "en": "[us] says I wish I could get a moment's peace, so please leave me alone.",
+    "zh": "[us]说：“我就想清静一会儿，拜托，别烦我了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSecurityGood",
+    "field": "strDesc",
+    "en": "[us] says everything is fine. There's no urgency to do any favors right now.",
+    "zh": "[us]说：“一切都好好的，帮忙的事也不急于一时。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSecurityBad",
+    "field": "strDesc",
+    "en": "[us] says I am too scared out of my mind right now to talk about favors.",
+    "zh": "[us]说：“我都快吓疯了，现在没法跟你谈什么帮忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSelfRespectGood",
+    "field": "strDesc",
+    "en": "[us] says I'm too important to talk about favors.",
+    "zh": "[us]说：“我这种身份的人，哪有工夫谈这种事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Intro_Deny_DcSelfRespectBad",
+    "field": "strDesc",
+    "en": "[us] says I doubt my favor is worth anything, so no.",
+    "zh": "[us]说：“我看自己也帮不上什么忙，算了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Avoid",
+    "field": "strDesc",
+    "en": "[us] says wait, there's one more thing!",
+    "zh": "[us]说：“等等，还有件事！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAchievementGood",
+    "field": "strDesc",
+    "en": "[us] says I've already done so much today, so I'm not going to do this favor.",
+    "zh": "[us]说：“我今天已经做得够多了，这个忙就不帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAchievementBad",
+    "field": "strDesc",
+    "en": "[us] says I've been screwing up everything today, so no, I'd won't do your favor.",
+    "zh": "[us]说：“我今天干什么都砸，你这忙我还是不帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAltruismGood",
+    "field": "strDesc",
+    "en": "[us] says I've been doing favors for everone lately, so I won't do another.",
+    "zh": "[us]说：“最近我见谁帮谁，今天一个忙都不想再帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAltruismBad",
+    "field": "strDesc",
+    "en": "[us] says I haven't been very helpful lately, and won't do any more favors.",
+    "zh": "[us]说：“最近我也没怎么帮过人，往后也不打算帮。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAutonomyGood",
+    "field": "strDesc",
+    "en": "[us] says I'm doing whatever I want today, and I have better things to do.",
+    "zh": "[us]说：“我今天爱干什么就干什么。我还有更要紧的事。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcAutonomyBad",
+    "field": "strDesc",
+    "en": "[us] says people keep telling me what to do, so this stops now. Nope!",
+    "zh": "[us]说：“一个个都来指使我，到此为止。没门！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcContactGood",
+    "field": "strDesc",
+    "en": "[us] says everyone's talking to me today, and I already have too much going on. Sorry.",
+    "zh": "[us]说：“今天人人都来找我说话，我已经忙不过来了。抱歉。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcContactBad",
+    "field": "strDesc",
+    "en": "[us] says nobody wants to just talk with me. It's always favor this. Favor that. So, nope!",
+    "zh": "[us]说：“就没人肯陪我随便聊聊。每回都是帮这个，帮那个。没门！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcEsteemGood",
+    "field": "strDesc",
+    "en": "[us] says people have been so nice to me lately! So I don't need to do favors anymore.",
+    "zh": "[us]说：“最近大家对我可好了！我已经不用再帮谁的忙了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcEsteemBad",
+    "field": "strDesc",
+    "en": "[us] says people have been stepping all over me lately, so I don't feel like doing any favors.",
+    "zh": "[us]说：“最近人人都踩在我头上，我可没心情帮谁的忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcFamilyGood",
+    "field": "strDesc",
+    "en": "[us] says I know people have my back here, so I don't need to do anyone favors right now.",
+    "zh": "[us]说：“这里有人给我撑腰，我眼下用不着帮谁的忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcFamilyBad",
+    "field": "strDesc",
+    "en": "[us] says nobody here cares about me, so why should I do anyone a favor? Sorry.",
+    "zh": "[us]说：“这里没人把我当回事，我凭什么帮别人？抱歉。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcIntimacyGood",
+    "field": "strDesc",
+    "en": "[us] says sorry, I'm going to get back to daydreaming about my bae.",
+    "zh": "[us]说：“抱歉，我还是接着想我家那位吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcIntimacyBad",
+    "field": "strDesc",
+    "en": "[us] says I'm too horny to think about this right now.",
+    "zh": "[us]说：“我现在满脑子都是床上那点事，哪有心思想别的。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcMeaningGood",
+    "field": "strDesc",
+    "en": "[us] says everything's running smoothly, so I don't want to mess that up by doing any favors.",
+    "zh": "[us]说：“好不容易一切顺利，我可不想为了帮谁的忙节外生枝。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcMeaningBad",
+    "field": "strDesc",
+    "en": "[us] says nothing really matters, so I'm not going to bother doing any favors.",
+    "zh": "[us]说：“反正什么都没意义，我懒得帮这个忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcPrivacyGood",
+    "field": "strDesc",
+    "en": "[us] says I was enjoying my solitude, so I'm going to get back to \"me time.\"",
+    "zh": "[us]说：“刚才一个人待着挺好，我要接着享受独处时光了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcPrivacyBad",
+    "field": "strDesc",
+    "en": "[us] says I wish I could get a moment's peace, so please leave me alone.",
+    "zh": "[us]说：“我就想清静一会儿，拜托，别烦我了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSecurityGood",
+    "field": "strDesc",
+    "en": "[us] says everything is fine. There's no urgency to do any favors right now.",
+    "zh": "[us]说：“一切都好好的，帮忙的事也不急于一时。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSecurityBad",
+    "field": "strDesc",
+    "en": "[us] says I am too scared out of my mind right now to do any favors.",
+    "zh": "[us]说：“我现在吓得魂都快没了，什么忙也帮不了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSelfRespectGood",
+    "field": "strDesc",
+    "en": "[us] says I'm too important to do any favors.",
+    "zh": "[us]说：“我这种身份的人，可没空帮谁的忙。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Fail_Hard_DcSelfRespectBad",
+    "field": "strDesc",
+    "en": "[us] says I doubt my favor is worth anything, so no.",
+    "zh": "[us]说：“我看自己也帮不上什么忙，算了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism",
+    "field": "strDesc",
+    "en": "[us] says take pity on me, I really need this favor!",
+    "zh": "[us]说：“可怜可怜我吧！我真的很需要你帮这个忙！”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Altruism_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family",
+    "field": "strDesc",
+    "en": "[us] says we all have to look out for each other. Do this favor please?",
+    "zh": "[us]说：“咱们都得互相照应。帮我这个忙，好吗？”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_Family_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy",
+    "field": "strDesc",
+    "en": "[us] says the favor might be dangerous so please don't do it.",
+    "zh": "[us]说：“这事可能有危险，拜托你别去做。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SecurityVAutonomy_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy",
+    "field": "strDesc",
+    "en": "[us] says you need support to do favor.",
+    "zh": "[us]说：“要帮这个忙，你得找人搭把手。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_ContactVPrivacy_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld",
+    "field": "strDesc",
+    "en": "[us] says we share a homeworld.",
+    "zh": "[us]说：“咱俩是同乡。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedHomeworld_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar",
+    "field": "strDesc",
+    "en": "[us] attempts to share their scar against [them]'s scar.",
+    "zh": "[us]想跟[them]比比身上的伤疤。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedScar_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to share their physical beauty with [them].",
+    "zh": "[us]试着在[them]面前展示自己的美貌。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_BeautifulSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer",
+    "field": "strDesc",
+    "en": "[us] attempts to chat about the shared experience of being a Shipbreaker.",
+    "zh": "[us]试着聊起双方当拆船人的共同经历。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCareer_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew",
+    "field": "strDesc",
+    "en": "[us] attempts to talk work with [them]",
+    "zh": "[us]试着和[them]聊聊工作。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_SharedCrew_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to leverage their cruelty over [them].",
+    "zh": "[us]想凭自己的狠劲压住[them]。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_CruelSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to discuss the recent installation job by [them].",
+    "zh": "[us]试着聊起[them]最近做的安装工作。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyInstalledSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to discuss the recent uninstall job by [them].",
+    "zh": "[us]试着聊起[them]最近做的拆卸工作。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyUninstalledSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to speak with [them] about working on a ship part.",
+    "zh": "[us]试着和[them]聊聊处理飞船零件的事。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRepairedSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to speak with [them] about working on a ship part.",
+    "zh": "[us]试着和[them]聊聊处理飞船零件的事。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyRestoredSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to discuss the news that [them] is currently watching.",
+    "zh": "[us]试着聊起[them]正在看的新闻。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyWatchNewsSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf",
+    "field": "strDesc",
+    "en": "[us] remarks upon the object being admired by [them].",
+    "zh": "[us]评论了几句[them]正欣赏的东西。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAdmireSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to discuss the food that [them] just ate.",
+    "zh": "[us]试着聊起[them]刚吃的食物。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyAteSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to discuss the beverage that [them] just drank.",
+    "zh": "[us]试着聊起[them]刚喝的饮料。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_RecentlyDrankSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf",
+    "field": "strDesc",
+    "en": "[us] attempts to leverage their XXX over [them].",
+    "zh": "[us]想用自己的 XXX 影响[them]。"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf_Allow",
+    "field": "strDesc",
+    "en": "[us] says ok, I will do this favor for you.",
+    "zh": "[us]说：“行，这个忙我帮了。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf_Fail_Soft",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor right now, but we can keep talking.",
+    "zh": "[us]说：“这个忙我现在不想帮，不过咱们还可以再聊聊。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Gambit_XXXSelf_Fail_Hard",
+    "field": "strDesc",
+    "en": "[us] says I don't want to do this favor, and this conversation is over.",
+    "zh": "[us]说：“这个忙我不想帮。就说到这儿吧。”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Chitchat_RNG",
+    "field": "strDesc",
+    "en": "[us] says I read this interesting article about people doing favors...",
+    "zh": "[us]说：“我读过一篇谈互助的文章，挺有意思的……”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Chitchat_Social_Item",
+    "field": "strDesc",
+    "en": "[us] says I recall a time I did a favor for someone...",
+    "zh": "[us]说：“我记得有回我帮过一个人……”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Chitchat_Trait",
+    "field": "strDesc",
+    "en": "[us] says as a leader, I find that favors...",
+    "zh": "[us]说：“作为领队，我觉得帮忙这件事……”"
+  },
+  {
+    "file": "interactions/interactions_stk_template.json",
+    "id": "STKTemplate_Exit",
+    "field": "strDesc",
+    "en": "[us] says never mind, I don't want to talk about favors anymore.",
+    "zh": "[us]说：“算了，我不想再谈帮忙的事了。”"
+  }
+]

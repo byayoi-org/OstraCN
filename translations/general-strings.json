@@ -1,0 +1,18 @@
+[
+  {"key":"ADS_PREFIX","en":"Commercial Break:\n","zh":"广告时间：\n"},
+  {"key":"DONE","en":"Done","zh":"完成"},
+  {"key":"LEDGER_PAYOR_CERES_PLOT_INCOME","en":"West Lake Properties, LLC","zh":"西湖地产有限责任公司"},
+  {"key":"MONTH1","en":"January","zh":"一月"},
+  {"key":"MONTH10","en":"October","zh":"十月"},
+  {"key":"MONTH11","en":"November","zh":"十一月"},
+  {"key":"MONTH12","en":"December","zh":"十二月"},
+  {"key":"MONTH2","en":"February","zh":"二月"},
+  {"key":"MONTH3","en":"March","zh":"三月"},
+  {"key":"MONTH5","en":"May","zh":"五月"},
+  {"key":"MONTH6","en":"June","zh":"六月"},
+  {"key":"MONTH7","en":"July","zh":"七月"},
+  {"key":"MONTH8","en":"August","zh":"八月"},
+  {"key":"MONTH9","en":"September","zh":"九月"},
+  {"key":"NEWS_SUFFIX","en":" News:\n","zh":" 新闻：\n"},
+  {"key":"NOT_APPLICABLE","en":"n/a","zh":"不适用"}
+]

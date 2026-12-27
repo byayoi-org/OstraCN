@@ -1,0 +1,4391 @@
+[
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIAutotaskRestore",
+    "field": "strTitle",
+    "en": "Us is restoring AUTOTASK",
+    "zh": "恢复自动任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFirefightEmergency",
+    "field": "strTitle",
+    "en": "AI Checking for fire Emergency",
+    "zh": "AI 检查火灾警情"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveCO2",
+    "field": "strTitle",
+    "en": "Us is AI surviving CO2",
+    "zh": "AI 应对 CO2 超标"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveCO2Emergency",
+    "field": "strTitle",
+    "en": "AI Checking for CO2 Emergency",
+    "zh": "AI 检查 CO2 警情"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveO2",
+    "field": "strTitle",
+    "en": "Us is AI surviving O2",
+    "zh": "AI 应对 O2 不足"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveO2Emergency",
+    "field": "strTitle",
+    "en": "AI Checking for O2 Emergency",
+    "zh": "AI 检查 O2 警情"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIEat",
+    "field": "strTitle",
+    "en": "Us is AI eating food",
+    "zh": "AI 进食"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIDrink",
+    "field": "strTitle",
+    "en": "Us is AI drinking",
+    "zh": "AI 饮水"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIHygiene",
+    "field": "strTitle",
+    "en": "Us is AI hygiene fixing",
+    "zh": "AI 清洁身体"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIUnwearSuit",
+    "field": "strTitle",
+    "en": "Us is AI unwearing their suit",
+    "zh": "AI 脱下宇航服"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrest",
+    "field": "strTitle",
+    "en": "OKLG LEO Begins Arresting Criminal",
+    "zh": "OKLG 警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "OKLG LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "OKLG 警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "OKLG LEO Is Interrupted by Crime",
+    "zh": "OKLG 警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestEnd",
+    "field": "strTitle",
+    "en": "OKLG LEO Done Arresting Criminal",
+    "zh": "OKLG 警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeLEOArrestEndCancel",
+    "field": "strTitle",
+    "en": "Criminal Was Already Arrested",
+    "zh": "嫌犯已被捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeLEOArrestEndCancelContd",
+    "field": "strTitle",
+    "en": "Criminal Was Already Arrested Spoken Line",
+    "zh": "确认嫌犯已被捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOThreat",
+    "field": "strTitle",
+    "en": "OKLG LEO Attacking Criminal",
+    "zh": "OKLG 警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGRechargeBatteriesDo",
+    "field": "strTitle",
+    "en": "Recharges batteries",
+    "zh": "给电池充电"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGReplaceO2BottlesDo",
+    "field": "strTitle",
+    "en": "Replaces O2 bottles",
+    "zh": "更换 O2 气瓶"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFirefightDo",
+    "field": "strTitle",
+    "en": "Extinguish Fire",
+    "zh": "灭火"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetCaptainDo",
+    "field": "strTitle",
+    "en": "Spot Your Captain",
+    "zh": "发现船长"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetEnemyDo",
+    "field": "strTitle",
+    "en": "Spot An Enemy",
+    "zh": "发现仇人"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetFriendDo",
+    "field": "strTitle",
+    "en": "Spot A Friend",
+    "zh": "发现朋友"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetLoverDo",
+    "field": "strTitle",
+    "en": "Spot A Lover",
+    "zh": "发现恋人"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkOKLGBreak",
+    "field": "strTitle",
+    "en": "Exhausted: Taking a Breather",
+    "zh": "精疲力尽，歇口气"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkOKLGBreakSmoke",
+    "field": "strTitle",
+    "en": "Exhausted: Smoke break",
+    "zh": "精疲力尽，抽根烟"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestorePriorityDo",
+    "field": "strTitle",
+    "en": "Conduct Maintainance",
+    "zh": "执行维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllowPriority",
+    "field": "strTitle",
+    "en": "Conducts Maintainance",
+    "zh": "正在维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestorePriority2Do",
+    "field": "strTitle",
+    "en": "Conduct Maintainance",
+    "zh": "执行维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllowPriority2",
+    "field": "strTitle",
+    "en": "Conducts Maintainance",
+    "zh": "正在维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDo",
+    "field": "strTitle",
+    "en": "Conduct Maintainance",
+    "zh": "执行维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllow",
+    "field": "strTitle",
+    "en": "Conducts Maintainance",
+    "zh": "正在维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllowHull",
+    "field": "strTitle",
+    "en": "Conducts Maintainance",
+    "zh": "正在维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoFailNoDamage",
+    "field": "strTitle",
+    "en": "Cannot conduct Maintainance",
+    "zh": "无法维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoFail",
+    "field": "strTitle",
+    "en": "Cannot conduct Maintainance",
+    "zh": "无法维护"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkPatchDo",
+    "field": "strTitle",
+    "en": "Seal Breach",
+    "zh": "封堵破口"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkPatchDoFail",
+    "field": "strTitle",
+    "en": "Cannot conduct Maintainance",
+    "zh": "无法封堵破口"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkFireExtinguishEmerg",
+    "field": "strTitle",
+    "en": "AI Checking for fire Emergency",
+    "zh": "AI 检查火灾警情"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkFireExtinguishDo",
+    "field": "strTitle",
+    "en": "Address Fire",
+    "zh": "处理火情"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkReplaceCanDo",
+    "field": "strTitle",
+    "en": "Address Low Gas",
+    "zh": "处理气体不足"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkReplaceCanDoAllow",
+    "field": "strTitle",
+    "en": "Address Gas Canisters",
+    "zh": "检查气罐"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRepairDo",
+    "field": "strTitle",
+    "en": "Survey Station Disrepair",
+    "zh": "排查空间站失修部位"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRepairDoAllow",
+    "field": "strTitle",
+    "en": "Conducts Repairs",
+    "zh": "正在维修"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRepairDoFail",
+    "field": "strTitle",
+    "en": "Cannot Conduct Repairs",
+    "zh": "无法维修"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestDo",
+    "field": "strTitle",
+    "en": "Take a Breather",
+    "zh": "歇口气"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDead",
+    "field": "strTitle",
+    "en": "Identify Station Fatality",
+    "zh": "确认站内死亡事件"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDo",
+    "field": "strTitle",
+    "en": "Process Station Fatality",
+    "zh": "处理站内遗体"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoEnd",
+    "field": "strTitle",
+    "en": "Done: Process Station Fatality",
+    "zh": "已处理站内遗体"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoEndOffShip",
+    "field": "strTitle",
+    "en": "Cancel: Process Station Fatality",
+    "zh": "取消处理站内遗体"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBody",
+    "field": "strTitle",
+    "en": "Transport",
+    "zh": "运送"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBodyShim",
+    "field": "strTitle",
+    "en": "Transport",
+    "zh": "运送"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBodyAllow",
+    "field": "strTitle",
+    "en": "Transport",
+    "zh": "运送"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBodyEnd",
+    "field": "strTitle",
+    "en": "Transport: Done",
+    "zh": "运送完成"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobbery",
+    "field": "strTitle",
+    "en": "Robber Begins Robbing Player",
+    "zh": "劫匪开始抢劫玩家"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIShipRobbery",
+    "field": "strTitle",
+    "en": "Robber Begins Robbing Player",
+    "zh": "劫匪开始抢劫玩家"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobberyDo",
+    "field": "strTitle",
+    "en": "Opportunist robbing subdued targets",
+    "zh": "趁目标被制服时抢劫"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobberyDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Mugger",
+    "zh": "向劫匪屈服"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGShipAIRobberyEnd",
+    "field": "strTitle",
+    "en": "Robber Robbing Criminal",
+    "zh": "劫匪搜走财物"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobberyEnd",
+    "field": "strTitle",
+    "en": "Robber Robbing Criminal",
+    "zh": "劫匪搜走财物"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGShipAIRobberyFailed",
+    "field": "strTitle",
+    "en": "Robber Giving up",
+    "zh": "劫匪放弃抢劫"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFaction",
+    "field": "strTitle",
+    "en": "AI Going After Faction Enemy",
+    "zh": "AI 追击敌对阵营成员"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFactionInterruptSelf",
+    "field": "strTitle",
+    "en": "AI Is Interrupted by Faction Conflict",
+    "zh": "AI 因阵营冲突中断行动"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICombatBoarding",
+    "field": "strTitle",
+    "en": "Boarding Ship",
+    "zh": "登船"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICombatBoardingEnd",
+    "field": "strTitle",
+    "en": "Done Combat Boarding",
+    "zh": "战斗登船结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeImmuneDone",
+    "field": "strTitle",
+    "en": "Target Immune to Crime Report",
+    "zh": "无法举报该目标"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrest",
+    "field": "strTitle",
+    "en": "CCRE LEO Begins Arresting Criminal",
+    "zh": "CCRE 警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOInterruptSelf",
+    "field": "strTitle",
+    "en": "CCRE LEO Is Interrupted by Crime",
+    "zh": "CCRE 警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestEnd",
+    "field": "strTitle",
+    "en": "CCRE LEO Done Arresting Criminal",
+    "zh": "CCRE 警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOThreat",
+    "field": "strTitle",
+    "en": "CCRE LEO Attacking Criminal",
+    "zh": "CCRE 警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "CCRE LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "CCRE 警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrest",
+    "field": "strTitle",
+    "en": "Venus LEO Begins Arresting Criminal",
+    "zh": "金星警员开始抓捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOInterruptSelf",
+    "field": "strTitle",
+    "en": "Venus LEO Is Interrupted by Crime",
+    "zh": "金星警员因案中断行动"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestDoAllow",
+    "field": "strTitle",
+    "en": "Surrender to Officer",
+    "zh": "向警员投降"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestDoDeny",
+    "field": "strTitle",
+    "en": "Plead Innocence",
+    "zh": "申辩无罪"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeLEOArrestCancelScan",
+    "field": "strTitle",
+    "en": "Scanning for Criminal",
+    "zh": "扫描嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestEnd",
+    "field": "strTitle",
+    "en": "Venus LEO Done Arresting Criminal",
+    "zh": "金星警员已完成抓捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestEndAI",
+    "field": "strTitle",
+    "en": "Getting Arrested",
+    "zh": "正在被捕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestEndPlayer",
+    "field": "strTitle",
+    "en": "Criminal Arrested (Player)",
+    "zh": "嫌犯落网（玩家）"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOThreat",
+    "field": "strTitle",
+    "en": "Venus LEO Attacking Criminal",
+    "zh": "金星警员攻击嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestStolenShip",
+    "field": "strTitle",
+    "en": "Venus LEO Begins Arresting Criminal for Stealing a Ship",
+    "zh": "金星警员开始抓捕盗船嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusArrest",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusArrestAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusArrestDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespass",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassDeny",
+    "field": "strTitle",
+    "en": "Report Crime: Fail",
+    "zh": "报案失败"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassNPCDone",
+    "field": "strTitle",
+    "en": "Cancel Reporting Crime",
+    "zh": "取消报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusThreat",
+    "field": "strTitle",
+    "en": "Report Crime",
+    "zh": "报案"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusThreatAllow",
+    "field": "strTitle",
+    "en": "Report Crime: Succeed",
+    "zh": "报案成功"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusThreatDone",
+    "field": "strTitle",
+    "en": "Done Reporting Crime",
+    "zh": "报案结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobotDroneDecoy",
+    "field": "strTitle",
+    "en": "Investigating Crime",
+    "zh": "调查案件"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobotDroneDecoyDo",
+    "field": "strTitle",
+    "en": "Arresting Criminal",
+    "zh": "正在逮捕嫌犯"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobotDroneDecoyEnd",
+    "field": "strTitle",
+    "en": "Investigating Crime",
+    "zh": "调查案件"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIEndDecoy",
+    "field": "strTitle",
+    "en": "End a pledge due to Decoy Distraction",
+    "zh": "因诱饵干扰而终止任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIEndHack",
+    "field": "strTitle",
+    "en": "End a pledge due to Hacking",
+    "zh": "因黑客入侵而终止任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFreeUpSpace",
+    "field": "strTitle",
+    "en": "Us is AI dropping stack to free up space",
+    "zh": "AI 丢下一摞物品腾出空间"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFreeUpSpaceDone",
+    "field": "strTitle",
+    "en": "Us is AI done freeing up inventory space.",
+    "zh": "AI 已腾出物品栏空间"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIWearSuitAndHelmetFinished",
+    "field": "strTitle",
+    "en": "Us is AI wearing suit and helmet",
+    "zh": "AI 穿戴宇航服和头盔"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIWearSuitTriggered",
+    "field": "strTitle",
+    "en": "Us is AI seeking suit",
+    "zh": "AI 寻找宇航服"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAutoClose",
+    "field": "strTitle",
+    "en": "Us is autoclosing",
+    "zh": "自动关闭"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGBartend",
+    "field": "strTitle",
+    "en": "Us is bartending",
+    "zh": "在酒吧当班"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFlotillaBroker",
+    "field": "strTitle",
+    "en": "Hawking Pawned Wares",
+    "zh": "叫卖典当品"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFlotillaOrganizer",
+    "field": "strTitle",
+    "en": "Tending Plants",
+    "zh": "照料植物"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGPatrolCommand",
+    "field": "strTitle",
+    "en": "Us is Ordered to Patrol the Ship",
+    "zh": "奉命在船上巡逻"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGPatrolCommandFinish",
+    "field": "strTitle",
+    "en": "Us is finished patrolling",
+    "zh": "巡逻结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGDisembarkCommand",
+    "field": "strTitle",
+    "en": "Us is Ordered to Disembark Current Ship",
+    "zh": "奉命离开当前船只"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGDisembarkCommandFinish",
+    "field": "strTitle",
+    "en": "Us is finished disembarking",
+    "zh": "已离船"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGDisembarkFinishNextUndock",
+    "field": "strTitle",
+    "en": "Us is finished disembarking, and will undock",
+    "zh": "已离船，准备脱离对接"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEmbarkCommand",
+    "field": "strTitle",
+    "en": "Us is Ordered to Return to Ship",
+    "zh": "奉命返回船上"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEmbarkCommandFinish",
+    "field": "strTitle",
+    "en": "Us is finished embarking",
+    "zh": "登船完毕"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEquipHelmetFinished",
+    "field": "strTitle",
+    "en": "Us is finished equipping helmet",
+    "zh": "已戴好头盔"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEquipSuitFinished",
+    "field": "strTitle",
+    "en": "Us is finished equipping suit",
+    "zh": "已穿好宇航服"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFollowCommand",
+    "field": "strTitle",
+    "en": "Us is Ordered to Follow Them",
+    "zh": "奉命跟随对方"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFollowCommandFinish",
+    "field": "strTitle",
+    "en": "Us is finished following Them",
+    "zh": "跟随结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGPoliceShakedownFinish",
+    "field": "strTitle",
+    "en": "Us is finished shakedown",
+    "zh": "盘查结束"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTable",
+    "field": "strTitle",
+    "en": "Us is standing at a table",
+    "zh": "站在桌旁"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminal",
+    "field": "strTitle",
+    "en": "Us is standing at a terminal",
+    "zh": "站在终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalBingham",
+    "field": "strTitle",
+    "en": "Us is standing at a Bingham terminal",
+    "zh": "站在宾厄姆终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalPolaris",
+    "field": "strTitle",
+    "en": "Us is standing at a Polaris terminal",
+    "zh": "站在北极星终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalRenbao",
+    "field": "strTitle",
+    "en": "Us is standing at a Renbao terminal",
+    "zh": "站在仁宝终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalGEC",
+    "field": "strTitle",
+    "en": "Us is standing at a GEC terminal",
+    "zh": "站在 GEC 终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalClothes",
+    "field": "strTitle",
+    "en": "Us is standing at a Clothes terminal",
+    "zh": "站在服装终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalShoes",
+    "field": "strTitle",
+    "en": "Us is standing at a Shoes terminal",
+    "zh": "站在鞋类终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalCollectiveElectric",
+    "field": "strTitle",
+    "en": "Us is standing at a CollectiveElectric terminal",
+    "zh": "站在联合电气终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalMiura",
+    "field": "strTitle",
+    "en": "Us is standing at a Miura terminal",
+    "zh": "站在三浦终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalRakow",
+    "field": "strTitle",
+    "en": "Us is standing at a Rakow terminal",
+    "zh": "站在拉科夫终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalKang",
+    "field": "strTitle",
+    "en": "Us is standing at a Kang terminal",
+    "zh": "站在康氏终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalSulaiman",
+    "field": "strTitle",
+    "en": "Us is standing at a Sulaiman terminal",
+    "zh": "站在苏莱曼终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalWeber",
+    "field": "strTitle",
+    "en": "Us is standing at a Weber terminal",
+    "zh": "站在韦伯终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalHorang",
+    "field": "strTitle",
+    "en": "Us is standing at a Horang terminal",
+    "zh": "站在霍朗终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalHalvorson",
+    "field": "strTitle",
+    "en": "Us is standing at a Halvorson terminal",
+    "zh": "站在霍尔沃森终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalBlackWing",
+    "field": "strTitle",
+    "en": "Us is standing at a BlackWing terminal",
+    "zh": "站在黑翼终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalFutureFoods",
+    "field": "strTitle",
+    "en": "Us is standing at a FutureFoods terminal",
+    "zh": "站在未来食品终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalGott",
+    "field": "strTitle",
+    "en": "Us is standing at a Gott terminal",
+    "zh": "站在戈特终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandKiosk",
+    "field": "strTitle",
+    "en": "Us is standing at a kiosk",
+    "zh": "站在自助终端前"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGTransit",
+    "field": "strTitle",
+    "en": "NPC Access Transit",
+    "zh": "NPC 使用交通系统"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGUseNav",
+    "field": "strTitle",
+    "en": "Using Nav Station",
+    "zh": "使用导航台"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGUseNavAllow",
+    "field": "strTitle",
+    "en": "Processing Undocking Request",
+    "zh": "处理脱离对接申请"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGUseNavEnd",
+    "field": "strTitle",
+    "en": "Finished Undocking Request",
+    "zh": "已处理脱离对接申请"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAutotaskRestoreAdd",
+    "field": "strTitle",
+    "en": "Adds AI autotask restore pledge to us",
+    "zh": "添加恢复自动任务的指令"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeCCRELEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds CCRE LEO Arrest pledge to us",
+    "zh": "接到 CCRE 警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeCCRELEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds CCRE LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到 CCRE 警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeCCRELEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds CCRE LEO Threat pledge to us",
+    "zh": "接到 CCRE 警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeVenusLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds Venus LEO Arrest pledge to us",
+    "zh": "接到金星警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeVenusLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds Venus LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到金星警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeVenusLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds Venus LEO Threat pledge to us",
+    "zh": "接到金星警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeOKLGLEOArrestAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG LEO Arrest pledge to us",
+    "zh": "接到 OKLG 警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeOKLGLEOArrestStolenShipAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG LEO Arrest pledge to us because the player stole a ship.",
+    "zh": "因玩家盗船接到 OKLG 警方的逮捕任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeOKLGLEOThreatAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG LEO Threat pledge to us",
+    "zh": "接到 OKLG 警方的武力处置任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetCaptainAdd",
+    "field": "strTitle",
+    "en": "Adds Greet Captain pledge to us",
+    "zh": "添加向船长问候的任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetEnemyAdd",
+    "field": "strTitle",
+    "en": "Adds Greet Enemy pledge to us",
+    "zh": "添加向仇人打招呼的任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetFriendAdd",
+    "field": "strTitle",
+    "en": "Adds Greet Friend pledge to us",
+    "zh": "添加向朋友打招呼的任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetLoverAdd",
+    "field": "strTitle",
+    "en": "Adds Greet Lover pledge to us",
+    "zh": "添加向恋人打招呼的任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIRobotDroneDecoyStartAdd",
+    "field": "strTitle",
+    "en": "Adds Robot Drone Decoy Start pledge to us",
+    "zh": "添加调查无人机诱饵的任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAIFactionFightAdd",
+    "field": "strTitle",
+    "en": "Adds faction fight pledge to us",
+    "zh": "添加阵营战斗任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkFireExtinguishAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Fire Extinguish pledge to us",
+    "zh": "添加 OKLG 维修工灭火任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGPatchAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Patch pledge to us",
+    "zh": "添加 OKLG 维修工堵漏任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkRepairAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Repair pledge to us",
+    "zh": "添加 OKLG 维修工修理任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkReplaceCanAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: ReplaceCan pledge to us",
+    "zh": "添加 OKLG 维修工更换气罐任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkRestAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Rest pledge to us",
+    "zh": "添加 OKLG 维修工休息任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGRestorePriorityAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Restore pledge to us",
+    "zh": "添加 OKLG 维修工翻新任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGRestorePriority2Add",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Restore pledge to us",
+    "zh": "添加 OKLG 维修工翻新任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGRestoreAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: Restore pledge to us",
+    "zh": "添加 OKLG 维修工翻新任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkRetrieveDeadAdd",
+    "field": "strTitle",
+    "en": "Adds OKLG Maintenance Tech Work: RetrieveDead pledge to us",
+    "zh": "添加 OKLG 维修工收殓遗体任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIReplyAdd",
+    "field": "strTitle",
+    "en": "Adds reply pledge to us",
+    "zh": "添加回复任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIRobberyOpportunity",
+    "field": "strTitle",
+    "en": "Adds derelict pirate robbery pledge to us",
+    "zh": "添加废船海盗抢劫任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIShipRobbery",
+    "field": "strTitle",
+    "en": "Adds pirate ship pilot robbery pledge to us",
+    "zh": "添加海盗船驾驶员抢劫任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAISurviveCO2Add",
+    "field": "strTitle",
+    "en": "Adds AI CO2 survival pledge to us",
+    "zh": "添加 AI 应对 CO2 超标任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAISurviveO2Add",
+    "field": "strTitle",
+    "en": "Adds AI O2 survival pledge to us",
+    "zh": "添加 AI 应对 O2 不足任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPPatrolAdd",
+    "field": "strTitle",
+    "en": "Adds patrol pledge to us",
+    "zh": "添加巡逻任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPBartendAdd",
+    "field": "strTitle",
+    "en": "Adds bartending pledge to us",
+    "zh": "添加酒吧当班任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPFlotillaBrokerAdd",
+    "field": "strTitle",
+    "en": "Adds flotilla broker pledge to us",
+    "zh": "添加船队经纪人任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPFlotillaOrganizerAdd",
+    "field": "strTitle",
+    "en": "Adds flotilla organizer pledge to us",
+    "zh": "添加船队组织者任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIEatFoodAdd",
+    "field": "strTitle",
+    "en": "Adds AI eat food pledge to us",
+    "zh": "添加 AI 进食任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIDrinkAdd",
+    "field": "strTitle",
+    "en": "Adds AI drink pledge to us",
+    "zh": "添加 AI 饮水任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIFirefightAdd",
+    "field": "strTitle",
+    "en": "Adds AI firefight pledge to us",
+    "zh": "添加 AI 灭火任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIRechargeAdd",
+    "field": "strTitle",
+    "en": "Adds AI recharge pledge to us",
+    "zh": "添加 AI 充电任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIReplaceO2BottleAdd",
+    "field": "strTitle",
+    "en": "Adds AI replace O2 bottles to us",
+    "zh": "添加 AI 更换 O2 气瓶任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIHygieneAdd",
+    "field": "strTitle",
+    "en": "Adds AI hygiene pledge to us",
+    "zh": "添加 AI 清洁任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIStandUp",
+    "field": "strTitle",
+    "en": "Adds AI stand up pledge to us",
+    "zh": "添加 AI 起身任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIUnwearSuitAdd",
+    "field": "strTitle",
+    "en": "Adds AI uwnear suit pledge to us",
+    "zh": "添加 AI 脱下宇航服任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPPoliceShakedownAdd",
+    "field": "strTitle",
+    "en": "Adds police shakedown pledge to us",
+    "zh": "添加警方盘查任务"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictWound",
+    "field": "strTitle",
+    "en": "Adds wounds to us",
+    "zh": "受到伤害"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictWound2",
+    "field": "strTitle",
+    "en": "Adds wounds to us",
+    "zh": "受到伤害"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictWound3",
+    "field": "strTitle",
+    "en": "Adds wounds to us",
+    "zh": "受到伤害"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictDead",
+    "field": "strTitle",
+    "en": "Adds death to us",
+    "zh": "死亡"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTableAdd",
+    "field": "strTitle",
+    "en": "Adds stand table pledge to us",
+    "zh": "安排到桌旁站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal pledge to us",
+    "zh": "安排到终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalBinghamAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Bingham pledge to us",
+    "zh": "安排到宾厄姆终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalPolarisAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Polaris pledge to us",
+    "zh": "安排到北极星终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalRenbaoAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Renbao pledge to us",
+    "zh": "安排到仁宝终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalGECAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal GEC pledge to us",
+    "zh": "安排到 GEC 终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalClothesAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Clothes pledge to us",
+    "zh": "安排到服装终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalShoesAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Shoes pledge to us",
+    "zh": "安排到鞋类终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalCollectiveElectricAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal CollectiveElectric pledge to us",
+    "zh": "安排到联合电气终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalRakowAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Rakow pledge to us",
+    "zh": "安排到拉科夫终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalKangAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Kang pledge to us",
+    "zh": "安排到康氏终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalSulaimanAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Sulaiman pledge to us",
+    "zh": "安排到苏莱曼终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalWeberAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Weber pledge to us",
+    "zh": "安排到韦伯终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalHorangAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Horang pledge to us",
+    "zh": "安排到霍朗终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalHalvorsonAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Halvorson pledge to us",
+    "zh": "安排到霍尔沃森终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalBlackWingAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal BlackWing pledge to us",
+    "zh": "安排到黑翼终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalFutureFoodsAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal FutureFoods pledge to us",
+    "zh": "安排到未来食品终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalGottAdd",
+    "field": "strTitle",
+    "en": "Adds stand terminal Gott pledge to us",
+    "zh": "安排到戈特终端前站定"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "NPCAssignFundsCareer",
+    "field": "strTitle",
+    "en": "Adds starting career funds to us",
+    "zh": "发放职业初始资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "NPCAssignFundsStrata",
+    "field": "strTitle",
+    "en": "Adds starting strata funds to us",
+    "zh": "发放阶层初始资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsBasic",
+    "field": "strTitle",
+    "en": "Adds basic funds to them.",
+    "zh": "发放基本资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsStrataPR",
+    "field": "strTitle",
+    "en": "Adds perm res funds to them.",
+    "zh": "发放永久居民资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsStrataCit",
+    "field": "strTitle",
+    "en": "Adds citizen funds to them.",
+    "zh": "发放公民资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsCareerLEO",
+    "field": "strTitle",
+    "en": "Adds LEO funds to them.",
+    "zh": "发放执法人员资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsCareerMgr",
+    "field": "strTitle",
+    "en": "Adds Manager funds to them.",
+    "zh": "发放经理资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsCareerInfluencer",
+    "field": "strTitle",
+    "en": "Adds Influencer funds to them.",
+    "zh": "发放网红资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsCareerTechnician",
+    "field": "strTitle",
+    "en": "Adds Technician funds to them.",
+    "zh": "发放技术员资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsCareerBartender",
+    "field": "strTitle",
+    "en": "Adds Bartender funds to them.",
+    "zh": "发放酒保资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAssignFundsCareerScientist",
+    "field": "strTitle",
+    "en": "Adds Scientist funds to them.",
+    "zh": "发放科学家资金"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIAutotaskRestore",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] autotask.",
+    "zh": "[us]检查[us-pos]自动任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFirefightEmergency",
+    "field": "strDesc",
+    "en": "[us] [checks] for fire emergency.",
+    "zh": "[us]检查是否发生火灾。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveCO2",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] CO2 levels.",
+    "zh": "[us]检查[us-pos] CO2 水平。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveCO2Emergency",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] CO2 levels for emergency.",
+    "zh": "[us]检查[us-pos] CO2 水平是否已达到危险值。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveO2",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] O2 levels.",
+    "zh": "[us]检查[us-pos] O2 水平。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAISurviveO2Emergency",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] O2 levels for emergency.",
+    "zh": "[us]检查[us-pos] O2 水平是否已达到危险值。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIEat",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] fed levels.",
+    "zh": "[us]检查[us-pos]饱腹程度。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIDrink",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] hydration levels.",
+    "zh": "[us]检查[us-pos]水分状况。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIHygiene",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] hygiene.",
+    "zh": "[us]检查[us-pos]卫生状况。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIUnwearSuit",
+    "field": "strDesc",
+    "en": "[us] [checks] [us-pos] suit situation.",
+    "zh": "[us]检查[us-pos]宇航服状况。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] says, looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!,\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeLEOArrestEndCancel",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = selected character before continuing.",
+    "zh": "继续前检查行动者是否为当前选中的角色。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeLEOArrestEndCancelContd",
+    "field": "strDesc",
+    "en": "\"No outstanding warrants found,\" [us] [says]. \"Go about your business.\"",
+    "zh": "“查不到有效通缉令。”[us]说，“你忙你的去吧。”"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeOKLGLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGRechargeBatteriesDo",
+    "field": "strDesc",
+    "en": "Recharges batteries",
+    "zh": "给电池充电"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGReplaceO2BottlesDo",
+    "field": "strDesc",
+    "en": "Replaces O2 bottles",
+    "zh": "更换 O2 气瓶"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFirefightDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to extinguish [them].",
+    "zh": "[us]决定扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetCaptainDo",
+    "field": "strDesc",
+    "en": "[us] decides to salute their captain, [them].",
+    "zh": "[us]决定向船长[them]敬礼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetEnemyDo",
+    "field": "strDesc",
+    "en": "[us] decides to greet [them].",
+    "zh": "[us]决定向[them]打招呼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetFriendDo",
+    "field": "strDesc",
+    "en": "[us] eagerly decides to greet [them].",
+    "zh": "[us]迫不及待地想向[them]打招呼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIGreetLoverDo",
+    "field": "strDesc",
+    "en": "[us] eagerly decides to greet [them].",
+    "zh": "[us]迫不及待地想向[them]打招呼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkOKLGBreak",
+    "field": "strDesc",
+    "en": "[us] [grumbles] about endless maintenance work.",
+    "zh": "[us]抱怨维护工作没完没了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkOKLGBreakSmoke",
+    "field": "strDesc",
+    "en": "[us] [enjoys] a smoke break. Viceroy's orders.",
+    "zh": "[us]美美地歇下来抽了根烟。总督牌说该歇了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestorePriorityDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to clean and maintain [them].",
+    "zh": "[us]决定清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllowPriority",
+    "field": "strDesc",
+    "en": "[us] [begins] to actually clean and maintain [them].",
+    "zh": "[us]动手清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestorePriority2Do",
+    "field": "strDesc",
+    "en": "[us] [decides] to clean and maintain [them].",
+    "zh": "[us]决定清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllowPriority2",
+    "field": "strDesc",
+    "en": "[us] [begins] to actually clean and maintain [them].",
+    "zh": "[us]动手清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to clean and maintain [them].",
+    "zh": "[us]决定清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllow",
+    "field": "strDesc",
+    "en": "[us] [begins] to actually clean and maintain [them].",
+    "zh": "[us]动手清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoAllowHull",
+    "field": "strDesc",
+    "en": "[us] [begins] to actually clean and maintain [them].",
+    "zh": "[us]动手清洁和保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoFailNoDamage",
+    "field": "strDesc",
+    "en": "[them] [has] no more damage for [us] to maintain at this time.",
+    "zh": "[them]目前没有需要[us]继续处理的损伤。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestoreDoFail",
+    "field": "strDesc",
+    "en": "[us] cannot maintain [them] at this time.",
+    "zh": "[us]目前无法保养[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkPatchDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to patch [them].",
+    "zh": "[us]决定修补[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkPatchDoFail",
+    "field": "strDesc",
+    "en": "[us] cannot patch [them] at this time.",
+    "zh": "[us]目前无法修补[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkFireExtinguishEmerg",
+    "field": "strDesc",
+    "en": "[us] [checks] for fire emergency.",
+    "zh": "[us]检查是否发生火灾。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkFireExtinguishDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to address [them].",
+    "zh": "[us]决定处理[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkReplaceCanDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to address low gas levels in [them].",
+    "zh": "[us]决定解决[them]气体不足的问题。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkReplaceCanDoAllow",
+    "field": "strDesc",
+    "en": "[us] [plans] how to address gas levels in [them].",
+    "zh": "[us]在考虑如何调节[them]的气体含量。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRepairDo",
+    "field": "strDesc",
+    "en": "[us] [decides] to repair [them].",
+    "zh": "[us]决定修理[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRepairDoAllow",
+    "field": "strDesc",
+    "en": "[us] [plans] how to repair [them].",
+    "zh": "[us]在考虑如何修理[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRepairDoFail",
+    "field": "strDesc",
+    "en": "[us] cannot repair [them] at this time.",
+    "zh": "[us]目前无法修理[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRestDo",
+    "field": "strDesc",
+    "en": "[us] [is] too tired to work at the moment.",
+    "zh": "[us]现在太累了，干不了活。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDead",
+    "field": "strDesc",
+    "en": "[us] [learns] of a fatality needing processing.",
+    "zh": "[us]得知有一起死亡事件需要处理。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDo",
+    "field": "strDesc",
+    "en": "[us] [prepares] to retrieve [them].",
+    "zh": "[us]准备去接回[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoEnd",
+    "field": "strDesc",
+    "en": "[us] [finishes] picking up [them].",
+    "zh": "[us]已接回[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoEndOffShip",
+    "field": "strDesc",
+    "en": "[us] [abandons] picking up [them].",
+    "zh": "[us]放弃了接回[them]的打算。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBody",
+    "field": "strDesc",
+    "en": "[us] [prepares] to transport [3rd] via [them].",
+    "zh": "[us]准备通过[them]运送[3rd]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBodyShim",
+    "field": "strDesc",
+    "en": "[us] [transports] [them] to [3rd].",
+    "zh": "[us]将[them]送到[3rd]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBodyAllow",
+    "field": "strDesc",
+    "en": "[us] [transports] [3rd] to [them].",
+    "zh": "[us]将[3rd]送到[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIMaintenanceTechWorkRetrieveDeadDoDeliverBodyEnd",
+    "field": "strDesc",
+    "en": "[us] finished transporting the corpse.",
+    "zh": "[us]运完了遗体。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobbery",
+    "field": "strDesc",
+    "en": "\"Well, well, well. What do we have here,\" [us] [says], looking at [them].",
+    "zh": "“哟，瞧瞧，这儿有什么好东西？”[us]看着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIShipRobbery",
+    "field": "strDesc",
+    "en": "\"Well, well, well. Look who I found,\" [us] [says], looking at [them].",
+    "zh": "“哟，瞧瞧，让我逮着谁了？”[us]看着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobberyDo",
+    "field": "strDesc",
+    "en": "\"Cough up the good stuff,\" [us] [menaces]. \"Now!\"",
+    "zh": "“把值钱的东西交出来。”[us]威胁道，“马上！”"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobberyDoAllow",
+    "field": "strDesc",
+    "en": "[us] [submits] to being mugged by [them].",
+    "zh": "[us]没有抵抗，任由[them]抢劫。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGShipAIRobberyEnd",
+    "field": "strDesc",
+    "en": "\"I'll be having what's mine,\" [us] [says].",
+    "zh": "“该归我的，我就拿走了。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobberyEnd",
+    "field": "strDesc",
+    "en": "\"I'll be having what's mine,\" [us] [says].",
+    "zh": "“该归我的，我就拿走了。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGShipAIRobberyFailed",
+    "field": "strDesc",
+    "en": "\"Alright, alright, you win,\" [us] [says].",
+    "zh": "“行了行了，算你赢。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFaction",
+    "field": "strDesc",
+    "en": "\"Hey, it's that scum! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个败类！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFactionInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICombatBoarding",
+    "field": "strDesc",
+    "en": "Searching for enemies on docked ship.",
+    "zh": "正在已对接的船上搜寻敌人。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICombatBoardingEnd",
+    "field": "strDesc",
+    "en": "\"Contact!\" [us] [says].",
+    "zh": "“发现敌情！”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeOKLGThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeImmuneDone",
+    "field": "strDesc",
+    "en": "[them] [is] immune to crime reports.",
+    "zh": "[them]不会受到报案的影响。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeCCRELEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREArrest",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCRETrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeCCREThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrest",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them].",
+    "zh": "“发现嫌犯。”[us]望着[them]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOInterruptSelf",
+    "field": "strDesc",
+    "en": "Interrupt them.",
+    "zh": "打断对方的行动。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [goes] along peacefully with [them].",
+    "zh": "[us]没有反抗，跟着[them]走了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestDoDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-subj] [has] the wrong person.",
+    "zh": "[us]告诉[them]，[them-subj]抓错人了。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeLEOArrestCancelScan",
+    "field": "strDesc",
+    "en": "\"Scanning area,\" [us] [says].",
+    "zh": "“正在扫描周边区域。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestEnd",
+    "field": "strDesc",
+    "en": "\"Another win for the law,\" [us] [says].",
+    "zh": "“法律又赢了一回。”[us]说。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestEndAI",
+    "field": "strDesc",
+    "en": "Shim interaction to test us = AI character before continuing.",
+    "zh": "继续前检查行动者是否为 AI 角色。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestEndPlayer",
+    "field": "strDesc",
+    "en": "LEO finishes subduing Player threat.",
+    "zh": "警员已制服玩家，解除了威胁。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOThreat",
+    "field": "strDesc",
+    "en": "\"Hey, it's that criminal! Get 'em!\" [us-shouts] [us], pointing towards [them].",
+    "zh": "“嘿，就是那个罪犯！抓住那家伙！”[us]指着[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAICrimeVenusLEOArrestStolenShip",
+    "field": "strDesc",
+    "en": "\"You've been reported as flying a stolen ship,\" [us] [says], looking at [them].\"We're bringing you in.\"",
+    "zh": "“有人举报你驾驶被盗飞船。”[us]看着[them]说，“跟我们走一趟。”"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusArrest",
+    "field": "strDesc",
+    "en": "[us] says \"Not on Venus\" then [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“在金星可不行”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusArrestAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusArrestDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespass",
+    "field": "strDesc",
+    "en": "[us] [says] \"Get out of here,\" then speaks into [us-pos] PDA, looking at [them].",
+    "zh": "[us]说了声“快滚”，随后望着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to report a crime on [them].",
+    "zh": "[us]没能举报[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusTrespassNPCDone",
+    "field": "strDesc",
+    "en": "[us] [is] no longer going to report crime.",
+    "zh": "[us]打消了报案的念头。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusThreat",
+    "field": "strDesc",
+    "en": "[us] [speaks] into [us-pos] PDA, looking at [them].",
+    "zh": "[us]看着[them]，对着[us-pos] PDA 说话。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusThreatAllow",
+    "field": "strDesc",
+    "en": "[us] successfully [reports] a crime on [them].",
+    "zh": "[us]成功举报了[them]的违法行为。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIReportCrimeVenusThreatDone",
+    "field": "strDesc",
+    "en": "[us] [is] done reporting crime.",
+    "zh": "[us]报完了案。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobotDroneDecoy",
+    "field": "strDesc",
+    "en": "\"Suspect spotted,\" [us] [says], looking at [them]. \"Anomalies detected.\"",
+    "zh": "“发现嫌犯。”[us]看着[them]说，“检测到异常。”"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobotDroneDecoyDo",
+    "field": "strDesc",
+    "en": "\"Stop right there! You're under arrest!,\" [us] [shouts] at [them].",
+    "zh": "“站住！你被捕了！”[us]冲[them]大喊。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIRobotDroneDecoyEnd",
+    "field": "strDesc",
+    "en": "\"Anomalies no longer detected,\" [us] [says], looking at [them] with moderate disappointment.",
+    "zh": "“已检测不到异常。”[us]看着[them]，语气中透着几分失望。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIEndDecoy",
+    "field": "strDesc",
+    "en": "[us] [removes] a pledge due to Decoy Distraction",
+    "zh": "[us]被诱饵引开，终止了一项任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIEndHack",
+    "field": "strDesc",
+    "en": "[us] [removes] a pledge due to a hacking intrusion",
+    "zh": "[us]因黑客入侵终止了一项任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFreeUpSpace",
+    "field": "strDesc",
+    "en": "[us] [is] going to drop [them].",
+    "zh": "[us]打算放下[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIFreeUpSpaceDone",
+    "field": "strDesc",
+    "en": "[us] [checks] if AI is done freeing up inventory space.",
+    "zh": "[us]检查 AI 是否已腾出物品栏空间。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIWearSuitAndHelmetFinished",
+    "field": "strDesc",
+    "en": "[us] [checks] if AI is done wearing suit and helmet.",
+    "zh": "[us]检查 AI 是否已穿戴好宇航服和头盔。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAIWearSuitTriggered",
+    "field": "strDesc",
+    "en": "[us] [is] seeking a suit and helmet.",
+    "zh": "[us]正在寻找宇航服和头盔。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGAutoClose",
+    "field": "strDesc",
+    "en": "[us] auto closes.",
+    "zh": "[us]自动关闭。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGBartend",
+    "field": "strDesc",
+    "en": "[us] [tends] the bar.",
+    "zh": "[us]在酒吧当班。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFlotillaBroker",
+    "field": "strDesc",
+    "en": "[us] [hawks] pawned wares.",
+    "zh": "[us]正在叫卖典当品。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFlotillaOrganizer",
+    "field": "strDesc",
+    "en": "[us] [tends] plants.",
+    "zh": "[us]正在照料植物。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGPatrolCommand",
+    "field": "strDesc",
+    "en": "[us] [is] patrolling.",
+    "zh": "[us]正在巡逻。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGPatrolCommandFinish",
+    "field": "strDesc",
+    "en": "[us] [is] finished patrolling.",
+    "zh": "[us]已结束巡逻。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGDisembarkCommand",
+    "field": "strDesc",
+    "en": "[us] [is] disembarking.",
+    "zh": "[us]正在离船。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGDisembarkCommandFinish",
+    "field": "strDesc",
+    "en": "[us] [is] finished disembarking.",
+    "zh": "[us]已离船。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGDisembarkFinishNextUndock",
+    "field": "strDesc",
+    "en": "[us] [is] finished disembarking, and will undock.",
+    "zh": "[us]已离船，准备脱离对接。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEmbarkCommand",
+    "field": "strDesc",
+    "en": "[us] [is] returning to ship.",
+    "zh": "[us]正在返回船上。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEmbarkCommandFinish",
+    "field": "strDesc",
+    "en": "[us] [is] finished embarking.",
+    "zh": "[us]已登船。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEquipHelmetFinished",
+    "field": "strDesc",
+    "en": "[us] [is] finished equipping helmet.",
+    "zh": "[us]已戴好头盔。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGEquipSuitFinished",
+    "field": "strDesc",
+    "en": "[us] [is] finished equipping suit.",
+    "zh": "[us]已穿好宇航服。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFollowCommand",
+    "field": "strDesc",
+    "en": "[us] [follows] [them].",
+    "zh": "[us]跟着[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGFollowCommandFinish",
+    "field": "strDesc",
+    "en": "[us] [is] finished following [them].",
+    "zh": "[us]不再跟随[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGPoliceShakedownFinish",
+    "field": "strDesc",
+    "en": "[us] [is] finished shakedown.",
+    "zh": "[us]已结束盘查。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTable",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a table.",
+    "zh": "[us]站在桌旁。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminal",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalBingham",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalPolaris",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalRenbao",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalGEC",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalClothes",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalShoes",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalCollectiveElectric",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalMiura",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalRakow",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalKang",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalSulaiman",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalWeber",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalHorang",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalHalvorson",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalBlackWing",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalFutureFoods",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandTerminalGott",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a terminal.",
+    "zh": "[us]站在终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGStandKiosk",
+    "field": "strDesc",
+    "en": "[us] [is] standing at a kiosk.",
+    "zh": "[us]站在自助终端前。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGTransit",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]正在使用[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGUseNav",
+    "field": "strDesc",
+    "en": "[us] [sits] down at [them-pos] control panel.",
+    "zh": "[us]在[them-pos]控制面板前坐下。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGUseNavAllow",
+    "field": "strDesc",
+    "en": "[us] [is] being used by [them].",
+    "zh": "[us]正由[them]使用。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PLGUseNavEnd",
+    "field": "strDesc",
+    "en": "[us] [is] done using [them].",
+    "zh": "[us]已用完[them]。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAutotaskRestoreAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI autotask restore pledge.",
+    "zh": "[us]接到恢复自动任务的指令。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeCCRELEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] CCRE LEO Arrest pledge.",
+    "zh": "[us]接到了 CCRE 警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeCCRELEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] CCRE LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了 CCRE 警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeCCRELEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] CCRE LEO Threat pledge.",
+    "zh": "[us]接到了 CCRE 警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeVenusLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] Venus LEO Arrest pledge.",
+    "zh": "[us]接到了金星警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeVenusLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] Venus LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了金星警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeVenusLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] Venus LEO Threat pledge.",
+    "zh": "[us]接到了金星警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeOKLGLEOArrestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG LEO Arrest pledge.",
+    "zh": "[us]接到了 OKLG 警方的逮捕任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeOKLGLEOArrestStolenShipAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG LEO Arrest for Stolen Ship pledge.",
+    "zh": "[us]接到了 OKLG 警方追捕盗船嫌犯的任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAICrimeOKLGLEOThreatAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG LEO Threat pledge.",
+    "zh": "[us]接到了 OKLG 警方的武力处置任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetCaptainAdd",
+    "field": "strDesc",
+    "en": "[us] gains Greet Captain pledge.",
+    "zh": "[us]打算问候船长。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetEnemyAdd",
+    "field": "strDesc",
+    "en": "[us] gains Greet Enemy pledge.",
+    "zh": "[us]打算向仇人打招呼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetFriendAdd",
+    "field": "strDesc",
+    "en": "[us] gains Greet Friend pledge.",
+    "zh": "[us]打算向朋友打招呼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIGreetLoverAdd",
+    "field": "strDesc",
+    "en": "[us] gains Greet Lover pledge.",
+    "zh": "[us]打算向恋人打招呼。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIRobotDroneDecoyStartAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] Robot Drone Decoy Start pledge.",
+    "zh": "[us]开始调查无人机诱饵。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIAIFactionFightAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] faction fight pledge.",
+    "zh": "[us]决定加入阵营战斗。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkFireExtinguishAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Fire Extinguish pledge.",
+    "zh": "[us]接到了 OKLG 维修班的灭火任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGPatchAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Patch pledge.",
+    "zh": "[us]接到了 OKLG 维修班的堵漏任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkRepairAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Repair pledge.",
+    "zh": "[us]接到了 OKLG 维修班的修理任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkReplaceCanAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: ReplaceCan pledge.",
+    "zh": "[us]接到了 OKLG 维修班的气罐更换任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkRestAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Rest pledge.",
+    "zh": "[us]获准在 OKLG 的维修工作间歇休息。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGRestorePriorityAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Restore pledge.",
+    "zh": "[us]接到了 OKLG 维修班的翻新任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGRestorePriority2Add",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Restore pledge.",
+    "zh": "[us]接到了 OKLG 维修班的翻新任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkOKLGRestoreAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: Restore pledge.",
+    "zh": "[us]接到了 OKLG 维修班的翻新任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIMaintenanceTechWorkRetrieveDeadAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] OKLG Maintenance Tech Work: RetrieveDead pledge.",
+    "zh": "[us]接到了 OKLG 维修班的遗体收殓任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIReplyAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] reply pledge.",
+    "zh": "[us]打算回复。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIRobberyOpportunity",
+    "field": "strDesc",
+    "en": "[us] [gains] robbery pledge.",
+    "zh": "[us]打算实施抢劫。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIShipRobbery",
+    "field": "strDesc",
+    "en": "[us] [gains] ship robbery pledge.",
+    "zh": "[us]打算抢劫飞船。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAISurviveCO2Add",
+    "field": "strDesc",
+    "en": "[us] [gains] AI CO2 survival pledge.",
+    "zh": "[us]开始应对 CO2 超标的险情。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAISurviveO2Add",
+    "field": "strDesc",
+    "en": "[us] [gains] AI O2 survival pledge.",
+    "zh": "[us]开始应对 O2 不足的险情。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPPatrolAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] patrol pledge.",
+    "zh": "[us]接到了巡逻任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPBartendAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] bartending pledge.",
+    "zh": "[us]接到了酒吧当班的任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPFlotillaBrokerAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] flotilla broker pledge.",
+    "zh": "[us]接手了船队经纪人的工作。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPFlotillaOrganizerAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] flotilla organizer pledge.",
+    "zh": "[us]接手了组织船队的工作。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIEatFoodAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI eat food pledge.",
+    "zh": "[us]打算吃点东西。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIDrinkAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI drink pledge.",
+    "zh": "[us]打算喝点水。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIFirefightAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI firefight pledge.",
+    "zh": "[us]准备灭火。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIRechargeAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI recharge pledge.",
+    "zh": "[us]准备给电池充电。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIReplaceO2BottleAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI replace O2 bottles pledge.",
+    "zh": "[us]准备更换 O2 气瓶。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIHygieneAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI hygiene pledge.",
+    "zh": "[us]准备清洁身体。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIStandUp",
+    "field": "strDesc",
+    "en": "[us] [gains] AI stand pledge.",
+    "zh": "[us]打算站起来。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPAIUnwearSuitAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] AI unwearsuit pledge.",
+    "zh": "[us]打算脱下宇航服。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPPoliceShakedownAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] police shakedown pledge.",
+    "zh": "[us]接到了警方盘查任务。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictWound",
+    "field": "strDesc",
+    "en": "[us] [gains] serious wounds.",
+    "zh": "[us]身受重伤。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictWound2",
+    "field": "strDesc",
+    "en": "[us] [gains] wounds.",
+    "zh": "[us]受了伤。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictWound3",
+    "field": "strDesc",
+    "en": "[us] [gains] wounds.",
+    "zh": "[us]受了伤。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPDerelictDead",
+    "field": "strDesc",
+    "en": "[us] [gains] imminent death.",
+    "zh": "[us]命悬一线。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTableAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand table pledge.",
+    "zh": "[us]打算到桌旁站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalBinghamAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalPolarisAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalRenbaoAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalGECAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalClothesAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalShoesAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalCollectiveElectricAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalRakowAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalKangAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalSulaimanAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalWeberAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalHorangAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalHalvorsonAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalBlackWingAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalFutureFoodsAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "PSPStandTerminalGottAdd",
+    "field": "strDesc",
+    "en": "[us] [gains] stand terminal pledge.",
+    "zh": "[us]打算到终端前站定。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "NPCAssignFundsCareer",
+    "field": "strDesc",
+    "en": "[us] [gains] funds.",
+    "zh": "[us]收到了一笔钱。"
+  },
+  {
+    "file": "interactions/interactions_pledges.json",
+    "id": "NPCAssignFundsStrata",
+    "field": "strDesc",
+    "en": "[us] [gains] funds.",
+    "zh": "[us]收到了一笔钱。"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIAutotaskRestore",
+    "field": "strNameFriendly",
+    "en": "Autotask restore",
+    "zh": "恢复自动任务"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIEquipHelmet",
+    "field": "strNameFriendly",
+    "en": "Equip helmet",
+    "zh": "戴上头盔"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIEquipSpaceSuitAndHelmet",
+    "field": "strNameFriendly",
+    "en": "Equip suit and helmet",
+    "zh": "穿戴宇航服和头盔"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIEquipSuit",
+    "field": "strNameFriendly",
+    "en": "Equip suit",
+    "zh": "穿上宇航服"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AISurviveCO2",
+    "field": "strNameFriendly",
+    "en": "Survive CO2",
+    "zh": "应对 CO2 超标"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AISurviveO2",
+    "field": "strNameFriendly",
+    "en": "Survive O2",
+    "zh": "应对 O2 不足"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICombat",
+    "field": "strNameFriendly",
+    "en": "Combat",
+    "zh": "战斗"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIStandUp",
+    "field": "strNameFriendly",
+    "en": "Stand up",
+    "zh": "起身"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICombatJoin",
+    "field": "strNameFriendly",
+    "en": "Combat join",
+    "zh": "加入战斗"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIFirefight",
+    "field": "strNameFriendly",
+    "en": "Firefight",
+    "zh": "灭火"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIRechargeBatteries",
+    "field": "strNameFriendly",
+    "en": "Recharge batteries",
+    "zh": "给电池充电"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReplaceO2Bottles",
+    "field": "strNameFriendly",
+    "en": "Replace O2 Bottles",
+    "zh": "更换 O2 气瓶"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkFireExtinguish",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech extinguish",
+    "zh": "维修工灭火"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIRobotDroneDecoyDo",
+    "field": "strNameFriendly",
+    "en": "Drone decoy",
+    "zh": "无人机诱饵"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICombatBoarding",
+    "field": "strNameFriendly",
+    "en": "Combat Boarding",
+    "zh": "战斗登船"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestOKLGLEODo",
+    "field": "strNameFriendly",
+    "en": "Arrest",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeAttackOKLGLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestCCRELEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestVenusLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeAttackCCRELEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeAttackVenusLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIRobberyStart",
+    "field": "strNameFriendly",
+    "en": "Rob",
+    "zh": "抢劫"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIRobberyDo",
+    "field": "strNameFriendly",
+    "en": "Rob",
+    "zh": "抢劫"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIShipRobberyStart",
+    "field": "strNameFriendly",
+    "en": "Rob",
+    "zh": "抢劫"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIShipRobberyDo",
+    "field": "strNameFriendly",
+    "en": "Rob",
+    "zh": "抢劫"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkOKLGPatch",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech patch",
+    "zh": "维修工堵漏"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIGreetCaptainStart",
+    "field": "strNameFriendly",
+    "en": "Greet Captain",
+    "zh": "问候船长"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIGreetEnemyStart",
+    "field": "strNameFriendly",
+    "en": "Greet Enemy",
+    "zh": "向仇人打招呼"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIGreetFriendStart",
+    "field": "strNameFriendly",
+    "en": "Greet Friend",
+    "zh": "向朋友打招呼"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIGreetLoverStart",
+    "field": "strNameFriendly",
+    "en": "Greet Lover",
+    "zh": "向恋人打招呼"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIFreeUpSpace",
+    "field": "strNameFriendly",
+    "en": "Free up space",
+    "zh": "腾出空间"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIEat",
+    "field": "strNameFriendly",
+    "en": "Eat",
+    "zh": "进食"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIDrink",
+    "field": "strNameFriendly",
+    "en": "Drink",
+    "zh": "饮水"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestOKLGLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestOKLGLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestCCRELEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestCCRELEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestVenusLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AICrimeArrestVenusLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIRobotDroneDecoyStart",
+    "field": "strNameFriendly",
+    "en": "Drone decoy",
+    "zh": "无人机诱饵"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkRetrieveDead",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech retrieve",
+    "zh": "维修工取回遗体"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkRetrieveDeadDo",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech retrieve",
+    "zh": "维修工取回遗体"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkRetrieveDeadDeliver",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech deliver",
+    "zh": "维修工运送遗体"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeCCREArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeCCREThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeOKLGArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeOKLGThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeVenusArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeVenusThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReportCrimeVenusTrespass",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIFactionFight",
+    "field": "strNameFriendly",
+    "en": "Faction fight",
+    "zh": "阵营战斗"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIReply",
+    "field": "strNameFriendly",
+    "en": "Reply",
+    "zh": "回复"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "DisembarkCommand",
+    "field": "strNameFriendly",
+    "en": "Disembark",
+    "zh": "离船"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "DisembarkAndUndock",
+    "field": "strNameFriendly",
+    "en": "Disembark and undock",
+    "zh": "离船并脱离对接"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "UndockStart",
+    "field": "strNameFriendly",
+    "en": "Undock",
+    "zh": "脱离对接"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkRepair",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech repair",
+    "zh": "维修工修理"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkReplaceCan",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech replace",
+    "zh": "维修工更换气罐"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkRest",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech rest",
+    "zh": "维修工休息"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkOKLGRestorePriority",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech restore",
+    "zh": "维修工翻新"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AutoClose",
+    "field": "strNameFriendly",
+    "en": "Close",
+    "zh": "关闭"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "EmbarkCommand",
+    "field": "strNameFriendly",
+    "en": "Embark",
+    "zh": "登船"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "FollowCommand",
+    "field": "strNameFriendly",
+    "en": "Follow",
+    "zh": "跟随"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "PoliceShakedown",
+    "field": "strNameFriendly",
+    "en": "Shakedown",
+    "zh": "盘查"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTable",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminal",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandKiosk",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalBingham",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalRenbao",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalGEC",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalClothes",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalShoes",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalCollectiveElectric",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalRakow",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalKang",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalSulaiman",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalWeber",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalHorang",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalHalvorson",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalBlackWing",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalFutureFoods",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "StandTerminalGott",
+    "field": "strNameFriendly",
+    "en": "Stand",
+    "zh": "站定"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIUnwearSuit",
+    "field": "strNameFriendly",
+    "en": "Remove Suit",
+    "zh": "脱下宇航服"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIHygiene",
+    "field": "strNameFriendly",
+    "en": "Hygiene",
+    "zh": "清洁身体"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "Patrol",
+    "field": "strNameFriendly",
+    "en": "Patrol",
+    "zh": "巡逻"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkOKLGRestorePriority2",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech restore",
+    "zh": "维修工翻新"
+  },
+  {
+    "file": "pledges/pledges.json",
+    "id": "AIMaintenanceTechWorkOKLGRestore",
+    "field": "strNameFriendly",
+    "en": "MaintenanceTech restore",
+    "zh": "维修工翻新"
+  },
+  {
+    "file": "pledges/pledges_crime_BCER.json",
+    "id": "AICrimeArrestGalConLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_BCER.json",
+    "id": "AICrimeAttackGalConLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_BCER.json",
+    "id": "AICrimeArrestGalConLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_BCER.json",
+    "id": "AICrimeArrestGalConLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_BCER.json",
+    "id": "AIReportCrimeGalConArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_BCER.json",
+    "id": "AIReportCrimeGalConThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_EJDR.json",
+    "id": "AICrimeArrestEJDRLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_EJDR.json",
+    "id": "AICrimeAttackEJDRLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_EJDR.json",
+    "id": "AICrimeArrestEJDRLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_EJDR.json",
+    "id": "AICrimeArrestEJDRLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_EJDR.json",
+    "id": "AIReportCrimeEJDRArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_EJDR.json",
+    "id": "AIReportCrimeEJDRThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_HQCH.json",
+    "id": "AICrimeArrestHQCHLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_HQCH.json",
+    "id": "AICrimeAttackHQCHLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_HQCH.json",
+    "id": "AICrimeArrestHQCHLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_HQCH.json",
+    "id": "AICrimeArrestHQCHLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_HQCH.json",
+    "id": "AIReportCrimeHQCHArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_HQCH.json",
+    "id": "AIReportCrimeHQCHThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_JATL.json",
+    "id": "AICrimeArrestJATLLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_JATL.json",
+    "id": "AICrimeAttackJATLLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_JATL.json",
+    "id": "AICrimeArrestJATLLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_JATL.json",
+    "id": "AICrimeArrestJATLLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_JATL.json",
+    "id": "AIReportCrimeJATLArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_JATL.json",
+    "id": "AIReportCrimeJATLThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_JFTS.json",
+    "id": "AICrimeArrestJFTSLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_JFTS.json",
+    "id": "AICrimeAttackJFTSLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_JFTS.json",
+    "id": "AICrimeArrestJFTSLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_JFTS.json",
+    "id": "AICrimeArrestJFTSLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_JFTS.json",
+    "id": "AIReportCrimeJFTSArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_JFTS.json",
+    "id": "AIReportCrimeJFTSThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MHNG.json",
+    "id": "AICrimeArrestMHNGLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_MHNG.json",
+    "id": "AICrimeAttackMHNGLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_MHNG.json",
+    "id": "AICrimeArrestMHNGLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MHNG.json",
+    "id": "AICrimeArrestMHNGLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MHNG.json",
+    "id": "AIReportCrimeMHNGArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MHNG.json",
+    "id": "AIReportCrimeMHNGThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MSUZ.json",
+    "id": "AICrimeArrestMSUZLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_MSUZ.json",
+    "id": "AICrimeAttackMSUZLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_MSUZ.json",
+    "id": "AICrimeArrestMSUZLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MSUZ.json",
+    "id": "AICrimeArrestMSUZLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MSUZ.json",
+    "id": "AIReportCrimeMSUZArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MSUZ.json",
+    "id": "AIReportCrimeMSUZThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MTRS.json",
+    "id": "AICrimeArrestMTRSLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_MTRS.json",
+    "id": "AICrimeAttackMTRSLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_MTRS.json",
+    "id": "AICrimeArrestMTRSLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MTRS.json",
+    "id": "AICrimeArrestMTRSLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MTRS.json",
+    "id": "AIReportCrimeMTRSArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MTRS.json",
+    "id": "AIReportCrimeMTRSThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MVOL.json",
+    "id": "AICrimeArrestMVOLLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_MVOL.json",
+    "id": "AICrimeAttackMVOLLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_MVOL.json",
+    "id": "AICrimeArrestMVOLLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MVOL.json",
+    "id": "AICrimeArrestMVOLLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_MVOL.json",
+    "id": "AIReportCrimeMVOLArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_MVOL.json",
+    "id": "AIReportCrimeMVOLThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_SVIR.json",
+    "id": "AICrimeArrestSVIRLEODo",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "逮捕"
+  },
+  {
+    "file": "pledges/pledges_crime_SVIR.json",
+    "id": "AICrimeAttackSVIRLEO",
+    "field": "strNameFriendly",
+    "en": "Attack",
+    "zh": "攻击"
+  },
+  {
+    "file": "pledges/pledges_crime_SVIR.json",
+    "id": "AICrimeArrestSVIRLEOStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_SVIR.json",
+    "id": "AICrimeArrestSVIRLEOStolenShipStart",
+    "field": "strNameFriendly",
+    "en": "Crime arrest",
+    "zh": "抓捕嫌犯"
+  },
+  {
+    "file": "pledges/pledges_crime_SVIR.json",
+    "id": "AIReportCrimeSVIRArrest",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  },
+  {
+    "file": "pledges/pledges_crime_SVIR.json",
+    "id": "AIReportCrimeSVIRThreat",
+    "field": "strNameFriendly",
+    "en": "Report crime",
+    "zh": "报案"
+  }
+]

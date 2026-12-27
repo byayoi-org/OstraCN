@@ -1,0 +1,149 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMVOL",
+    "field": "strTitle",
+    "en": "Voltaire, Deimos",
+    "zh": "火卫二，伏尔泰"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMVOL",
+    "field": "strDesc",
+    "en": "Welcome to Voltaire! Home to Brave New World Corporation's famous Voltaire University and high-tech research facility par excellence.\n\nVoltaire hosts the System's best biomedical labs, and is always seeking science materials (and test subjects) to fuel its production of ever new marvels of modern technology.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "zh": "欢迎来到伏尔泰！刚劲新世界公司赫赫有名的伏尔泰大学就坐落在这里，还有一座首屈一指的高科技研究中心。\n\n伏尔泰拥有全太阳系最好的生物医学实验室。为了让现代科技的奇迹一个接一个地诞生，这里常年征集科研材料（还有实验对象）。\n\n也许再过些时日，访客除了使用港口、做做买卖，还能获准参与更多活动。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockSVIR",
+    "field": "strTitle",
+    "en": "Virginia, Titan",
+    "zh": "土卫六，弗吉尼亚市"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockSVIR",
+    "field": "strDesc",
+    "en": "Welcome to Virginia! The capital and crowning jewel of American space expansion efforts, forever shining in Saturn's breath-taking orbit.\n\nVirginia thrives on military tech and the most sophisticated and vast shipbuilding operation extant in the System after the ablation cascade severed Old Earth. The population here is ambitious, clamoring, and uneasy.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "zh": "欢迎来到弗吉尼亚市！这座首府是美国向太空扩张的皇冠明珠，在壮丽的土星轨道上熠熠生辉。\n\n自从太空碎片连环碰撞切断了与旧地球的联系，弗吉尼亚市便坐拥全太阳系现存规模最大、技术最精湛的造船产业。造船业和军工科技让这里繁荣兴盛。城里人野心勃勃，吵吵嚷嚷，又总有几分惴惴不安。\n\n也许再过些时日，访客除了使用港口、做做买卖，还能获准参与更多活动。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVCBR",
+    "field": "strTitle",
+    "en": "Cloudbreak Aerostat, Venus",
+    "zh": "金星，破云浮空城"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVCBR",
+    "field": "strDesc",
+    "en": "Welcome to Cloudbreak aerostat! The smallest Venusian aerostat, the active science station Cloudbreak is rather unremarkable compared with its neighbors.\n\nCloudbreak's population is minimal, and most residents are studious sorts, collaborating to research and develop new sensor technology while studying Venus' atmosphere, climate, and surface.\n\nIt's still Venus, so there are plenty of influencers, documentarists, and drama-mongers waiting for Cloudbreak to have its day. One such possibility is brewing factionalism pitting Cloudbreak and Encantado against the more powerful Newcal.\n\nCloudbreak welcomes any aerostat construction tech you're willing to sell.",
+    "zh": "欢迎来到破云浮空城！在金星的几座浮空城中，破云城最小。这座仍在运转的科研站和邻居们一比，实在不怎么起眼。\n\n城里人很少，大多是埋头做学问的。他们一边研究金星的大气、气候和地表，一边合力开发新型传感器技术。\n\n不过这里毕竟是金星。网红、纪录片导演，还有唯恐天下不乱的好事之徒，都等着破云城出风头的那一天。正在酝酿的派系之争或许就是个机会，破云城和恩坎塔多正联起手来，对抗势力更强的新加州。\n\n只要你愿意卖，破云城乐意收购任何浮空城建造技术。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVENC",
+    "field": "strTitle",
+    "en": "Encantado Aerostat, Venus",
+    "zh": "金星，恩坎塔多浮空城"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVENC",
+    "field": "strDesc",
+    "en": "Animated conversation and raucous laughter greets you as you step into the Encantado Aerostat, the System's central Brazilian hub. Music seems to emanate from all corners. Complex Samba percussions compete with smooth Bossa Nova melodies, occasionally interrupted by the high reverb of a Tropacalia guitar line. The Spacers here lean and lounge, each appearing perfectly content to be standing exactly where they are.\n\nDespite the fact that the aerostat floats just a few hours journey away from NewCal, Encantado has a life and culture all its own. The social scene here revolves around the Grande Prêmio do Encantado, a high stakes RCS racing league with circuits open to amateurs and professionals alike. The sport's lucrative gambling scene attracts all sorts: mobsters, rich corpos, corrupt LEOs, even infamous faces associated with the Briar Rose pirate syndicate.\n\nThe fascinating blend of strong personalities, along with proximity to NewCal readership, has created a robust tabloid journalism industry. Every day new stories are beamed across the system, yellow journalism with scandalous headlines featuring scorned lovers, fiery crashes, and nefarious race fixing schemes. The tabloid's recent obsession has been the disappearance of Camellia Middlemist, a beautiful lounge singer locked in a whirlwind romance with Rex Korin, a three time Grande Prêmio champion.\n\nMost here watch the races from the Sol Vermhelo Lounge, a smoky Bossa Nova bar with wraparound windows overlooking the Grande Prêmio finish line. The lounge includes a racing kiosk where inspired (or sufficiently inebriated) spacers can sign up to try their luck in the amateur leagues. At the stage nearby, an array of stunning talent deliver enchanting vocal performances best enjoyed with a Cachaca and Lime in hand.",
+    "zh": "刚踏进恩坎塔多浮空城，热烈的交谈和放肆的笑声就扑面而来。这里是全太阳系巴西人最重要的聚居地。四面八方都飘来音乐，繁复的桑巴鼓点和流畅的波萨诺瓦旋律争奇斗艳，偶尔插进一段混响十足的热带主义吉他。太空人们或倚或卧，一个个都觉得脚下这块地方再惬意不过了。\n\n恩坎塔多与新加州相隔不过几个小时的航程，生活和文化却自成一派。这里的社交生活全围着恩坎塔多大奖赛打转。这项赌注高昂的姿控推进器竞速联赛，赛道向业余和职业选手一同开放。赛场外的赌局油水丰厚，黑帮分子、腰缠万贯的公司高管、贪赃枉法的警员纷至沓来，甚至还有几个臭名昭著的面孔，传闻与“荆棘玫瑰”海盗集团有染。\n\n这么多风云人物齐聚一堂，旁边又有新加州的大批读者，小报生意自然红火。每天都有新消息传遍太阳系，耸人听闻的头条里尽是遭人抛弃的情人、烈火中的撞船惨剧和操纵比赛的阴谋。最近，小报紧追着美貌驻唱歌手卡梅莉亚·米德尔米斯特失踪一事不放。她失踪前，正和三届大奖赛冠军雷克斯·科林爱得轰轰烈烈。\n\n这里大多数人都去索尔·韦尔梅略酒廊看比赛。这家烟雾缭绕的波萨诺瓦酒吧有一圈全景窗，大奖赛终点线尽收眼底。酒廊里还设有竞速终端，太空人兴致一来（或是酒喝得够多），就能报名参加业余联赛，试试身手。旁边的舞台上，才华横溢的歌手轮番献唱。此时手里要是再有一杯加了青柠的卡莎萨甘蔗酒，那就再好不过了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVORB",
+    "field": "strTitle",
+    "en": "Venus Orbital Station",
+    "zh": "金星轨道空间站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockVORB",
+    "field": "strDesc",
+    "en": "Welcome to the Venus Orbital Station! While certainly less culturally and economically significant than the Venusian aerostat colonies, VORB thrives as a trade and refueling hub for spacefaring vessels incapable of either entering Venus' thick and volatile atmosphere, or exiting Venus' gravity well.",
+    "zh": "欢迎来到金星轨道空间站！论文化和经济影响力，VORB 确实比不上金星的浮空殖民地。不过，有的飞船进不了金星浓厚多变的大气层，有的进得去却挣不脱金星的引力井。靠着这些往来的飞船，这里成了繁忙的贸易和燃料补给枢纽。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstInstallDerelict",
+    "field": "strTitle",
+    "en": "First Install On a Derelict",
+    "zh": "第一次在废船上安装设备"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstInstallDerelict",
+    "field": "strDesc",
+    "en": "During long shifts spent eviscerating half-dead ships in the Boneyard, you often wondered what it would feel like to do the opposite. Why wrench out the beating heart from a wounded ship when you could just nurse it back to health instead?\n\nThe question returns to you as you look around this derelict, now through the eyes of a self-employed spacer. The prospect of finding an answer has you feeling like an uncaged animal. The sound of your breathing repeats in your helmet and grows more eager with every exhalation.\n\nYou set to work and your tools resound through the hull all around you. During idle moments it's hard not to consider the consequences of installing and uninstalling parts you don't own. Sure, you're in a junkyard. But it's Ayotimiwa's junkyard. And while they might turn a blind eye to the salvage trade when it suits them, they will bring the hammer down as soon as it doesn't.\n\nThat goes double if you happen to make a derelict fly. The standard blocks on a Nav Station are onerous, but far from prohibitive. And clever engineering can take you a long way.\n\nBut as soon as trash becomes treasure, you can be certain corporation security won't be far behind. And, if you're not careful, possibly a few years in the brig.\n\nOf course, one upside to Ayo being fueled by blood and profit is that they'll sell anything to anyone for the right price. The Ship Broker Kiosk in the OKLG Commercial district keeps a record of every hunk of junk out here. Including this one. So that's where you'd go if you decided to purchase her proper.\n\nEither way, stealing or buying, it won't be cheap. But freedom never is.",
+    "zh": "以前在废船场，你一班接一班地给那些半死不活的船开膛破肚，常常琢磨，反过来干会是什么滋味？一艘船受了伤，何必把它还在跳动的心脏硬扯出来？留着它，慢慢把船养好，多好。\n\n如今你是个单干的太空人。环顾这艘废船，那个问题又浮上心头。一想到就要知道答案了，你兴奋得像头刚放出笼子的野兽。呼吸声在头盔里来回激荡，一声比一声急切。\n\n你动起手来，工具敲击船壳的声音从四面八方传来。偶尔停下来喘口气，就难免想到，在不属于你的零件上拆拆装装，会有什么后果。没错，这儿是个废船场。可这是阿尤提米瓦的废船场。打捞这门生意合他们心意时，他们大可以睁一只眼闭一只眼。一旦不合心意，下手可就狠了。\n\n要是你真把一艘废船弄得飞起来，那就更麻烦了。导航台上的标准锁定措施虽然难缠，倒也没到让人束手无策的地步。工程上的一点巧思，足够让你飞出老远。\n\n不过，破烂一变成宝贝，公司的安保人员准会紧随而至。稍有不慎，你可能还得蹲上几年监牢。\n\n当然，阿尤提米瓦靠鲜血和利润运转，也有个好处。只要出得起价，他们什么都卖，卖给谁都行。OKLG 商业区的飞船经纪终端记录着这里的每一堆破铜烂铁，包括你脚下这艘。要是想名正言顺地买下它，就去那里。\n\n偷也好，买也好，代价都不小。可自由什么时候便宜过？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfo",
+    "field": "strTitle",
+    "en": "Info: Start Race!",
+    "zh": "指南：开始比赛！"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfo",
+    "field": "strDesc",
+    "en": "[us] views info on [them].",
+    "zh": "[us]在[them]上查看信息。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfo",
+    "field": "strTooltip",
+    "en": "Displays information about registering for and viewing racing leagues",
+    "zh": "查看竞速联赛的报名与观赛说明。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfoAllow",
+    "field": "strTitle",
+    "en": "Info: Start Race!",
+    "zh": "指南：开始比赛！"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfoAllow",
+    "field": "strDesc",
+    "en": "This kiosk allows you to join leagues and view standings and results of most recent races.\n\nRacers complete each race in a league individually and in order. Times are compared for league standings.\n\n<b>To start a race:</b>\n\n1. First join a league from the racing kiosk (paying the entry fee). Races proceed in order for that league. Your available options depend on your demonstrated ability.\n\n2. While in a league, use your Comms options from your Nav Station to hail the race's kiosk station (e.g. VENC) and select \"RACING\".\n\n3. Select either \"Start practice\" or \"Start race\" from the Comms option to begin the league's next race. Practice as much as you like, but each race occurs only once per league. The timer does not begin immediately.\n\n4. Fly to the racing waypoints. Pass the Start gate to start your time.\n\n5. Fly between paired gate markers (i.e. 1A and 1B) to progress in the race. Usually gates must be passed in numeric order, but some tracks differ.\n\nEarn points by completing races, and racers with the highest points in a league earn prize money.",
+    "zh": "你可以在这台终端加入联赛，查看排名和最近的比赛结果。\n\n联赛中，选手各自按顺序完成每场比赛。联赛名次取决于选手的用时。\n\n<b>如何开始比赛</b>\n\n1. 先在竞速终端缴纳报名费，加入联赛。联赛的各场比赛按顺序进行。你能参加哪些联赛，取决于之前展现出的实力。\n\n2. 加入联赛后，在导航台的通信菜单中呼叫竞速终端所在的空间站（例如 VENC），选择“竞速”。\n\n3. 在通信选项中选择“开始练习”或“开始比赛”，进入联赛的下一场赛事。练习次数不限，但同一联赛中的每场正式比赛只能跑一次。计时不会立刻开始。\n\n4. 飞向赛道航点。穿过起点门时才开始计时。\n\n5. 从一对门标（例如 1A 和 1B）之间飞过，依次推进赛程。通常要按编号顺序过门，部分赛道另有规则。\n\n完赛即可获得积分，联赛中积分最高的选手将赢得奖金。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfoTypesAllow",
+    "field": "strTitle",
+    "en": "Info: Track Types",
+    "zh": "指南：赛道类型"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "GUIRacingKioskInfoTypesAllow",
+    "field": "strDesc",
+    "en": "<b>PointToPoint</b>\nA rally track. Go from the Start gate, pass through gates in order and end at the last gate.\n\n<b>Circuit</b>\nA full-circuit lap track. Go from the Start gate, through gates in order and end at the start gate (possibly with more than 1 lap)\n\n<b>Orientation</b>\nA freestyle navigation track. Go from the Start gate through all the gates in any order you wish and end by passing through the start gate.",
+    "zh": "<b>点到点赛</b>\n拉力赛道。从起点门出发，依次穿过各道门，最后一道门就是终点。\n\n<b>环形赛</b>\n完整的环形赛道。从起点门出发，依次穿过各道门，最后回到起点门（可能需要飞完不止 1 圈）。\n\n<b>定向赛</b>\n自由导航赛道。从起点门出发，自选顺序穿过所有门，再次穿过起点门即可完赛。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstReturnOKLG",
+    "field": "strTitle",
+    "en": "Return to K-Leg",
+    "zh": "重返 K-Leg"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstReturnOKLG",
+    "field": "strDesc",
+    "en": "As comfortable as it feels to return to the station after scouring the cold boneyard for parts, in the world of semi-legal salvage, finding parts is only half the battle. The rest is selling it.\n\nStation centers are connected by rail, a single car shuttle system that is constantly in a state of disrepair. With a working knowledge of the station and an appetite for risk, you might even find a way to make a living on this rock.\n\nThe OKLG economy is a strange beast. There's the corporate sponsored salvage trade, run through the scrap and license kiosks. With the right license you can rent time out in the boneyard and pick parts without being bothered by the AyoSec goons.\n\nThe black market is another matter. Industrious scavengers know that if you want a premium price for a rare piece, then you're going to have to find a reliable fence. But it won't be easy gaining their trust.\n\nLastly, the GigNexus shops out jobs to just about anyone. The work ranges from menial station jobs to high-risk boarding operations. In every case, the faster you work, the more money you'll find.",
+    "zh": "在冰冷的废船场里搜刮了一趟零件，回到空间站真让人舒坦。可在打捞这门游走于法律边缘的生意里，找到零件只算成了一半。另一半是把它们卖掉。\n\n空间站的各处枢纽靠轨道相连，来回摆渡的单节车厢常年失修。摸清站里的门道，再有点冒险的胆量，你兴许真能在这块石头上混口饭吃。\n\nOKLG 的经济自有一套古怪的规矩。公司支持的打捞生意，走的是废料终端和许可证终端。只要有合适的回收许可证，就能租下一段废船场作业时间，安心拆零件，不用担心阿尤提米瓦安保那帮打手来找麻烦。\n\n黑市又是另一回事。精明的拾荒者都知道，稀罕货要卖上好价钱，就得找个靠得住的黑市掮客。想赢得他们的信任可不容易。\n\n最后，还有几乎什么人都肯雇的零工中心。从站里打杂到冒险登船，各种活儿应有尽有。不管接哪一种，干得越快，赚得越多。"
+  }
+]

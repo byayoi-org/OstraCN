@@ -1,0 +1,716 @@
+[
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall01",
+    "field": "strDesc",
+    "en": "[us] [has] an ablative radiation liner in new condition.",
+    "zh": "[us]的烧蚀式防辐射内衬是全新的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall02",
+    "field": "strDesc",
+    "en": "[us] [has] an ablative radiation liner in good condition.",
+    "zh": "[us]的烧蚀式防辐射内衬状况良好。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall03",
+    "field": "strDesc",
+    "en": "[us] [has] an ablative radiation liner that needs replacing soon.",
+    "zh": "[us]的烧蚀式防辐射内衬即将需要更换。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall04",
+    "field": "strDesc",
+    "en": "[us] [has] an ablative radiation liner in dangerously weak condition.",
+    "zh": "[us]的烧蚀式防辐射内衬已薄到危险的程度。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcABLWall05",
+    "field": "strDesc",
+    "en": "[us] [has] an ablative radiation liner that is completely depleted.",
+    "zh": "[us]的烧蚀式防辐射内衬已完全耗尽。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem01",
+    "field": "strDesc",
+    "en": "[us] [is] empty of dry chemical agent.",
+    "zh": "[us]的干粉灭火剂已用完。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem02",
+    "field": "strDesc",
+    "en": "[us] [is] nearly empty of dry chemical agent.",
+    "zh": "[us]的干粉灭火剂即将用完。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem03",
+    "field": "strDesc",
+    "en": "[us] [is] partially-full of dry chemical agent.",
+    "zh": "[us]的干粉灭火剂还剩一部分。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFireChem04",
+    "field": "strDesc",
+    "en": "[us] [is] full of dry chemical agent.",
+    "zh": "[us]的干粉灭火剂已装满。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressure01",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure that is effectively a vacuum.",
+    "zh": "[us]内的气压几乎为零，接近真空。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressure02",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure that can cause critical hypoxia.",
+    "zh": "[us]内的气压低到足以导致严重缺氧。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressure03",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure that is safe for humans.",
+    "zh": "[us]内的气压处于人体安全范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureEmpty",
+    "field": "strDesc",
+    "en": "[us] [has] low air pressure.",
+    "zh": "[us]内的气压很低。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureNearEmpty",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure near vacuum.",
+    "zh": "[us]内的气压接近真空。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureHalf",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure below half of its material capacity.",
+    "zh": "[us]内的气压低于材料承压上限的一半。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureNominal",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure within nominal range of its material capacity.",
+    "zh": "[us]内的气压处于材料的额定承压范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureFull",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure near the top range of its material capacity.",
+    "zh": "[us]内的气压接近材料的承压上限。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPressureOverCap",
+    "field": "strDesc",
+    "en": "[us] [has] air pressure exceeding its material capacity.",
+    "zh": "[us]内的气压超出了材料的承压上限。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCH4",
+    "field": "strDesc",
+    "en": "[us] [has] CH4 partial pressure that is normal for humans.",
+    "zh": "[us]内的CH4分压处于人体正常范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCO",
+    "field": "strDesc",
+    "en": "[us] [has] CO partial pressure that is acceptable for humans.",
+    "zh": "[us]内的CO分压在人体可接受范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCOWarning",
+    "field": "strDesc",
+    "en": "[us] [has] CO partial pressure that could cause hypercapnia (CO poisoning) for humans.",
+    "zh": "[us]内的CO分压可能导致一氧化碳中毒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCOUnsafe",
+    "field": "strDesc",
+    "en": "[us] [has] CO partial pressure that will cause hypercapnia (CO poisoning) for humans.",
+    "zh": "[us]内的CO分压会导致一氧化碳中毒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCO2",
+    "field": "strDesc",
+    "en": "[us] [has] CO2 partial pressure that is acceptable for humans.",
+    "zh": "[us]内的CO2分压在人体可接受范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCO2Warning",
+    "field": "strDesc",
+    "en": "[us] [has] CO2 partial pressure that could cause hypercapnia (CO2 poisoning) for humans.",
+    "zh": "[us]内的CO2分压可能导致高碳酸血症（二氧化碳中毒）。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpCO2Unsafe",
+    "field": "strDesc",
+    "en": "[us] [has] CO2 partial pressure that will cause hypercapnia (CO2 poisoning) for humans.",
+    "zh": "[us]内的CO2分压会导致高碳酸血症（二氧化碳中毒）。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpH2SO4",
+    "field": "strDesc",
+    "en": "[us] [has] H2SO4 partial pressure that is acceptable for humans.",
+    "zh": "[us]内的H2SO4分压在人体可接受范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpH2SO4Warning",
+    "field": "strDesc",
+    "en": "[us] [has] H2SO4 partial pressure that could cause health problems for humans.",
+    "zh": "[us]内的H2SO4分压可能危害人体健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpH2SO4Unsafe",
+    "field": "strDesc",
+    "en": "[us] [has] H2SO4 partial pressure that will cause health problems for humans.",
+    "zh": "[us]内的H2SO4分压会危害人体健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpN2",
+    "field": "strDesc",
+    "en": "[us] [has] N2 partial pressure that is normal for humans.",
+    "zh": "[us]内的N2分压处于人体正常范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpNH3",
+    "field": "strDesc",
+    "en": "[us] [has] NH3 partial pressure that is acceptable for humans.",
+    "zh": "[us]内的NH3分压在人体可接受范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpNH3Warning",
+    "field": "strDesc",
+    "en": "[us] [has] NH3 partial pressure that could cause health problems for humans.",
+    "zh": "[us]内的NH3分压可能危害人体健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpNH3Unsafe",
+    "field": "strDesc",
+    "en": "[us] [has] NH3 partial pressure that will cause health problems for humans.",
+    "zh": "[us]内的NH3分压会危害人体健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpO2",
+    "field": "strDesc",
+    "en": "[us] [has] O2 partial pressure that is normal for humans.",
+    "zh": "[us]内的O2分压处于人体正常范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpSmoke",
+    "field": "strDesc",
+    "en": "[us] [has] Smoke partial pressure that is acceptable for humans.",
+    "zh": "[us]内的烟雾分压在人体可接受范围内。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpSmokeWarning",
+    "field": "strDesc",
+    "en": "[us] [has] Smoke partial pressure that could cause health problems for humans.",
+    "zh": "[us]内的烟雾分压可能危害人体健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasPpSmokeUnsafe",
+    "field": "strDesc",
+    "en": "[us] [has] Smoke partial pressure that will cause health problems for humans.",
+    "zh": "[us]内的烟雾分压会危害人体健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasTemp01",
+    "field": "strDesc",
+    "en": "[us] [has] air temperature that is too cold.",
+    "zh": "[us]内的气温过低。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasTemp02",
+    "field": "strDesc",
+    "en": "[us] [has] air temperature that is comfortable.",
+    "zh": "[us]内的气温舒适。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcGasTemp03",
+    "field": "strDesc",
+    "en": "[us] [has] air temperature that is too hot.",
+    "zh": "[us]内的气温过高。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited00",
+    "field": "strDesc",
+    "en": "[us] [has] visited no locations in the System outside K-Leg.",
+    "zh": "[us]还没去过太阳系内 K-Leg 以外的地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited01",
+    "field": "strDesc",
+    "en": "[us] [has] visited one location in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 1 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited02",
+    "field": "strDesc",
+    "en": "[us] [has] visited two locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 2 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited03",
+    "field": "strDesc",
+    "en": "[us] [has] visited three locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 3 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited04",
+    "field": "strDesc",
+    "en": "[us] [has] visited four locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 4 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited05",
+    "field": "strDesc",
+    "en": "[us] [has] visited five locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 5 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited06",
+    "field": "strDesc",
+    "en": "[us] [has] visited six locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 6 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited07",
+    "field": "strDesc",
+    "en": "[us] [has] visited seven locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 7 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited08",
+    "field": "strDesc",
+    "en": "[us] [has] visited eight locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 8 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited09",
+    "field": "strDesc",
+    "en": "[us] [has] visited nine locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 9 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited10",
+    "field": "strDesc",
+    "en": "[us] [has] visited ten locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 10 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited11",
+    "field": "strDesc",
+    "en": "[us] [has] visited eleven locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 11 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited12",
+    "field": "strDesc",
+    "en": "[us] [has] visited twelve locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 12 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited13",
+    "field": "strDesc",
+    "en": "[us] [has] visited thirteen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 13 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited14",
+    "field": "strDesc",
+    "en": "[us] [has] visited fourteen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 14 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited15",
+    "field": "strDesc",
+    "en": "[us] [has] visited fifteen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 15 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited16",
+    "field": "strDesc",
+    "en": "[us] [has] visited sixteen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 16 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited17",
+    "field": "strDesc",
+    "en": "[us] [has] visited seventeen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 17 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited18",
+    "field": "strDesc",
+    "en": "[us] [has] visited eighteen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 18 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPlacesVisited19",
+    "field": "strDesc",
+    "en": "[us] [has] visited nineteen locations in the System outside K-Leg.",
+    "zh": "除 K-Leg 外，[us]还去过太阳系内的 19 个地方。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation01",
+    "field": "strDesc",
+    "en": "There is nobody in [us].",
+    "zh": "[us]内空无一人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation02",
+    "field": "strDesc",
+    "en": "There is one person in [us].",
+    "zh": "[us]内有 1 人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation03",
+    "field": "strDesc",
+    "en": "There are two people in [us].",
+    "zh": "[us]内有 2 人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation04",
+    "field": "strDesc",
+    "en": "There are a few people in [us].",
+    "zh": "[us]内有几个人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPopulation05",
+    "field": "strDesc",
+    "en": "[us] [is] crowded.",
+    "zh": "[us]内挤满了人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore00",
+    "field": "strDesc",
+    "en": "The current game has started at level 0.",
+    "zh": "本局从第 0 关开始。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore01",
+    "field": "strDesc",
+    "en": "The current game has reached level 1.",
+    "zh": "本局已到达第 1 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore02",
+    "field": "strDesc",
+    "en": "The current game has reached level 2.",
+    "zh": "本局已到达第 2 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore03",
+    "field": "strDesc",
+    "en": "The current game has reached level 3.",
+    "zh": "本局已到达第 3 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore04",
+    "field": "strDesc",
+    "en": "The current game has reached level 4.",
+    "zh": "本局已到达第 4 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore05",
+    "field": "strDesc",
+    "en": "The current game has reached level 5.",
+    "zh": "本局已到达第 5 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore06",
+    "field": "strDesc",
+    "en": "The current game has reached level 6.",
+    "zh": "本局已到达第 6 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore07",
+    "field": "strDesc",
+    "en": "The current game has reached level 7.",
+    "zh": "本局已到达第 7 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore08",
+    "field": "strDesc",
+    "en": "The current game has reached level 8.",
+    "zh": "本局已到达第 8 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore09",
+    "field": "strDesc",
+    "en": "The current game has reached  level 9.",
+    "zh": "本局已到达第 9 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecCurrentGameScore10",
+    "field": "strDesc",
+    "en": "The current game has reached level 10.",
+    "zh": "本局已到达第 10 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore00",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 0",
+    "zh": "最高纪录：第 0 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore01",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 1",
+    "zh": "最高纪录：第 1 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore02",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 2",
+    "zh": "最高纪录：第 2 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore03",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 3",
+    "zh": "最高纪录：第 3 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore04",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 4",
+    "zh": "最高纪录：第 4 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore05",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 5",
+    "zh": "最高纪录：第 5 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore06",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 6",
+    "zh": "最高纪录：第 6 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore07",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 7",
+    "zh": "最高纪录：第 7 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore08",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 8",
+    "zh": "最高纪录：第 8 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore09",
+    "field": "strDesc",
+    "en": "HIGH SCORE: LEVEL 9",
+    "zh": "最高纪录：第 9 关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcRecHighScore10",
+    "field": "strDesc",
+    "en": "!!! HIGH SCORE: LEVEL 10 !!! Someone has completed the game by overcoming level 10! !!!***!!!",
+    "zh": "最高纪录：第 10 关！有人突破了第 10 关，成功通关！"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatCCREScrip100",
+    "field": "strDesc",
+    "en": "[us] [has] at least 100 CCRE scrip.",
+    "zh": "[us]持有至少 100 CCRE 代金券。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatCCREScrip1000",
+    "field": "strDesc",
+    "en": "[us] [has] at least 1000 CCRE scrip.",
+    "zh": "[us]持有至少 1000 CCRE 代金券。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatGalileanConfederacyScrip100",
+    "field": "strDesc",
+    "en": "[us] [has] at least 100 Galilean Confederacy scrip.",
+    "zh": "[us]持有至少 100 伽利略邦联 代金券。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatGalileanConfederacyScrip1000",
+    "field": "strDesc",
+    "en": "[us] [has] at least 1000 Galilean Confederacy scrip.",
+    "zh": "[us]持有至少 1000 伽利略邦联 代金券。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD00",
+    "field": "strDesc",
+    "en": "[us] [has] less than $100,000 USD.",
+    "zh": "[us]持有的美元不足 10 万。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD100000",
+    "field": "strDesc",
+    "en": "[us] [has] between $100,000 and $1 million USD.",
+    "zh": "[us]持有的美元在 10 万至 100 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD1000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $1 million and $2 million USD.",
+    "zh": "[us]持有的美元在 100 万至 200 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD2000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $2 million and $3 million USD.",
+    "zh": "[us]持有的美元在 200 万至 300 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD3000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $3 million and $4 million USD.",
+    "zh": "[us]持有的美元在 300 万至 400 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD4000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $4 million and $5 million USD.",
+    "zh": "[us]持有的美元在 400 万至 500 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD5000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $5 million and $6 million USD.",
+    "zh": "[us]持有的美元在 500 万至 600 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD6000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $6 million and $7 million USD.",
+    "zh": "[us]持有的美元在 600 万至 700 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD7000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $7 million and $8 million USD.",
+    "zh": "[us]持有的美元在 700 万至 800 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD8000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $8 million and $9 million USD.",
+    "zh": "[us]持有的美元在 800 万至 900 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD9000000",
+    "field": "strDesc",
+    "en": "[us] [has] between $9 million and $10 million USD.",
+    "zh": "[us]持有的美元在 900 万至 1000 万之间。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcStatUSD10000000",
+    "field": "strDesc",
+    "en": "[us] [has] more than $10 million USD.",
+    "zh": "[us]持有的美元超过 1000 万。"
+  }
+]

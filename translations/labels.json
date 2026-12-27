@@ -1,0 +1,2172 @@
+[
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngCivil",
+    "field": "strNameFriendly",
+    "en": "Skilled in Civil Engineering",
+    "zh": "土木工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngCombat",
+    "field": "strNameFriendly",
+    "en": "Skilled in Combat Engineering",
+    "zh": "战地工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngConstruction",
+    "field": "strNameFriendly",
+    "en": "Skilled in Construction",
+    "zh": "建筑施工"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngElectronic",
+    "field": "strNameFriendly",
+    "en": "Skilled in Electrical Engineering",
+    "zh": "电气工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngExcavation",
+    "field": "strNameFriendly",
+    "en": "Skilled in Excavation",
+    "zh": "太空采矿"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngMechanical",
+    "field": "strNameFriendly",
+    "en": "Skilled in Mechanical Engineering",
+    "zh": "机械工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngRobotics",
+    "field": "strNameFriendly",
+    "en": "Skilled in Robotics Engineering",
+    "zh": "机器人工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngSoftware",
+    "field": "strNameFriendly",
+    "en": "Skilled in Software Engineering",
+    "zh": "软件工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillEngSpaceship",
+    "field": "strNameFriendly",
+    "en": "Skilled in Spaceship Engineering",
+    "zh": "飞船工程"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillHacking",
+    "field": "strNameFriendly",
+    "en": "Skilled in Hacking",
+    "zh": "黑客技术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillMeleeArmed",
+    "field": "strNameFriendly",
+    "en": "Skilled in Armed Melee",
+    "zh": "持械格斗"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillMeleeUnarmed",
+    "field": "strNameFriendly",
+    "en": "Skilled in Unarmed Melee",
+    "zh": "徒手格斗"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillOpsEnvSuit",
+    "field": "strNameFriendly",
+    "en": "Skilled in EVA Suits",
+    "zh": "舱外服操作"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SkillOpsSpaceship",
+    "field": "strNameFriendly",
+    "en": "Skilled in Spaceship Piloting",
+    "zh": "飞船驾驶"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicAsthma",
+    "field": "strNameFriendly",
+    "en": "Asthma",
+    "zh": "哮喘"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicEmphysema",
+    "field": "strNameFriendly",
+    "en": "Emphysema",
+    "zh": "肺气肿"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicSilicosis",
+    "field": "strNameFriendly",
+    "en": "Silicosis",
+    "zh": "矽肺"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicCPOD",
+    "field": "strNameFriendly",
+    "en": "COPD",
+    "zh": "慢性阻塞性肺病"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTuberculosis",
+    "field": "strNameFriendly",
+    "en": "Tuberculosis",
+    "zh": "肺结核"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicAllergicSensitivity",
+    "field": "strNameFriendly",
+    "en": "Allergic Sensitivity",
+    "zh": "过敏体质"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicHerniatedDisc",
+    "field": "strNameFriendly",
+    "en": "Herniated Disc",
+    "zh": "椎间盘突出"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicMangledHand",
+    "field": "strNameFriendly",
+    "en": "Mangled Hand",
+    "zh": "手部重伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTornACL",
+    "field": "strNameFriendly",
+    "en": "Torn ACL",
+    "zh": "前交叉韧带撕裂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTornMCL",
+    "field": "strNameFriendly",
+    "en": "Torn MCL",
+    "zh": "内侧副韧带撕裂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTornMeniscus",
+    "field": "strNameFriendly",
+    "en": "Torn Meniscus",
+    "zh": "半月板撕裂"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicPatellerTendonitis",
+    "field": "strNameFriendly",
+    "en": "Pateller Tendonitis",
+    "zh": "髌腱炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicCarpalTunnelSyndrome",
+    "field": "strNameFriendly",
+    "en": "Carpal Tunnel Syndrome",
+    "zh": "腕管综合征"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicTendonitis",
+    "field": "strNameFriendly",
+    "en": "Tendonitis",
+    "zh": "肌腱炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicArthritis",
+    "field": "strNameFriendly",
+    "en": "Arthritis",
+    "zh": "关节炎"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarKnife",
+    "field": "strNameFriendly",
+    "en": "Scar: Knife Injury",
+    "zh": "伤疤：刀伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarGunshot",
+    "field": "strNameFriendly",
+    "en": "Scar: Gunshot Injury",
+    "zh": "伤疤：枪伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCrossbow",
+    "field": "strNameFriendly",
+    "en": "Scar: Crossbow Injury",
+    "zh": "伤疤：弩箭伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarSnooker",
+    "field": "strNameFriendly",
+    "en": "Scar: Snooker Injury",
+    "zh": "伤疤：台球事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarFightClub",
+    "field": "strNameFriendly",
+    "en": "Scar: Brawling Injury",
+    "zh": "伤疤：斗殴"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarDart",
+    "field": "strNameFriendly",
+    "en": "Scar: Dart Injury",
+    "zh": "伤疤：飞镖伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarAppendectomy",
+    "field": "strNameFriendly",
+    "en": "Scar: Appendectomy",
+    "zh": "伤疤：阑尾切除术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarHeartSurgery",
+    "field": "strNameFriendly",
+    "en": "Scar: Heart Surgery",
+    "zh": "伤疤：心脏手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBrainSurgery",
+    "field": "strNameFriendly",
+    "en": "Scar: Brain Surgery",
+    "zh": "伤疤：脑部手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCyberneticsSurgery",
+    "field": "strNameFriendly",
+    "en": "Scar: Cybernetic Surgery",
+    "zh": "伤疤：义体手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarSkinGraftSurgery",
+    "field": "strNameFriendly",
+    "en": "Scar: Skin Graft Surgery",
+    "zh": "伤疤：植皮手术"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCuffs",
+    "field": "strNameFriendly",
+    "en": "Scar: Handcuffs",
+    "zh": "伤疤：手铐勒伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBurns",
+    "field": "strNameFriendly",
+    "en": "Scar: Severe Burn",
+    "zh": "伤疤：严重烧伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarHuntCat",
+    "field": "strNameFriendly",
+    "en": "Scar: Hunt Cat",
+    "zh": "伤疤：猎猫受伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarHardTransfer",
+    "field": "strNameFriendly",
+    "en": "Scar: Hard Transfer",
+    "zh": "伤疤：防护不足的真空转移"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarSports",
+    "field": "strNameFriendly",
+    "en": "Scar: Sports Accident",
+    "zh": "伤疤：运动事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBreakout",
+    "field": "strNameFriendly",
+    "en": "Scar: Breakout Injury",
+    "zh": "伤疤：突围受伤"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarRacing",
+    "field": "strNameFriendly",
+    "en": "Scar: Racing Accident",
+    "zh": "伤疤：竞速事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCargo",
+    "field": "strNameFriendly",
+    "en": "Scar: Cargo Accident",
+    "zh": "伤疤：货运事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarAirlock",
+    "field": "strNameFriendly",
+    "en": "Scar: Airlock Accident",
+    "zh": "伤疤：气闸舱事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarMining",
+    "field": "strNameFriendly",
+    "en": "Scar: Mining Accident",
+    "zh": "伤疤：采矿事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarIndustrial",
+    "field": "strNameFriendly",
+    "en": "Scar: Industrial Accident",
+    "zh": "伤疤：工业事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarCooking",
+    "field": "strNameFriendly",
+    "en": "Scar: Cooking Accident",
+    "zh": "伤疤：烹饪事故"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarActivism",
+    "field": "strNameFriendly",
+    "en": "Scar: LEO Brutality",
+    "zh": "伤疤：执法人员施暴"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBotchedCosmetic",
+    "field": "strNameFriendly",
+    "en": "Scar: Botched Enhancement",
+    "zh": "伤疤：改造手术失败"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBrandThief",
+    "field": "strNameFriendly",
+    "en": "Scar: \"Thief\" Brand",
+    "zh": "伤疤：“小偷”烙印"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraitChronicScarBrandPiracy",
+    "field": "strNameFriendly",
+    "en": "Scar: \"Piracy\" Brand",
+    "zh": "伤疤：“海盗”烙印"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration01",
+    "field": "strNameFriendly",
+    "en": "Slaked",
+    "zh": "水分充足"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration02",
+    "field": "strNameFriendly",
+    "en": "Thirsty",
+    "zh": "口渴"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration03",
+    "field": "strNameFriendly",
+    "en": "Parched",
+    "zh": "口干舌燥"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration04",
+    "field": "strNameFriendly",
+    "en": "Dehydrated",
+    "zh": "脱水"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHydration05",
+    "field": "strNameFriendly",
+    "en": "Died of Dehydration",
+    "zh": "脱水身亡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene01",
+    "field": "strNameFriendly",
+    "en": "Well-Groomed",
+    "zh": "整洁"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene02",
+    "field": "strNameFriendly",
+    "en": "Disheveled",
+    "zh": "邋遢"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene03",
+    "field": "strNameFriendly",
+    "en": "Dirty",
+    "zh": "肮脏"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcHygiene04",
+    "field": "strNameFriendly",
+    "en": "Filthy",
+    "zh": "污秽不堪"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep00",
+    "field": "strNameFriendly",
+    "en": "Well-rested",
+    "zh": "神清气爽"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep01",
+    "field": "strNameFriendly",
+    "en": "Rested",
+    "zh": "休息充足"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep02",
+    "field": "strNameFriendly",
+    "en": "Tired",
+    "zh": "困倦"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep03",
+    "field": "strNameFriendly",
+    "en": "Drowsy",
+    "zh": "昏昏欲睡"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep04",
+    "field": "strNameFriendly",
+    "en": "Weary",
+    "zh": "疲惫不堪"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSleep05",
+    "field": "strNameFriendly",
+    "en": "Blacking-Out",
+    "zh": "即将昏厥"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcOxygen02",
+    "field": "strNameFriendly",
+    "en": "Hypoxic",
+    "zh": "缺氧"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcOxygen03",
+    "field": "strNameFriendly",
+    "en": "Critically Hypoxic",
+    "zh": "严重缺氧"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcOxygen04",
+    "field": "strNameFriendly",
+    "en": "Asphyxiated",
+    "zh": "窒息"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood01",
+    "field": "strNameFriendly",
+    "en": "No Blood Loss",
+    "zh": "未失血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood02",
+    "field": "strNameFriendly",
+    "en": "Minor Blood Loss",
+    "zh": "轻微失血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood03",
+    "field": "strNameFriendly",
+    "en": "Severe Blood Loss",
+    "zh": "严重失血"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBlood04",
+    "field": "strNameFriendly",
+    "en": "Hypovolemic Shock",
+    "zh": "低血容量性休克"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue01",
+    "field": "strNameFriendly",
+    "en": "Relaxed",
+    "zh": "放松"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue02",
+    "field": "strNameFriendly",
+    "en": "Winded",
+    "zh": "气喘吁吁"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue03",
+    "field": "strNameFriendly",
+    "en": "Fatigued",
+    "zh": "疲劳"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue04",
+    "field": "strNameFriendly",
+    "en": "Drained",
+    "zh": "筋疲力尽"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFatigue05",
+    "field": "strNameFriendly",
+    "en": "Exhausted",
+    "zh": "精疲力竭"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp01",
+    "field": "strNameFriendly",
+    "en": "Froze to Death",
+    "zh": "冻死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp02",
+    "field": "strNameFriendly",
+    "en": "Hypothermia",
+    "zh": "低体温症"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp03",
+    "field": "strNameFriendly",
+    "en": "Freezing",
+    "zh": "冻僵"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp04",
+    "field": "strNameFriendly",
+    "en": "Cold",
+    "zh": "寒冷"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp05",
+    "field": "strNameFriendly",
+    "en": "Comfortable",
+    "zh": "舒适"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp06",
+    "field": "strNameFriendly",
+    "en": "Overheating",
+    "zh": "过热"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp07",
+    "field": "strNameFriendly",
+    "en": "Heat Exhaustion",
+    "zh": "热衰竭"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp08",
+    "field": "strNameFriendly",
+    "en": "Heat Stroke",
+    "zh": "热射病"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcBodyTemp09",
+    "field": "strNameFriendly",
+    "en": "Organ Failure",
+    "zh": "器官衰竭"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety01",
+    "field": "strNameFriendly",
+    "en": "Hungry",
+    "zh": "饥饿"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety02",
+    "field": "strNameFriendly",
+    "en": "Sated",
+    "zh": "吃饱"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety03",
+    "field": "strNameFriendly",
+    "en": "Stuffed",
+    "zh": "吃撑"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcSatiety04",
+    "field": "strNameFriendly",
+    "en": "Sick Stomach",
+    "zh": "胃部不适"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood01",
+    "field": "strNameFriendly",
+    "en": "Well-fed",
+    "zh": "营养充足"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood02",
+    "field": "strNameFriendly",
+    "en": "Sustained",
+    "zh": "勉强维持"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood03",
+    "field": "strNameFriendly",
+    "en": "Malnourished",
+    "zh": "营养不良"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood04",
+    "field": "strNameFriendly",
+    "en": "Wasting",
+    "zh": "消瘦"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcFood05",
+    "field": "strNameFriendly",
+    "en": "Starved",
+    "zh": "饿死"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain00",
+    "field": "strNameFriendly",
+    "en": "No Pain",
+    "zh": "无疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain01",
+    "field": "strNameFriendly",
+    "en": "Slight Pain",
+    "zh": "略有疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain02",
+    "field": "strNameFriendly",
+    "en": "Minor Pain",
+    "zh": "轻微疼痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain03",
+    "field": "strNameFriendly",
+    "en": "Severe Pain",
+    "zh": "剧痛"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcPain04",
+    "field": "strNameFriendly",
+    "en": "Shock",
+    "zh": "休克"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundPain02",
+    "field": "strNameFriendly",
+    "en": "Pain: Minor",
+    "zh": "疼痛：轻度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundPain03",
+    "field": "strNameFriendly",
+    "en": "Pain: Moderate",
+    "zh": "疼痛：中度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcWoundPain04",
+    "field": "strNameFriendly",
+    "en": "Pain: Severe",
+    "zh": "疼痛：重度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance01",
+    "field": "strNameFriendly",
+    "en": "Unburdened",
+    "zh": "轻装"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance02",
+    "field": "strNameFriendly",
+    "en": "Burdened",
+    "zh": "负重"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance03",
+    "field": "strNameFriendly",
+    "en": "Struggling",
+    "zh": "举步维艰"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcEncumbrance04",
+    "field": "strNameFriendly",
+    "en": "Overloaded",
+    "zh": "超载"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning01",
+    "field": "strNameFriendly",
+    "en": "Malaise",
+    "zh": "身体不适"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning02",
+    "field": "strNameFriendly",
+    "en": "Mild Hypercapnia",
+    "zh": "轻度高碳酸血症"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning03",
+    "field": "strNameFriendly",
+    "en": "Moderate Hypercapnia",
+    "zh": "中度高碳酸血症"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning04",
+    "field": "strNameFriendly",
+    "en": "Advanced Hypercapnia",
+    "zh": "高碳酸血症恶化"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning05",
+    "field": "strNameFriendly",
+    "en": "Severe Hypercapnia",
+    "zh": "重度高碳酸血症"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning06",
+    "field": "strNameFriendly",
+    "en": "Critical Hypercapnia",
+    "zh": "危重高碳酸血症"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DcCO2Poisoning07",
+    "field": "strNameFriendly",
+    "en": "Lethal Hypercapnia",
+    "zh": "致命高碳酸血症"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA01A",
+    "field": "strNameShort",
+    "en": "EVA Suit",
+    "zh": "舱外宇航服"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet02",
+    "field": "strNameShort",
+    "en": "Helmet",
+    "zh": "头盔"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet03",
+    "field": "strNameShort",
+    "en": "EVA Helmet",
+    "zh": "舱外头盔"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS03",
+    "field": "strNameShort",
+    "en": "Respirator Suit",
+    "zh": "呼吸防护服"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolBox01",
+    "field": "strNameShort",
+    "en": "Toolbox",
+    "zh": "工具箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolCrowbar01",
+    "field": "strNameShort",
+    "en": "Crowbar",
+    "zh": "撬棍"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolDrill01",
+    "field": "strNameShort",
+    "en": "Drill",
+    "zh": "电钻"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolFireEx01",
+    "field": "strNameShort",
+    "en": "Extinguisher",
+    "zh": "灭火器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolGrinder02",
+    "field": "strNameShort",
+    "en": "Grinder",
+    "zh": "角磨机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolHacksaw01",
+    "field": "strNameShort",
+    "en": "Hacksaw",
+    "zh": "钢锯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolLaserTorch01",
+    "field": "strNameShort",
+    "en": "Laser Torch",
+    "zh": "激光割炬"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolScrewDriver01",
+    "field": "strNameShort",
+    "en": "Screwdriver",
+    "zh": "螺丝刀"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolSolderingIron01",
+    "field": "strNameShort",
+    "en": "Solderer",
+    "zh": "电烙铁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWelder01",
+    "field": "strNameShort",
+    "en": "Welder",
+    "zh": "焊机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack01",
+    "field": "strNameShort",
+    "en": "Backpack",
+    "zh": "背包"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack03",
+    "field": "strNameShort",
+    "en": "Tote",
+    "zh": "手提袋"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02",
+    "field": "strNameShort",
+    "en": "Battery",
+    "zh": "电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery03",
+    "field": "strNameShort",
+    "en": "EVA Battery",
+    "zh": "宇航服电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDisp01",
+    "field": "strNameShort",
+    "en": "Sm Battery",
+    "zh": "小型电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01",
+    "field": "strNameShort",
+    "en": "Bunk",
+    "zh": "铺位"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed02",
+    "field": "strNameShort",
+    "en": "Bed",
+    "zh": "床"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01",
+    "field": "strNameShort",
+    "en": "Med Bed",
+    "zh": "医疗床"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBoxAntiNausea01",
+    "field": "strNameShort",
+    "en": "Pill Box",
+    "zh": "药盒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLH02",
+    "field": "strNameShort",
+    "en": "D2O Tank",
+    "zh": "重水罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLH03",
+    "field": "strNameShort",
+    "en": "D2O Short Tank",
+    "zh": "短重水罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLHe02",
+    "field": "strNameShort",
+    "en": "He3 Tank",
+    "zh": "氦-3 储罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterN2Big",
+    "field": "strNameShort",
+    "en": "N2 Tank",
+    "zh": "氮气罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterO2Small",
+    "field": "strNameShort",
+    "en": "O2 Bottle",
+    "zh": "氧气瓶"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTACO2",
+    "field": "strNameShort",
+    "en": "CO2 Can",
+    "zh": "二氧化碳罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAN2",
+    "field": "strNameShort",
+    "en": "N2 Can",
+    "zh": "氮气筒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAO2",
+    "field": "strNameShort",
+    "en": "O2 Can",
+    "zh": "氧气罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02Dmg",
+    "field": "strNameShort",
+    "en": "Pump",
+    "zh": "气泵"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2Off",
+    "field": "strNameShort",
+    "en": "CO2 Alarm",
+    "zh": "二氧化碳报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2Off",
+    "field": "strNameShort",
+    "en": "O2 Alarm",
+    "zh": "氧气报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2Off",
+    "field": "strNameShort",
+    "en": "N2 Alarm",
+    "zh": "氮气报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsOff",
+    "field": "strNameShort",
+    "en": "Contaminants Alarm",
+    "zh": "污染物报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeOff",
+    "field": "strNameShort",
+    "en": "Smoke Alarm",
+    "zh": "烟雾报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempOff",
+    "field": "strNameShort",
+    "en": "Thermostat",
+    "zh": "恒温器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01Off",
+    "field": "strNameShort",
+    "en": "CO2 Scrubber",
+    "zh": "二氧化碳净化器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02Off",
+    "field": "strNameShort",
+    "en": "Contaminant Scrubber",
+    "zh": "污染物净化器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmConduit00",
+    "field": "strNameShort",
+    "en": "Conduit",
+    "zh": "电缆"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate01",
+    "field": "strNameShort",
+    "en": "Crate",
+    "zh": "储物箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPod",
+    "field": "strNameShort",
+    "en": "Cargo Pod",
+    "zh": "货舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoLift01",
+    "field": "strNameShort",
+    "en": "Cargo Lift",
+    "zh": "货梯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys03Closed",
+    "field": "strNameShort",
+    "en": "Secondary Airlock",
+    "zh": "次气闸舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys02Closed",
+    "field": "strNameShort",
+    "en": "Primary Airlock",
+    "zh": "主气闸舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01Closed",
+    "field": "strNameShort",
+    "en": "Door",
+    "zh": "舱门"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFridge01",
+    "field": "strNameShort",
+    "en": "Fridge",
+    "zh": "冰箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeater01Off",
+    "field": "strNameShort",
+    "en": "Heater",
+    "zh": "加热器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHullPatch01",
+    "field": "strNameShort",
+    "en": "Hull Patch",
+    "zh": "船体补片"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01Off",
+    "field": "strNameShort",
+    "en": "Transponder",
+    "zh": "应答器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01OnG",
+    "field": "strNameShort",
+    "en": "Antenna",
+    "zh": "天线"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFerry01",
+    "field": "strNameShort",
+    "en": "Kiosk: Ferry",
+    "zh": "渡船终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKiosk01",
+    "field": "strNameShort",
+    "en": "Kiosk: Fuel",
+    "zh": "燃料终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskCargo01",
+    "field": "strNameShort",
+    "en": "Kiosk: Cargo",
+    "zh": "货运终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskHealth01",
+    "field": "strNameShort",
+    "en": "Kiosk: Health",
+    "zh": "医疗终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskJobs02",
+    "field": "strNameShort",
+    "en": "Kiosk: Jobs",
+    "zh": "工作终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGShipBroker01",
+    "field": "strNameShort",
+    "en": "Kiosk: Ships",
+    "zh": "飞船交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskVORBScrap01",
+    "field": "strNameShort",
+    "en": "Kiosk: Scrap",
+    "zh": "废料交易终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies01",
+    "field": "strNameShort",
+    "en": "Kiosk: Supplies",
+    "zh": "补给终端"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO201",
+    "field": "strNameShort",
+    "en": "CO2 Cartridge",
+    "zh": "二氧化碳滤芯"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO202",
+    "field": "strNameShort",
+    "en": "CO2 Filter",
+    "zh": "二氧化碳过滤器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeatSink01",
+    "field": "strNameShort",
+    "en": "Heat Sink",
+    "zh": "散热器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmComponentMobo01",
+    "field": "strNameShort",
+    "en": "Motherboard",
+    "zh": "主板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOxygenCandle01",
+    "field": "strNameShort",
+    "en": "O2 Candle",
+    "zh": "氧烛"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPanelToggle4x",
+    "field": "strNameShort",
+    "en": "4x Switch",
+    "zh": "四联开关"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsElecSmall01",
+    "field": "strNameShort",
+    "en": "Elec. Parts",
+    "zh": "电气零件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsMechSmall01",
+    "field": "strNameShort",
+    "en": "Mech. Parts",
+    "zh": "机械零件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01Off",
+    "field": "strNameShort",
+    "en": "Thruster",
+    "zh": "推进器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC02Batt",
+    "field": "strNameShort",
+    "en": "Reactor",
+    "zh": "反应堆"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC02IgnitionMini",
+    "field": "strNameShort",
+    "en": "Power Uplink",
+    "zh": "电力接驳器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapAluminum",
+    "field": "strNameShort",
+    "en": "Aluminum",
+    "zh": "铝"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapCarbonFiber",
+    "field": "strNameShort",
+    "en": "Carbon Fiber",
+    "zh": "碳纤维"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapPlastic",
+    "field": "strNameShort",
+    "en": "Plastic",
+    "zh": "塑料"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapSteel",
+    "field": "strNameShort",
+    "en": "Steel",
+    "zh": "钢材"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSealTemp01",
+    "field": "strNameShort",
+    "en": "Quick Seal Wall",
+    "zh": "快速密封墙"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSealTemp01Loose",
+    "field": "strNameShort",
+    "en": "Quick Seal Kit",
+    "zh": "快速密封套件"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSplint01",
+    "field": "strNameShort",
+    "en": "Splint",
+    "zh": "夹板"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNav",
+    "field": "strNameShort",
+    "en": "Nav Station",
+    "zh": "导航台"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrut1x1",
+    "field": "strNameShort",
+    "en": "Strut",
+    "zh": "支柱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSwitch02Off",
+    "field": "strNameShort",
+    "en": "Dock Access Override Switch",
+    "zh": "对接权限强制开关"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01",
+    "field": "strNameShort",
+    "en": "Signal Box",
+    "zh": "信号盒"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent01Closed",
+    "field": "strNameShort",
+    "en": "Vent",
+    "zh": "通风口"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent02Closed",
+    "field": "strNameShort",
+    "en": "Auto-Vent",
+    "zh": "自动通风口"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent03Closed",
+    "field": "strNameShort",
+    "en": "Vent (Closed)",
+    "zh": "通风口（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent03Open",
+    "field": "strNameShort",
+    "en": "Vent (Open)",
+    "zh": "通风口（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWorkbench01",
+    "field": "strNameShort",
+    "en": "Workbench",
+    "zh": "工作台"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketBattDisp01",
+    "field": "strNameShort",
+    "en": "Battery Compartment",
+    "zh": "电池舱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVACO201",
+    "field": "strNameShort",
+    "en": "Filter Compartment",
+    "zh": "滤芯槽"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVAO201",
+    "field": "strNameShort",
+    "en": "O2 Compartment",
+    "zh": "氧气舱"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA01A",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA Suit",
+    "zh": "宾厄姆-12 舱外宇航服"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA01AOff",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA Suit (Off)",
+    "zh": "宾厄姆-12 舱外宇航服（关闭）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA01ADmg",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA Suit (Damaged)",
+    "zh": "宾厄姆-12 舱外宇航服（损坏）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA11",
+    "field": "strNameFriendly",
+    "en": "CDA Bastião do Céu EVA Suit",
+    "zh": "CDA“天穹堡垒”舱外宇航服"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA11Off",
+    "field": "strNameFriendly",
+    "en": "CDA Bastião do Céu EVA Suit (Off)",
+    "zh": "CDA“天穹堡垒”舱外宇航服（关闭）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA11Dmg",
+    "field": "strNameFriendly",
+    "en": "CDA Bastião do Céu EVA Suit (Damaged)",
+    "zh": "CDA“天穹堡垒”舱外宇航服（损坏）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet02",
+    "field": "strNameFriendly",
+    "en": "Respirator Suit Helmet",
+    "zh": "呼吸防护服头盔"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet02Dmg",
+    "field": "strNameFriendly",
+    "en": "Respirator Suit Helmet (Damaged)",
+    "zh": "呼吸防护服头盔（损坏）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet03",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA Helmet",
+    "zh": "宾厄姆-12 舱外头盔"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet03Dmg",
+    "field": "strNameFriendly",
+    "en": "Bingham-12 EVA Helmet (Damaged)",
+    "zh": "宾厄姆-12 舱外头盔（损坏）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS03Dmg",
+    "field": "strNameFriendly",
+    "en": "Respirator Suit (Damaged)",
+    "zh": "呼吸防护服（损坏）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS05",
+    "field": "strNameFriendly",
+    "en": "Guanghan Group 月食盔甲 Respirator Suit",
+    "zh": "广寒集团“月食盔甲”呼吸防护服"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS05Off",
+    "field": "strNameFriendly",
+    "en": "Guanghan Group 月食盔甲 Respirator Suit (Off)",
+    "zh": "广寒集团“月食盔甲”呼吸防护服（关闭）"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS05Dmg",
+    "field": "strNameFriendly",
+    "en": "Guanghan Group 月食盔甲 Respirator Suit (Damaged)",
+    "zh": "广寒集团“月食盔甲”呼吸防护服（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2Off",
+    "field": "strNameFriendly",
+    "en": "O2 Pressure Alarm (Off)",
+    "zh": "氧气压力报警器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2OffLoose",
+    "field": "strNameFriendly",
+    "en": "O2 Pressure Alarm (Loose)",
+    "zh": "氧气压力报警器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2Dmg",
+    "field": "strNameFriendly",
+    "en": "O2 Pressure Alarm (Damaged)",
+    "zh": "氧气压力报警器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2DmgLoose",
+    "field": "strNameFriendly",
+    "en": "O2 Pressure Alarm (Damaged, Loose)",
+    "zh": "氧气压力报警器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2OnG",
+    "field": "strNameFriendly",
+    "en": "O2 Pressure Alarm",
+    "zh": "氧气压力报警器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2OnR",
+    "field": "strNameFriendly",
+    "en": "O2 Pressure Alarm (Alert)",
+    "zh": "氧气压力报警器（报警）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeOff",
+    "field": "strNameFriendly",
+    "en": "Smoke Alarm (Off)",
+    "zh": "烟雾报警器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeOffLoose",
+    "field": "strNameFriendly",
+    "en": "Smoke Alarm (Loose)",
+    "zh": "烟雾报警器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeDmg",
+    "field": "strNameFriendly",
+    "en": "Smoke Alarm (Damaged)",
+    "zh": "烟雾报警器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Smoke Alarm (Damaged, Loose)",
+    "zh": "烟雾报警器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeOnR",
+    "field": "strNameFriendly",
+    "en": "Smoke Alarm (Alert)",
+    "zh": "烟雾报警器（报警）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempOff",
+    "field": "strNameFriendly",
+    "en": "Thermostat (Off)",
+    "zh": "恒温器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempOffLoose",
+    "field": "strNameFriendly",
+    "en": "Thermostat (Loose)",
+    "zh": "恒温器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempDmg",
+    "field": "strNameFriendly",
+    "en": "Thermostat (Damaged)",
+    "zh": "恒温器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmTempDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Thermostat (Damaged, Loose)",
+    "zh": "恒温器（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01Off",
+    "field": "strNameFriendly",
+    "en": "CO2 AtmoScrubber (Off)",
+    "zh": "二氧化碳净化器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01OffLoose",
+    "field": "strNameFriendly",
+    "en": "CO2 AtmoScrubber (Loose)",
+    "zh": "二氧化碳净化器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01",
+    "field": "strNameFriendly",
+    "en": "CO2 AtmoScrubber",
+    "zh": "二氧化碳净化器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01Dmg",
+    "field": "strNameFriendly",
+    "en": "CO2 AtmoScrubber (Damaged)",
+    "zh": "二氧化碳净化器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "CO2 AtmoScrubber (Loose, Damaged)",
+    "zh": "二氧化碳净化器（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02",
+    "field": "strNameFriendly",
+    "en": "Ship Battery",
+    "zh": "船用电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02Dmg",
+    "field": "strNameFriendly",
+    "en": "Ship Battery (Damaged)",
+    "zh": "船用电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02Loose",
+    "field": "strNameFriendly",
+    "en": "Ship Battery (Loose)",
+    "zh": "船用电池（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Ship Battery (Loose, Damaged)",
+    "zh": "船用电池（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02b",
+    "field": "strNameFriendly",
+    "en": "Compact S Ship Battery",
+    "zh": "紧凑型 S 号船用电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02bDmg",
+    "field": "strNameFriendly",
+    "en": "Compact S Ship Battery (Damaged)",
+    "zh": "紧凑型 S 号船用电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02bLoose",
+    "field": "strNameFriendly",
+    "en": "Compact S Ship Battery (Loose)",
+    "zh": "紧凑型 S 号船用电池（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02bDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Compact S Ship Battery (Loose, Damaged)",
+    "zh": "紧凑型 S 号船用电池（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02c",
+    "field": "strNameFriendly",
+    "en": "Mini XS Ship Battery",
+    "zh": "迷你型 XS 号船用电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02cDmg",
+    "field": "strNameFriendly",
+    "en": "Mini XS Ship Battery (Damaged)",
+    "zh": "迷你型 XS 号船用电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02cLoose",
+    "field": "strNameFriendly",
+    "en": "Mini XS Ship Battery (Loose)",
+    "zh": "迷你型 XS 号船用电池（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02cDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Mini XS Ship Battery (Loose, Damaged)",
+    "zh": "迷你型 XS 号船用电池（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryPortable01",
+    "field": "strNameFriendly",
+    "en": "Portable Ship Battery (Off)",
+    "zh": "便携船用电池（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryPortable01On",
+    "field": "strNameFriendly",
+    "en": "Portable Ship Battery (On)",
+    "zh": "便携船用电池（开启）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryPortable01Dmg",
+    "field": "strNameFriendly",
+    "en": "Portable Ship Battery (Damaged)",
+    "zh": "便携船用电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery03",
+    "field": "strNameFriendly",
+    "en": "Battery: Bingham-12 EVA",
+    "zh": "宾厄姆-12 宇航服电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery03Dmg",
+    "field": "strNameFriendly",
+    "en": "Battery: Bingham-12 EVA (Damaged)",
+    "zh": "宾厄姆-12 宇航服电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery04",
+    "field": "strNameFriendly",
+    "en": "Battery: Weber Laser Torch",
+    "zh": "韦伯激光割炬电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery04Dmg",
+    "field": "strNameFriendly",
+    "en": "Battery: Weber Laser Torch (Damaged)",
+    "zh": "韦伯激光割炬电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDrill01",
+    "field": "strNameFriendly",
+    "en": "Battery: Gott Power Tools",
+    "zh": "戈特电动工具电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDrill01Dmg",
+    "field": "strNameFriendly",
+    "en": "Battery: Gott Power Tools (Damaged)",
+    "zh": "戈特电动工具电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryWelder01",
+    "field": "strNameFriendly",
+    "en": "Battery: Halvorson Power Tools",
+    "zh": "霍尔沃森电动工具电池"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryWelder01Dmg",
+    "field": "strNameFriendly",
+    "en": "Battery: Halvorson Power Tools (Damaged)",
+    "zh": "霍尔沃森电动工具电池（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLH02Loose",
+    "field": "strNameFriendly",
+    "en": "D2O Tank (Loose)",
+    "zh": "重水罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLH03Loose",
+    "field": "strNameFriendly",
+    "en": "D2O Short Tank (Loose)",
+    "zh": "短重水罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterN2BigLoose",
+    "field": "strNameFriendly",
+    "en": "N2 Tank (Loose)",
+    "zh": "氮气罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterO2SmallDmg",
+    "field": "strNameFriendly",
+    "en": "O2 Bottle (Damaged)",
+    "zh": "氧气瓶（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod (Loose)",
+    "zh": "货舱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodDmg",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod (Damaged)",
+    "zh": "货舱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Cargo Pod (Damaged, Loose)",
+    "zh": "货舱（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAO2",
+    "field": "strNameFriendly",
+    "en": "O2 Canister",
+    "zh": "氧气罐"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAO2Dmg",
+    "field": "strNameFriendly",
+    "en": "O2 Canister (Damaged)",
+    "zh": "氧气罐（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAO2DmgLoose",
+    "field": "strNameFriendly",
+    "en": "O2 Canister (Damaged, Loose)",
+    "zh": "氧气罐（损坏、已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAO2Loose",
+    "field": "strNameFriendly",
+    "en": "O2 Canister (Loose)",
+    "zh": "氧气罐（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmConduit00Dmg",
+    "field": "strNameFriendly",
+    "en": "Conduit (Damaged)",
+    "zh": "电缆（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmConduit00Loose",
+    "field": "strNameFriendly",
+    "en": "Conduit (Loose)",
+    "zh": "电缆（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmConduit00DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Conduit (Loose, Damaged)",
+    "zh": "电缆（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDoor01ClosedDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Door (Loose, Damaged)",
+    "zh": "舱门（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFridge01Loose",
+    "field": "strNameFriendly",
+    "en": "Fridge (Loose)",
+    "zh": "冰箱（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFridge01Dmg",
+    "field": "strNameFriendly",
+    "en": "Fridge (Damaged)",
+    "zh": "冰箱（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFridge01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Fridge (Loose, Damaged)",
+    "zh": "冰箱（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeater01Off",
+    "field": "strNameFriendly",
+    "en": "Heater (Off)",
+    "zh": "加热器（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeater01OffLoose",
+    "field": "strNameFriendly",
+    "en": "Heater (Loose)",
+    "zh": "加热器（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeater01Dmg",
+    "field": "strNameFriendly",
+    "en": "Heater (Damaged)",
+    "zh": "加热器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeater01DmgLoose",
+    "field": "strNameFriendly",
+    "en": "Heater (Loose, Damaged)",
+    "zh": "加热器（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNav",
+    "field": "strNameFriendly",
+    "en": "Polaris \"Standard Navigation Console\" Nav Station",
+    "zh": "北极星“标准型”导航台"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNavDmg",
+    "field": "strNameFriendly",
+    "en": "Polaris \"Standard Navigation Console\"  (Damaged)",
+    "zh": "北极星“标准型”导航台（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNavDmgLoose",
+    "field": "strNameFriendly",
+    "en": "Polaris \"Standard Navigation Console\"  (Loose, Damaged)",
+    "zh": "北极星“标准型”导航台（已拆下、损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNavLoose",
+    "field": "strNameFriendly",
+    "en": "Polaris \"Standard Navigation Console\"  (Loose)",
+    "zh": "北极星“标准型”导航台（已拆下）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNavOff",
+    "field": "strNameFriendly",
+    "en": "Polaris \"Standard Navigation Console\"  (Off)",
+    "zh": "北极星“标准型”导航台（关闭）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolBox01",
+    "field": "strNameFriendly",
+    "en": "Halvorson Pro Tool Box",
+    "zh": "霍尔沃森专业工具箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolBox02",
+    "field": "strNameFriendly",
+    "en": "Horang \"PlaStak\" Tool Box",
+    "zh": "霍朗“PlaStak”工具箱"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolCrowbar01",
+    "field": "strNameFriendly",
+    "en": "Weber 'Prize' Crowbar",
+    "zh": "韦伯“Prize”撬棍"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolDrill01",
+    "field": "strNameFriendly",
+    "en": "Gott Power Drill",
+    "zh": "戈特电钻"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolDrill01Dmg",
+    "field": "strNameFriendly",
+    "en": "Gott Power Drill (Damaged)",
+    "zh": "戈特电钻（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolFireEx01",
+    "field": "strNameFriendly",
+    "en": "Halvorson Fire Extinguisher",
+    "zh": "霍尔沃森灭火器"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolFireEx01Dmg",
+    "field": "strNameFriendly",
+    "en": "Halvorson Fire Extinguisher (Damaged)",
+    "zh": "霍尔沃森灭火器（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolGrinder02",
+    "field": "strNameFriendly",
+    "en": "Gott Angle Grinder",
+    "zh": "戈特角磨机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolGrinder02Dmg",
+    "field": "strNameFriendly",
+    "en": "Gott Angle Grinder (Damaged)",
+    "zh": "戈特角磨机（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolLaserTorch01",
+    "field": "strNameFriendly",
+    "en": "Weber 'Lance' Laser Torch",
+    "zh": "韦伯“长矛”激光割炬"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolLaserTorch01Dmg",
+    "field": "strNameFriendly",
+    "en": "Weber 'Lance' Laser Torch (Damaged)",
+    "zh": "韦伯“长矛”激光割炬（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolScrewDriver01",
+    "field": "strNameFriendly",
+    "en": "Horang \"PlaScrew\" Screwdriver",
+    "zh": "霍朗“PlaScrew”螺丝刀"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolSolderingIron01",
+    "field": "strNameFriendly",
+    "en": "Gott Soldering Iron",
+    "zh": "戈特电烙铁"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolSolderingIron01Dmg",
+    "field": "strNameFriendly",
+    "en": "Gott Soldering Iron (Damaged)",
+    "zh": "戈特电烙铁（损坏）"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWelder01",
+    "field": "strNameFriendly",
+    "en": "Halvorson Friction Stir Welder",
+    "zh": "霍尔沃森搅拌摩擦焊机"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWelder01Dmg",
+    "field": "strNameFriendly",
+    "en": "Halvorson Friction Stir Welder (Damaged)",
+    "zh": "霍尔沃森搅拌摩擦焊机（损坏）"
+  }
+]

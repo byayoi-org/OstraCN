@@ -1,0 +1,1529 @@
+[
+  {
+    "type": "BearingShow",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Aim at OKLG",
+    "zh": "对准 OKLG"
+  },
+  {
+    "type": "BearingShow",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Use rotation controls until the ship is pointing towards OKLG (BRG near 0, with OKLG targeted).",
+    "zh": "选中 OKLG，旋转船身，直到船头朝向它，方位角 BRG 接近 0。"
+  },
+  {
+    "type": "BearingShow",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Aimed at OKLG.",
+    "zh": "已对准 OKLG。"
+  },
+  {
+    "type": "BlankTutorial",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Fill in the name of the Objective!",
+    "zh": "请填写目标名称！"
+  },
+  {
+    "type": "BlankTutorial",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Fill in the description text of the objective!",
+    "zh": "请填写目标说明！"
+  },
+  {
+    "type": "BlankTutorial",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Fill in the completion text of the objective!",
+    "zh": "请填写目标完成提示！"
+  },
+  {
+    "type": "CalibrateCCW",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Calibrate Counter-Clockwise Thrust",
+    "zh": "校准逆时针转向推力"
+  },
+  {
+    "type": "CalibrateCCW",
+    "field": "ObjectiveDesc",
+    "key": "Turn CCW",
+    "en": "Tap the \"{key}\" until it is spinning counter-clockwise.",
+    "zh": "轻按 {key}，直到飞船开始逆时针旋转。"
+  },
+  {
+    "type": "CalibrateCCW",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Counter-Clockwise Thrust Calibrated",
+    "zh": "逆时针转向推力已校准。"
+  },
+  {
+    "type": "CalibrateCW",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Calibrate Clockwise Thrust",
+    "zh": "校准顺时针转向推力"
+  },
+  {
+    "type": "CalibrateCW",
+    "field": "ObjectiveDesc",
+    "key": "Turn CW",
+    "en": "Tap the \"{key}\" key to rotate your ship clockwise.",
+    "zh": "轻按 {key}，让飞船顺时针旋转。"
+  },
+  {
+    "type": "CalibrateCW",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Clockwise Thrust Calibrated",
+    "zh": "顺时针转向推力已校准。"
+  },
+  {
+    "type": "CollectEquipment",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Collect Pressure Suit and Helmet",
+    "zh": "拿上压力服和头盔"
+  },
+  {
+    "type": "CollectEquipment",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Open the inventory of the nearby rack. Move the tote into your bag slot, then place the suit and helmet in the tote inventory.",
+    "zh": "打开附近置物架的物品栏。先把手提袋拖到背包槽，再把压力服和头盔放进袋里。"
+  },
+  {
+    "type": "CollectEquipment",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Bag, suit, helmet, all present and correct.",
+    "zh": "手提袋、压力服、头盔，一样不少。"
+  },
+  {
+    "type": "CrowbarHallway2",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Exploring The Station",
+    "zh": "探索空间站"
+  },
+  {
+    "type": "CrowbarHallway2",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "This isn't the direct route to your ship. But sometimes venturing off the beaten path pays dividends.",
+    "zh": "去你的飞船不用绕这条路。不过，偶尔绕个弯也许有意外收获。"
+  },
+  {
+    "type": "CrowbarHallway2",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Hmm. What's that switch?",
+    "zh": "咦，那个开关是干什么的？"
+  },
+  {
+    "type": "CrowbarHallway3",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Investigate Hallway Switch",
+    "zh": "查看走廊里的开关"
+  },
+  {
+    "type": "CrowbarHallway3",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Try toggling the switch at the end of the hallway.",
+    "zh": "试着拨一下走廊尽头的开关。"
+  },
+  {
+    "type": "CrowbarHallway3",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Curiosity sated.",
+    "zh": "这下好奇心满足了。"
+  },
+  {
+    "type": "CrowbarHallway4",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Investigate Further",
+    "zh": "继续探查"
+  },
+  {
+    "type": "CrowbarHallway4",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Now the door is powered, pick up your reward on the far side.",
+    "zh": "门已经通电了，去门那头领取奖励吧。"
+  },
+  {
+    "type": "CrowbarHallway4",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Finally something to crow about.",
+    "zh": "总算有东西值得炫耀了。"
+  },
+  {
+    "type": "CrowbarHallway5",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Pry Open The Door",
+    "zh": "撬开舱门"
+  },
+  {
+    "type": "CrowbarHallway5",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "There's an unpowered door connecting back to the rest of K-LEG. Pry it open with the crowbar.",
+    "zh": "有扇没电的门通往 K-LEG 的其他区域。用撬棍把它撬开。"
+  },
+  {
+    "type": "CrowbarHallway5",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Civic duty performed.",
+    "zh": "公民义务尽到了。"
+  },
+  {
+    "type": "DerelictComms",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Switch to Comms (Again)",
+    "zh": "再次切换到通信面板"
+  },
+  {
+    "type": "DismissNote",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Dismiss Note",
+    "zh": "移开便条"
+  },
+  {
+    "type": "DismissNote",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Press on the paper Cheat Sheet note to move it aside.",
+    "zh": "点击纸质速查表，把它移到一边。"
+  },
+  {
+    "type": "DismissNote",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Cheat Sheet Dismissed",
+    "zh": "已移开速查表。"
+  },
+  {
+    "type": "DmgVizOff",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Hide Wear & Tear Info",
+    "zh": "隐藏磨损信息"
+  },
+  {
+    "type": "DmgVizOff",
+    "field": "ObjectiveDesc",
+    "key": "Toggle PDA Power Vizor",
+    "en": "Press '{key}' and then the DEFAULT button to hide wear & damage overlay again.",
+    "zh": "按 {key}，再点“默认”，关闭磨损与损坏叠加视图。"
+  },
+  {
+    "type": "DmgVizOff",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Much better.",
+    "zh": "这下好多了。"
+  },
+  {
+    "type": "DmgVizShow",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Toggle Wear & Tear Info",
+    "zh": "查看磨损信息"
+  },
+  {
+    "type": "DmgVizShow",
+    "field": "ObjectiveDesc",
+    "key": "Toggle PDA Power Vizor",
+    "en": "Press '{key}' and then the DAMAGE button to see how worn-out or damaged items are.",
+    "zh": "按 {key}，再点“损坏”，查看物品的磨损和损坏程度。"
+  },
+  {
+    "type": "DmgVizShow",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Wear & Tear Leads to Broken Items.",
+    "zh": "磨损久了，东西就会坏。"
+  },
+  {
+    "type": "DockWithDerelict",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Dock with Derelict",
+    "zh": "与废弃飞船对接"
+  },
+  {
+    "type": "DockWithDerelict",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Use the same flight controls to approach the docking ring below 100 m/s VREL, RNG near zero, align docking rings, then press CLAMPS when the \"CLAMP ALIGN\" light is green.",
+    "zh": "将相对速度（VREL）降至 100 m/s 以下。距离（RNG）接近零时对准两环，等绿灯亮起再按“对接夹”（CLAMPS）。"
+  },
+  {
+    "type": "DockWithDerelict",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Successfully Docked.",
+    "zh": "对接成功。"
+  },
+  {
+    "type": "ExpandMTT",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Expand Mega Tooltip",
+    "zh": "展开详情面板"
+  },
+  {
+    "type": "ExpandMTT",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Press 'Show more' to view additional information about the selected item, such as physical properties, and in the case of humans, their emotional state.",
+    "zh": "点“显示更多”，查看所选物体的物理属性等信息。选中人物时还能看到对方的情绪状态。"
+  },
+  {
+    "type": "ExpandMTT",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "MTT expanded.",
+    "zh": "详情面板（MTT）已展开。"
+  },
+  {
+    "type": "ExploreTutorialDerelict",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Explore Derelict",
+    "zh": "探索废弃飞船"
+  },
+  {
+    "type": "ExploreTutorialDerelict",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Move the handheld lamp into your hand, toggle it on. Step into the derelict.",
+    "zh": "把手提灯放到手上，打开灯，走进废弃飞船。"
+  },
+  {
+    "type": "ExploreTutorialDerelict",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "First derelict visited.",
+    "zh": "你登上了第一艘废弃飞船。"
+  },
+  {
+    "type": "ForwardThrust",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Calibrate Forward Thrust",
+    "zh": "校准前进推力"
+  },
+  {
+    "type": "ForwardThrust",
+    "field": "ObjectiveDesc",
+    "key": "Thrust Up",
+    "en": "Press the \"{key}\" key to reduce VREL below 10 m/s again (with OKLG targeted).",
+    "zh": "选中 OKLG，按 {key}，让相对速度 VREL 再次降到 10 m/s 以下。"
+  },
+  {
+    "type": "ForwardThrust",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Forward Thrust Calibrated.",
+    "zh": "前进推力已校准。"
+  },
+  {
+    "type": "GainClearance",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Gain Clearance to Dock",
+    "zh": "取得对接许可"
+  },
+  {
+    "type": "GainClearance",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Select \"Hail Ship\", choose the closest \"?\", and initiate docking procedure to dock with the derelict.",
+    "zh": "选择“呼叫飞船”，选中最近的“?”，启动与废弃飞船的对接程序。"
+  },
+  {
+    "type": "GainClearance",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Gained Docking Clearance.",
+    "zh": "已取得对接许可。"
+  },
+  {
+    "type": "GetDressed",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Get Dressed",
+    "zh": "穿好衣服"
+  },
+  {
+    "type": "GetDressed",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Move the yellow jumpsuit and shoes on the ground onto your character in the inventory screen.",
+    "zh": "打开物品栏，把地上的黄色连体工作服和鞋子拖到角色身上。"
+  },
+  {
+    "type": "GetDressed",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Dressed and Ready.",
+    "zh": "穿戴整齐，可以出发了。"
+  },
+  {
+    "type": "HailShip",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Hail Ship",
+    "zh": "呼叫飞船"
+  },
+  {
+    "type": "HailShip",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Click the \"Hail Ship\" button on the right side of the Comms console. Select \"OKLG\" from the list of contacts.",
+    "zh": "点击通信面板右侧的“呼叫飞船”，从联系人列表中选择“OKLG”。"
+  },
+  {
+    "type": "HailShip",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Opened channel to OKLG.",
+    "zh": "已接通 OKLG。"
+  },
+  {
+    "type": "HallwayConduit2",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Loose Conduit",
+    "zh": "散落的电缆"
+  },
+  {
+    "type": "HallwayConduit2",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "There's a loose conduit in the hallway. Reinstall it for a karmic reward. Start by pressing {key} on it.",
+    "zh": "走廊里有根散落的电缆。装回去吧，好人有好报。先用 {key} 点击电缆。"
+  },
+  {
+    "type": "HallwayConduit2",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Conduit selected.",
+    "zh": "已选中电缆。"
+  },
+  {
+    "type": "HallwayConduit3",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Reinstall Conduit",
+    "zh": "装回电缆"
+  },
+  {
+    "type": "HallwayConduit3",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Select the Install action from the Quick Action Bar.",
+    "zh": "在快捷操作栏中选择“安装”。"
+  },
+  {
+    "type": "HallwayConduit3",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Placeholder mode entered.",
+    "zh": "已进入放置预览模式。"
+  },
+  {
+    "type": "HallwayConduit4",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Position Placeholder Conduit",
+    "zh": "定位待装的电缆"
+  },
+  {
+    "type": "HallwayConduit4",
+    "field": "ObjectiveDesc",
+    "key": "Click",
+    "en": "Overlay the Placeholder Conduit in its intended location, then press {key} to begin installation.",
+    "zh": "将电缆预览对准要安装的位置，再按 {key} 开始安装。"
+  },
+  {
+    "type": "HallwayConduit4",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Installing begun.",
+    "zh": "已开始安装。"
+  },
+  {
+    "type": "HallwayConduit5",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Complete Installation",
+    "zh": "完成安装"
+  },
+  {
+    "type": "HallwayConduit5",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Installation takes time. Remember you can speed up time when attempting long tasks.",
+    "zh": "安装需要时间。做耗时的工作时，别忘了可以加快时间流速。"
+  },
+  {
+    "type": "HallwayConduit5",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Time manipulated.",
+    "zh": "已调整时间流速。"
+  },
+  {
+    "type": "HallwayConduit6",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Open The Door",
+    "zh": "打开舱门"
+  },
+  {
+    "type": "HallwayConduit6",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Installing the Conduit restored power to the door. Search the room beyond for your reward.",
+    "zh": "电缆装好，门又有电了。去门后的房间找找你的奖励吧。"
+  },
+  {
+    "type": "HallwayConduit6",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Threshold crossed.",
+    "zh": "已跨过门槛。"
+  },
+  {
+    "type": "HallwayConduit7",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Search The Rack",
+    "zh": "搜查置物架"
+  },
+  {
+    "type": "HallwayConduit7",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "It's somewhere in the dark ...",
+    "zh": "就在黑暗中的某个地方……"
+  },
+  {
+    "type": "HallwayConduit7",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Nyctophobia overcome.",
+    "zh": "你战胜了黑暗恐惧症。"
+  },
+  {
+    "type": "HallwayConduit8",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Take The Goods",
+    "zh": "拿走物品"
+  },
+  {
+    "type": "HallwayConduit8",
+    "field": "ObjectiveDesc",
+    "key": "Quick Move Item",
+    "en": "{key} the rack's contents to move each item from the rack to your inventory.",
+    "zh": "用 {key} 逐件点击架上的物品，把它们移到你的物品栏里。"
+  },
+  {
+    "type": "HallwayConduit8",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Weld-done!",
+    "zh": "焊得漂亮！"
+  },
+  {
+    "type": "HallwayConduit9",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Continue To Your Ship",
+    "zh": "继续前往你的飞船"
+  },
+  {
+    "type": "HallwayConduit9",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "That was an instructive diversion. You've learned much. Continue onwards to your ship at the dock.",
+    "zh": "绕了个弯，倒也学了不少。继续前往停靠在码头的飞船吧。"
+  },
+  {
+    "type": "HallwayConduitStart",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Loose Conduit - Hidden",
+    "zh": "散落的电缆（隐藏）"
+  },
+  {
+    "type": "HallwayConduitStart",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "HallwayConduit",
+    "zh": "走廊电缆"
+  },
+  {
+    "type": "HelmetAtmosphereUnsafe",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Helmet Atmosphere Unsafe",
+    "zh": "头盔内的空气不安全"
+  },
+  {
+    "type": "HelmetAtmosphereUnsafe",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Find a room with safe levels of O2 (20 kPa+) & CO2 (<1 kPa) and remove your helmet.",
+    "zh": "确认舱内氧气（O2）分压至少为 20 kPa，二氧化碳（CO2）分压低于 1 kPa，再摘头盔。"
+  },
+  {
+    "type": "HelmetAtmosphereUnsafe",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Helmet Vented.",
+    "zh": "头盔已换气。"
+  },
+  {
+    "type": "HighlightObjects",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Highlight Interactables & Hotkeys",
+    "zh": "高亮可交互物体和快捷键"
+  },
+  {
+    "type": "HighlightObjects",
+    "field": "ObjectiveDesc",
+    "key": "Show Hotkeys & Interactables",
+    "en": "Hold {key} to see hotkeys and nearby interactable objects.",
+    "zh": "按住 {key}，查看快捷键和附近可交互的物体。"
+  },
+  {
+    "type": "HighlightObjects",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Interactables & hotkeys highlighted.",
+    "zh": "已高亮可交互物体和快捷键。"
+  },
+  {
+    "type": "LeftThrust",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Calibrate Left Thrust",
+    "zh": "校准左移推力"
+  },
+  {
+    "type": "LeftThrust",
+    "field": "ObjectiveDesc",
+    "key": "Thrust Left",
+    "en": "Press the \"{key}\" key to reduce VREL to below 100 m/s again (with OKLG targeted).",
+    "zh": "选中 OKLG，按 {key}，让相对速度 VREL 再次降到 100 m/s 以下。"
+  },
+  {
+    "type": "LeftThrust",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Left Thrust Calibrated.",
+    "zh": "左移推力已校准。"
+  },
+  {
+    "type": "LootTheBridge",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Loot The Bridge",
+    "zh": "搜刮舰桥"
+  },
+  {
+    "type": "LootTheBridge",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Whoever's this was, they don't need it anymore. Take what you can from the lockers and bridge.",
+    "zh": "不管这些东西原来归谁，反正人家已经用不着了。储物柜里和舰桥上能拿的都拿走吧。"
+  },
+  {
+    "type": "LootTheBridge",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "When you're ready, return to KLEG.",
+    "zh": "准备好就返回 K-LEG。"
+  },
+  {
+    "type": "MatchSpeed",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Match Speed",
+    "zh": "匹配速度"
+  },
+  {
+    "type": "MatchSpeed",
+    "field": "ObjectiveDesc",
+    "key": "Toggle station keeping",
+    "en": "Toggle \"Match Speed\" ({key}) on to automatically match your targets speed and rotation.",
+    "zh": "开启“匹配速度”（{key}），让飞船自动与目标同步移动和旋转。"
+  },
+  {
+    "type": "MatchSpeed",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Toggled match speed.",
+    "zh": "已切换“匹配速度”。"
+  },
+  {
+    "type": "MouseoverObjective",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Find Objective Target",
+    "zh": "定位任务目标"
+  },
+  {
+    "type": "MouseoverObjective",
+    "field": "ObjectiveDesc",
+    "key": "Click",
+    "en": "Press {key} on this window to focus on the objective's target.",
+    "zh": "用 {key} 点击这个窗口，让镜头对准任务目标。"
+  },
+  {
+    "type": "MouseoverObjective",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Objective targeted.",
+    "zh": "已定位任务目标。"
+  },
+  {
+    "type": "NavUseShow",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Use the Nav Station",
+    "zh": "使用导航台"
+  },
+  {
+    "type": "NavUseShow",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "{key} the Nav Station, then select Use.",
+    "zh": "用 {key} 点击导航台，选择“使用”。"
+  },
+  {
+    "type": "NavUseShow",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Strapped in.",
+    "zh": "安全带已系好。"
+  },
+  {
+    "type": "NavWalk",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Visit Your Ship",
+    "zh": "前往你的飞船"
+  },
+  {
+    "type": "NavWalk",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Walk through OKLG station. Board your ship docked at the airlock.",
+    "zh": "穿过 OKLG 空间站，登上停靠在气闸口的飞船。"
+  },
+  {
+    "type": "NavWalk",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Ship Found.",
+    "zh": "找到你的飞船了。"
+  },
+  {
+    "type": "OpenInventory",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Open Your Inventory",
+    "zh": "打开物品栏"
+  },
+  {
+    "type": "OpenInventory",
+    "field": "ObjectiveDesc",
+    "key": "Player Inventory",
+    "click": "Click",
+    "en": "Press {click} on your portrait, or press '{key}' to take a look at the items you have.",
+    "zh": "用 {click} 点击角色头像或按 {key}，查看你携带的物品。"
+  },
+  {
+    "type": "OpenInventory",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Inventory viewed.",
+    "zh": "已查看物品栏。"
+  },
+  {
+    "type": "PayDockingFee",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Pay Docking Fee",
+    "zh": "缴纳对接费"
+  },
+  {
+    "type": "PayDockingFee",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Press the capsule button displaying your money and pay your docking fees through the finances window.",
+    "zh": "点击显示现金余额的胶囊形按钮，在财务窗口缴纳对接费。"
+  },
+  {
+    "type": "PayDockingFee",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Docking fees paid.",
+    "zh": "已缴清对接费。"
+  },
+  {
+    "type": "PickUpPermit",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Pick Up Permit",
+    "zh": "捡起许可证"
+  },
+  {
+    "type": "PickUpPermit",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "Pick up the yellow salvage permit on the ground. {key} it and select \"Read\".",
+    "zh": "捡起地上的黄色回收许可证。用 {key} 点击它，选择“阅读”。"
+  },
+  {
+    "type": "PickUpPermit",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Retrieved permit.",
+    "zh": "已拿到许可证。"
+  },
+  {
+    "type": "PickUpToolbox",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Pick Up Your Toolbox",
+    "zh": "拿上工具箱"
+  },
+  {
+    "type": "PickUpToolbox",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Place the nearby yellow toolbox in your hand slot.",
+    "zh": "把附近的黄色工具箱放进手部槽位。"
+  },
+  {
+    "type": "PickUpToolbox",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Tools acquired.",
+    "zh": "工具到手了。"
+  },
+  {
+    "type": "PrepareToExploreDerelict",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Put on Pressure Suit",
+    "zh": "穿上压力服"
+  },
+  {
+    "type": "PrepareToExploreDerelict",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Leave the nav station, open inventory, remove your jumpsuit and shoes, and put on your pressure suit and helmet.",
+    "zh": "离开导航台，打开物品栏，脱下连体工作服和鞋子，穿上压力服并戴好头盔。"
+  },
+  {
+    "type": "PrepareToExploreDerelict",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Space safe and vacuum ready.",
+    "zh": "穿戴妥当，可以进入真空环境了。"
+  },
+  {
+    "type": "ReachBridge2",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Access The Bridge 2",
+    "zh": "进入舰桥 2"
+  },
+  {
+    "type": "ReachBridge2",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Uninstall the Conduit via the QAB.",
+    "zh": "用快捷操作栏（QAB）拆下电缆。"
+  },
+  {
+    "type": "ReachBridge2",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Conduit uninstalled.",
+    "zh": "已拆下电缆。"
+  },
+  {
+    "type": "ReachBridgeAlternate1",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Find Another Route",
+    "zh": "另找一条路"
+  },
+  {
+    "type": "ReachBridgeAlternate1",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Alternatively, if you hunt around, there might be another way past the door ...",
+    "zh": "也可以四处找找，说不定还有别的办法能过这扇门……"
+  },
+  {
+    "type": "ReachBridgeAlternate1",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Now that's something to crow about.",
+    "zh": "这下可有得炫耀了。"
+  },
+  {
+    "type": "ReachBridgeAlternate2",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Access The Bridge 5",
+    "zh": "进入舰桥 5"
+  },
+  {
+    "type": "ReachBridgeAlternate2",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Use the Crowbar to Pry the Bridge door open.",
+    "zh": "用撬棍撬开舰桥的门。"
+  },
+  {
+    "type": "ReachBridgeAlternate2",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Bridge reached.",
+    "zh": "已抵达舰桥。"
+  },
+  {
+    "type": "ReachBridgeDoorStep",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Access The Bridge 4",
+    "zh": "进入舰桥 4"
+  },
+  {
+    "type": "ReachBridgeDoorStep",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Walk through the door.",
+    "zh": "穿过这扇门。"
+  },
+  {
+    "type": "ReachBridgeDoorStep",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Bridge reached.",
+    "zh": "已抵达舰桥。"
+  },
+  {
+    "type": "ReachBridgeInstallStep",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Access The Bridge 3",
+    "zh": "进入舰桥 3"
+  },
+  {
+    "type": "ReachBridgeInstallStep",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Open your vizor and identify the missing circuit link. Install the Loose Conduit to run power to the Bridge Door.",
+    "zh": "打开 Vizor，找出断路的位置。装上散落的电缆，给舰桥的门通电。"
+  },
+  {
+    "type": "ReachBridgeInstallStep",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Bridge door powered.",
+    "zh": "舰桥的门已通电。"
+  },
+  {
+    "type": "ReachBridgeTest",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Access The Bridge",
+    "zh": "进入舰桥"
+  },
+  {
+    "type": "ReachBridgeTest",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Provide power to the door down the long hallway. \"Borrow\" excess conduit, if necessary.",
+    "zh": "给长走廊那头的门通电。必要时可以“借”一根多余的电缆。"
+  },
+  {
+    "type": "ReachBridgeTest",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "That's the one.",
+    "zh": "就是它。"
+  },
+  {
+    "type": "RearThrust",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Calibrate Rear Thrust",
+    "zh": "校准后退推力"
+  },
+  {
+    "type": "RearThrust",
+    "field": "ObjectiveDesc",
+    "key": "Thrust Down",
+    "en": "Press the \"{key}\" key to thrust backward up to 200 m/s VREL (with OKLG targeted).",
+    "zh": "选中 OKLG，按 {key} 向后推进，直到相对速度 VREL 达到 200 m/s。"
+  },
+  {
+    "type": "RearThrust",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Rear Thrust Calibrated.",
+    "zh": "后退推力已校准。"
+  },
+  {
+    "type": "RefuelAtKiosk",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Refuel at a Fuel Kiosk",
+    "zh": "在燃料终端补给"
+  },
+  {
+    "type": "RefuelAtKiosk",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Visit the orange \"Docking and Refuel Services\" kiosk and refuel your ship.",
+    "zh": "前往橙色的“对接与补给服务”终端，给飞船补充燃料。"
+  },
+  {
+    "type": "RefuelAtKiosk",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Ship refueled.",
+    "zh": "飞船已补充燃料。"
+  },
+  {
+    "type": "RequestClearance",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Request Undocking Clearance",
+    "zh": "申请离港"
+  },
+  {
+    "type": "RequestClearance",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Select \"Request undocking clearance\". Finally, to undock, press the CLAMPS button.",
+    "zh": "选择“申请离港”。获准后按“对接夹”（CLAMPS）脱离对接。"
+  },
+  {
+    "type": "RequestClearance",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Undocked from OKLG.",
+    "zh": "已与 OKLG 脱离对接。"
+  },
+  {
+    "type": "RestoreNavStation",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Restore Nav Station",
+    "zh": "翻新导航台"
+  },
+  {
+    "type": "RestoreNavStation",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "{key} the nav station to RESTORE it, removing some wear & tear.",
+    "zh": "用 {key} 点自家飞船的导航台，选择“翻新”。已修好的话，选“使用”。"
+  },
+  {
+    "type": "RestoreNavStation",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Restoring is important but takes time.",
+    "zh": "已开始翻新导航台。保养设备需要时间。"
+  },
+  {
+    "type": "RestorePower",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Install Conduit to provide door power.",
+    "zh": "安装电缆，给门通电"
+  },
+  {
+    "type": "RestorePower",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Provide power to the door by installing the loose conduit into the gap nearby.",
+    "zh": "把散落的电缆装到附近的线路缺口上，给门通电。"
+  },
+  {
+    "type": "RestorePower",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "One door down.",
+    "zh": "搞定一扇门。"
+  },
+  {
+    "type": "ReturnToKLEG",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Return to K-LEG",
+    "zh": "返回 K-LEG"
+  },
+  {
+    "type": "ReturnToKLEG",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Fly back and dock with OKLG station in order to sell your salvage.",
+    "zh": "飞回 OKLG 空间站并与之对接，准备出售回收品。"
+  },
+  {
+    "type": "ReturnToKLEG",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Returned to OKLG for salvage sale.",
+    "zh": "已返回 OKLG，准备出售回收品。"
+  },
+  {
+    "type": "RightThrust",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Calibrate Right Thrust",
+    "zh": "校准右移推力"
+  },
+  {
+    "type": "RightThrust",
+    "field": "ObjectiveDesc",
+    "key": "Thrust Right",
+    "en": "Press the \"{key}\" key to thrust right up to 200 m/s VREL (with OKLG targeted).",
+    "zh": "选中 OKLG，按 {key} 向右推进，直到相对速度 VREL 达到 200 m/s。"
+  },
+  {
+    "type": "RightThrust",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Right Thrust Calibrated.",
+    "zh": "右移推力已校准。"
+  },
+  {
+    "type": "RosterPermission",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Change Roster Permissions",
+    "zh": "修改船员权限"
+  },
+  {
+    "type": "RosterPermission",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Open the <color=#FFCC00>ROSTER</color> UI and change the airlock permissions",
+    "zh": "打开<color=#FFCC00>船员名册</color>，修改气闸通行权限。"
+  },
+  {
+    "type": "RosterPermission",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Permissions changed",
+    "zh": "已修改权限。"
+  },
+  {
+    "type": "SelectCompartment",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Check Room Atmosphere",
+    "zh": "检查舱内空气"
+  },
+  {
+    "type": "SelectCompartment",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "{key} the same spot in the room repeatedly until the MTT displays 'Compartment'.",
+    "zh": "用 {key} 反复点击舱内同一位置，直到详情面板（MTT）显示“舱室”。"
+  },
+  {
+    "type": "SelectCompartment",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Compartment selected.",
+    "zh": "已选中舱室。"
+  },
+  {
+    "type": "SelectMTT",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Open the Mega Tooltip.",
+    "zh": "打开详情面板"
+  },
+  {
+    "type": "SelectMTT",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "{key} any object to open the Mega Tooltip (MTT).",
+    "zh": "用 {key} 点击任意物体，打开详情面板（MTT）。"
+  },
+  {
+    "type": "SelectMTT",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "MTT opened.",
+    "zh": "详情面板（MTT）已打开。"
+  },
+  {
+    "type": "SellSalvageAtKiosk",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Sell Salvage at a Kiosk",
+    "zh": "在交易终端出售回收品"
+  },
+  {
+    "type": "SellSalvageAtKiosk",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Visit the yellow licensed kiosk, or gray scrap kiosk, and sell any item.",
+    "zh": "前往黄色的持证交易终端或灰色的废料交易终端，卖掉任意物品。"
+  },
+  {
+    "type": "SellSalvageAtKiosk",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Salvage sale complete.",
+    "zh": "已售出回收品。"
+  },
+  {
+    "type": "StopSpin",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Stop Spin",
+    "zh": "停止旋转"
+  },
+  {
+    "type": "StopSpin",
+    "field": "ObjectiveDesc",
+    "key": "Attitude",
+    "en": "Hold \"{key}\" until the ship stops spinning.",
+    "zh": "按住 {key}，直到飞船停止旋转。"
+  },
+  {
+    "type": "StopSpin",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Spin Stopped.",
+    "zh": "飞船已停止旋转。"
+  },
+  {
+    "type": "SwitchNav",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Switch to Nav Screen",
+    "zh": "切回导航界面"
+  },
+  {
+    "type": "SwitchNav",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Click \"Switch to Nav Controls\" on the left side of the console to return to Nav controls.",
+    "zh": "点击左侧的“切换到导航面板”，返回导航界面。"
+  },
+  {
+    "type": "SwitchNav",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Switched to Nav Screen.",
+    "zh": "已切回导航界面。"
+  },
+  {
+    "type": "SwitchToComms",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Switch to Comms Controls",
+    "zh": "切换到通信面板"
+  },
+  {
+    "type": "SwitchToComms",
+    "field": "ObjectiveDesc",
+    "key": "Click",
+    "en": "{key} the \"Comms Controls\" button on the right side of the Nav console to see the Comms Controls.",
+    "zh": "用 {key} 点击导航台右侧的“切换到通信面板”。"
+  },
+  {
+    "type": "SwitchToComms",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Switched to Comms Screen.",
+    "zh": "已切换到通信面板。"
+  },
+  {
+    "type": "TargetDerelict",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Target the closest Derelict",
+    "zh": "选中最近的废弃飞船"
+  },
+  {
+    "type": "TargetDerelict",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Zoom out. Find the Nav contact marked TUTORIAL DERELICT in the boneyard. Select it.",
+    "zh": "缩小星图，在废船场找到标有 TUTORIAL DERELICT 的教程废船，选中它。"
+  },
+  {
+    "type": "TargetDerelict",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "TUTORIAL DERELICT Targeted.",
+    "zh": "已选中教程废船（TUTORIAL DERELICT）。"
+  },
+  {
+    "type": "TargetOKLG",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Target K-Leg Station",
+    "zh": "选中 K-LEG 空间站"
+  },
+  {
+    "type": "TargetOKLG",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Press on the white diamond labeled OKLG to target it and get detailed info.",
+    "zh": "点击标有 OKLG 的白色菱形，将空间站设为目标并查看详情。"
+  },
+  {
+    "type": "TargetOKLG",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "K-Leg Station Targeted",
+    "zh": "已选中 K-LEG 空间站。"
+  },
+  {
+    "type": "ToggleLightSwitch",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Toggle the Switch",
+    "zh": "拨动开关"
+  },
+  {
+    "type": "ToggleLightSwitch",
+    "field": "ObjectiveDesc",
+    "key": "RightClick",
+    "en": "Press {key} on the nearby Power Switch. Select Toggle Power to turn on the lights.",
+    "zh": "用 {key} 点击附近的电源开关，选择“切换电源”把灯打开。"
+  },
+  {
+    "type": "ToggleLightSwitch",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Lights On.",
+    "zh": "灯亮了。"
+  },
+  {
+    "type": "ToggleOffMatchSpeed",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Toggle Off MatchSpeed",
+    "zh": "关闭速度匹配"
+  },
+  {
+    "type": "ToggleOffMatchSpeed",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Remember to turn off match speed before moving the ship again.",
+    "zh": "再次操纵飞船前，记得关闭“匹配速度”。"
+  },
+  {
+    "type": "ToggleOffMatchSpeed",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Toggled match speed.",
+    "zh": "已切换“匹配速度”。"
+  },
+  {
+    "type": "TravelToDerelict",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Travel to Docking Range",
+    "zh": "进入对接范围"
+  },
+  {
+    "type": "TravelToDerelict",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Travel to within RNG < 5 km of your target, and slow down until VREL is below 100 m/s (with destination targeted).",
+    "zh": "选中目标，飞到距它不到 5 km（RNG）处，将相对速度（VREL）降至 100 m/s 以下。"
+  },
+  {
+    "type": "TravelToDerelict",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Traveled to Within Docking Range.",
+    "zh": "已进入对接范围。"
+  },
+  {
+    "type": "TutorialEnd",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Tutorial Complete",
+    "zh": "教程完成"
+  },
+  {
+    "type": "TutorialEnd",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "You have reached the end of the tutorial. From here, the stars your destination.",
+    "zh": "教程到此结束。从现在起，你的征途是星辰大海。"
+  },
+  {
+    "type": "TutorialEnd",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Good luck.",
+    "zh": "祝你好运。"
+  },
+  {
+    "type": "TutorialStub",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Tutorial Stub",
+    "zh": "教程占位"
+  },
+  {
+    "type": "TutorialStub",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "This is the end of the tutorial development sequence.",
+    "zh": "目前已开发的教程到这里就结束了。"
+  },
+  {
+    "type": "TutorialStub",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Huh?!",
+    "zh": "啊？！"
+  },
+  {
+    "type": "UnpaidDockingFees",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Unpaid Docking Fees",
+    "zh": "待缴的对接费"
+  },
+  {
+    "type": "UnpaidDockingFees",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Visit the Fuel kiosk to pay your docking fees",
+    "zh": "前往燃料终端缴纳对接费。"
+  },
+  {
+    "type": "UnpaidDockingFees",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Docking fees paid!",
+    "zh": "已缴清对接费！"
+  },
+  {
+    "type": "UnpauseWorld",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Unpause World",
+    "zh": "解除暂停"
+  },
+  {
+    "type": "UnpauseWorld",
+    "field": "ObjectiveDesc",
+    "key": "Pause",
+    "en": "Press '{key}' or the triangle \"play\" button in the lower right time bar.",
+    "zh": "按 {key}，或点击右下角时间栏的三角形“播放”按钮。"
+  },
+  {
+    "type": "UnpauseWorld",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "World unpaused.",
+    "zh": "已解除暂停。"
+  },
+  {
+    "type": "VisualisePower",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Visualize Power Networks",
+    "zh": "查看电网"
+  },
+  {
+    "type": "VisualisePower",
+    "field": "ObjectiveDesc",
+    "key": "Toggle PDA Power Vizor",
+    "en": "Press {key} to bring up your vizor controls. Select the Power visualization.",
+    "zh": "按 {key} 打开 Vizor 控制面板，选择“电力”叠加视图。"
+  },
+  {
+    "type": "VisualisePower",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Power networks visualized.",
+    "zh": "已显示电网。"
+  },
+  {
+    "type": "WaitForChargen",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Fill in the name of the Objective!",
+    "zh": "请填写目标名称！"
+  },
+  {
+    "type": "WaitForChargen",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Fill in the description text of the objective!",
+    "zh": "请填写目标说明！"
+  },
+  {
+    "type": "WaitForChargen",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Fill in the completion text of the objective!",
+    "zh": "请填写目标完成提示！"
+  },
+  {
+    "type": "Zoom",
+    "field": "ObjectiveName",
+    "key": "",
+    "en": "Adjust the NAV Station Zoom",
+    "zh": "调整导航台视图缩放"
+  },
+  {
+    "type": "Zoom",
+    "field": "ObjectiveDesc",
+    "key": "",
+    "en": "Zoom the NAV Station's view in or out with with the mouse scrollwheel. Hold the shift key to zoom faster.\n\nZoom in until the range is under 6km.",
+    "zh": "用滚轮放大星图，直到显示范围小于 6 km。按住 Shift 可加快缩放。"
+  },
+  {
+    "type": "Zoom",
+    "field": "ObjectiveDescComplete",
+    "key": "",
+    "en": "Things are coming into focus.",
+    "zh": "这下看得清楚多了。"
+  }
+]

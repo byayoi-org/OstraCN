@@ -1,0 +1,2557 @@
+[
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSignalable",
+    "field": "strDesc",
+    "en": "[us] can send or recieve signals.",
+    "zh": "[us]可以收发信号。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasFreePorts",
+    "field": "strDesc",
+    "en": "[us] [has] ports that are not in use for electrical connection.",
+    "zh": "[us]还有闲置的电气接口。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasUnlimitedPorts",
+    "field": "strDesc",
+    "en": "[us] [has] unlimited ports for electrical connection.",
+    "zh": "[us]的电气接口数量不限。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsElectricalBox",
+    "field": "strDesc",
+    "en": "[us] is occupied by a power box.",
+    "zh": "[us]所在的位置装有配电箱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsConnected",
+    "field": "strDesc",
+    "en": "[us] is connected electrically.",
+    "zh": "[us]已接通电路。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSignalledOn",
+    "field": "strDesc",
+    "en": "[us] is electrically signalled on.",
+    "zh": "[us]已收到开启的电信号。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPristine",
+    "field": "strDesc",
+    "en": "[us] [has] never been broken before, and [has] greater resilience and value.",
+    "zh": "[us]从未损坏过，更耐用，也更值钱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSolidState",
+    "field": "strDesc",
+    "en": "[us] is a device that changes state with no moving parts or mechanical stresses.",
+    "zh": "[us]切换状态时无需活动部件，也不会产生机械应力。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCREArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on CCRE.",
+    "zh": "[us]仍被 CCRE 通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCREThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by CCRE LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被 CCRE 执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on OKLG.",
+    "zh": "[us]仍被 OKLG 通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by OKLG LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被 OKLG 执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on Venus.",
+    "zh": "[us]仍被金星当局通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Venus LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被金星执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCREStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on CCRE for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被 CCRE 通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeCCRENoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on CCRE for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被 CCRE 通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on OKLG for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被 OKLG 通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeOKLGNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on OKLG for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被 OKLG 通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on Venus for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被金星当局通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrimeVenusStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant on Venus for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被金星当局通缉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AberrantWoundHealing",
+    "field": "strDesc",
+    "en": "[us] [has] wounds that healed incorrectly, and [is] both easier to wound and [takes] longer to heal",
+    "zh": "[us]的旧伤愈合不良，如今更容易受伤，伤口也好得更慢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AllergyNasal",
+    "field": "strDesc",
+    "en": "[us] [has] an irritated nose and throat, causing discomfort like an allergy.",
+    "zh": "[us]鼻子和喉咙受到刺激，像过敏一样难受。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiGravStim",
+    "field": "strDesc",
+    "en": "[us] [has] enhanced high-G tolerance from a Gravusine injection.",
+    "zh": "[us]注射了 Gravusine，能承受更高的过载。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiGravStim2",
+    "field": "strDesc",
+    "en": "A Gravusine injection effect is wearing off of [us].",
+    "zh": "[us]体内的 Gravusine 药效正在消退。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiHypoVStim",
+    "field": "strDesc",
+    "en": "[us] [has] treatment effects of an AntiHypovolemia injection, improving blood production, wound healing, metabolism, and better regulation of fatigue, tempurature, and immune system.",
+    "zh": "[us]注射了抗低血容量药物，造血、伤口愈合和代谢能力增强，对疲劳、体温和免疫系统的调节也有所改善。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiRadStim",
+    "field": "strDesc",
+    "en": "[us] [has] radiation treating effects of an AntiRad injection.",
+    "zh": "[us]注射了 AntiRad，正在接受抗辐射治疗。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "AntiRadStim2",
+    "field": "strDesc",
+    "en": "The AntiRad injection treatment is wearing off of [us].",
+    "zh": "[us]体内的 AntiRad 药效正在消退。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Bleeding",
+    "field": "strDesc",
+    "en": "[us] [is] bleeding.",
+    "zh": "[us]正在流血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "BleedingInternal",
+    "field": "strDesc",
+    "en": "[us] [is] bleeding internally.",
+    "zh": "[us]出现了内出血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Blisters",
+    "field": "strDesc",
+    "en": "[us] [has] painful blisters.",
+    "zh": "[us]起了水疱，疼得厉害。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "BurnsSevere",
+    "field": "strDesc",
+    "en": "[us] [has] severe burns, causing skin to redden and blister.",
+    "zh": "[us]严重烧伤，皮肤发红起疱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Caffeine2",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing a caffeine high.",
+    "zh": "[us]受咖啡因影响，精神亢奋。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Caffeine3",
+    "field": "strDesc",
+    "en": "[us] [is] crashing after a caffeine high.",
+    "zh": "[us]的咖啡因劲儿过去了，整个人蔫了下来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CardiacArrest1",
+    "field": "strDesc",
+    "en": "[us] [has] a stopped heart, and will likely die soon.",
+    "zh": "[us]心脏骤停，很可能快不行了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CardiacArrest2",
+    "field": "strDesc",
+    "en": "[us] died of cardiac arrest.",
+    "zh": "[us]死于心脏骤停。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChestPain",
+    "field": "strDesc",
+    "en": "[us] [is] feeling tightness and pain in the chest.",
+    "zh": "[us]感到胸闷、胸痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Cholera2",
+    "field": "strDesc",
+    "en": "[us] [feels] nauseous, and [has] uncontrollable bouts of vomiting and diarrhea.",
+    "zh": "[us]感到恶心，止不住地上吐下泻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Cholera3",
+    "field": "strDesc",
+    "en": "[us] [has] worsening diarrhea and vomiting and skin that is starting to take on a bluish tint.",
+    "zh": "[us]腹泻和呕吐加重，皮肤开始发青。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ComponentFailure",
+    "field": "strDesc",
+    "en": "[us] ceased to function due to internal component failure",
+    "zh": "[us]因内部元件故障而停止运作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CompromisedArmor",
+    "field": "strDesc",
+    "en": "[us] armor layer is compromised.",
+    "zh": "[us]的装甲层已受损。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Concussion",
+    "field": "strDesc",
+    "en": "[us] [has] a concussion, and [is] somewhat disoriented.",
+    "zh": "[us]受了脑震荡，有些分不清方向。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Coughing",
+    "field": "strDesc",
+    "en": "[us] [has] developed a cough.",
+    "zh": "[us]开始咳嗽。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CoughingBlood",
+    "field": "strDesc",
+    "en": "[us] [is] coughing up blood.",
+    "zh": "[us]正在咳血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CoughingSevere",
+    "field": "strDesc",
+    "en": "[us] [has] developed a severe cough.",
+    "zh": "[us]开始剧烈咳嗽。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrippledArm",
+    "field": "strDesc",
+    "en": "[us] [has] a permanently unusable arm, slowing work speed and carrying capacity.",
+    "zh": "[us]的一条胳膊永久残废，工作速度和负重能力均有所下降。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CrippledLeg",
+    "field": "strDesc",
+    "en": "[us] [has] a permanently unusable leg, reducing move speed and carrying capacity.",
+    "zh": "[us]的一条腿永久残废，移动速度和负重能力均有所下降。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CRS2",
+    "field": "strDesc",
+    "en": "[us] [has] irritated skin that is starting to turn reddish.",
+    "zh": "[us]皮肤受刺激，开始发红。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CRS4",
+    "field": "strDesc",
+    "en": "[us] [has] reddening skin as if burned, and ulcers are forming.",
+    "zh": "[us]皮肤像烧伤一样发红，开始出现溃疡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Diarrhea",
+    "field": "strDesc",
+    "en": "[us] [has] diarrhea.",
+    "zh": "[us]正在腹泻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Dizzy",
+    "field": "strDesc",
+    "en": "[us] [is] feeling dizzy.",
+    "zh": "[us]觉得头晕。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Drunk",
+    "field": "strDesc",
+    "en": "[us] [is] drunk.",
+    "zh": "[us]喝醉了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DrunkPassedOut",
+    "field": "strDesc",
+    "en": "[us] [has] lost consciousness due to alcohol.",
+    "zh": "[us]喝得不省人事。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Dyspnea",
+    "field": "strDesc",
+    "en": "[us] [is] feeling short of breath.",
+    "zh": "[us]感到气短。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Ebullism",
+    "field": "strDesc",
+    "en": "[us] [has] a swelling body, and [us-pos] saliva is bubbling.",
+    "zh": "[us]身体肿胀，[us-pos]唾液也开始冒泡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Feverish",
+    "field": "strDesc",
+    "en": "[us] [is] feeling feverish and chilled.",
+    "zh": "[us]感觉发烧了，浑身发冷。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ForceRestock",
+    "field": "strDesc",
+    "en": "[us] [has] [us-pos] trades set to be restocked.",
+    "zh": "[us]已安排为[us-pos]商品补货。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "FracturedBone",
+    "field": "strDesc",
+    "en": "[us] [has] a fractured bone.",
+    "zh": "[us]骨折了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "FracturedRib",
+    "field": "strDesc",
+    "en": "[us] [has] a fractured rib.",
+    "zh": "[us]肋骨骨折了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Gasping",
+    "field": "strDesc",
+    "en": "[us] [is] gasping for air.",
+    "zh": "[us]正大口喘气。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Gastroenteritis2",
+    "field": "strDesc",
+    "en": "[us] [is] feeling awful stomach pains, alongside diarrhea.",
+    "zh": "[us]腹痛难忍，还在腹泻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "G-LOC1",
+    "field": "strDesc",
+    "en": "[us] will lose consciousness from G-forces soon.",
+    "zh": "[us]很快就会因过载而失去意识。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "G-LOC2",
+    "field": "strDesc",
+    "en": "[us] [is] losing consciousness from G-forces.",
+    "zh": "[us]正因过载逐渐失去意识。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "G-LOCCramps",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing cramps and tingling in [us-pos] lower extremities.",
+    "zh": "[us]感到[us-pos]下肢在抽筋，还伴有刺痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Greeted",
+    "field": "strDesc",
+    "en": "[us] [is] feeling good about being greeted recently.",
+    "zh": "[us]刚有人打过招呼，心情不错。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "GreetedByCrew",
+    "field": "strDesc",
+    "en": "[us] [is] feeling good about being respected by crew recently.",
+    "zh": "[us]刚感受到船员的敬意，心情不错。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "GreetedByEnemy",
+    "field": "strDesc",
+    "en": "[us] [has] been greeted by an enemy recently.",
+    "zh": "[us]刚收到敌人的问候。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "GreetLoverCooldown",
+    "field": "strDesc",
+    "en": "[us] [has] kissed a lover recently.",
+    "zh": "[us]刚亲吻过恋人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HackedRebooting",
+    "field": "strDesc",
+    "en": "[us] is hacked and unable to move until rebooted.",
+    "zh": "[us]遭到入侵，重启前无法移动。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Headache",
+    "field": "strDesc",
+    "en": "[us] [has] a headache.",
+    "zh": "[us]头疼。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HeadacheMild",
+    "field": "strDesc",
+    "en": "[us] [has] a mild headache.",
+    "zh": "[us]有点头疼。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Hepatitis2",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing general aches and malaise.",
+    "zh": "[us]浑身酸痛，哪儿都不舒服。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Hepatitis3",
+    "field": "strDesc",
+    "en": "[us] [has] a fever and [is] aching all over.",
+    "zh": "[us]正在发烧，浑身酸痛。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Hepatitis4",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing general aches and malaise.",
+    "zh": "[us]浑身酸痛，哪儿都不舒服。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HungOver",
+    "field": "strDesc",
+    "en": "[us] [is] hung over from drinking.",
+    "zh": "[us]酒后宿醉，正难受着。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Immunostimulant",
+    "field": "strDesc",
+    "en": "[us] [has] a temporarily bolstered immune system.",
+    "zh": "[us]的免疫力暂时增强了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IrritatedEyes",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing irritated and blurry eyes.",
+    "zh": "[us]眼睛受到刺激，看东西模糊不清。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Itching",
+    "field": "strDesc",
+    "en": "[us] [is] bothered by persistent itching.",
+    "zh": "[us]一直痒个不停，十分难受。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Jaundice2",
+    "field": "strDesc",
+    "en": "[us] [has] skin and eyes appearing an unnatural yellowish color.",
+    "zh": "[us]的皮肤和眼睛都黄得不正常。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Jolted",
+    "field": "strDesc",
+    "en": "[us] [is] wracked with electrically induced pain and involuntary muscle contraction.",
+    "zh": "[us]遭到电击，剧痛难忍，肌肉不由自主地收缩。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Kissed",
+    "field": "strDesc",
+    "en": "[us] [is] feeling good about being kissed recently.",
+    "zh": "[us]刚被人亲了一下，心情不错。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NanoFirstAid",
+    "field": "strDesc",
+    "en": "[us] used a nanorobotic first aid treatment, and [us-pos] wounds have started mending.",
+    "zh": "[us]接受了纳米机器人急救，[us-pos]伤口开始愈合。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NanoFirstAidAdv",
+    "field": "strDesc",
+    "en": "[us] used a nanorobotic first aid treatment, and [us-pos] wounds have started mending.",
+    "zh": "[us]接受了纳米机器人急救，[us-pos]伤口开始愈合。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NanoFirstAid2",
+    "field": "strDesc",
+    "en": "[us] [is] feeling [us-pos] nanorobotic first aid treatment wearing off.",
+    "zh": "[us]感觉[us-pos]纳米机器人急救效果正在消退。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Nausea",
+    "field": "strDesc",
+    "en": "[us] [is] feeling nauseous.",
+    "zh": "[us]感到恶心。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "OssifexStim",
+    "field": "strDesc",
+    "en": "[us] [is] benefiting from the bone and muscle fortifying effects of an Ossifex injection.",
+    "zh": "[us]注射了 Ossifex，骨骼和肌肉都更强健了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "OssifexStim2",
+    "field": "strDesc",
+    "en": "[us] [is] itching for another Ossifex Pen injection.",
+    "zh": "[us]迫不及待地想再用 Ossifex 注射笔打一针。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainAbdominal",
+    "field": "strDesc",
+    "en": "[us] [has] severe stomach pains that seem to be getting worse every minute.",
+    "zh": "[us]腹痛剧烈，似乎每分钟都在加重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainAbdominalSevere",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing stomach pain that [has] become unbearable, making them collapse in a fit of shaking.",
+    "zh": "[us]腹痛已难以忍受，倒在地上浑身发抖。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerMinor1",
+    "field": "strDesc",
+    "en": "[us] used an OTC pain reliever.",
+    "zh": "[us]用了非处方止痛药。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerMinor2",
+    "field": "strDesc",
+    "en": "[us] [is] feeling [us-pos] OTC pain reliever wearing off.",
+    "zh": "[us]感觉[us-pos]非处方止痛药的药效正在消退。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerPresc1",
+    "field": "strDesc",
+    "en": "[us] used a prescription pain reliever.",
+    "zh": "[us]用了处方止痛药。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PainkillerPresc2",
+    "field": "strDesc",
+    "en": "[us] [is] feeling a prescription pain reliever wearing off.",
+    "zh": "[us]感觉处方止痛药的药效正在消退。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonia2",
+    "field": "strDesc",
+    "en": "[us] [has] pneumonia.",
+    "zh": "[us]得了肺炎。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonia3",
+    "field": "strDesc",
+    "en": "[us] [has] severe pneumonia.",
+    "zh": "[us]患有重症肺炎。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonitis2",
+    "field": "strDesc",
+    "en": "[us] [suffers] from inflammation of the lungs, leading to short-windedness, chest tightness, and wheezing cough. It should improve after 24 hours.",
+    "zh": "[us]肺部发炎，气短、胸闷，咳嗽时伴有喘息。预计 24 小时后会好转。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pneumonitis3",
+    "field": "strDesc",
+    "en": "[us] [suffers] from severe inflammation of the lungs, leading to short-windedness, chest tightness, wheezing painful cough, and feverish symptoms. It should improve after 24-48 hours.",
+    "zh": "[us]肺部严重发炎，气短、胸闷，咳嗽时疼痛并伴有喘息，还有发热症状。预计 24 至 48 小时后会好转。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Prone",
+    "field": "strDesc",
+    "en": "[us] [is] prone.",
+    "zh": "[us]正趴在地上。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PulmonaryHemorrhage",
+    "field": "strDesc",
+    "en": "[us] died due to acute bleeding in the lungs.",
+    "zh": "[us]死于肺部急性出血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Recovering",
+    "field": "strDesc",
+    "en": "[us] [is] recovering and unable to move for a moment.",
+    "zh": "[us]正在恢复，暂时无法移动。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Roused",
+    "field": "strDesc",
+    "en": "[us] [has] recently been roused from sleep.",
+    "zh": "[us]刚被人从睡梦中叫醒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sedated",
+    "field": "strDesc",
+    "en": "[us] [is] under the influence of a strong sedative.",
+    "zh": "[us]正处于强效镇静剂的作用下。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Shivering",
+    "field": "strDesc",
+    "en": "[us] [is] shivering.",
+    "zh": "[us]正在发抖。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sitting",
+    "field": "strDesc",
+    "en": "[us] [is] seated.",
+    "zh": "[us]正坐着。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SittingSecure",
+    "field": "strDesc",
+    "en": "[us] [is] seated securely.",
+    "zh": "[us]已坐稳并固定好身体。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sleeping",
+    "field": "strDesc",
+    "en": "[us] [is] asleep.",
+    "zh": "[us]睡着了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SleepingComfortable",
+    "field": "strDesc",
+    "en": "[us] [is] asleep in a comfortable bed.",
+    "zh": "[us]正在舒适的床上睡觉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SleepingMedical",
+    "field": "strDesc",
+    "en": "[us] [is] recuperating by resting under medical care.",
+    "zh": "[us]正在医护人员照料下静养。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StrainedBack",
+    "field": "strDesc",
+    "en": "[us] [has] a strained back, and [is] limited in what [us-subj] can carry.",
+    "zh": "[us]背部拉伤，[us-subj]能背的东西有限。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Stunned",
+    "field": "strDesc",
+    "en": "[us] [is] stunned and unable to move for a few moments.",
+    "zh": "[us]被打懵了，短时间内无法移动。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Sweating",
+    "field": "strDesc",
+    "en": "[us] [is] sweating.",
+    "zh": "[us]正在出汗。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "SweatingHeavy",
+    "field": "strDesc",
+    "en": "[us] [is] sweating heavily.",
+    "zh": "[us]大汗淋漓。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TeethBrushed",
+    "field": "strDesc",
+    "en": "[us] [has] freshened up [us-pos] teeth recently.",
+    "zh": "[us]刚清洁了[us-pos]牙齿。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Tipsy",
+    "field": "strDesc",
+    "en": "[us] [is] tipsy.",
+    "zh": "[us]有些微醺。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraumaBrainSevere",
+    "field": "strDesc",
+    "en": "[us] died of a severe traumatic brain injury.",
+    "zh": "[us]死于严重颅脑损伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Unconscious",
+    "field": "strDesc",
+    "en": "[us] [is] unconscious.",
+    "zh": "[us]失去了意识。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Vomiting",
+    "field": "strDesc",
+    "en": "[us] [is] vomiting.",
+    "zh": "[us]正在呕吐。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Vulnerable",
+    "field": "strDesc",
+    "en": "[us] [is] open to attack.",
+    "zh": "[us]露出了破绽，容易遭到攻击。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Weakness",
+    "field": "strDesc",
+    "en": "[us] [is] feeling weak.",
+    "zh": "[us]感到虚弱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed",
+    "field": "strDesc",
+    "en": "[us] [is] feeling refreshed from a nap.",
+    "zh": "[us]小睡了一会儿，感觉精神好多了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed2",
+    "field": "strDesc",
+    "en": "[us] [is] feeling moderately refreshed from extended sleep.",
+    "zh": "[us]睡了很久，恢复了一些精神。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed3",
+    "field": "strDesc",
+    "en": "[us] [is] feeling energized from extended sleep. This feeling may last an hour or two.",
+    "zh": "[us]睡了很久，感觉精力充沛。这股劲儿也许能维持一两个小时。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Refreshed4",
+    "field": "strDesc",
+    "en": "[us] [is] feeling enlivened, refreshed, and energized from rare, extended sleep. This feeling should last a few hours.",
+    "zh": "[us]难得睡了个长觉，醒来神清气爽、活力十足。这种感觉应该能持续几个小时。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DebugMemoryLoss",
+    "field": "strDesc",
+    "en": "[us] [has] a form of brain damage that makes [us-obj] forget how to socialize.",
+    "zh": "[us]脑部受损，导致[us-obj]忘了怎么跟人打交道。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DangerSense",
+    "field": "strDesc",
+    "en": "[us] can sense that something is wrong.",
+    "zh": "[us]察觉到有些不对劲。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAsthma2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an episode of acute symptoms related to a chronic asthma.",
+    "zh": "[us]的哮喘急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAsthma3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to a chronic asthma.",
+    "zh": "[us]的哮喘急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicEmphysema2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an episode of acute symptoms related to a chronic emphysema.",
+    "zh": "[us]的肺气肿急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicEmphysema3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to a chronic emphysema.",
+    "zh": "[us]的肺气肿急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicSilicosis2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an episode of acute breathing complications related to a chronic case of silicosis.",
+    "zh": "[us]的矽肺引起的呼吸障碍急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicSilicosis3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute breathing complications related to a chronic case of silicosis.",
+    "zh": "[us]的矽肺引起的呼吸障碍急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicCPOD2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an episode of acute symptoms related to a chronic COPD.",
+    "zh": "[us]的慢性阻塞性肺病急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicCPOD3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to a chronic COPD",
+    "zh": "[us]的慢性阻塞性肺病急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTuberculosis2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an episode of acute symptoms related to a tuberculosis of the lungs.",
+    "zh": "[us]的肺结核急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTuberculosis3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to tuberculosis.",
+    "zh": "[us]的肺结核急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAllergicSensitivity2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to a chronic allergic sensitivity.",
+    "zh": "[us]的过敏反应急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicAllergicSensitivity3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to a chronic allergic sensitivity",
+    "zh": "[us]的过敏反应急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicHerniatedDisc2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of symptoms related to a previously herniated disc.",
+    "zh": "[us]的椎间盘突出急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicHerniatedDisc3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to a previously herniated disc.",
+    "zh": "[us]的椎间盘突出急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicMangledHand2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of phantom pain, itching, and numbness radiating from [us-pos] mangled hand.",
+    "zh": "[us]感到一阵幻痛、瘙痒和麻木从[us-pos]伤残的手部蔓延开来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTornACL2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of knee pain and stiffness from [us-pos] torn ACL.",
+    "zh": "[us]受[us-pos]前交叉韧带撕裂影响，膝盖突然疼痛僵硬。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTornMCL2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of knee pain and stiffness from [us-pos] torn MCL.",
+    "zh": "[us]受[us-pos]内侧副韧带撕裂影响，膝盖突然疼痛僵硬。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTornMeniscus2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of knee pain and stiffness from [us-pos] torn meniscus.",
+    "zh": "[us]受[us-pos]半月板撕裂影响，膝盖突然疼痛僵硬。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicPatellerTendonitis2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of knee pain and stiffness from [us-pos] patellar tendonitis.",
+    "zh": "[us]受[us-pos]髌腱炎影响，膝盖突然疼痛僵硬。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicCarpalTunnelSyndrome2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of hand pain and stiffness from [us-pos] carpal tunnel syndrome.",
+    "zh": "[us]受[us-pos]腕管综合征影响，手部突然疼痛僵硬。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicTendonitis2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an acute episode of join pain and stiffness from [us-pos] tendonitis.",
+    "zh": "[us]受[us-pos]肌腱炎影响，关节突然疼痛僵硬。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicArthritis2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering an episode of acute symptoms related to rheumatism.",
+    "zh": "[us]风湿病急性发作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicArthritis3",
+    "field": "strDesc",
+    "en": "[us] [is] suffering a severe episode of acute symptoms related to rheumatism.",
+    "zh": "[us]风湿病急性发作，症状严重。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarKnife2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old knife wound.",
+    "zh": "[us]当年因刀伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarGunshot2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old gunshot wound.",
+    "zh": "[us]当年因枪伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCrossbow2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old crossbow wound.",
+    "zh": "[us]当年因弩箭伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarSnooker2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old snooker injury.",
+    "zh": "[us]当年因打斯诺克受伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarFightClub2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old brawling injury.",
+    "zh": "[us]当年因打群架受伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarDart2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old dart wound.",
+    "zh": "[us]当年因飞镖伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarAppendectomy2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old appendectomy scar.",
+    "zh": "[us]当年因阑尾切除术留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarHeartSurgery2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old heart surgery scar.",
+    "zh": "[us]当年因心脏手术留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBrainSurgery2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old brain surgery scar.",
+    "zh": "[us]当年因脑部手术留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCyberneticsSurgery2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old cybernetic surgery scar.",
+    "zh": "[us]当年因义体手术留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarSkinGraftSurgery2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old skin graft surgery scar.",
+    "zh": "[us]当年因植皮手术留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCuffs2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from old handcuff scars.",
+    "zh": "[us]当年因手铐勒伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBurns2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old scar from a former severe burn.",
+    "zh": "[us]当年因严重烧伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarHuntCat2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old Hunt Cat injury.",
+    "zh": "[us]当年因被猎猫袭击留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarHardTransfer2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from that old hard transfer scar tissue.",
+    "zh": "[us]当年因强行穿越真空留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarSports2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old sports accident.",
+    "zh": "[us]当年因运动事故留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBreakout2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old breakout injury.",
+    "zh": "[us]当年因突围受伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarRacing2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old racing accident.",
+    "zh": "[us]当年因竞速事故留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCargo2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old cargo accident.",
+    "zh": "[us]当年因货运事故留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarAirlock2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scaring from an old airlock \"accident\".",
+    "zh": "[us]当年因气闸舱“事故”留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarMining2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old mining accident.",
+    "zh": "[us]当年因采矿事故留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarIndustrial2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old industrial accident.",
+    "zh": "[us]当年因工业事故留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarCooking2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar of an old cooking accident.",
+    "zh": "[us]当年因做饭受伤留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarActivism2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old scar earned by standing up against injustce.",
+    "zh": "[us]当年因挺身对抗不公留下的疤痕又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBotchedCosmetic2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from an old scar incessantly reminding you how badly that cosmetic procedure went.",
+    "zh": "[us]的旧疤又疼又痒，还阵阵发麻，时刻提醒着人那场整容手术有多失败。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBrandThief2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar tissue of your \"Thief\" brand.",
+    "zh": "[us]身上的“小偷”烙印又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "ChronicScarBrandPiracy2",
+    "field": "strDesc",
+    "en": "[us] [is] suffering pain, itching, and numbness from the scar tissue of your \"Piracy\" brand.",
+    "zh": "[us]身上的“海盗”烙印又疼又痒，还阵阵发麻。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Death",
+    "field": "strDesc",
+    "en": "[us] died.",
+    "zh": "[us]已经死亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DeathHandprintSoon",
+    "field": "strDesc",
+    "en": "[us] [is] about to die from a death handprint.",
+    "zh": "[us]即将死于死亡手印。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "DeathSoon",
+    "field": "strDesc",
+    "en": "[us] [is] about to die.",
+    "zh": "[us]即将死亡。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "PulmonaryHemorrhageSoon",
+    "field": "strDesc",
+    "en": "[us] [is] about to die of pulmonary hemorrhage.",
+    "zh": "[us]即将死于肺出血。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "TraumaBrainSevereSoon",
+    "field": "strDesc",
+    "en": "[us] [is] about to die of severe brain trauma.",
+    "zh": "[us]即将死于严重颅脑损伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasHadMeatyMeal",
+    "field": "strDesc",
+    "en": "[us] [has] recently consumed a strange meaty biomass.",
+    "zh": "[us]刚吃了一团奇怪的肉状生物质。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "HasHadTastyMeal",
+    "field": "strDesc",
+    "en": "[us] [has] recently savored a gratifying culinary experience.",
+    "zh": "[us]刚享用了一顿令人心满意足的美餐。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAccusingIllegalSalvage",
+    "field": "strDesc",
+    "en": "[us] [is] going to accuse target of doing illegal salvage.",
+    "zh": "[us]准备指控目标非法拆解回收。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAccusingStolenShip",
+    "field": "strDesc",
+    "en": "[us] [is] an LEO accusing target of flying a stolen ship",
+    "zh": "[us]是执法人员，正指控目标驾驶被盗飞船。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAccusingTransponder",
+    "field": "strDesc",
+    "en": "[us] [is] an LEO accusing target of flying without a valid transponder",
+    "zh": "[us]是执法人员，正指控目标在没有有效应答器的情况下飞行。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAgliophobic",
+    "field": "strDesc",
+    "en": "[us] [has] an arresting fear of pain.",
+    "zh": "[us]一想到疼痛就会害怕得动弹不得。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAmbitious",
+    "field": "strDesc",
+    "en": "[us] [is] more determined to succeed than most.",
+    "zh": "[us]比常人更渴望成功。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAmbitiousTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling more determined to succeed than most.",
+    "zh": "[us]此刻比常人更渴望成功。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsAntiGMO",
+    "field": "strDesc",
+    "en": "[us] [is] opposed to genetic manipulation of living organisms.",
+    "zh": "[us]反对改造生物基因。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsApathetic",
+    "field": "strDesc",
+    "en": "[us] [is] significantly less fussy than most.",
+    "zh": "[us]很少挑剔细枝末节。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsApatheticTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling significantly less fussy than most.",
+    "zh": "[us]眼下比常人随和得多。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsArrogant",
+    "field": "strDesc",
+    "en": "[us] [is] over-confident.",
+    "zh": "[us]对自己的能力过于自信。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBarefoot",
+    "field": "strDesc",
+    "en": "[us] [is] barefoot.",
+    "zh": "[us]光着脚。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBeautiful",
+    "field": "strDesc",
+    "en": "[us] [is] strikingly attractive.",
+    "zh": "[us]美得令人瞩目。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBlinded",
+    "field": "strDesc",
+    "en": "[us] cannot see anything.",
+    "zh": "[us]什么也看不见。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBrave",
+    "field": "strDesc",
+    "en": "[us] [is] more courageous than most.",
+    "zh": "[us]比常人更勇敢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsBraveTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling more courageous than most.",
+    "zh": "[us]觉得自己比常人更勇敢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCharismatic",
+    "field": "strDesc",
+    "en": "[us] [inspires] devotion in others.",
+    "zh": "[us]能让人心甘情愿地追随。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsChaste",
+    "field": "strDesc",
+    "en": "[us] [disapproves] of intimate relations.",
+    "zh": "[us]反对发生亲密关系。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsChasteTemp",
+    "field": "strDesc",
+    "en": "[us] [disapproves] of intimate relations.",
+    "zh": "[us]不赞同亲密关系。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsClumsy",
+    "field": "strDesc",
+    "en": "[us] [is] extremely clumsy.",
+    "zh": "[us]做事总是笨手笨脚。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsClumsyTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling extremely clumsy.",
+    "zh": "[us]觉得自己笨手笨脚的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsClumsyTempSleep",
+    "field": "strDesc",
+    "en": "[us] [is] feeling extremely clumsy.",
+    "zh": "[us]觉得自己笨手笨脚的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCombatBlocking",
+    "field": "strDesc",
+    "en": "[us] [is] blocking against incoming attacks.",
+    "zh": "[us]正在格挡来袭的攻击。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCombatDodging",
+    "field": "strDesc",
+    "en": "[us] [is] trying to dodge incoming attacks.",
+    "zh": "[us]正试图躲开攻击。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComedian",
+    "field": "strDesc",
+    "en": "[us] frequently [uses] humor in conversation.",
+    "zh": "[us]聊天时常开玩笑。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComedianTemp",
+    "field": "strDesc",
+    "en": "[us] frequently uses humor in conversation.",
+    "zh": "[us]说话时常爱开玩笑。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComplacent",
+    "field": "strDesc",
+    "en": "[us] [is] uninterested in seeking personal advancement.",
+    "zh": "[us]满足于现状，无意再求上进。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsComplacentTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling uninterested in seeking personal advancement.",
+    "zh": "[us]眼下无心上进。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCoordinated",
+    "field": "strDesc",
+    "en": "[us] [is] more physically coordinated than most.",
+    "zh": "[us]身体协调性比常人好。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCoordinatedTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling more physically coordinated than usual.",
+    "zh": "[us]觉得身体比平时更协调。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCraven",
+    "field": "strDesc",
+    "en": "[us] [is] easier to frighten than most.",
+    "zh": "[us]比常人更容易受惊。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCravenTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling easier to frighten than usual.",
+    "zh": "[us]觉得自己比平时更容易受惊。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCruel",
+    "field": "strDesc",
+    "en": "[us] delights in causing others pain.",
+    "zh": "[us]以折磨别人为乐。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCultist",
+    "field": "strDesc",
+    "en": "[us] [is] deeply invested in a particular cause, leader, or belief system.",
+    "zh": "[us]对某项事业、某位领袖或某种信仰极为狂热。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsCumbersome",
+    "field": "strDesc",
+    "en": "[us] is not easily held or stored; cannot easily fit through a 50cm opening.",
+    "zh": "[us]拿取和存放都不方便，很难穿过 50 厘米宽的开口。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDiligent",
+    "field": "strDesc",
+    "en": "[us] [shows] significantly more care in [us-pos] work than others.",
+    "zh": "[us]对[us-pos]工作格外用心。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDamagedElectrical",
+    "field": "strDesc",
+    "en": "[us] has an electronic failure preventing it from working.",
+    "zh": "[us]电子系统故障，无法工作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDamagedSoftware",
+    "field": "strDesc",
+    "en": "[us] has a software failure preventing it from working.",
+    "zh": "[us]软件故障，无法工作。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDecoyDistracted",
+    "field": "strDesc",
+    "en": "[us] [is] distracted by a decoy.",
+    "zh": "[us]被诱饵分散了注意力。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsEmergencyOverride",
+    "field": "strDesc",
+    "en": "[us] [has] overridden company airlock policy due to an emergency.",
+    "zh": "[us]因情况紧急而越过了公司的气闸舱使用限制。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingCardio",
+    "field": "strDesc",
+    "en": "[us] [is] working to improve [us-pos] cardio-vascular health.",
+    "zh": "[us]正在锻炼，改善[us-pos]心血管健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingCardioHot",
+    "field": "strDesc",
+    "en": "[us] [is] working hard to improve [us-pos] cardio-vascular health.",
+    "zh": "[us]正在刻苦锻炼，改善[us-pos]心血管健康。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingStrength",
+    "field": "strDesc",
+    "en": "[us] [is] working to improve [us-pos] muscle and bone strength.",
+    "zh": "[us]正在锻炼，增强[us-pos]肌肉和骨骼强度。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsExercisingStrengthHot",
+    "field": "strDesc",
+    "en": "[us] [is] working hard to improve [us-pos] muscle and bone strength.",
+    "zh": "[us]正在刻苦锻炼，增强[us-pos]肌肉和骨骼强度。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFactoryReset",
+    "field": "strDesc",
+    "en": "[us] is currently in a factory reset state, awaiting a new PIN number. Current PIN is 0000",
+    "zh": "[us]已恢复出厂设置，等待设置新 PIN 码。当前 PIN 码为 0000。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFeeble",
+    "field": "strDesc",
+    "en": "[us] [is] physically weaker than most.",
+    "zh": "[us]比常人虚弱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFinicky",
+    "field": "strDesc",
+    "en": "[us] [is] picky about every detail.",
+    "zh": "[us]对每个细节都很挑剔。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFinickyTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling picky about every detail.",
+    "zh": "[us]眼下对每个细节都很挑剔。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFit",
+    "field": "strDesc",
+    "en": "[us] [is] more physically fit, and less easily tired than most.",
+    "zh": "[us]体能比常人好，不容易累。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFollower",
+    "field": "strDesc",
+    "en": "[us] [is] uncomfortable making decisions, and prefers following others.",
+    "zh": "[us]不习惯自己拿主意，更愿意跟着别人走。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFoodie",
+    "field": "strDesc",
+    "en": "[us] [delights] in discussing and working with food of all kinds, especially rare or exotic ingredients.",
+    "zh": "[us]热衷于谈论和烹制各种食物，尤其喜欢稀有或异域食材。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsForgiving",
+    "field": "strDesc",
+    "en": "[us] [is] more likely to forgive than most.",
+    "zh": "[us]比常人更容易原谅别人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsForgivingTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling more likely to forgive than usual.",
+    "zh": "[us]觉得自己比平时更容易原谅别人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsFragile",
+    "field": "strDesc",
+    "en": "[us] [is] physically easier to harm than most.",
+    "zh": "[us]比常人更容易受伤。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGenius",
+    "field": "strDesc",
+    "en": "[us] [is] significantly smarter than most.",
+    "zh": "[us]比常人聪明得多。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGeniusTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling significantly smarter than usual.",
+    "zh": "[us]觉得自己比平时聪明得多。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGlutton",
+    "field": "strDesc",
+    "en": "[us] frequently [overconsumes] and [indulges] for pleasure.",
+    "zh": "[us]常为了满足口腹之欲而暴饮暴食。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGregarious",
+    "field": "strDesc",
+    "en": "[us] [is] significantly more fond of company than most.",
+    "zh": "[us]特别喜欢有人作伴。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsGregariousTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling significantly more fond of company than usual.",
+    "zh": "[us]比平时更想有人作伴。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHealerFast",
+    "field": "strDesc",
+    "en": "[us] [is] a fast healer.",
+    "zh": "[us]伤口愈合得快。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHealerSlow",
+    "field": "strDesc",
+    "en": "[us] [is] a slow healer.",
+    "zh": "[us]伤口愈合得慢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHonest",
+    "field": "strDesc",
+    "en": "[us] [is] unlikely to lie.",
+    "zh": "[us]很少说谎。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHonestTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling unlikely to lie.",
+    "zh": "[us]眼下不太愿意说谎。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHumble",
+    "field": "strDesc",
+    "en": "[us] [is] more modest than most.",
+    "zh": "[us]为人谦和，很少自夸。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHumorless",
+    "field": "strDesc",
+    "en": "[us] [has] no sense of humor.",
+    "zh": "[us]毫无幽默感。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHumorlessTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling no sense of humor.",
+    "zh": "[us]眼下一点幽默感也没有。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHypovolemic2",
+    "field": "strDesc",
+    "en": "[us] [has] a permanently lowered amount of circulating blood.",
+    "zh": "[us]的循环血量永久减少。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImmunoSuppressed",
+    "field": "strDesc",
+    "en": "[us] [has] a permanently weakened immune system.",
+    "zh": "[us]的免疫力永久减弱。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImpatient",
+    "field": "strDesc",
+    "en": "[us] [is] incapable of waiting.",
+    "zh": "[us]一等就不耐烦。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImpatientTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling incapable of waiting.",
+    "zh": "[us]觉得一刻也等不下去。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsImproperFootwear",
+    "field": "strDesc",
+    "en": "[us] [is] uncomfortable due to wearing improper footwear.",
+    "zh": "[us]穿的鞋不合适，脚很难受。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsInsomniac",
+    "field": "strDesc",
+    "en": "[us] [has] trouble falling and staying asleep.",
+    "zh": "[us]入睡困难，睡着了也容易醒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsInsomniacTemp",
+    "field": "strDesc",
+    "en": "[us] [is] having trouble falling and staying asleep.",
+    "zh": "[us]最近难以入睡，睡着了也容易醒。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsIronStomach",
+    "field": "strDesc",
+    "en": "[us] can eat almost anything without ill effects.",
+    "zh": "[us]几乎吃什么都不会闹肚子。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsKind",
+    "field": "strDesc",
+    "en": "[us] [delights] in making others feel good.",
+    "zh": "[us]乐于让人开心。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLeader",
+    "field": "strDesc",
+    "en": "[us] [is] skilled at leading and organizing people.",
+    "zh": "[us]擅长组织和领导他人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLiar",
+    "field": "strDesc",
+    "en": "[us] [has] no qualms about lying.",
+    "zh": "[us]说谎毫无顾忌。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLiarTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling no qualms about lying.",
+    "zh": "[us]眼下说起谎来毫无顾忌。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLoyal",
+    "field": "strDesc",
+    "en": "[us] [is] more likely to stick with [us-pos] team during tough times than most.",
+    "zh": "[us]即使身处逆境，也愿意与[us-pos]团队共渡难关。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLustful",
+    "field": "strDesc",
+    "en": "[us] [is] freely intimate in [us-pos] relations.",
+    "zh": "[us]在[us-pos]感情生活中乐于与人亲近。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLustfulTemp",
+    "field": "strDesc",
+    "en": "[us] [is] freely intimate in [us-pos] relations.",
+    "zh": "[us]在[us-pos]感情生活中对亲密接触很开放。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsMasochist",
+    "field": "strDesc",
+    "en": "[us] [enjoys] experiencing pain and punishment.",
+    "zh": "[us]享受疼痛和惩罚。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsMetabFast",
+    "field": "strDesc",
+    "en": "[us] [digests] food more quickly than most.",
+    "zh": "[us]消化食物比常人快。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsMetabSlow",
+    "field": "strDesc",
+    "en": "[us] [digests] food more slowly than most.",
+    "zh": "[us]消化食物比常人慢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOblivious",
+    "field": "strDesc",
+    "en": "[us] [is] completely unaware of [us-pos] surroundings and details.",
+    "zh": "[us]很少留意[us-pos]周围发生的事。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObliviousTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling completely unaware of [us-pos] surroundings and details.",
+    "zh": "[us]眼下完全没留意[us-pos]周遭的环境和细节。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObliviousTempSleep",
+    "field": "strDesc",
+    "en": "[us] [is] feeling completely unaware of [us-pos] surroundings and details.",
+    "zh": "[us]眼下完全没留意[us-pos]周遭的环境和细节。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObservant",
+    "field": "strDesc",
+    "en": "[us] [is] able to notice details better than most.",
+    "zh": "[us]比常人更善于留意细节。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObservantTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling able to notice details better than usual.",
+    "zh": "[us]觉得自己比平时更善于留意细节。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObtuse",
+    "field": "strDesc",
+    "en": "[us] [is] slow to make connections and learn new things.",
+    "zh": "[us]不善举一反三，学新东西也慢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObtuseTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling slow to make connections and learn new things.",
+    "zh": "[us]觉得自己反应迟钝，学新东西也慢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsObtuseTempSleep",
+    "field": "strDesc",
+    "en": "[us] [is] feeling slow to make connections and learn new things.",
+    "zh": "[us]觉得自己反应迟钝，学新东西也慢。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOccupied",
+    "field": "strDesc",
+    "en": "[us] [is] currently occupied, and cannot be used by anyone else.",
+    "zh": "[us]正被占用，其他人暂时无法使用。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOgisoPosted",
+    "field": "strDesc",
+    "en": "[us] is an Ogiso's Register regulation poster posted in this room?",
+    "zh": "[us]是贴在这间舱室里的奥吉索登记局规章海报吗？"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOptimist",
+    "field": "strDesc",
+    "en": "[us] [sees] the silver lining in everything.",
+    "zh": "[us]凡事都能看到好的一面。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsOptimistTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling able to see the silver lining in everything.",
+    "zh": "[us]觉得凡事都有好的一面。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPatient",
+    "field": "strDesc",
+    "en": "[us] [is] willing to wait longer than most without being upset.",
+    "zh": "[us]即使等上很久也不容易心急。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPatientTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling willing to wait longer than usual without being upset.",
+    "zh": "[us]比平时更能耐心等待。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPessimist",
+    "field": "strDesc",
+    "en": "[us] [sees] the negatives in everything.",
+    "zh": "[us]凡事只看到坏的一面。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPessimistTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling like seeing the negatives in everything.",
+    "zh": "[us]眼下凡事只看到坏的一面。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPoorHearing",
+    "field": "strDesc",
+    "en": "[us] [has] trouble hearing.",
+    "zh": "[us]听力不佳。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsPushover",
+    "field": "strDesc",
+    "en": "[us] rarely stands up for themeselves or [us-pos] beliefs.",
+    "zh": "[us]很少为自己据理力争，也很少捍卫[us-pos]信念。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsQuitter",
+    "field": "strDesc",
+    "en": "[us] [is] more likely to give up than most when challenged.",
+    "zh": "[us]遇到困难时比常人更容易放弃。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsDecorCooldown",
+    "field": "strDesc",
+    "en": "[us] recently admired beauty or decor, and can't do so again for a little while.",
+    "zh": "[us]刚欣赏过美景或装饰，得过一会儿才能再次欣赏。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsRepulsive",
+    "field": "strDesc",
+    "en": "[us] inspires intense dislike in others.",
+    "zh": "[us]很容易招人厌恶。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSelfish",
+    "field": "strDesc",
+    "en": "[us] [is] significantly more likely to serve [us-reflexive] before others.",
+    "zh": "[us]往往先顾[us-reflexive]，再顾别人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSelfless",
+    "field": "strDesc",
+    "en": "[us] [is] significantly more likely to serve others before [us-reflexive].",
+    "zh": "[us]往往先顾别人，再顾[us-reflexive]。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSharpHearing",
+    "field": "strDesc",
+    "en": "[us] can hear things most others do not.",
+    "zh": "[us]能听见大多数人听不到的声音。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsShy",
+    "field": "strDesc",
+    "en": "[us] [is] uncomfortable around other people, especially strangers.",
+    "zh": "[us]和别人相处时不自在，尤其是面对陌生人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsShyTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling uncomfortable around other people, especially strangers.",
+    "zh": "[us]眼下和别人相处时不自在，尤其是面对陌生人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSleeperHeavy",
+    "field": "strDesc",
+    "en": "[us] [is] a heavy sleeper.",
+    "zh": "[us]睡得很沉。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSleeperLight",
+    "field": "strDesc",
+    "en": "[us] [is] a light sleeper.",
+    "zh": "[us]睡得很浅。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSlovenly",
+    "field": "strDesc",
+    "en": "[us] [is] excessively messy.",
+    "zh": "[us]总把东西弄得乱七八糟。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSlowModeOn",
+    "field": "strDesc",
+    "en": "[us] has slow mode set to 'on.'",
+    "zh": "[us]已开启慢速模式。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsStrong",
+    "field": "strDesc",
+    "en": "[us] [is] physically stronger than most people.",
+    "zh": "[us]比常人强壮。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsStubborn",
+    "field": "strDesc",
+    "en": "[us] [is] unlikely to change their mind, even if proven wrong.",
+    "zh": "[us]即使被证明错了也很难改变主意。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingAdmin",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice business administration.",
+    "zh": "[us]正在学习工商管理。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngConstruction",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice construction engineering.",
+    "zh": "[us]正在学习建筑施工。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngCivil",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice civil engineering.",
+    "zh": "[us]正在学习土木工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngCombat",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice combat engineering.",
+    "zh": "[us]正在学习战地工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngElectronic",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice electrical engineering.",
+    "zh": "[us]正在学习电气工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngExcavation",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice excavation.",
+    "zh": "[us]正在学习太空采矿。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngMechanical",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice mechanical engineering.",
+    "zh": "[us]正在学习机械工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngRobotics",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice robotics engineering.",
+    "zh": "[us]正在学习机器人工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngSoftware",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice software engineering.",
+    "zh": "[us]正在学习软件工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingEngSpaceship",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice spaceship engineering.",
+    "zh": "[us]正在学习飞船工程。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSkillStudyingHacking",
+    "field": "strDesc",
+    "en": "[us] [is] currently studying to practice hacking.",
+    "zh": "[us]正在学习黑客技术。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSubdued",
+    "field": "strDesc",
+    "en": "[us] [is] subdued and vulnerable.",
+    "zh": "[us]已被制服，毫无防备。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSuspicious",
+    "field": "strDesc",
+    "en": "[us] [is] distrustful of other people.",
+    "zh": "[us]不信任别人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSuspiciousTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling distrustful of other people.",
+    "zh": "[us]眼下对别人心存疑虑。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTempDrafted",
+    "field": "strDesc",
+    "en": "[us] [is] temporarily submitted to coercion.",
+    "zh": "[us]暂时屈服于胁迫。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTempDraftedLong",
+    "field": "strDesc",
+    "en": "[us] [is] submitted to coercion.",
+    "zh": "[us]已屈服于胁迫。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTemperate",
+    "field": "strDesc",
+    "en": "[us] [is] unlikely to indulge in pleasure for pleasure's sake.",
+    "zh": "[us]很少为了享乐而放纵自己。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTidy",
+    "field": "strDesc",
+    "en": "[us] [has] a hard time not cleaning up a mess, especially [us-pos] own.",
+    "zh": "[us]一看见杂乱就忍不住收拾，尤其是[us-pos]东西。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTileBurning",
+    "field": "strDesc",
+    "en": "[us] [had] a fire on it recently.",
+    "zh": "[us]不久前起过火。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTough",
+    "field": "strDesc",
+    "en": "[us] can take more of a beating than most.",
+    "zh": "[us]比常人更经得住打。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsToughArtificial",
+    "field": "strDesc",
+    "en": "[us] [is] artificial, and can take more of a beating than most.",
+    "zh": "[us]是人造的，比一般人更经得住打。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTreacherous",
+    "field": "strDesc",
+    "en": "[us] [harbors] no loyalty except to themselves.",
+    "zh": "[us]只忠于自己。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTrusting",
+    "field": "strDesc",
+    "en": "[us] [has] little fear of placing [us-pos] faith in others.",
+    "zh": "[us]很容易把[us-pos]信任交给别人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTrustingTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling little fear of placing [us-pos] faith in others.",
+    "zh": "[us]眼下很愿意把[us-pos]信任交给别人。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsTurboOn",
+    "field": "strDesc",
+    "en": "[us] has turbo set to 'on.'",
+    "zh": "[us]已开启增压模式。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsUgly",
+    "field": "strDesc",
+    "en": "[us] [is] physically unpleasant to behold.",
+    "zh": "[us]相貌丑陋。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsUnfit",
+    "field": "strDesc",
+    "en": "[us] [is] tired more easily by exertion than most.",
+    "zh": "[us]干起活来比常人更容易累。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsVengeful",
+    "field": "strDesc",
+    "en": "[us] [is] extremely likely to hold a grudge and seek payback.",
+    "zh": "[us]极易记仇，还会伺机报复。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsVengefulTemp",
+    "field": "strDesc",
+    "en": "[us] [is] feeling extremely likely to hold a grudge and seek payback.",
+    "zh": "[us]眼下很容易记仇，一心想报复。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsVisualImpaired",
+    "field": "strDesc",
+    "en": "[us] [has] permanent vision impairment.",
+    "zh": "[us]的视力永久受损。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWieldedL",
+    "field": "strDesc",
+    "en": "[us] [is] wielded in a left hand.",
+    "zh": "[us]被握在左手中。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWieldedR",
+    "field": "strDesc",
+    "en": "[us] [is] wielded in a right hand.",
+    "zh": "[us]被握在右手中。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWristSlotted",
+    "field": "strDesc",
+    "en": "[us] [is] affixed on a left wrist.",
+    "zh": "[us]固定在左手腕上。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeMicroG",
+    "field": "strDesc",
+    "en": "[us] [has] a body that has been developing (and degrading) in micro-g for decades.",
+    "zh": "[us]的身体在微重力下发育了几十年，也在微重力下逐渐退化。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeLackCircadian",
+    "field": "strDesc",
+    "en": "[us] [has] lived without environmental regulation of circadian rhythms.",
+    "zh": "[us]一直生活在缺少昼夜节律调节因素的环境中。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeLackSunlight",
+    "field": "strDesc",
+    "en": "[us] [has] lived life largely passed in limited sunlight and shadow.",
+    "zh": "[us]大半辈子都生活在阳光稀少的阴暗环境中。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsLifeRadExposure",
+    "field": "strDesc",
+    "en": "[us] [has] grown up without the benefit of a magnetosphere to limit radiation exposure.",
+    "zh": "[us]在没有磁层屏蔽辐射的环境中长大。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingCompressionPants",
+    "field": "strDesc",
+    "en": "[us] [is] wearing compression pants designed to slightly resist G-LOC by improving circulation and reducing blood pooling in the lower extremities in high-G environments.",
+    "zh": "[us]穿着加压裤，能在高过载下改善血液循环，减少下肢血液淤积，稍微降低因过载失去意识的风险。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingPressureSuit",
+    "field": "strDesc",
+    "en": "[us] [is] wearing an insulated pressure suit.",
+    "zh": "[us]穿着隔热压力服。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingEVASuit",
+    "field": "strDesc",
+    "en": "[us] [is] wearing an EVA suit.",
+    "zh": "[us]穿着舱外宇航服。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingSpaceSuitUnskilled",
+    "field": "strDesc",
+    "en": "[us] [is] hampered by lack of skill with space suits.",
+    "zh": "[us]不熟悉宇航服的用法，行动受到妨碍。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWearingEVASuitWorkRatePenalty",
+    "field": "strDesc",
+    "en": "[us] [is] hampered by lack of skill with bulky EVA suits.",
+    "zh": "[us]不擅长穿着笨重的舱外宇航服工作，效率有所下降。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pain02WorkRatePenalty",
+    "field": "strDesc",
+    "en": "[us] [is] hampered by minor pain.",
+    "zh": "[us]因轻微疼痛而工作不便。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pain03WorkRatePenalty",
+    "field": "strDesc",
+    "en": "[us] [is] hampered by pain.",
+    "zh": "[us]因疼痛而工作不便。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "Pain04WorkRatePenalty",
+    "field": "strDesc",
+    "en": "[us] [is] hampered by pain.",
+    "zh": "[us]因疼痛而工作不便。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsWeakStomach",
+    "field": "strDesc",
+    "en": "[us] [has] trouble eating anything but the most tepid foods.",
+    "zh": "[us]的肠胃很敏感，吃得稍不清淡就会不舒服。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatAchievement",
+    "field": "strDesc",
+    "en": "[us]'s sense of personal achievement.",
+    "zh": "[us]的个人成就感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatAltruism",
+    "field": "strDesc",
+    "en": "How charitable [us] [is] feeling.",
+    "zh": "[us]乐于助人的程度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatAutonomy",
+    "field": "strDesc",
+    "en": "How much autonomy [us] [feels] [us-subj] [has].",
+    "zh": "[us]觉得[us-subj]有多大自主权"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatContact",
+    "field": "strDesc",
+    "en": "How much socializing [us] [has] been doing.",
+    "zh": "[us]参与社交的频繁程度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatDismantleProgress",
+    "field": "strDesc",
+    "en": "Progress towards complete dismantling of [us].",
+    "zh": "[us]的拆解进度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatEsteem",
+    "field": "strDesc",
+    "en": "[us-pos] respect among [us-pos] peers.",
+    "zh": "[us-pos]声望，反映[us-pos]同伴的尊重程度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatFamily",
+    "field": "strDesc",
+    "en": "How much [us] misses family.",
+    "zh": "[us]对家人的思念程度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatIntimacy",
+    "field": "strDesc",
+    "en": "The level of intimacy needs [us] [is] feeling.",
+    "zh": "[us]对亲密关系的需求程度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatMeaning",
+    "field": "strDesc",
+    "en": "How fulfilled [us] [is] feeling.",
+    "zh": "[us]对生活的满足程度"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatPrivacy",
+    "field": "strDesc",
+    "en": "[us-pos] personal space.",
+    "zh": "[us-pos]私人空间"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatSecurity",
+    "field": "strDesc",
+    "en": "How safe [us] [feels].",
+    "zh": "[us]的安全感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "StatSelfRespect",
+    "field": "strDesc",
+    "en": "[us-pos] self-worth.",
+    "zh": "[us-pos]自我价值感"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsSmoker",
+    "field": "strDesc",
+    "en": "[us] [is] routinely drawn to nicotine, sometimes leading to irritability when smoking is delayed.",
+    "zh": "[us]经常想抽烟，有时抽不上就会烦躁。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsHeavySmoker",
+    "field": "strDesc",
+    "en": "[us] [is] heavily addicted to nicotine and severely irritable when unable to smoke.",
+    "zh": "[us]烟瘾很重，抽不上烟时会极度烦躁。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NicotineBuzz",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing a nicotine buzz.",
+    "zh": "[us]正因尼古丁而兴奋。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NicotineItch",
+    "field": "strDesc",
+    "en": "[us] [is] feeling an itch for nicotine.",
+    "zh": "[us]有点犯烟瘾了。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "NicotineCraving",
+    "field": "strDesc",
+    "en": "[us] [is] craving a nicotine fix.",
+    "zh": "[us]烟瘾难耐。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisHigh",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing a cannabis head high.",
+    "zh": "[us]吸食大麻后精神亢奋。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisStoned",
+    "field": "strDesc",
+    "en": "[us] [is] feeling groovy.",
+    "zh": "[us]感觉飘飘然。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisIndicaHigh",
+    "field": "strDesc",
+    "en": "[us] [is] experiencing a cannabis body high.",
+    "zh": "[us]因大麻而感到身体轻飘飘的。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisIndicaStoned",
+    "field": "strDesc",
+    "en": "[us] [is] feeling stoned.",
+    "zh": "[us]处于大麻引起的恍惚状态。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "CannabisComedown",
+    "field": "strDesc",
+    "en": "[us] [is] coming down from a high.",
+    "zh": "[us]正从兴奋中逐渐平复下来。"
+  },
+  {
+    "file": "conditions/conditions.json",
+    "id": "IsInARelationship",
+    "field": "strDesc",
+    "en": "[us] [is] in a romantic relationship.",
+    "zh": "[us]正在恋爱。"
+  }
+]

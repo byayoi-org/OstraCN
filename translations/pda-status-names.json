@@ -1,0 +1,275 @@
+[
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetPower",
+    "field": "strNameFriendly",
+    "en": "(PDA) Preset: Power",
+    "zh": "（PDA）预设：供电"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetDamage",
+    "field": "strNameFriendly",
+    "en": "(PDA) Preset: Damage",
+    "zh": "（PDA）预设：损坏"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetPrice",
+    "field": "strNameFriendly",
+    "en": "(PDA) Preset: Price",
+    "zh": "（PDA）预设：价格"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetMass",
+    "field": "strNameFriendly",
+    "en": "(PDA) Preset: Mass",
+    "zh": "（PDA）预设：质量"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetHeat",
+    "field": "strNameFriendly",
+    "en": "(PDA) Preset: Heat",
+    "zh": "（PDA）预设：热量"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAPresetPressure",
+    "field": "strNameFriendly",
+    "en": "(PDA) Preset: Pressure",
+    "zh": "（PDA）预设：气压"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleFOV",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Field of View",
+    "zh": "（PDA）开关：视野"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleLights",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Lighting",
+    "zh": "（PDA）开关：灯光"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleExteriors",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Exteriors",
+    "zh": "（PDA）开关：外部"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleCeiling",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Ceiling",
+    "zh": "（PDA）开关：天花板"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDATogglePower",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Power",
+    "zh": "（PDA）开关：供电路径"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDATogglePlaceholders",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Placeholders",
+    "zh": "（PDA）开关：占位符"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleTasks",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Tasks",
+    "zh": "（PDA）开关：任务"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleLogScale",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Log Scale",
+    "zh": "（PDA）开关：对数刻度"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleContours",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Contours",
+    "zh": "（PDA）开关：等值线"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAToggleRealTime",
+    "field": "strNameFriendly",
+    "en": "(PDA) Toggle: Real Time",
+    "zh": "（PDA）开关：实时更新"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariableAny",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Any",
+    "zh": "（PDA）传感器：任意变量"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Power",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Power",
+    "zh": "（PDA）传感器：供电"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Damage",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Damage",
+    "zh": "（PDA）传感器：损坏"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Mass",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Mass",
+    "zh": "（PDA）传感器：质量"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Price",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Price",
+    "zh": "（PDA）传感器：价格"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Heat",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Heat",
+    "zh": "（PDA）传感器：热量"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAVariable_Pressure",
+    "field": "strNameFriendly",
+    "en": "(PDA) Sensor: Pressure",
+    "zh": "（PDA）传感器：气压"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient01",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #1 \"_____\"",
+    "zh": "（PDA）渐变：#1“_____”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient02",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #2 \"Monochrome\"",
+    "zh": "（PDA）渐变：#2“单色”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient03",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #3 \"Tricolor\"",
+    "zh": "（PDA）渐变：#3“三色”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient04",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #4 \"Rainbow\"",
+    "zh": "（PDA）渐变：#4“彩虹”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient05",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #5 \"Oldred\"",
+    "zh": "（PDA）渐变：#5“经典红”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient06",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #6 \"Opacity\"",
+    "zh": "（PDA）渐变：#6“不透明度”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient07",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #7 \"Golden\"",
+    "zh": "（PDA）渐变：#7“金色”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient08",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #8 \"Inverse Rainbow\"",
+    "zh": "（PDA）渐变：#8“反向彩虹”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient09",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #9 \"Heatmap\"",
+    "zh": "（PDA）渐变：#9“热力图”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient10",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #10 \"h4cK3d\"",
+    "zh": "（PDA）渐变：#10“h4cK3d”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAGradient11",
+    "field": "strNameFriendly",
+    "en": "(PDA) Gradient: #11 \"Disco\"",
+    "zh": "（PDA）渐变：#11“迪斯科”"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputGradient",
+    "field": "strNameFriendly",
+    "en": "(PDA) Show Input: Gradient",
+    "zh": "（PDA）显示输入项：渐变类型"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputMinMax",
+    "field": "strNameFriendly",
+    "en": "(PDA) Show Input: MinMax",
+    "zh": "（PDA）显示输入项：最小值和最大值"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputOpacity",
+    "field": "strNameFriendly",
+    "en": "(PDA) Show Input: Opacity",
+    "zh": "（PDA）显示输入项：不透明度"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "PDAShowInputValue",
+    "field": "strNameFriendly",
+    "en": "(PDA) Show Input: Value",
+    "zh": "（PDA）显示输入项：数值"
+  },
+  {
+    "file": "conditions/conditions_pda.json",
+    "id": "IsDusty",
+    "field": "strNameFriendly",
+    "en": "Dusty",
+    "zh": "积尘"
+  }
+]

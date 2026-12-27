@@ -1,0 +1,660 @@
+[
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTHelioHoraInfo",
+    "field": "strTitle",
+    "en": "PRISONER_INFO_HELIOHORA.TXT",
+    "zh": "囚犯档案_埃利奥·奥拉.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTHelioHoraInfo",
+    "field": "strDesc",
+    "en": "Helio Hora, former head of the Briar Rose criminal syndicate. Given that Hora was born in 2023 in Sao Paulo on Earth, details of his early life are mostly unknown. In the early days of Venusian aerostat development, Hora worked in contracting and eventually materials acquisition, and was thus vital in the construction of both NewCal and Encantado.\n\nUsing resources and relationships cultivated in the construction of the latter, Hora began the Grande Prêmio do Encantado and eventually established the nearby Sol Vermelho Lounge. According to the case built against him by law enforcement, at the time of his arrest Hora's criminal empire included race fixing, labor bribery, contract embezzlement, intimidation, piracy, and contract killing.\n\nAs part of the terms of his arrest, most of Hora's assets were turned over to a prominent Venusian business mogul, including ownership of the Sol Vermelho Lounge.",
+    "zh": "埃利奥·奥拉，犯罪集团“荆棘玫瑰”的前首领。奥拉于 2023 年出生在地球的圣保罗，早年的经历大多已无从查考。金星浮空城开发初期，奥拉先是承包工程，后来转做物资采购，因而在新加州和恩坎塔多两座城市的建设中都起到了关键作用。\n\n借着在恩坎塔多施工期间积累的资源和人脉，奥拉创办了恩坎塔多大奖赛，后来又在附近开设了索尔·韦尔梅略酒廊。根据执法部门搜集的罪证，奥拉被捕时，他的犯罪帝国已涉足操纵比赛、贿赂劳工、侵吞合同款、恐吓、海盗活动和雇凶杀人等勾当。\n\n依照被捕时达成的协议，奥拉名下的大部分资产都移交给了金星一位声名显赫的商界巨头，其中就包括索尔·韦尔梅略酒廊的所有权。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesOKLG",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesOKLG",
+    "field": "strDesc",
+    "en": "A database backup consisting of a personal address book for a manager on K-Leg.",
+    "zh": "一份数据库备份，内容是 K-Leg 一位经理的私人通讯录。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBIN79",
+    "field": "strDesc",
+    "en": "This looks like some sort of demoscene software, running a series of procedural animations fixated on the number 79.",
+    "zh": "看上去像是某种演示程序，播放着一系列由代码实时生成的动画，翻来覆去都是数字 79。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDVlog10",
+    "field": "strTitle",
+    "en": "VLOGYRINTH.VID",
+    "zh": "迷宫影志.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDVlog10",
+    "field": "strDesc",
+    "en": "A slice-of-life video diary by a human rights activist enduring and documenting the squalor of conditions in The Labyrinth.",
+    "zh": "一部日常影像日记。一位人权活动人士身处迷宫区，亲身经历并记录着那里污秽不堪的生活环境。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm01",
+    "field": "strTitle",
+    "en": "THOSE_WITH_LOADED_GUNS.VID",
+    "zh": "枪已上膛.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm01",
+    "field": "strDesc",
+    "en": "A legit copy of Peacock Pictures' plains-genre action film \"Those With Loaded Guns: Take the secret to the grave.\"",
+    "zh": "孔雀影业出品的平原动作片《枪已上膛》正版拷贝。“把秘密带进坟墓。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm02",
+    "field": "strTitle",
+    "en": "THE_DISCONNECT(CLEAN).VID",
+    "zh": "失联（洁本）.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm02",
+    "field": "strDesc",
+    "en": "A scrubbed copy of Peacock Pictures' genre-defying film \"The Disconnect: Those who know don't talk. And those that talk don't know.\"",
+    "zh": "孔雀影业打破类型界限之作《失联》的净化版。“知情的人闭口不言。开口的人一无所知。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm03",
+    "field": "strTitle",
+    "en": "TIMELOCK1798_71215.VID",
+    "zh": "时间锁1798_71215.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm03",
+    "field": "strDesc",
+    "en": "An illegal copy of Peacock Pictures' popular time-troubled caper film \"Timelock: It was just a simple heist. Now it's anything but.\"",
+    "zh": "孔雀影业热门时空劫案片《时间锁》的盗版拷贝。“本来只想简单抢一票。现在可好，什么都简单不了。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm04",
+    "field": "strTitle",
+    "en": "DIAMONDS_CENSORED.VID",
+    "zh": "璞玉_删节版.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm04",
+    "field": "strDesc",
+    "en": "An edited copy (with the fun parts removed) of Peacock Pictures' famously unrated period romance film \"Diamonds in the Rough: He loved she who loved only money.\"",
+    "zh": "孔雀影业那部出了名的未分级年代爱情片《璞玉》的剪辑版（好看的部分都剪掉了）。“他爱上了她，而她只爱钱。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm05",
+    "field": "strTitle",
+    "en": "SOUTHERN_HIGHLAND.VID",
+    "zh": "南方高地.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm05",
+    "field": "strDesc",
+    "en": "A legit copy of Peacock Pictures' high-drama film \"Southern Highland: There's a long long way to fall.\"",
+    "zh": "孔雀影业重磅剧情片《南方高地》正版拷贝。“从这里坠落，要很久，很久。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm06",
+    "field": "strTitle",
+    "en": "FAST&FULMINATING.VID",
+    "zh": "疾速狂怒.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDFilm06",
+    "field": "strDesc",
+    "en": "A bootleg edit of all the action, racing, and love scenes from the high-octane film about a gang of Venus cloud-racers: \"Fast & Fulminating: With custom aerofoils and vehement protest, they never stop fighting for family.\"",
+    "zh": "一部讲述金星云端赛车帮的火爆电影《疾速狂怒》的盗版精剪，动作、飙船和爱情戏一个没落。“改装翼面，奋起抗争。为了家人，他们永不停战。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFanfic02",
+    "field": "strTitle",
+    "en": "LOCUSPOCUS.TXT",
+    "zh": "洛库斯魔法.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFanfic02",
+    "field": "strDesc",
+    "en": "A fanfic novella of action and drama involving an embodiment of Locus, Hangzhou's AI caretaker.",
+    "zh": "一篇满是动作场面和戏剧冲突的同人中篇小说，主角是杭州宫的 AI 管家洛库斯的一个化身。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDSilversmythRIP",
+    "field": "strTitle",
+    "en": "SILVERSMYTH_RIP.SND",
+    "zh": "Silversmyth_现场翻录.SND"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDSilversmythRIP",
+    "field": "strDesc",
+    "en": "A poor-quality handheld recording of a live concert by popular K-Pop sensation Silversmyth, performing to a packed crowd on Newcal, in Venus atmosphere.",
+    "zh": "用手持设备录下的演唱会现场，音质很差。韩国流行乐巨星 Silversmyth 在金星大气层内的新加州登台献唱，台下座无虚席。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDSakuraNoir",
+    "field": "strTitle",
+    "en": "SAKURANOIR.SND",
+    "zh": "暗樱.SND"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDSakuraNoir",
+    "field": "strDesc",
+    "en": "A fusion music track of classical Xinhuan instruments and style in a modern trance/punk arrangement: A current fad on Tharsis Landing.",
+    "zh": "一首融合音乐，把新华古典乐器和传统曲风编进现代迷幻舞曲与朋克乐里。塔寺津眼下正流行这个。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDManifesto",
+    "field": "strTitle",
+    "en": "MANIFESTO.SND",
+    "zh": "宣言.SND"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDManifesto",
+    "field": "strDesc",
+    "en": "A thoughtful, orated treatise on the necessity of autonomy and the just cause of the Galilean Confederation.",
+    "zh": "一篇经过深思熟虑的演说，阐述自治的必要性和伽利略邦联事业的正当性。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINRoster_PMC",
+    "field": "strTitle",
+    "en": "ROSTER_PMC.BIN",
+    "zh": "私人军事公司名册.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINRoster_PMC",
+    "field": "strDesc",
+    "en": "A detailed list of participants in one of the ardent PMC basing out of the Ring Station near Ceres.",
+    "zh": "一份详尽的人员名册，来自驻扎在谷神星附近的圈站的一家作风激进的私人军事公司。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesVoltaire",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesVoltaire",
+    "field": "strDesc",
+    "en": "A database backup consisting of a personal address book for a researcher working for Brave New World, LLC on Voltaire, Deimos, Mars.",
+    "zh": "一份数据库备份，内容是一位研究员的私人通讯录。此人在火星的卫星火卫二上，任职于刚劲新世界有限公司的伏尔泰基地。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesRingStation",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesRingStation",
+    "field": "strDesc",
+    "en": "A database backup consisting of a personal address book for a researcher working for the pirates-turned-merchants of the Ring Station near Ceres.",
+    "zh": "一份研究员私人通讯录的数据库备份。此人为谷神星附近的圈站的商人工作，那帮人以前都是海盗。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesNewcal",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesNewcal",
+    "field": "strDesc",
+    "en": "A database backup consisting of a personal address book for a researcher working for the residents of Newcal and neighboring aerostats.",
+    "zh": "一份研究员私人通讯录的数据库备份。此人为新加州及周边浮空城的居民工作。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesProkofiev",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesProkofiev",
+    "field": "strDesc",
+    "en": "A database backup of prisoners and staff in the lowest security holding area of Prokofiev Penal Colony.",
+    "zh": "普罗科菲耶夫流放地最低安保羁押区的数据库备份，收录了囚犯和工作人员的资料。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesFortSimpson",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesFortSimpson",
+    "field": "strDesc",
+    "en": "A database backup of contacts and friends of Fort Simpson, Ganymede, Jupiter.",
+    "zh": "木星的卫星木卫三上，辛普森堡的联系人及友人资料库备份。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesAtlantis",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesAtlantis",
+    "field": "strDesc",
+    "en": "A database backup of contacts and marine scientists of Atlantis, Europa, Jupiter.",
+    "zh": "木卫二亚特兰蒂斯的联系人和海洋科学家资料库备份。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINAtlantisResearch",
+    "field": "strTitle",
+    "en": "SIGHTINGS.BIN",
+    "zh": "目击记录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINAtlantisResearch",
+    "field": "strDesc",
+    "en": "A database backup of sightings and reports of lusca near Atlantis, Europa, Jupiter.",
+    "zh": "一份数据库备份，收录了木卫二亚特兰蒂斯附近的卢斯卡目击记录和相关报告。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesJadeRabbit",
+    "field": "strTitle",
+    "en": "CONTACTS.BIN",
+    "zh": "通讯录.BIN"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINPersonalAddressesJadeRabbit",
+    "field": "strDesc",
+    "en": "A database backup of contacts and friends of Jade Rabbit, Luna.",
+    "zh": "月球玉兔城的联系人和友人资料库备份。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGSuperHarrison",
+    "field": "strTitle",
+    "en": "HARRYMUSCLES.IMG",
+    "zh": "哈里秀肌肉.IMG"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGSuperHarrison",
+    "field": "strDesc",
+    "en": "An aggrandized image of Titan's Governor-General Harrison 'Harry' Parr portrayed with accentuated muscles in an action hero pose with antiquated imagery from the founding of Old United States.",
+    "zh": "一张刻意美化土卫六总督哈里森·“哈里”·帕尔的图片。他摆着动作英雄的架势，肌肉被夸张地凸显出来，背后配着旧美国建国时的老派图案。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGThreeWolfMoons",
+    "field": "strTitle",
+    "en": "3WOLFMOONS.IMG",
+    "zh": "3轮明月与狼.IMG"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGThreeWolfMoons",
+    "field": "strDesc",
+    "en": "A howling wolf face dramatically superimposed over three of Jupiter's largest moons: Io, Europa, and Ganymede.",
+    "zh": "一张仰天长啸的狼脸叠在木星最大的几颗卫星之上。木卫一、木卫二和木卫三同框，效果颇为夸张。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGXinhua",
+    "field": "strDesc",
+    "en": "A beneficent image of Administrator Lao Deng, leader of Tharsis Landing, inviting the viewer to a Golden Week of national holidays celebrating Tharsis Landing's 50th year since colonization.",
+    "zh": "画面中，塔寺津的行政长官老邓一脸慈祥，邀请你共度国庆黄金周，庆祝塔寺津开拓 50 周年。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGXinhua02",
+    "field": "strDesc",
+    "en": "An aggressive propaganda poster in old-fashioned Tharsis style, reading \"Come properly! or leave through the airlock!\".\n\nThis slogan was commonly used by protesters in the 30s, when Martian immigration was soaring and the Labyrinth was created from the Noctis Regional Processing Facility.",
+    "zh": "一张颇具挑衅意味的老式塔尔西斯宣传画，上面写着“来得好！不然离开通过气闸！”（意思是“要来就走正道，否则就从气闸舱出去！”）\n\n30 年代，涌入火星的移民激增，诺克提斯地区处理中心也逐渐变成后来的迷宫区。那时的抗议者常喊这句口号。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGCryptid01",
+    "field": "strTitle",
+    "en": "UFO_SIGHTING?!.IMG",
+    "zh": "目击UFO？！.IMG"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGCryptid01",
+    "field": "strDesc",
+    "en": "A ridiculously fuzzy image of a strangely shaped ship hovering near Voltaire.\n\nAmazing how even with tech from the cusp of the 80s, nobody can get clearer images of UFOs than they could 100 years ago.",
+    "zh": "一艘形状古怪的船悬停在伏尔泰附近，照片糊得离谱。\n\n真有意思，都快到 80 年代了，技术这么发达，拍出来的 UFO 居然还跟 100 年前一样模糊。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMeat01",
+    "field": "strTitle",
+    "en": "PPP.IMG",
+    "zh": "永续蛋白计划.IMG"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMeat01",
+    "field": "strDesc",
+    "en": "A proprietary schematic for a genetically engineered meat product, labeled \"Perpetual Protein Project\".\n\nThis seems like a corporate prototype that could fetch a pretty penny with unscrupulous buyers.",
+    "zh": "一张标着“永续蛋白计划”的专有设计图，画的是一种用基因工程培育的肉制品。\n\n这似乎是某家公司的产品原型。碰到不问来路的买主，应该能卖个好价钱。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMeat02",
+    "field": "strTitle",
+    "en": "INFESTATION.IMG",
+    "zh": "侵染.IMG"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMeat02",
+    "field": "strDesc",
+    "en": "A poorly focused image with uncareful, tilted composition, showing a locker full to bursting with raw, striated meat.",
+    "zh": "一张没对好焦的照片，构图草率，画面歪斜。储物柜里塞满了带着一道道肌理的生肉，几乎要撑破柜门。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDMeat01",
+    "field": "strTitle",
+    "en": "SPACER_SHANTY.SND",
+    "zh": "太空人号子.SND"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataSNDMeat01",
+    "field": "strDesc",
+    "en": "An old spacer shanty of unknown origin.\n\nTwo horns, slant eye and a smiling tooth\nArranged above his cloven hoof\nThen from the void you'll hear the drums\nFor this is how the Goatman comes\nThe Goatman Comes!\nThe Goatman Comes!\nBeneath his stare your mind succumbs\nWithin his grasp your soul grows numb\nFor this is how the Goatman comes!",
+    "zh": "一首来历不明的太空人老号子。\n\n弯角一双，斜眼一只，笑露尖牙，\n底下一双分趾蹄，踢踢踏踏。\n虚空深处鼓声响，\n山羊人就这样来啦！\n山羊人来啦！\n山羊人来啦！\n他看你一眼，你就心神尽丧，\n他一把抓住你，魂儿就冻僵，\n山羊人就这样来啦！"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFusionManual01",
+    "field": "strTitle",
+    "en": "FUSION_AO_MANUAL_1_PARTS.TXT",
+    "zh": "聚变操作手册_1_部件.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFusionManual01",
+    "field": "strDesc",
+    "en": "COMPONENT PARTS: Part 1/3 of a digitized Approved Operations Manual for operating and maintaining a Sulaiman \"X[x] TW\" inertial confinement fusion reactor.\n\nThis reactor consists of a core plus a series of independent modules necessary for igniting and maintaining fusion. The list of modules includes:\n\n<b>Core:</b> The chamber where the reaction occurs, and a \"head\" unit for tying the modules together. Includes a power input, power output, and user control panel point, plus a series of 12 module inputs (3 to a side). Each module input is able to provide all necessary inputs/outputs for an attached module.\n\n<b>Laser Array:</b> Used to implode the fuel pellet, creating fusion for an instant. Requires a large amount of energy to fire, provided by the Laser Capacitor. Each laser requires one pellet feeder to provide pellet targets in the core. Attaches to a core module input.\n\n<b>Laser Capacitor:</b> High energy capacitor used to store power until there is enough to fire the lasers. One capacitor can serve up to 2 lasers. Attaches to a core module input.\n\n<b>Pellet Feeder:</b> Used to fire fuel pellets into the reactor core where the laser can fire at them. Requires a supply of D2O/He3 pellets, provided by the Fuel Regulator. Each pellet feeder requires one laser to target its delivered payloads. Attaches to a core module input.\n\n<b>Fuel Regulator:</b> Reactant processing module that takes D2O and He3 from their respective tanks and combines them into pellets for the pellet feeder. One fuel regulator can serve up to 2 pellet feeders. Attaches to a core module input.\n\n<b>Cryo Pump:</b> Used to pump cryogenic He through the reactor and components to protect them from extreme heat generated by the reaction. Requires a Cryo Tank installed somewhere on the ship as a reservoir. More than one cryo pump can be installed for added cooling, which can be useful in setups where the reactor is expected to run in CLOSED CYCLE mode. Attaches to a core module input.\n\n<b>Field Coil:</b> This is a powerful electromagnet that must be installed below the reactor core, and which is necessary to contain (and direct) the high energy reaction away from the ship. The FWD coil acts as a barrier between the reaction and the ship, and the REAR coil acts as an aperture to control exhaust/thrust.\n\n<b>MHD Generator:</b> An optional magnetohydrodynamic generator can be added to any reactor, which will syphon a portion of the reaction exhaust to produce electricity for recharging the ship. Attaches to a core module input.\n\n<b>Core Pump:</b> An optional gas pump attached to the core for evacuating the core. Fusion ignition requires a near vacuum in the core, and in cases where the ship is located in a non-vacuum environment (such as a planet), this pump is necessary to reduce the core pressure below ambient. Attaches to a core module input.",
+    "zh": "部件篇。苏莱曼“X[x] TW”惯性约束聚变反应堆《认证操作手册》电子版，第 1/3 部分。本手册介绍反应堆的操作与维护。\n\n反应堆由堆芯和一系列独立模块组成。这些模块负责启动并维持聚变反应，具体如下。\n\n<b>堆芯</b>是发生反应的腔室，也是连接各模块的主机。设有电源输入端、电源输出端和用户控制面板接口，另有 12 个模块接口（每侧 3 个）。每个模块接口都能满足所接模块的全部输入和输出需求。\n\n<b>激光阵列</b>使燃料丸内爆，瞬间引发聚变。发射激光需要大量能量，由激光电容器提供。每台激光器都需要一台供丸器向堆芯送入燃料丸作为靶标。接入堆芯的模块接口。\n\n<b>激光电容器</b>是一种高能电容器，能储存电能，直到积蓄的能量足以发射激光。每个电容器最多可供 2 台激光器使用。接入堆芯的模块接口。\n\n<b>供丸器</b>将燃料丸射入反应堆堆芯，供激光器照射。所需的 D2O/He3 燃料丸由燃料调节器供应。每台供丸器都需要配备一台激光器，瞄准它送入的燃料丸。接入堆芯的模块接口。\n\n<b>燃料调节器</b>负责处理反应物，从各自的储罐中取出 D2O 和 He3，制成燃料丸供给供丸器。每个燃料调节器最多可供 2 台供丸器使用。接入堆芯的模块接口。\n\n<b>低温泵</b>将低温氦气输送到反应堆和各部件中，防止反应产生的高温损坏设备。船上需要安装低温储罐，用来储存冷却介质。可加装多台低温泵加强冷却，尤其适合需要在闭合循环（CLOSED CYCLE）模式下运行的反应堆。接入堆芯的模块接口。\n\n<b>磁场线圈</b>是必须装在反应堆堆芯下方的强力电磁铁，用于约束高能反应并引导喷流远离船体。前部线圈（FWD）在反应区与船体之间形成屏障，后部线圈（REAR）则构成可调喷口，控制排气与推力。\n\n<b>磁流体发电机（MHD）</b>是任何反应堆都可加装的选配模块，能分流一部分反应尾气发电，为飞船充电。接入堆芯的模块接口。\n\n<b>堆芯抽气泵</b>是装在堆芯上的选配气泵，用来抽空堆芯。聚变点火要求堆芯内部接近真空。飞船处于非真空环境时（例如行星表面），需要用此泵将堆芯气压降到环境气压以下。接入堆芯的模块接口。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFusionManual02",
+    "field": "strTitle",
+    "en": "FUSION_AO_MANUAL_2_OPS.TXT",
+    "zh": "聚变操作手册_2_操作.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFusionManual02",
+    "field": "strDesc",
+    "en": "OPERATIONS: Part 2/3 of a digitized Approved Operations Manual for operating and maintaining a Sulaiman \"X[x] TW\" inertial confinement fusion reactor.\n\n<b>Reactor Controls</b>\nStarting the reactor is fairly straightforward using the instruction lamps in the lower left corner of the reactor's control panel. Simply go down the list, activating each module in turn, until all lights are green. The lamps will show green when the system is working normally, red when the system is present but offline, and no light if the system is damaged or missing.\n\nIt is technically possible to run the reactor without certain systems, such as the MHD, Cryo, Core Pump, and Field Coils. However, doing so should only be done with a full understanding of the risks involved.\n\n<b>FLOW Slider</b>\nThe FLOW slider controls the rate at which fuel pellets are being fed into the core and ignited by the lasers. The minimum setting is the amount necessary to sustain a reaction, and the maximum represents the fastest rate at which pellets and lasers can process fuel. A mismatched number of pellet feeders and lasers will limit the maximum FLOW rate to whichever is lower.\n\nNote that increasing the FLOW will increase the rate of reactant fuel uses, as well as the core temperature and pressure.\n\n<b>CYCLE Slider</b>\nThe CYCLE slider controls the aperture of the REAR Field Coil, which can allow the fusion reaction to exhaust out of the core, providing thrust. CYCLE CLOSED means the reaction is fully contained, which CYCLE OPEN increases the aperture for maximum thrust.\n\nNote that opening the CYCLE will cause pressure and temperature in the core to decrease, reducing the thrust and power created by the core.",
+    "zh": "操作篇。苏莱曼“X[x] TW”惯性约束聚变反应堆《认证操作手册》电子版，第 2/3 部分。本手册介绍反应堆的操作与维护。\n\n<b>反应堆控制</b>\n参照反应堆控制面板左下角的指示灯，启动反应堆并不复杂。沿着列表从上往下依次启动每个模块，直到所有指示灯变绿。绿灯表示系统运行正常，红灯表示系统已安装但处于离线状态，灯不亮则表示系统损坏或缺失。\n\n从技术上讲，缺少磁流体发电机（MHD）、低温系统（Cryo）、堆芯抽气泵或磁场线圈等部分系统，反应堆也能运转。不过，只有充分了解其中的风险，才可尝试这样操作。\n\n<b>供料流量滑块（FLOW）</b>\nFLOW 滑块控制燃料丸送入堆芯并被激光点燃的速率。最低档是维持反应所需的最低速率，最高档则是供丸器和激光器处理燃料的最快速率。若供丸器与激光器数量不匹配，最高流量取决于数量较少的一方。\n\n请注意，提高 FLOW 会加快反应燃料的消耗，也会使堆芯的温度和气压升高。\n\n<b>喷口开度滑块（CYCLE）</b>\nCYCLE 滑块调节后部磁场线圈（REAR）的喷口开度，让聚变产物从堆芯喷出，产生推力。关闭喷口（CYCLE CLOSED）会将反应完全约束在堆芯内，打开喷口（CYCLE OPEN）则将开度调至最大，以获得最大推力。\n\n请注意，打开喷口会降低堆芯内的气压和温度，使堆芯产生的推力和功率下降。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFusionManual03",
+    "field": "strTitle",
+    "en": "FUSION_AO_MANUAL_3_WARNINGS.TXT",
+    "zh": "聚变操作手册_3_警告.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTFusionManual03",
+    "field": "strDesc",
+    "en": "MAINTENANCE: Part 3/3 of a digitized Approved Operations Manual for operating and maintaining a Sulaiman \"X[x] TW\" inertial confinement fusion reactor.\n\n<b>Reactor Breach</b>\nThe reactor core is equipped with an Ablative Core Liner which will absorb harmful X-Rays that bypass the FWD Field Coil. This wall has a finite capacity before it requires replacement.\n\nWhile the reactor temperature is in the green zone or lower, the ablative wall can absorb excess radiation with minimal damage. Exceeding the green core temperature range will begin to deplete the ablative core liner at increasing rates.\n\nThe CORE LINER lamp will begin flashing when it is time to replace the core liner. The lamp will remain on steady when the liner is dangerously weakened. The X-RAY lamp will turn on when dangerous X-Rays are being detected outside the core, usually due to total ablative core liner depletion.\n\nIf the reactor continues to run with the ablative core liner depleted, it will become more and more damaged. If the core becomes too damaged, it will become breached, at which point the core will rupture in a violent explosion, irradiating all aboard the ship.\n\n<b>Module Wear and Damage</b>\nThe core and all modules can wear out over time from use, as well as be damaged. In most cases, a worn module is less effective than a new one. So it may become necessary to adjust reactor controls to compensate.",
+    "zh": "维护篇。苏莱曼“X[x] TW”惯性约束聚变反应堆《认证操作手册》电子版，第 3/3 部分。本手册介绍反应堆的操作与维护。\n\n<b>反应堆破裂</b>\n反应堆堆芯装有烧蚀式堆芯内衬，用来吸收穿过前部磁场线圈（FWD）的有害 X 射线。内衬的吸收能力有限，达到极限后必须更换。\n\n反应堆温度处于绿区或更低时，内衬可以吸收多余辐射，自身损耗很小。堆芯温度一旦超过绿区上限，内衬就会加速损耗，温度越高，消耗越快。\n\n需要更换内衬时，堆芯内衬（CORE LINER）指示灯会开始闪烁。内衬削弱到危险程度时，指示灯会常亮。堆芯外检测到危险水平的 X 射线时，X-RAY 指示灯会亮起，通常是因为烧蚀式堆芯内衬已耗尽。\n\n内衬耗尽后，如果反应堆继续运行，堆芯损伤就会不断加重。损伤一旦超出承受极限，堆芯就会破裂，引发猛烈爆炸，使船上所有人遭受辐射照射。\n\n<b>模块磨损和损坏</b>\n堆芯及所有模块都会随使用逐渐磨损，也可能受损。大多数模块磨损后效率不如新品，届时可能需要调整反应堆控制参数来补偿。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat01",
+    "field": "strTitle",
+    "en": "PPP_History_01.TXT",
+    "zh": "永续蛋白计划历史_01.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat01",
+    "field": "strDesc",
+    "en": "The Perpetual Protein Project was an experimental food science and biogenetics program aimed towards creating a healthy, shelf stable and self replicating protein source intended to feed spacers during long haul travel. A joint operation between Brave New World LLC (BNW) and Hyun Lee Petware (HLP), the project was run primarily out of a series of interconnected Martian labs in a remote desert facility several hundred kilometers outside of Tharsis Landing.\n\nThe project gained notoriety first as a site of interplanetary ethical debate and second as a source of corporate embarrassment after several live specimen somehow broke containment, escaped atmosphere, and subsequently spread throughout the system.",
+    "zh": "“永续蛋白计划”是一项结合食品科学与生物遗传学的实验计划。它的目标是为长途航行的太空人提供一种健康、常温耐储存、能自行繁殖的蛋白质来源。计划由刚劲新世界有限公司（BNW）和 Hyun Lee Petware（HLP）联合开展，主要研究工作在火星的一组互通实验室里进行，设施建在塔寺津数百公里外一处偏远的沙漠里。\n\n这个项目先是引发了跨星球的伦理争论，后来又让两家公司颜面尽失。有几个活体样本不知怎的突破了隔离，逃出大气层，随后扩散到了整个太阳系。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat02",
+    "field": "strTitle",
+    "en": "PPP_History_02.TXT",
+    "zh": "永续蛋白计划历史_02.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat02",
+    "field": "strDesc",
+    "en": "The Perpetual Protein Project began when a whitepaper entitled \"Promoting Perpetual Cellular Growth in Animal Proteins\" began circulating in the Cloning and Metabiology department at the Beta Complex of the BNW facility in the Voltaire complex on Deimos. The theory advanced in the paper was that with proper genetic intervention a meat-like protein could take on growth properties similar to plants, specifically the ability to absorb carbon, oxygen, nitrogen, and hydrogen to promote cell growth.",
+    "zh": "永续蛋白计划的起点，是一份名为《促进动物蛋白细胞持续生长》的白皮书。当时，这份文件正在火卫二伏尔泰园区内刚劲新世界（BNW）贝塔研究中心的克隆与元生物学部门传阅。论文提出一种设想，经过适当的遗传干预，一种类似肉的蛋白质或许能获得植物般的生长特性，尤其是吸收碳、氧、氮和氢来促进细胞生长的能力。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat03",
+    "field": "strTitle",
+    "en": "PPP_History_03.TXT",
+    "zh": "永续蛋白计划历史_03.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat03",
+    "field": "strDesc",
+    "en": "Seeing an opportunity to compete with corporate goliath Future Foods, BNW started a food science division and began researching the concepts explored in the paper in earnest. Soon after, representatives approached Hyun Lee Petware (HLP) to provide expertise in synthetic animal cultivation as well as manufacturing support when the project reached scale. Professor Park Hyun Lee, formerly of the Korean School of Biotechnology, eventually volunteered to be the project lead.",
+    "zh": "BNW 看到了一次与行业巨头未来食品公司竞争的机会，于是成立食品科学部，正式着手研究论文提出的设想。没过多久，公司代表便找上了 Hyun Lee Petware（HLP），请他们提供培育合成动物方面的专业知识，并在项目具备量产条件后协助生产。曾任职于韩国生物技术学院的 Park Hyun Lee 教授最终自荐担任项目负责人。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat04",
+    "field": "strTitle",
+    "en": "PPP_History_04.TXT",
+    "zh": "永续蛋白计划历史_04.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat04",
+    "field": "strDesc",
+    "en": "By 2053 the corporate collaboration between BNW and HLP had built a fully operational research and manufacturing facility in a remote desert outside of Tharsis Landing. One part lab, one part factory farm, the Perpetual Protein facility eventually produced self-replicating meat that no longer required steps such as animal husbandry and slaughter, allowing more direct, cost-efficient, and perhaps ethical product harvest. Given the species' environmental resilience, lean cellular structure, and familiarity within many cultural diets, goats were selected as the precursor species for the self replicating protein.",
+    "zh": "到 2053 年，BNW 与 HLP 已在塔寺津外的偏远沙漠里联手建成一座全面投产的研发制造基地。这座永续蛋白基地一半是实验室，一半是工厂化养殖场，最终培育出了能自行繁殖的肉。省去了饲养和屠宰等环节，收获产品的过程便更直接、更省钱，或许也更符合伦理。山羊适应环境的能力强，细胞结构精瘦，又是许多文化中常见的食材，因此被选为这种自我复制蛋白质的原型物种。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat05",
+    "field": "strTitle",
+    "en": "PPP_History_05.TXT",
+    "zh": "永续蛋白计划历史_05.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat05",
+    "field": "strDesc",
+    "en": "The Perpetual Protein project was widely criticized in the Martian system, in particular by Christian Fundamentalist groups out of Kapyong Station who claimed BNW/HLP was meddling in God's design. One such group, the Fishers of Men, had already begun protesting the Hyun Lee Petware campuses and Park Hyun Lee's private residence before the project even began.\n\nWhen the resistance movement was at its most robust, the Fisher's would stage caravans in Tharsis Landing and drive protesters to the desert facilities. In 2058, they even managed to get a mole into the facility who subsequently leaked disturbing footage from the incubation chambers within, which depicted boneless meat blobs and what appear to be bipedal goat-like creatures suspended in chemical tanks. BNW/HLP claims that the footage was doctored coincided with escalation of tensions and reports of violence action against the protestors.",
+    "zh": "永续蛋白计划在火星一带广受批评。反对声最响的是来自加平空间站的基督教原教旨主义团体，他们指责 BNW 和 HLP 擅自篡改上帝的设计。其中一个名为“得人渔夫”的团体甚至在计划启动之前，就已到 Hyun Lee Petware 的各处园区和 Park Hyun Lee 的私人住宅前抗议。\n\n反对运动最兴盛时，得人渔夫会在塔寺津集结车队，把抗议者送往沙漠基地。2058 年，他们甚至成功安插了一名内应。内应后来泄露了一段令人不安的孵化室影像，化学液罐里悬浮着一团团没有骨头的肉块，还有些东西似乎是用两条腿走路的山羊。BNW 和 HLP 声称影像经过篡改。与此同时，双方的紧张局势不断升级，针对抗议者的暴力事件也见诸报道。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat06",
+    "field": "strTitle",
+    "en": "PPP_History_06.TXT",
+    "zh": "永续蛋白计划历史_06.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat06",
+    "field": "strDesc",
+    "en": "The containment breach occurred during a particularly violent protest in which a number of protesters with the Fishers of Men managed to overrun BNW/HLP lab security. During the ensuing chaos protestors penetrated deep into the facility where they vandalized the labs, causing millions of dollars of property damage.\n\nIn one instance, a handful of protestors ransacked the genetics lab, where RNA from various species was grown and spliced into the precursor goat zygotes. In another, the incubation chambers were smashed, and half grown specimens were left to choke to death in the atmosphere.",
+    "zh": "隔离失守发生在一场格外激烈的抗议中。一批“得人渔夫”的抗议者冲破了 BNW 和 HLP 实验室的安保防线。混乱之际，抗议者闯入基地深处，大肆破坏实验室，造成数百万美元的财产损失。\n\n其中几人洗劫了遗传学实验室。那里曾用多种生物的 RNA 对原型山羊受精卵进行研究。另一处的孵化室也被砸毁，尚未发育完全的样本暴露在大气中，活活窒息而死。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat07",
+    "field": "strTitle",
+    "en": "PPP_History_07.TXT",
+    "zh": "永续蛋白计划历史_07.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat07",
+    "field": "strDesc",
+    "en": "How PPP specimens managed to make it offworld remains a matter of pure speculation. However, according to local air traffic control, a lab ship called <i>The Lesser Key of Solomon</i> left the Tharsis facility shortly after protesters breached the campus. The ship remains missing to this day.",
+    "zh": "永续蛋白计划（PPP）的样本究竟是怎么离开火星的，至今众说纷纭。不过，当地空管部门的记录显示，抗议者冲入园区后不久，一艘名为<i>所罗门的小钥匙号</i>的实验船就离开了塔寺津基地。这艘船至今下落不明。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat08",
+    "field": "strTitle",
+    "en": "PPP_History_08.TXT",
+    "zh": "永续蛋白计划历史_08.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat08",
+    "field": "strDesc",
+    "en": "In the years following the BNW/HLP containment break, reports of encounters with the remnants of the Perpetual Protein specimen proliferated throughout the system. Spacers have reportedly discovered pieces of the meat in ships and derelicts first in the Martian system and then far beyond. Accounts suggest that while the protein appears at first to remain dormant, contact with environmental gases such as oxygen, hydrogen, nitrogen, and especially carbon, promote rapid growth. Reports from some describe the protein as developing goat-like features, including teeth, horns, hooves, and even eyes.",
+    "zh": "BNW 和 HLP 的隔离事故过去几年后，太阳系各地不断传来目击永续蛋白残余样本的报告。据说，太空人最早是在火星附近的飞船和废船上发现了零散的肉块，后来在远得多的地方也有发现。根据目击者描述，这种蛋白质起初似乎处于休眠状态，接触到环境中的氧、氢、氮，尤其是碳之后，就会迅速生长。有人还说，这些蛋白质长出了山羊的特征，包括牙、角、蹄子，甚至眼睛。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat09",
+    "field": "strTitle",
+    "en": "PPP_History_09.TXT",
+    "zh": "永续蛋白计划历史_09.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMeat09",
+    "field": "strDesc",
+    "en": "...Perhaps more disturbing than the PPP remnants are the rumors of a more developed, or even proto-specimen. Though no one claims to have a first hand account of this creature, stories describe a towering, bipedal, goat-like creature. Accounts vary some, with curved horns featuring occasionally, and some even claiming it has the ability to speak. Superstitious spacers have taken to calling him the Zygoat Man, though frequently seem reluctant to openly speak the name.",
+    "zh": "……比永续蛋白计划（PPP）的残余样本更令人不安的，或许是那些关于成熟个体，乃至最初原型的传闻。尽管没人声称自己亲眼见过这种生物，故事里却都说那是个身形高大、用两条腿行走的山羊怪。细节不一，有时它长着弯角，有人甚至说它会说话。迷信的太空人给它起了个名字，叫“山羊人”，可真要当着旁人的面叫出这个名字，他们往往又不太情愿。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDMundane02",
+    "field": "strTitle",
+    "en": "VISIT_TITAN.VID",
+    "zh": "畅游土卫六.VID"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataVIDMundane02",
+    "field": "strDesc",
+    "en": "A sensationalized tourism video trying to attract visitors to a glorious and patriotic-looking Virginia rising from Titan's ice. \"Bigger and better than Mercury\" it claims.",
+    "zh": "一部极尽渲染之能事的旅游宣传片。弗吉尼亚市从土卫六的冰原上拔地而起，壮丽辉煌，洋溢着爱国激情。片中号称，这里“比水星更大、更好”。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINMergaSuspiciousGaps",
+    "field": "strDesc",
+    "en": "A file with metadata suggesting a large attachment, but lacking any content.",
+    "zh": "文件的元数据显示它带着一个很大的附件，实际内容却是空的。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINMergaParanoidGaps",
+    "field": "strTitle",
+    "en": "DEADMAN_SWITCH.TXT",
+    "zh": "死亡开关.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataBINMergaParanoidGaps",
+    "field": "strDesc",
+    "en": "A file indicating it was triggered to send in case of the sender's death. The rambling contents include paranoid ravings about ghosts out to get them due to what they know.",
+    "zh": "文件注明，一旦发件人死亡，它就会自动发出。内容颠三倒四，满是疑神疑鬼的胡话。发件人说自己知道得太多，有鬼要来索命。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMergaLongFingerDeathMark",
+    "field": "strTitle",
+    "en": "HAND_OF_DEATH.IMG",
+    "zh": "死亡之手.IMG"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMergaLongFingerDeathMark",
+    "field": "strDesc",
+    "en": "A low-res image of somebody's skin with a bruised or blackened wound in the shape of a long-fingered hand.",
+    "zh": "一张低分辨率的皮肤特写。画面上有块青紫发黑的伤痕，形状像一只手指奇长的手。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMergaLongFingerSerialKiller",
+    "field": "strTitle",
+    "en": "BEWARE_THE_HAND.TXT",
+    "zh": "当心那只手.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataTXTMergaLongFingerSerialKiller",
+    "field": "strDesc",
+    "en": "Meandering serial killer creepypasta about a string of probably-fictional people turning up dead without fatal injuries, only skin burns or bruises in the shape of a long-fingered hand.",
+    "zh": "一篇东拉西扯的连环杀手网络怪谈。一群很可能纯属虚构的人物接连暴毙，身上找不到致命伤，皮肤上只有长指手掌形的灼痕或淤青。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMergaSingerObituary",
+    "field": "strTitle",
+    "en": "DEATH_OF_A_LEGEND.TXT",
+    "zh": "传奇陨落.TXT"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataIMGMergaSingerObituary",
+    "field": "strDesc",
+    "en": "A tabloid obituary sensationalizing the life of a famous local lounge-singer Black Orchid.",
+    "zh": "一篇小报讣告，添油加醋地讲述当地著名酒廊歌手“黑兰花”的一生。"
+  }
+]

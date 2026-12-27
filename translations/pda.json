@@ -1,0 +1,712 @@
+[
+  {
+    "key": "GUI_PDA_BUTTON_BUILD",
+    "en": "Assign orders to install specific items. Crewmembers in AUTOTASK mode will self-assign orders they can complete (requires tools and a loose version of the item on hand)",
+    "zh": "下达安装指定物品的指令。开启自动任务的船员会自行领取能完成的指令（需备齐工具和待安装的散件）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_BUILD_TITLE",
+    "en": "Install App",
+    "zh": "设备安装应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_DAMAGEVIZ",
+    "en": "Toggle on/off DamageViz overlay to show wear and damaged state of map items. \nRed = Damaged and non-functional; \nWhite = New; \nReddish = more wear and tear \n(hotkey ␞Toggle PDA Power Vizor␞)",
+    "zh": "切换损坏视图，查看地图上物品的磨损和损坏情况。 \n红色表示已损坏，无法使用。 \n白色表示全新。 \n颜色越红，磨损越严重。 \n（快捷键 ␞Toggle PDA Power Vizor␞）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_DAMAGEVIZ_TITLE",
+    "en": "DamageViz Toggle",
+    "zh": "切换损坏视图"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_EXIT",
+    "en": "Close the PDA apps menu \n(hotkey ␞Toggle PDA␞)",
+    "zh": "关闭 PDA 应用菜单 \n（快捷键 ␞Toggle PDA␞）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_EXIT_TITLE",
+    "en": "Hide PDA",
+    "zh": "隐藏 PDA"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_FERRY",
+    "en": "Access ferry services for a fee between public ports and ships you own",
+    "zh": "付费搭乘渡船，往返于公共港口和自己名下的飞船之间"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_FERRY_TITLE",
+    "en": "PASS Ferry App",
+    "zh": "PASS 渡船应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_FILES",
+    "en": "View, move, and manage digital files on nearby devices",
+    "zh": "查看、移动和管理附近设备上的数字文件"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_FILES_TITLE",
+    "en": "Datafiles App",
+    "zh": "数据文件应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_GIGS",
+    "en": "View your current accepted gig details",
+    "zh": "查看当前已接零工的详情"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_GIGS_TITLE",
+    "en": "Gigs App",
+    "zh": "零工应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_GOALS",
+    "en": "View goals and objectives from plots, tutorials, or alerts",
+    "zh": "查看剧情、教程或警报带来的目标"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_GOALS_TITLE",
+    "en": "Goals App",
+    "zh": "目标应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_HOME",
+    "en": "Access all PDA Apps \n(hotkey ␞Toggle PDA␞)",
+    "zh": "访问 PDA 上的所有应用 \n（快捷键 ␞Toggle PDA␞）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_HOME_TITLE",
+    "en": "PDA Home",
+    "zh": "PDA 主页"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_INVENTORY",
+    "en": "Access selected character's personal inventory of worn and carried items \n(hotkey ␞Player Inventory␞)",
+    "zh": "打开所选角色的物品栏，查看穿戴和携带的物品 \n（快捷键 ␞Player Inventory␞）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_INVENTORY_TITLE",
+    "en": "Inventory",
+    "zh": "物品栏"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_NAVLINK",
+    "en": "Link with a specific Nav Station to receive its NavMap info alerts as goals",
+    "zh": "连接指定导航台，将导航图上的提醒加入目标列表"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_NAVLINK_TITLE",
+    "en": "Nav Link App",
+    "zh": "导航连接应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_NAVMAP",
+    "en": "View the Nav Map and manage alerts from a linked Nav Station (without flight controls)",
+    "zh": "查看导航图，管理已连接导航台的警报（无法操控飞船）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_NAVMAP_TITLE",
+    "en": "Nav Map App",
+    "zh": "导航图应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_NOTES",
+    "en": "A place to write ingame notes for referring back later.",
+    "zh": "随手记下游戏中的事情，方便日后查阅。"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_NOTES_TITLE",
+    "en": "Notes App",
+    "zh": "笔记应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_ORDERS",
+    "en": "Assign work tasks on tiles (Uninstall, scrap, dismantle, repair, haul). Crewmembers in AUTOTASK mode will self-assign orders they can complete (requires appropriate tools)",
+    "zh": "在格子上安排工作（拆卸、报废、拆解、维修、搬运）。开启自动任务的船员会自行领取能完成的指令（需备齐相应工具）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_ORDERS_TITLE",
+    "en": "Orders App",
+    "zh": "指令应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_POWER",
+    "en": "Toggle on/off PowerViz overlay to show power status of electrical items and conduits. \nYellow = Powered; \nGray = Unpowered \n(hotkey ␞Toggle PDA Power Vizor␞)",
+    "zh": "切换供电视图，查看电气设备和电缆的供电状态。 \n黄色表示已通电。 \n灰色表示未通电。 \n（快捷键 ␞Toggle PDA Power Vizor␞）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_POWER_TITLE",
+    "en": "PowerViz Toggle",
+    "zh": "切换供电视图"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_ROSTER",
+    "en": "View crew shift assignments and permissions",
+    "zh": "查看船员的班次安排和权限"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_ROSTER_TITLE",
+    "en": "Roster App",
+    "zh": "船员名册应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_SOCIALS",
+    "en": "View people you know and their current location",
+    "zh": "查看你认识的人及其当前位置"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_SOCIALS_TITLE",
+    "en": "Socials App",
+    "zh": "社交应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_TASKS",
+    "en": "View status of crew work tasks, assigned and automatic",
+    "zh": "查看船员的工作任务进度，包括手动分派和自动领取的任务"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_TASKS_TITLE",
+    "en": "Tasks App",
+    "zh": "任务应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_TIMER",
+    "en": "Set timers to play an alarm and restore game speed at a later time.",
+    "zh": "设置计时器，到时响铃并恢复游戏速度。"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_TIMER_TITLE",
+    "en": "Timer App",
+    "zh": "计时器应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_VIZ",
+    "en": "Toggle on/off various AR overlays to show status of ship, based on PDA's installed cartridges.",
+    "zh": "根据 PDA 上安装的卡带，切换各种增强现实叠加视图，查看飞船状态。"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_VIZ_TITLE",
+    "en": "Vizor App",
+    "zh": "Vizor 应用"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_ZONES",
+    "en": "Access UI for designating zones on ships you own: e.g. barter, hauling, and forbidden zones \n(hotkey ␞Toggle zone UI␞)",
+    "zh": "在自己的飞船上划分储物区、交易区和禁行区。\n（快捷键 ␞Toggle zone UI␞）"
+  },
+  {
+    "key": "GUI_PDA_BUTTON_ZONES_TITLE",
+    "en": "Zones App",
+    "zh": "区域应用"
+  },
+  {
+    "key": "GUI_PDA_ERROR_NAV_NOT_FOUND",
+    "en": "Cannot load NAV app: Not subscribed to any nearby, operational nav stations.",
+    "zh": "无法打开导航应用。附近没有已订阅且运转正常的导航台。"
+  },
+  {
+    "key": "GUI_PDA_ERROR_SHIP_NOT_FOUND",
+    "en": "Cannot locate requested ship. Targeting current ship.",
+    "zh": "找不到指定的飞船。已将目标设为当前飞船。"
+  },
+  {
+    "key": "GUI_PDA_FERRY_ARRIVAL_DEST",
+    "en": "Service To:",
+    "zh": "目的地："
+  },
+  {
+    "key": "GUI_PDA_FERRY_ARRIVAL_PICKUP",
+    "en": "Pick-Up ETA:",
+    "zh": "距渡船抵达："
+  },
+  {
+    "key": "GUI_PDA_FERRY_ARRIVAL_PICKUP_VALUE",
+    "en": "15h 23m 54s\nLine Two",
+    "zh": "15 小时 23 分 54 秒\n第二行"
+  },
+  {
+    "key": "GUI_PDA_FERRY_CANCEL",
+    "en": "CANCEL",
+    "zh": "取消"
+  },
+  {
+    "key": "GUI_PDA_FERRY_NOTE",
+    "en": "NOTE: Pacific Airlines Space Service policy prohibits passengers who are recently involved in combat from boarding PASS vessels.",
+    "zh": "注意，太平洋航空太空客运（PASS）规定，近期参与过战斗的乘客不得搭乘本公司的船只。"
+  },
+  {
+    "key": "GUI_PDA_FERRY_REQUEST",
+    "en": "REQUEST",
+    "zh": "申请"
+  },
+  {
+    "key": "GUI_PDA_FERRY_REQUEST_ATC",
+    "en": "Service Area:",
+    "zh": "服务范围："
+  },
+  {
+    "key": "GUI_PDA_FERRY_REQUEST_ATC_VALUE",
+    "en": "NOT FOUND",
+    "zh": "未找到"
+  },
+  {
+    "key": "GUI_PDA_FERRY_REQUEST_PICKUP",
+    "en": "Pick-Up ETA:",
+    "zh": "距渡船抵达："
+  },
+  {
+    "key": "GUI_PDA_FERRY_REQUEST_PICKUP_VALUE",
+    "en": "15h 23m 54s",
+    "zh": "15 小时 23 分 54 秒"
+  },
+  {
+    "key": "GUI_PDA_FERRY_SUBTITLE",
+    "en": "Local Shuttle & Ship's Tender Division",
+    "zh": "本地接驳与交通艇部"
+  },
+  {
+    "key": "GUI_PDA_FERRY_TITLE",
+    "en": "Pacific Airlines Space Service",
+    "zh": "太平洋航空太空客运"
+  },
+  {
+    "key": "GUI_PDA_FILES_DELETEFILE",
+    "en": "Delete selected file (Warning: deleted files are irretrievable and some datafiles are valuable)",
+    "zh": "删除所选文件（警告！删除后无法找回，部分数据文件价值不菲）"
+  },
+  {
+    "key": "GUI_PDA_FILES_DELETEFILE_TITLE",
+    "en": "Delete File",
+    "zh": "删除文件"
+  },
+  {
+    "key": "GUI_PDA_FILES_ERROR",
+    "en": "ERROR: PDA not found. Cannot open FILES app.",
+    "zh": "错误！未找到 PDA，无法打开文件应用。"
+  },
+  {
+    "key": "GUI_PDA_FILES_FOLDERUP",
+    "en": "Return to nearby device selection list",
+    "zh": "返回附近设备列表"
+  },
+  {
+    "key": "GUI_PDA_FILES_FOLDERUP_TITLE",
+    "en": "Return",
+    "zh": "返回"
+  },
+  {
+    "key": "GUI_PDA_FILES_OPENFILE",
+    "en": "Open and view the contents of the selected file",
+    "zh": "打开并查看所选文件的内容"
+  },
+  {
+    "key": "GUI_PDA_FILES_OPENFILE_TITLE",
+    "en": "Open File",
+    "zh": "打开文件"
+  },
+  {
+    "key": "GUI_PDA_FILES_SELECTDEVICE",
+    "en": "Select a nearby device from the list to display and manage its file contents (distance in meters from player's current position. DIN = Device Identification Number)",
+    "zh": "从列表中选择附近的设备，查看和管理其中的文件（距离以米为单位，从玩家当前位置算起。DIN 为设备识别码）"
+  },
+  {
+    "key": "GUI_PDA_FILES_SELECTDEVICE_TITLE",
+    "en": "Select Device",
+    "zh": "选择设备"
+  },
+  {
+    "key": "GUI_PDA_FILES_SELECTFILE",
+    "en": "Click a file to select it for transfer, deletion, or display (selected = white; file types are cosmetic)",
+    "zh": "点击选中文件后，可传输、删除或查看该文件（白色表示已选中，文件类型只影响外观）"
+  },
+  {
+    "key": "GUI_PDA_FILES_SELECTFILE_TITLE",
+    "en": "Select File",
+    "zh": "选择文件"
+  },
+  {
+    "key": "GUI_PDA_FILES_TRANSFERFILE",
+    "en": "Transfer selected file from selected device on the right to selected device on the left",
+    "zh": "将所选文件从右侧选中的设备传输到左侧选中的设备"
+  },
+  {
+    "key": "GUI_PDA_FILES_TRANSFERFILE_TITLE",
+    "en": "Transfer File",
+    "zh": "传输文件"
+  },
+  {
+    "key": "GUI_PDA_FILES_UIFLUFF",
+    "en": "PDA functions never lack battery and connection strength",
+    "zh": "使用 PDA 的各项功能时，电量和信号始终充足"
+  },
+  {
+    "key": "GUI_PDA_GIGNEXUS_TITLE",
+    "en": "gig neXus",
+    "zh": "零工中心"
+  },
+  {
+    "key": "GUI_PDA_HOME",
+    "en": "PDA Home",
+    "zh": "PDA 主页"
+  },
+  {
+    "key": "GUI_PDA_JOBS_FILTER",
+    "en": "TOGGLE AFFECTED ITEM TYPE(S)",
+    "zh": "选择指令影响的物品类型"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TITLE",
+    "en": "Crew Orders & Building",
+    "zh": "船员指令与建造"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TOGGLES_CAN",
+    "en": "CAN",
+    "zh": "气罐"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TOGGLES_CONDUIT",
+    "en": "CONDUIT",
+    "zh": "电缆"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TOGGLES_EQUIP",
+    "en": "EQUIP",
+    "zh": "设备"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TOGGLES_FLOOR",
+    "en": "FLOOR",
+    "zh": "地板"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TOGGLES_LOOSE",
+    "en": "LOOSE",
+    "zh": "散件"
+  },
+  {
+    "key": "GUI_PDA_JOBS_TOGGLES_WALL",
+    "en": "WALL",
+    "zh": "墙壁"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_ERROR",
+    "en": "ERROR: PDA not found. Cannot open NAVLINK app.",
+    "zh": "错误！未找到 PDA，无法打开导航连接应用。"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_LINKBUTTON",
+    "en": "Click to link or unlink this nav station",
+    "zh": "点击连接此导航台或断开连接"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_LINKBUTTON_TITLE",
+    "en": "Toggle Nav Link",
+    "zh": "切换导航连接"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_SELECTNAV",
+    "en": "Select a Nav Station from the list to perform operations like vessel renaming or notification subscription (distance in meters from player's current position. DIN = Device Identification Number)",
+    "zh": "从列表中选择导航台，进行更改船名、订阅通知等操作（距离以米为单位，从玩家当前位置算起。DIN 为设备识别码）"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_SELECTNAV_TITLE",
+    "en": "Select Nav",
+    "zh": "选择导航台"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_STATUS",
+    "en": "This Nav Station's Linked or Unlinked status with the player's PDA notifications",
+    "zh": "查看此导航台是否已连接到玩家的 PDA 通知系统"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_STATUS_TITLE",
+    "en": "Nav Link Status",
+    "zh": "导航连接状态"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_VESSELNAME",
+    "en": "Edit the display name of the current ship",
+    "zh": "编辑当前飞船的显示名称"
+  },
+  {
+    "key": "GUI_PDA_NAVLINK_VESSELNAME_TITLE",
+    "en": "Edit Ship Name",
+    "zh": "编辑船名"
+  },
+  {
+    "key": "GUI_PDA_NOTES_TIMER",
+    "en": "Timer",
+    "zh": "计时器"
+  },
+  {
+    "key": "GUI_PDA_NOTES_TIMER_PLAY",
+    "en": "Play",
+    "zh": "开始"
+  },
+  {
+    "key": "GUI_PDA_NOTES_TIMER_RESET",
+    "en": "Reset",
+    "zh": "重置"
+  },
+  {
+    "key": "GUI_PDA_NOTES_TITLE",
+    "en": "Notes",
+    "zh": "笔记"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVE_CONTACT_NOT_FOUND",
+    "en": "Objective target not found on current ship or contact list: ",
+    "zh": "在当前飞船和联系人列表中均未找到目标： "
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVE_MUTE_INFO",
+    "en": "MUTE OSTRAKA INFO",
+    "zh": "关闭《陶片》信息提示"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVE_MUTE_OBJS",
+    "en": "MUTE ALL OBJECTIVES",
+    "zh": "关闭所有目标提示"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVE_MUTE_TUTS",
+    "en": "MUTE TUTORIALS",
+    "zh": "关闭教程提示"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVES_CURRENT",
+    "en": "CURRENT",
+    "zh": "当前"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVES_FINISHED",
+    "en": "FINISHED",
+    "zh": "已完成"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVES_MUTEOBJECTIVES",
+    "en": "Mute Tutorials",
+    "zh": "关闭教程提示"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVES_SETTINGS",
+    "en": "SETTINGS",
+    "zh": "设置"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVES_SHOWTUTORIALS",
+    "en": "Show Tutorials",
+    "zh": "显示教程"
+  },
+  {
+    "key": "GUI_PDA_OBJECTIVES_TITLE",
+    "en": "Objectives",
+    "zh": "目标"
+  },
+  {
+    "key": "GUI_PDA_PASS_REQUEST_ERROR_ATC",
+    "en": "NOT FOUND",
+    "zh": "未找到"
+  },
+  {
+    "key": "GUI_PDA_PASS_REQUEST_DEAD_ETA",
+    "en": "NO SERVICE",
+    "zh": "无服务"
+  },
+  {
+    "key": "GUI_PDA_PASS_REQUEST_ERROR_ETA",
+    "en": "N/A",
+    "zh": "不适用"
+  },
+  {
+    "key": "GUI_PDA_SOCIAL_CAR",
+    "en": "<b>Career:</b> ",
+    "zh": "<b>职业：</b> "
+  },
+  {
+    "key": "GUI_PDA_SOCIAL_DECEASED",
+    "en": "Deceased",
+    "zh": "已故"
+  },
+  {
+    "key": "GUI_PDA_SOCIAL_LOC",
+    "en": "<b>Location:</b> ",
+    "zh": "<b>位置：</b> "
+  },
+  {
+    "key": "GUI_PDA_SOCIAL_MISSING",
+    "en": "Missing",
+    "zh": "失踪"
+  },
+  {
+    "key": "GUI_PDA_SOCIAL_NOT",
+    "en": "<b>Notes:</b> ",
+    "zh": "<b>备注：</b> "
+  },
+  {
+    "key": "GUI_PDA_SOCIAL_REL",
+    "en": "<b>Relationship Status:</b> ",
+    "zh": "<b>关系状态：</b> "
+  },
+  {
+    "key": "GUI_PDA_SOCIALS_TITLE",
+    "en": "Spacebook",
+    "zh": "太空好友录"
+  },
+  {
+    "key": "GUI_PDA_STANDINGS_TITLE",
+    "en": "Standings",
+    "zh": "阵营关系"
+  },
+  {
+    "key": "GUI_PDA_TASK_DUTY",
+    "en": "Duty",
+    "zh": "职责"
+  },
+  {
+    "key": "GUI_PDA_TASK_SHIP",
+    "en": "Ship",
+    "zh": "飞船"
+  },
+  {
+    "key": "GUI_PDA_TASK_TARGET",
+    "en": "Target",
+    "zh": "目标"
+  },
+  {
+    "key": "GUI_PDA_TASK_TASK",
+    "en": "Task",
+    "zh": "任务"
+  },
+  {
+    "key": "GUI_PDA_TASK_TITLE",
+    "en": "Crew Tasks",
+    "zh": "船员任务"
+  },
+  {
+    "key": "GUI_PDA_TITLEBAR_CONSOLE",
+    "en": "RENBAO CONSOLE",
+    "zh": "仁宝控制台"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PARAMS_GRADIENT",
+    "en": "GRADIENT TYPE",
+    "zh": "渐变类型"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PARAMS_MAX",
+    "en": "Max",
+    "zh": "最大值"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PARAMS_MIN",
+    "en": "Min",
+    "zh": "最小值"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PARAMS_OPACITY",
+    "en": "OPACITY",
+    "zh": "不透明度"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PARAMS_VALUE",
+    "en": "Value",
+    "zh": "数值"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_COST",
+    "en": "PRICE",
+    "zh": "价格"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_DAMAGE",
+    "en": "DAMAGE",
+    "zh": "损坏"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_DEFAULT",
+    "en": "DEFAULT",
+    "zh": "默认"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_HEAT",
+    "en": "HEAT",
+    "zh": "热量"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_MASS",
+    "en": "MASS",
+    "zh": "质量"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_POWER",
+    "en": "POWER",
+    "zh": "供电"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_PRESSURE",
+    "en": "PRESSURE",
+    "zh": "气压"
+  },
+  {
+    "key": "GUI_PDA_VIZ_PRESETS_TITLE",
+    "en": "Presets",
+    "zh": "预设"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_CEILING",
+    "en": "Ceiling",
+    "zh": "舱顶"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_CONTOURS",
+    "en": "Contours",
+    "zh": "轮廓"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_EXTERIORS",
+    "en": "Exteriors",
+    "zh": "舱外景象"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_FOV",
+    "en": "FOV",
+    "zh": "视野"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_LIGHTS",
+    "en": "Lights",
+    "zh": "光照"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_LOG_SCALE",
+    "en": "Log Scale",
+    "zh": "对数刻度"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_PLACEHOLDERS",
+    "en": "Placeholders",
+    "zh": "建造预览"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_POWER",
+    "en": "Power Paths",
+    "zh": "供电路径"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_TASKS",
+    "en": "Tasks",
+    "zh": "任务图标"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_TITLE",
+    "en": "Visual<color=black>_</color>Overlays             <size=16>(v1.1) </size>",
+    "zh": "叠加<color=black>_</color>视图             <size=16>(v1.1) </size>"
+  },
+  {
+    "key": "GUI_PDA_VIZ_TOGGLES_UPDATES",
+    "en": "Real Time",
+    "zh": "实时刷新"
+  }
+]

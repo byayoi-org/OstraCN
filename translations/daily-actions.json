@@ -1,0 +1,4349 @@
+[
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAddConnection",
+    "field": "strDesc",
+    "en": "[us] [adds] connection to [them]",
+    "zh": "[us]为[them]添加了连接。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRemoveConnection",
+    "field": "strDesc",
+    "en": "[us] [removes] connection to [them]",
+    "zh": "[us]移除了[them]的连接。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAddSignal",
+    "field": "strDesc",
+    "en": "[us] [adds] signal to [them]",
+    "zh": "[us]为[them]添加了信号。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRemoveSignal",
+    "field": "strDesc",
+    "en": "[us] [removes] signal to [them]",
+    "zh": "[us]移除了[them]的信号。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBash",
+    "field": "strDesc",
+    "en": "[us] [is] going to bash [them].",
+    "zh": "[us]准备猛砸[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBashBig",
+    "field": "strDesc",
+    "en": "[us] [is] going to bash [them].",
+    "zh": "[us]准备猛砸[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBashAllow",
+    "field": "strDesc",
+    "en": "[us] [bashes] [them].",
+    "zh": "[us]猛砸[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTBashAllowStrong",
+    "field": "strDesc",
+    "en": "[us] [whales] on [them].",
+    "zh": "[us]抡起胳膊，朝[them]一通猛砸。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "BlowDust",
+    "field": "strDesc",
+    "en": "[us] [blows] the dust out of [them].",
+    "zh": "[us]吹掉了[them]里的灰尘。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCancelTaskThem",
+    "field": "strDesc",
+    "en": "[us] [cancels] tasks on [them].",
+    "zh": "[us]取消了与[them]有关的任务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSit",
+    "field": "strDesc",
+    "en": "[us] [intends] to sit on [them].",
+    "zh": "[us]打算在[them]上坐下。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitShim",
+    "field": "strDesc",
+    "en": "[us] [sits] on [them].",
+    "zh": "[us]在[them]上坐了下来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitAllow",
+    "field": "strDesc",
+    "en": "[us] [is] sitting on [them].",
+    "zh": "[us]正坐在[them]上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitCancel",
+    "field": "strDesc",
+    "en": "[us] [stops] sitting.",
+    "zh": "[us]站起身来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitEnd",
+    "field": "strDesc",
+    "en": "[us] [stops] sitting.",
+    "zh": "[us]站起身来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitSecure",
+    "field": "strDesc",
+    "en": "[us] [intends] to sit fastened securely on [them].",
+    "zh": "[us]打算坐到[them]上，系紧安全带。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitSecureShim",
+    "field": "strDesc",
+    "en": "[us] [sits] fastened securely on [them].",
+    "zh": "[us]坐到[them]上，系紧了安全带。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitSecureAllow",
+    "field": "strDesc",
+    "en": "[us] [is] sitting securely on [them].",
+    "zh": "[us]系着安全带，稳稳地坐在[them]上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitSecureCancel",
+    "field": "strDesc",
+    "en": "[us] [unfastens] and [stops] sitting.",
+    "zh": "[us]解开安全带，站起身来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTChairSitSecureEnd",
+    "field": "strDesc",
+    "en": "[us][unfastens] and [stops] sitting.",
+    "zh": "[us]解开安全带，站起身来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPC",
+    "field": "strDesc",
+    "en": "[us] [uses] the services at [them].",
+    "zh": "[us]使用了[them]提供的服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPCAllow",
+    "field": "strDesc",
+    "en": "[us] [is] using [them].",
+    "zh": "[us]正在使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPCCancel",
+    "field": "strDesc",
+    "en": "[us] [stops] using [them].",
+    "zh": "[us]停止使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTKioskUseNPCEnd",
+    "field": "strDesc",
+    "en": "[us] [stops] using [them].",
+    "zh": "[us]停止使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01Scrap",
+    "field": "strDesc",
+    "en": "[us] [is] going to cut open [them].",
+    "zh": "[us]准备切开[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01ScrapAllow",
+    "field": "strDesc",
+    "en": "[us] [cuts] [them] open.",
+    "zh": "[us]正在切开[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCrate01ScrapFinish",
+    "field": "strDesc",
+    "en": "[us] [finishes] cutting [them] open.",
+    "zh": "[us]切开了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to debug [them]'s errors.",
+    "zh": "[us]准备排查[them]的软件故障。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [debugs] [them-pos] errors.",
+    "zh": "[us]正在排查[them-pos]软件故障。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDebugFinish",
+    "field": "strDesc",
+    "en": "[us] no longer [has] errors.",
+    "zh": "[us]的软件故障已排除。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmire",
+    "field": "strDesc",
+    "en": "[us] [spends] some time admiring the finer details of [them].",
+    "zh": "[us]花了点时间，细细欣赏[them]的精妙之处。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmireAllow",
+    "field": "strDesc",
+    "en": "[us] [admires] [them] and [us-appreciates] its aesthetic qualities.",
+    "zh": "[us]端详着[them]，品味其中的美感。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmireFinish",
+    "field": "strDesc",
+    "en": "[them] [finishes] admiring [us].",
+    "zh": "[them]欣赏完了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDecorAdmireDenyCooldown",
+    "field": "strDesc",
+    "en": "[them] [looks] at [us] but [doesn't] feel like admiring aesthetics at the moment. Maybe later.",
+    "zh": "[them]看了看[us]，眼下没心情欣赏。改天吧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDenyTired",
+    "field": "strDesc",
+    "en": "[us] [is] too fatigued to do that.",
+    "zh": "[us]太累了，没法这么做。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDestroySelf",
+    "field": "strDesc",
+    "en": "[us] [is] about to be destroyed.",
+    "zh": "[us]即将被摧毁。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDestroySelfAllow",
+    "field": "strDesc",
+    "en": "[us] [is] destroyed.",
+    "zh": "[us]已被摧毁。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to dismantle [them].",
+    "zh": "[us]准备拆解[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [dismantles] [them].",
+    "zh": "[us]正在拆解[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleNoSparksTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to dismantle [them].",
+    "zh": "[us]准备拆解[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDismantleNoSparksTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [dismantles] [them].",
+    "zh": "[us]正在拆解[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFeedItem",
+    "field": "strDesc",
+    "en": "[us] [is] going to deliver parts to [them]: [object]",
+    "zh": "[us]准备向[them]运送[object]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireFightStart",
+    "field": "strDesc",
+    "en": "[us] [decides] to extinguish [them].",
+    "zh": "[us]决定扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguish",
+    "field": "strDesc",
+    "en": "[us] [is] going to extinguish [them].",
+    "zh": "[us]准备扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguishAllow",
+    "field": "strDesc",
+    "en": "[us] [extinguishes] [them].",
+    "zh": "[us]正在扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguishCancel",
+    "field": "strDesc",
+    "en": "[us] [stops] extinguishing [them].",
+    "zh": "[us]不再尝试扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireExtinguishDone",
+    "field": "strDesc",
+    "en": "[us] [is] done extinguishing [them].",
+    "zh": "[us]已经扑灭了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireStamp",
+    "field": "strDesc",
+    "en": "[us] [is] going to stamp out [them].",
+    "zh": "[us]准备用脚踩灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFireStampAllow",
+    "field": "strDesc",
+    "en": "[us] [stamps] out [them].",
+    "zh": "[us]正用脚踩灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDispenseLiquid",
+    "field": "strDesc",
+    "en": "[us] [is] going to dispense liquid from [them].",
+    "zh": "[us]准备从[them]接取液体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDispenseLiquidAllow",
+    "field": "strDesc",
+    "en": "[us] dispenses to [them].",
+    "zh": "[us]将液体注入[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDispenseLiquidDeny",
+    "field": "strDesc",
+    "en": "[us] cannot dispense liquid. It is empty.",
+    "zh": "[us]已经空了，无法再提供液体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseSimple",
+    "field": "strDesc",
+    "en": "[us] [intends] to exercise using [them].",
+    "zh": "[us]打算用[them]锻炼。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseSimpleAIReserve",
+    "field": "strDesc",
+    "en": "[us] [intends] to reserve [them].",
+    "zh": "[us]打算预订[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseSimpleAIReserveSuccess",
+    "field": "strDesc",
+    "en": "[us] [intends] to exercise using [them].",
+    "zh": "[us]打算用[them]锻炼。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseTreadmillStart",
+    "field": "strDesc",
+    "en": "[us] [starts] exercising on [them].",
+    "zh": "[us]开始在[them]上锻炼。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseTreadmillDo",
+    "field": "strDesc",
+    "en": "[us] [exercises] on [them].",
+    "zh": "[us]正在[them]上锻炼。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseTreadmillDoHot",
+    "field": "strDesc",
+    "en": "[us] [exercises] on [them], feeling the heat.",
+    "zh": "[us]在[them]上锻炼，热得够呛。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDenyExerciseTreadmillTired",
+    "field": "strDesc",
+    "en": "[us] [is] too uncomfortable to do that. [them] goes on standby.",
+    "zh": "[us]身体太难受，没法再练了。[them]进入待机状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExerciseReset",
+    "field": "strDesc",
+    "en": "[them] goes on standby.",
+    "zh": "[them]进入待机状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseStrengthTrainerStart",
+    "field": "strDesc",
+    "en": "[us] [starts] exercising on [them].",
+    "zh": "[us]开始在[them]上锻炼。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseStrengthTrainerDo",
+    "field": "strDesc",
+    "en": "[us] [exercises] on [them].",
+    "zh": "[us]正在[them]上锻炼。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseStrengthTrainerDoHot",
+    "field": "strDesc",
+    "en": "[us] [exercises] on [them], feeling the heat.",
+    "zh": "[us]在[them]上锻炼，热得够呛。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDenyExerciseStrengthTrainerTired",
+    "field": "strDesc",
+    "en": "[us] [is] too uncomfortable to do that. [them] goes on standby.",
+    "zh": "[us]身体太难受，没法再练了。[them]进入待机状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01Patch",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01PatchAllow",
+    "field": "strDesc",
+    "en": "[us] [is] patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHaulItem",
+    "field": "strDesc",
+    "en": "[us] [is] hauling [object] to storage.",
+    "zh": "[us]正在把[object]搬到储物区。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatchCloseStart",
+    "field": "strDesc",
+    "en": "[us] [starts] closing [them].",
+    "zh": "[us]开始关闭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatch01CloseAllow",
+    "field": "strDesc",
+    "en": "[us] closes.",
+    "zh": "[us]关上了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatchOpenStart",
+    "field": "strDesc",
+    "en": "[us] [starts] opening [them].",
+    "zh": "[us]开始打开[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHatch01OpenAllow",
+    "field": "strDesc",
+    "en": "[us] opens.",
+    "zh": "[us]打开了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallNoSparksTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to install [them].",
+    "zh": "[us]准备安装[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallNoSparksTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [installs] [them].",
+    "zh": "[us]正在安装[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to install [them].",
+    "zh": "[us]准备安装[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInstallTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [installs] [them].",
+    "zh": "[us]正在安装[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTReloadItem",
+    "field": "strDesc",
+    "en": "[us] [is] going to reload [them].",
+    "zh": "[us]准备给[them]重新装填。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTResumeTaskThem",
+    "field": "strDesc",
+    "en": "[us] [resumes] tasks on [them].",
+    "zh": "[us]恢复了与[them]有关的任务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightDeny",
+    "field": "strDesc",
+    "en": "[them] can't set [us] to a different color.",
+    "zh": "[them]无法改变[us]的颜色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorBlue",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a blue color.",
+    "zh": "[us]决定把[them]调成蓝色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorBlueAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a blue color.",
+    "zh": "[them]把灯光调成了蓝色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorOrange",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to an orange color.",
+    "zh": "[us]决定把[them]调成橙色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorOrangeAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a orange color.",
+    "zh": "[them]把灯光调成了橙色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorRed",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a red color.",
+    "zh": "[us]决定把[them]调成红色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorRedAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a red color.",
+    "zh": "[them]把灯光调成了红色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorPurple",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a [purple] color.",
+    "zh": "[us]决定把[them]调成紫色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorPurpleAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a purple color.",
+    "zh": "[them]把灯光调成了紫色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorGreen",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a green color.",
+    "zh": "[us]决定把[them]调成绿色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorGreenAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a green color.",
+    "zh": "[them]把灯光调成了绿色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorWhite",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a white color.",
+    "zh": "[us]决定把[them]调成白色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchLightColorWhiteAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a white color.",
+    "zh": "[them]把灯光调成了白色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorBlue",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a blue color.",
+    "zh": "[us]决定把[them]调成蓝色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorBlueAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a blue color.",
+    "zh": "[them]把灯光调成了蓝色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorOrange",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to an orange color.",
+    "zh": "[us]决定把[them]调成橙色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorOrangeAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a orange color.",
+    "zh": "[them]把灯光调成了橙色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorRed",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a red color.",
+    "zh": "[us]决定把[them]调成红色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorRedAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a red color.",
+    "zh": "[them]把灯光调成了红色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorPurple",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a [purple] color.",
+    "zh": "[us]决定把[them]调成紫色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorPurpleAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a purple color.",
+    "zh": "[them]把灯光调成了紫色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorGreen",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a green color.",
+    "zh": "[us]决定把[them]调成绿色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorGreenAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a green color.",
+    "zh": "[them]把灯光调成了绿色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorWhite",
+    "field": "strDesc",
+    "en": "[us] [decides] to set [them] to a white color.",
+    "zh": "[us]决定把[them]调成白色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSwitchCeilingLightColorWhiteAllow",
+    "field": "strDesc",
+    "en": "[them] [sets] the light to a white color.",
+    "zh": "[them]把灯光调成了白色。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to factory reset [them] to PIN 0000.",
+    "zh": "[us]准备将[them]恢复出厂设置，把 PIN 码重置为 0000。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] factory [resets] [them].",
+    "zh": "[us]正在将[them]恢复出厂设置。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLockResetFinish",
+    "field": "strDesc",
+    "en": "[us] has been factory reset to PIN 0000.",
+    "zh": "[us]已恢复出厂设置，PIN 码已重置为 0000。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "HackingCrimePenalty",
+    "field": "strDesc",
+    "en": "[us] [is] doing a hacking crime to [them].",
+    "zh": "[us]正在非法入侵[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01PatchNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01PatchNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1PatchNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1PatchNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallPlastic1x1PatchNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallPlastic1x1PatchNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1PatchNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1PatchNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechFireExtinguishNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] extinguishing [them].",
+    "zh": "[us]开始扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechFireExtinguishNPCAllow",
+    "field": "strDesc",
+    "en": "[them] [is] extinguished.",
+    "zh": "[them]已被扑灭。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechFireExtinguishNPCDeny",
+    "field": "strDesc",
+    "en": "[us] [fails] to extinguish [them].",
+    "zh": "[us]未能扑灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechFireExtinguishNPCCancel",
+    "field": "strDesc",
+    "en": "[them] [fails] to extinguish.",
+    "zh": "[them]没能把火扑灭。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTAO2NPC",
+    "field": "strDesc",
+    "en": "[us] [starts] replacing empty with [them].",
+    "zh": "[us]开始用[them]换下空罐。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTAO2NPCAllow",
+    "field": "strDesc",
+    "en": "[us] is refilled.",
+    "zh": "[us]已重新充满。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTACO2NPC",
+    "field": "strDesc",
+    "en": "[us] [starts] replacing full with [them].",
+    "zh": "[us]开始用[them]换下满罐。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTACO2NPCAllow",
+    "field": "strDesc",
+    "en": "[us] is purged.",
+    "zh": "[us]已排空。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTAN2NPC",
+    "field": "strDesc",
+    "en": "[us] [starts] replacing empty with [them].",
+    "zh": "[us]开始用[them]换下空罐。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTMaintenanceTechReplaceRTAN2NPCAllow",
+    "field": "strDesc",
+    "en": "[us] is refilled.",
+    "zh": "[us]已重新充满。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallPlastic1x1RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallPlastic1x1RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTFloorGrate01RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmN2RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmN2RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmO2RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmO2RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmCO2RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmCO2RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmContaminantsRepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmSmokeRepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmSmokeRepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmTempRepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAlarmTempRepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTConduit00RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTConduit00RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCooler01RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTCooler01RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHeater01RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTHeater01RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAirPump02RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAirPump02RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAtmoScrubber01RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAtmoScrubber01RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAtmoScrubber02RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTAtmoScrubber02RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRTAO2RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRTAO2RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRTAN2RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRTAN2RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRTACO2RepairNPC",
+    "field": "strDesc",
+    "en": "[us] [starts] repairing the damage to [them].",
+    "zh": "[us]开始修复[them]受损的部位。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRTACO2RepairNPCAllow",
+    "field": "strDesc",
+    "en": "[us] is repaired.",
+    "zh": "[us]已修好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGame",
+    "field": "strDesc",
+    "en": "[us] [decides] to play [them].",
+    "zh": "[us]决定玩[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameDeny",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in playing [them] right now.",
+    "zh": "[us]现在没兴趣玩[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameDenyContact",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in playing [them] right now because [us-subj] would rather talk to someone.",
+    "zh": "[us]现在没兴趣玩[them]，[us-subj]更想找人聊聊。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameDenyEsteem",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in playing [them] right now because [us-subj] would rather accomplish something more tangible.",
+    "zh": "[us]现在没兴趣玩[them]，[us-subj]更想做点看得见成果的事。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameJoin",
+    "field": "strDesc",
+    "en": "[us] [decides] to join [3rd] in playing [them].",
+    "zh": "[us]决定加入[3rd]，一起玩[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameAllowNew",
+    "field": "strDesc",
+    "en": "[us] [starts] a new game on [them] and is deciding character details.",
+    "zh": "[us]在[them]上开了新游戏，正在设定角色细节。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameAllow",
+    "field": "strDesc",
+    "en": "[us] continues the previous game on [them].",
+    "zh": "[us]在[them]上接着上回的进度玩。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameJoinAllow",
+    "field": "strDesc",
+    "en": "[us] plays [them] together with [3rd].",
+    "zh": "[us]和[3rd]一起玩[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameCont",
+    "field": "strDesc",
+    "en": "[us] plays a level of [them].",
+    "zh": "[us]在[them]里玩了一关。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameContSide",
+    "field": "strDesc",
+    "en": "[us] [is] pursuing an optional side objective in [them].",
+    "zh": "[us]正在做[them]里的可选支线任务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameContBoss",
+    "field": "strDesc",
+    "en": "[us] [has] reached an intense climactic milestone in [them].",
+    "zh": "[us]在[them]里闯到了紧张刺激的最终关。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameContBossWin",
+    "field": "strDesc",
+    "en": "[us] [has] victoriously overcome an intense climactic milestone in [them], and [levels] up.",
+    "zh": "[us]在[them]里成功闯过了惊心动魄的最终关，还升了级。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameOver",
+    "field": "strDesc",
+    "en": "GAME OVER. Maybe next time. [us] [stops] playing [them].",
+    "zh": "游戏结束。下次再试吧。[us]不再玩[them]了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameOverBoss",
+    "field": "strDesc",
+    "en": "GAME OVER. [us] was so close to victory. Maybe next time. [us] [stops] playing [them].",
+    "zh": "游戏结束。[us]差一点就赢了。下次再试吧。[us]不再玩[them]了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameStopShift",
+    "field": "strDesc",
+    "en": "[us] [stops] playing on [them] due to shift.",
+    "zh": "轮到[us]值班了，只好停下[them]上的游戏。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayGameStop",
+    "field": "strDesc",
+    "en": "[us] [stops] playing on [them].",
+    "zh": "[us]停下了[them]上的游戏。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG",
+    "field": "strDesc",
+    "en": "[us] sets [them] to play a random track.",
+    "zh": "[us]将[them]设为随机播放一首曲子。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTogglePowerGateVLA",
+    "field": "strDesc",
+    "en": "[us] [starts] securing unsanctioned backdoor access to the service dock via ship comms using [them].",
+    "zh": "[us]开始操作[them]，试图通过飞船通信系统私下打通前往作业泊位的后门。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG01",
+    "field": "strDesc",
+    "en": "[us] sets [them] to play track 1: \"Dustball Sunrise\".",
+    "zh": "[us]让[them]播放第 1 首曲子《尘星日出》。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG02",
+    "field": "strDesc",
+    "en": "[us] sets [them] to play track 2: \"Trinity\".",
+    "zh": "[us]让[them]播放第 2 首曲子《三位一体》。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLG03",
+    "field": "strDesc",
+    "en": "[us] [sets] [them] to play track 3: \"Black Glass\".",
+    "zh": "[us]让[them]播放第 3 首曲子《黑玻璃》。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlaySongOKLGNone",
+    "field": "strDesc",
+    "en": "[us] [sets] [them] to play no music.",
+    "zh": "[us]让[them]停止播放音乐。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyStart",
+    "field": "strDesc",
+    "en": "[us] [is] going to play with [them].",
+    "zh": "[us]准备玩一玩[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToy",
+    "field": "strDesc",
+    "en": "[us] [plays] out a little scene with [them].",
+    "zh": "[us]用[them]演了一出小戏。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyDinoSingle",
+    "field": "strDesc",
+    "en": "[us] [surveys] this land with [them], remarking on its fertility.",
+    "zh": "[us]和[them]一起巡视这片土地，感叹这里真是肥沃。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPlayToyDinoBoth",
+    "field": "strDesc",
+    "en": "While surveying this fertile land, [them] is suddenly and inevitably betrayed!",
+    "zh": "就在巡视这片沃土时，[them]遭到了背叛！事发突然，却又在所难免。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPryOpen",
+    "field": "strDesc",
+    "en": "[us] [starts] prying open [them].",
+    "zh": "[us]开始撬[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTPryOpenAllow",
+    "field": "strDesc",
+    "en": "[us] [pries] [them] open.",
+    "zh": "[us]撬开了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRepairTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to repair [them].",
+    "zh": "[us]准备维修[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRepairTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [repairs] [them].",
+    "zh": "[us]正在维修[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTScrapTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to scrap [them].",
+    "zh": "[us]准备把[them]拆成废料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTScrapTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [scraps] [them].",
+    "zh": "[us]正在把[them]拆成废料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTNavStationCheck",
+    "field": "strDesc",
+    "en": "[us] [checks] [them] for course corrections.",
+    "zh": "[us]查看[them]，确认是否需要修正航线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSpaceSelf",
+    "field": "strDesc",
+    "en": "[us] [spaces] [us-reflexive].",
+    "zh": "[us]把[us-reflexive]抛进了太空。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSpacedFlail",
+    "field": "strDesc",
+    "en": "[us] [flails] wildly.",
+    "zh": "[us]拼命挥舞着四肢。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSpacedFlail2",
+    "field": "strDesc",
+    "en": "[us] [flails] weakly.",
+    "zh": "[us]无力地挥舞着四肢。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStorageBinFloor1x101Patch",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStorageBinFloor1x101PatchAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkill",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyInUse",
+    "field": "strDesc",
+    "en": "[us] cannot use [them] because it is already in use.",
+    "zh": "[them]已经有人在用，[us]暂时用不了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDeny",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in studying with [them] right now.",
+    "zh": "[us]现在没兴趣用[them]学习。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyContact",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in studying with [them] right now because [us-subj] would rather talk to someone.",
+    "zh": "[us]现在没兴趣用[them]学习，[us-subj]更想找人聊聊。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyMeaning",
+    "field": "strDesc",
+    "en": "[us] [is] not interested in studying with [them] right now because [us-subj] would rather find purpose and beauty in life.",
+    "zh": "[us]现在没兴趣用[them]学习，[us-subj]更想去寻找生活的意义和美。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyTypeless",
+    "field": "strDesc",
+    "en": "[us] [is] not able to study anything meaningful using [them].",
+    "zh": "[us]没法用[them]学到什么有用的东西。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in what [them] teaches.",
+    "zh": "[them]教的内容，[us]已经很熟练了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAllow",
+    "field": "strDesc",
+    "en": "[us] prepares to study with [them] by reflecting on what [us] have already learned and how that connects with [us-pos] experiences.",
+    "zh": "[us]准备用[them]学习。开始之前，[us]先回顾了一下学过的知识，想想这些知识和[us-pos]经历有什么联系。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAllowCont",
+    "field": "strDesc",
+    "en": "[us] continues studying with [them].",
+    "zh": "[us]继续用[them]学习。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAdmin",
+    "field": "strDesc",
+    "en": "[us] decides to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillAdminAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying business administration.",
+    "zh": "[us]正在选择工商管理下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyAdminAlready",
+    "field": "strDesc",
+    "en": "[us] is already skilled in business administration.",
+    "zh": "[us]已经精通工商管理。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngConstruction",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngConstructionAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying construction.",
+    "zh": "[us]正在选择建筑施工下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngConstructionAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in construction.",
+    "zh": "[us]已经精通建筑施工。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCivil",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCivilAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying civil engineering.",
+    "zh": "[us]正在选择土木工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngCivilAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in civil engineering.",
+    "zh": "[us]已经精通土木工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCombat",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngCombatAllow",
+    "field": "strDesc",
+    "en": "[us] [chooses] the next phase of studying combat engineering.",
+    "zh": "[us]正在选择战地工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngCombatAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in combat engineering.",
+    "zh": "[us]已经精通战地工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngElectronic",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngElectronicAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying electrical engineering.",
+    "zh": "[us]正在选择电气工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngElectronicAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in electrical engineering.",
+    "zh": "[us]已经精通电气工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngExcavation",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngExcavationAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying excavation.",
+    "zh": "[us]正在选择太空采矿下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngExcavationAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in excavation.",
+    "zh": "[us]已经精通太空采矿。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngMechanical",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngMechanicalAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying mechanical engineering.",
+    "zh": "[us]正在选择机械工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngMechanicalAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in mechanical engineering.",
+    "zh": "[us]已经精通机械工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngRobotics",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngRoboticsAllow",
+    "field": "strDesc",
+    "en": "[us] [chooses] the next phase of studying robotics engineering.",
+    "zh": "[us]正在选择机器人工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngRoboticsAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in robotics engineering.",
+    "zh": "[us]已经精通机器人工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSoftware",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSoftwareAllow",
+    "field": "strDesc",
+    "en": "[us] [chooses] the next phase of studying software engineering.",
+    "zh": "[us]正在选择软件工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngSoftwareAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in software engineering.",
+    "zh": "[us]已经精通软件工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSpaceship",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillEngSpaceshipAllow",
+    "field": "strDesc",
+    "en": "[us] chooses the next phase of studying spaceship engineering.",
+    "zh": "[us]正在选择飞船工程下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyEngSpaceshipAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in spaceship engineering.",
+    "zh": "[us]已经精通飞船工程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillHacking",
+    "field": "strDesc",
+    "en": "[us] [decides] to study [them].",
+    "zh": "[us]决定学习[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillHackingAllow",
+    "field": "strDesc",
+    "en": "[us] [chooses] the next phase of studying software engineering.",
+    "zh": "[us]正在选择黑客技术下一阶段的课程。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillDenyHackingAlready",
+    "field": "strDesc",
+    "en": "[us] [is] already skilled in software engineering.",
+    "zh": "[us]已经精通黑客技术。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillCont",
+    "field": "strDesc",
+    "en": "[us] [studies] new concepts using [them].",
+    "zh": "[us]正用[them]学习新概念。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillContSide",
+    "field": "strDesc",
+    "en": "[us] [is] momentarily pursuing a side question related to [them].",
+    "zh": "[us]暂时把注意力转向了一个与[them]有关的延伸问题。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillContChallenge",
+    "field": "strDesc",
+    "en": "[us] [has] reached a challenging aspect that requires hands-on, interactive practice.",
+    "zh": "[us]学到了一个难点，得亲自动手练习才能掌握。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillContChallengeWin",
+    "field": "strDesc",
+    "en": "[us] [has] connected insights motivating deeper exploration of [them].",
+    "zh": "[us]把先前的心得串了起来，越发想深入研究[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillOver",
+    "field": "strDesc",
+    "en": "[us] feels a little burned out on studying for now. Maybe in a few hours.",
+    "zh": "[us]学得有点累了。过几个小时再说吧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillOverChallenge",
+    "field": "strDesc",
+    "en": "[us] almost figured it out, but [isn't] sure it was worth the effort.",
+    "zh": "[us]差一点就弄明白了，却又拿不准值不值得费这番工夫。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTStudySkillStop",
+    "field": "strDesc",
+    "en": "[us] [stops] studying with [them].",
+    "zh": "[us]停止用[them]学习。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTogglePower",
+    "field": "strDesc",
+    "en": "[us] [starts] toggling power on [them].",
+    "zh": "[us]开始切换[them]的电源开关。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecure",
+    "field": "strDesc",
+    "en": "[us] [readies] [them] for towing.",
+    "zh": "[us]正在准备[them]，以便拖曳。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecureAllow",
+    "field": "strDesc",
+    "en": "[us] [operates] [them] to secure the docked vessel.",
+    "zh": "[us]操作[them]，固定已对接的飞船。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingSecureDeny",
+    "field": "strDesc",
+    "en": "[us] can't secure another vessel using [them].",
+    "zh": "[us]无法用[them]固定另一艘飞船。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingRelease",
+    "field": "strDesc",
+    "en": "[us] [readies] [them] to release the secured docked vessel.",
+    "zh": "[us]开始调整[them]，准备松开已固定的对接飞船。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingReleaseAllow",
+    "field": "strDesc",
+    "en": "[us] [operates] [them] to release the docked vessel.",
+    "zh": "[us]操作[them]，松开已对接的飞船。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTowingReleaseDeny",
+    "field": "strDesc",
+    "en": "[us] can't release another vessel using [them].",
+    "zh": "[us]无法用[them]松开另一艘飞船。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTogglePowerInternal",
+    "field": "strDesc",
+    "en": "[us] [starts] toggling power on [them].",
+    "zh": "[us]开始切换[them]的电源开关。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelDrama",
+    "field": "strDesc",
+    "en": "[us] [starts] toggling to a drama channel on [them].",
+    "zh": "[us]开始把[them]调到电视剧频道。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelDramaAllow",
+    "field": "strDesc",
+    "en": "[them] [finishes] changing to a dramatic channel on [us].",
+    "zh": "[them]已把[us]调到电视剧频道。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelNews",
+    "field": "strDesc",
+    "en": "[us] [starts] toggling to a news channel on [them].",
+    "zh": "[us]开始把[them]调到新闻频道。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVChannelNewsAllow",
+    "field": "strDesc",
+    "en": "[them] [finishes] changing to a news channel on [us].",
+    "zh": "[them]已把[us]调到新闻频道。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchNews",
+    "field": "strDesc",
+    "en": "[us] [decides] to watch the news on [them].",
+    "zh": "[us]决定用[them]看新闻。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchNewsAllow",
+    "field": "strDesc",
+    "en": "[us] [watches] the news on [them].",
+    "zh": "[us]正用[them]看新闻。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchDrama",
+    "field": "strDesc",
+    "en": "[us] [decides] to watch dramatic reruns on [them].",
+    "zh": "[us]决定用[them]看重播的电视剧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchDramaAllow",
+    "field": "strDesc",
+    "en": "[us] [watches] dramatic reruns on [them].",
+    "zh": "[us]正用[them]看重播的电视剧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchEnd",
+    "field": "strDesc",
+    "en": "[them] [stops] watching [us].",
+    "zh": "[them]不再看[us]了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTTVWatchEndShift",
+    "field": "strDesc",
+    "en": "[them] [stops] watching [us].",
+    "zh": "[them]不再看[us]了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to restore [them].",
+    "zh": "[us]准备翻新[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [restores] [them].",
+    "zh": "[us]正在翻新[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageHullTEMPNPC",
+    "field": "strDesc",
+    "en": "[us] [is] going to restore [them].",
+    "zh": "[us]准备翻新[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageHullTEMPNPCAllow",
+    "field": "strDesc",
+    "en": "[us] [maintains] [them].",
+    "zh": "[us]正在维护[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMPNPC",
+    "field": "strDesc",
+    "en": "[us] [is] going to restore [them].",
+    "zh": "[us]准备翻新[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageTEMPNPCAllow",
+    "field": "strDesc",
+    "en": "[us] [maintains] [them].",
+    "zh": "[us]正在维护[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageNoSparksTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to restore [them].",
+    "zh": "[us]准备翻新[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageNoSparksTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [restores] [them].",
+    "zh": "[us]正在翻新[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageABLTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to replace the ABL core liner on [them].",
+    "zh": "[us]准备更换[them]的烧蚀式堆芯内衬（ABL）。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUndamageABLTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [replaces] the ABL core liner on [them].",
+    "zh": "[us]正在更换[them]的烧蚀式堆芯内衬（ABL）。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to uninstall [them].",
+    "zh": "[us]准备拆下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [uninstalls] [them].",
+    "zh": "[us]正在拆卸[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallNoSparksTEMP",
+    "field": "strDesc",
+    "en": "[us] [is] going to uninstall [them].",
+    "zh": "[us]准备拆下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTUninstallNoSparksTEMPAllow",
+    "field": "strDesc",
+    "en": "[us] [uninstalls] [them].",
+    "zh": "[us]正在拆卸[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1Patch",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWall1x1PatchAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallPlastic1x1Patch",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallPlastic1x1PatchAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroToggleLayout",
+    "field": "strDesc",
+    "en": "[us] [starts] configuring [them] for use in an alternate arrangement.",
+    "zh": "[us]开始调整[them]，准备换一种布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroFlip1x1Allow",
+    "field": "strDesc",
+    "en": "[us] is changed to a squared layout.",
+    "zh": "[us]已改为方形布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroFlip1x1SqAllow",
+    "field": "strDesc",
+    "en": "[us] is changed to an angled layout.",
+    "zh": "[us]已改为斜角布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroMirror1x2SlantAllow",
+    "field": "strDesc",
+    "en": "[us] is changed to a mirrored layout.",
+    "zh": "[us]已改为镜像布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroMirror1x2SlantBAllow",
+    "field": "strDesc",
+    "en": "[us] is changed to a mirrored layout.",
+    "zh": "[us]已改为镜像布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroMirror1x3SlantAllow",
+    "field": "strDesc",
+    "en": "[us] is changed to a mirrored layout.",
+    "zh": "[us]已改为镜像布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallAeroMirror1x3SlantBAllow",
+    "field": "strDesc",
+    "en": "[us] is changed to a mirrored layout.",
+    "zh": "[us]已改为镜像布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1Patch",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1PatchAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1SqPatch",
+    "field": "strDesc",
+    "en": "[us] [starts] patching a hole in [them].",
+    "zh": "[us]开始用补片封堵[them]上的破洞。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindow1x1SqPatchAllow",
+    "field": "strDesc",
+    "en": "[us] is patched.",
+    "zh": "[us]的破洞已经补好。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindowToggleLayout",
+    "field": "strDesc",
+    "en": "[us] [starts] configuring [them] for use in an alternate arrangement.",
+    "zh": "[us]开始调整[them]，准备换一种布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindowFlip1x1Allow",
+    "field": "strDesc",
+    "en": "[us] is changed to a squared layout.",
+    "zh": "[us]已改为方形布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTWallWindowFlip1x1SqAllow",
+    "field": "strDesc",
+    "en": "[us] is changed to an angled layout.",
+    "zh": "[us]已改为斜角布局。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "AIModeDisable",
+    "field": "strDesc",
+    "en": "[us] [is] switching AI off.",
+    "zh": "[us]正在关闭 AI。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "AIModeEnable",
+    "field": "strDesc",
+    "en": "[us] [is] switching AI on.",
+    "zh": "[us]正在开启 AI。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "CancelAction",
+    "field": "strDesc",
+    "en": "[us] [cancels] [us-pos] current action.",
+    "zh": "[us]取消了[us-pos]当前操作。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QABRecovering",
+    "field": "strDesc",
+    "en": "[us] [is] currently recovering.",
+    "zh": "[us]正在恢复。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QABStunned",
+    "field": "strDesc",
+    "en": "[us] [is] currently stunned.",
+    "zh": "[us]正处于眩晕状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "WaitReply",
+    "field": "strDesc",
+    "en": "[us] [waits] for [them] to reply.",
+    "zh": "[us]正在等[them]回复。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAtmoScrubber",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAtmoScrubberAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAtmoScrubber02",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAtmoScrubber02Allow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Defecation",
+    "field": "strDesc",
+    "en": "[us] [is] attempting to defecate.",
+    "zh": "[us]正尝试排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DefecationFinish",
+    "field": "strDesc",
+    "en": "[us] [has] finished defecating.",
+    "zh": "[us]排便完毕。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DefecationFailSpaceSuit",
+    "field": "strDesc",
+    "en": "[them] [prepares] the access in [them-pos] suit for using [us].",
+    "zh": "[them]正在调整[them-pos]宇航服上的开口，以便使用[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DefecationFail",
+    "field": "strDesc",
+    "en": "[us] can't defecate right now.",
+    "zh": "[us]现在无法排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DoneUsing",
+    "field": "strDesc",
+    "en": "[us] [is] done using [them].",
+    "zh": "[us]用完了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DoneUsingNoTeleport",
+    "field": "strDesc",
+    "en": "[us] [is] done using [them].",
+    "zh": "[us]用完了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DoneUsingWander",
+    "field": "strDesc",
+    "en": "[us] [is] done using [them].",
+    "zh": "[us]用完了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Draft",
+    "field": "strDesc",
+    "en": "[us] [tries] to enlist [them] under direct control...",
+    "zh": "[us]试图将[them]纳入直接指挥……"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DraftAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees].",
+    "zh": "[us]同意了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DraftDeny",
+    "field": "strDesc",
+    "en": "[us] [refuses].",
+    "zh": "[us]拒绝了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItem",
+    "field": "strDesc",
+    "en": "[us] [is] going to drop [them].",
+    "zh": "[us]准备丢下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemAllow",
+    "field": "strDesc",
+    "en": "[them] [drops] [us].",
+    "zh": "[them]丢下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemStack",
+    "field": "strDesc",
+    "en": "[us] [is] going to drop [them].",
+    "zh": "[us]准备丢下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropItemStackAllow",
+    "field": "strDesc",
+    "en": "[them] [drops] [us].",
+    "zh": "[them]丢下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipItem",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备装备[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipItemAllow",
+    "field": "strDesc",
+    "en": "[them] [equips] [us].",
+    "zh": "[them]装备了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipHelmetEvenIfSlotted",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备装备[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipHelmetNotCarried",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备装备[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipSuitEvenIfSlotted",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备装备[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "EquipSuitNotCarried",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备装备[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAccessPanel",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s control panel.",
+    "zh": "[us]打开了[them]的控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAccessPanelAllow",
+    "field": "strDesc",
+    "en": "[us] allows [them] to use [us]'s control panel.",
+    "zh": "[us]允许[them]使用[us]的控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAccessPanelRightAllow",
+    "field": "strDesc",
+    "en": "[us] allows [them] to use [us]'s control panel.",
+    "zh": "[us]允许[them]使用[us]的控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAccessPanelLeftAllow",
+    "field": "strDesc",
+    "en": "[us] allows [them] to use [us]'s control panel.",
+    "zh": "[us]允许[them]使用[us]的控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAirPump",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAirPumpAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAlarm",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIAlarmAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBattery",
+    "field": "strDesc",
+    "en": "[us] [checks] the status of [them].",
+    "zh": "[us]正在查看[them]的状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUICargoPod",
+    "field": "strDesc",
+    "en": "[us] [checks] the status of [them].",
+    "zh": "[us]正在查看[them]的状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUICargoPodAllow",
+    "field": "strDesc",
+    "en": "[us] shows [them] [us]'s status.",
+    "zh": "[us]向[them]显示了[us]的状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBatteryAllow",
+    "field": "strDesc",
+    "en": "[us] shows [them] [us]'s status.",
+    "zh": "[us]向[them]显示了[us]的状态。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBreaker",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBreakerAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenBody",
+    "field": "strDesc",
+    "en": "[us] [looks] into the mirror.",
+    "zh": "[us]看向镜子。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenBodyAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] their appearance.",
+    "zh": "[them]正在端详自己的模样。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenBodyStarter",
+    "field": "strDesc",
+    "en": "[us] [looks] into the mirror.",
+    "zh": "[us]看向镜子。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenCareer",
+    "field": "strDesc",
+    "en": "[us] [accesses] a career kiosk.",
+    "zh": "[us]打开了职业终端。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenCareerAllow",
+    "field": "strDesc",
+    "en": "[them] [starts] working on their resume.",
+    "zh": "[them]开始整理简历。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenHomeworld",
+    "field": "strDesc",
+    "en": "[us] [accesses] a System-wide comms terminal.",
+    "zh": "[us]接入了覆盖整个太阳系的通信终端。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenHomeworldAllow",
+    "field": "strDesc",
+    "en": "[them] [phones] home.",
+    "zh": "[them]拨通了家里的电话。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenLaunch",
+    "field": "strDesc",
+    "en": "[us] [accesses] the launch area.",
+    "zh": "[us]进入了启航区。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenLaunchAllow",
+    "field": "strDesc",
+    "en": "[them] [begins] the launch process.",
+    "zh": "[them]开始执行启航程序。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenTraits",
+    "field": "strDesc",
+    "en": "[us] [accesses] a self-care kiosk.",
+    "zh": "[us]打开了自我调理终端。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIChargenTraitsAllow",
+    "field": "strDesc",
+    "en": "[them] [begins] selecting care options.",
+    "zh": "[them]开始选择调理方案。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputer",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputerLink",
+    "field": "strDesc",
+    "en": "[us] [starts] linking their PDA to [them] of ship [data].",
+    "zh": "[us]开始将 PDA 连接到飞船[data]上的[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputerAllow",
+    "field": "strDesc",
+    "en": "[them] [starts] using [us].",
+    "zh": "[them]开始使用[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIComputerAllowNAV",
+    "field": "strDesc",
+    "en": "[them] [starts] using [us].",
+    "zh": "[them]开始使用[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUICooler",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUICoolerAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHeater",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHeaterAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHeavyLiftRotor",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHeavyLiftRotorAllow",
+    "field": "strDesc",
+    "en": "[them] checks the panel.",
+    "zh": "[them]正在检查面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHire",
+    "field": "strDesc",
+    "en": "[us] [wants] to discuss employment with [them].",
+    "zh": "[us]想和[them]谈谈雇佣的事。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHireFire",
+    "field": "strDesc",
+    "en": "[us] [wants] to discuss employment with [them].",
+    "zh": "[us]想和[them]谈谈雇佣的事。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIHireAllow",
+    "field": "strDesc",
+    "en": "[them] [agrees] to discuss employment.",
+    "zh": "[them]同意谈谈雇佣的事。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIJobs",
+    "field": "strDesc",
+    "en": "[us] [accesses] Gig Nexus.",
+    "zh": "[us]打开了零工中心。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIJobsAllow",
+    "field": "strDesc",
+    "en": "[them] [starts] browsing gigs.",
+    "zh": "[them]开始浏览零工。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUILocks",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s lock.",
+    "zh": "[us]开始操作[them]的锁。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUILocksAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the lock.",
+    "zh": "[them]正在检查锁具。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIMultiSheet",
+    "field": "strDesc",
+    "en": "[us] [reads] [them].",
+    "zh": "[us]正在阅读[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIMultiSheetAllow",
+    "field": "strDesc",
+    "en": "[them] [reads] [us].",
+    "zh": "[them]正在阅读[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheet",
+    "field": "strDesc",
+    "en": "[us] [reads] [them].",
+    "zh": "[us]正在阅读[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetAllow",
+    "field": "strDesc",
+    "en": "[them] [reads] [us].",
+    "zh": "[them]正在阅读[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspect",
+    "field": "strDesc",
+    "en": "[us] [inspects] [them].",
+    "zh": "[us]正在仔细查看[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspectAllow",
+    "field": "strDesc",
+    "en": "[them] [inspects] [us].",
+    "zh": "[them]正在仔细查看[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspectAllowClue",
+    "field": "strDesc",
+    "en": "[them] [inspects] [us].",
+    "zh": "[them]正在仔细查看[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspectAdmire",
+    "field": "strDesc",
+    "en": "[us] [spends] some time admiring the finer details of [them].",
+    "zh": "[us]花了点时间，细细欣赏[them]的精妙之处。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspectAdmireAllowClue",
+    "field": "strDesc",
+    "en": "[them] [inspects] [us].",
+    "zh": "[them]正在仔细查看[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetInspectAllowAdmire",
+    "field": "strDesc",
+    "en": "[them] [admires] [us] and appreciates its aesthetic qualities.",
+    "zh": "[them]端详着[us]，品味其中的美感。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetLicense",
+    "field": "strDesc",
+    "en": "[us] [reads] the license info notice.",
+    "zh": "[us]正在阅读许可证须知。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIOneSheetUserGuide",
+    "field": "strDesc",
+    "en": "[us] [reads] the user guide posted on [them].",
+    "zh": "[us]正在阅读贴在[them]上的使用指南。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBounties",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIPDAFerry",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIPDAFerryAllow",
+    "field": "strDesc",
+    "en": "[us] shows [them] [us]'s services.",
+    "zh": "[us]向[them]展示了[us]提供的服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRacingKiosk",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRacingKioskAllow",
+    "field": "strDesc",
+    "en": "[us] shows [them] [us]'s services.",
+    "zh": "[us]向[them]展示了[us]提供的服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRefuelStation",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIRefuelStationAllow",
+    "field": "strDesc",
+    "en": "[us] shows [them] [us]'s services.",
+    "zh": "[us]向[them]展示了[us]提供的服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUISensor",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUISensorAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the panel.",
+    "zh": "[them]正在检查面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIStabilizer",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIStabilizerAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the panel.",
+    "zh": "[them]正在检查面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUINavStation",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s control panel.",
+    "zh": "[us]打开了[them]的控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUINavStationSit",
+    "field": "strDesc",
+    "en": "[us] [sits] down at [them]'s control panel.",
+    "zh": "[us]在[them]的控制面板前坐下。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUINavStationAllow",
+    "field": "strDesc",
+    "en": "[them] [allows] [us] to use [them]'s control panel.",
+    "zh": "[them]允许[us]使用[them]的控制面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUINAVSitCancel",
+    "field": "strDesc",
+    "en": "[us] [stops] sitting.",
+    "zh": "[us]站起身来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUINAVSitEnd",
+    "field": "strDesc",
+    "en": "[us] [stops] sitting.",
+    "zh": "[us]站起身来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIReactor",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them]'s panel.",
+    "zh": "[us]打开了[them]的面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIReactorAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the settings.",
+    "zh": "[them]正在检查设置。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIResBroker",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBroker",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBrokerTransponder",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIShipBrokerRating",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITrade",
+    "field": "strDesc",
+    "en": "[us] [offers] to trade with [them].",
+    "zh": "[us]提出和[them]交易。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeTalk",
+    "field": "strDesc",
+    "en": "[us] [offers] to trade with [them].",
+    "zh": "[us]提出和[them]交易。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllow",
+    "field": "strDesc",
+    "en": "[us] [shows] [us-pos] available goods to [them].",
+    "zh": "[us]向[them]展示了[us-pos]在售商品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllowOKLGFixer",
+    "field": "strDesc",
+    "en": "[us] [shows] [us-pos] black market goods to [them].",
+    "zh": "[us]向[them]展示了[us-pos]黑市商品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllowOKLGFixerTrustIssues",
+    "field": "strDesc",
+    "en": "[us] [shows] [us-pos] black market goods to [them].",
+    "zh": "[us]向[them]展示了[us-pos]黑市商品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeAllowOKLGLicensed",
+    "field": "strDesc",
+    "en": "[us] [uses] [us-pos] permit to begin trading to [them].",
+    "zh": "[us]凭[us-pos]许可证开始和[them]交易。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicense",
+    "field": "strDesc",
+    "en": "[us] [requests] a Yellow Ayotimiwa Salvage License.",
+    "zh": "[us]申请购买阿尤提米瓦黄色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseAllow",
+    "field": "strDesc",
+    "en": "[us] [purchases] a Yellow Ayotimiwa Salvage License.",
+    "zh": "[us]购买了阿尤提米瓦黄色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseB",
+    "field": "strDesc",
+    "en": "[us] [requests] a Red Ayotimiwa Salvage License.",
+    "zh": "[us]申请购买阿尤提米瓦红色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseBAllow",
+    "field": "strDesc",
+    "en": "[them] [purchases] a Red Ayotimiwa Salvage License.",
+    "zh": "[them]购买了阿尤提米瓦红色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseC",
+    "field": "strDesc",
+    "en": "[us] [requests] a Blue Ayotimiwa Salvage License.",
+    "zh": "[us]申请购买阿尤提米瓦蓝色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseCAllow",
+    "field": "strDesc",
+    "en": "[them] [purchases] a Blue Ayotimiwa Salvage License.",
+    "zh": "[them]购买了阿尤提米瓦蓝色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseD",
+    "field": "strDesc",
+    "en": "[us] [requests] a Silver Ayotimiwa Salvage License.",
+    "zh": "[us]申请购买阿尤提米瓦银色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseDAllow",
+    "field": "strDesc",
+    "en": "[them] [purchases] a Silver Ayotimiwa Salvage License.",
+    "zh": "[them]购买了阿尤提米瓦银色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseE",
+    "field": "strDesc",
+    "en": "[us] [requests] a Black Ayotimiwa Salvage License.",
+    "zh": "[us]申请购买阿尤提米瓦黑色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseEAllow",
+    "field": "strDesc",
+    "en": "[them] [purchases] a Black Ayotimiwa Salvage License.",
+    "zh": "[them]购买了阿尤提米瓦黑色回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeBuyOKLGLicenseDeny",
+    "field": "strDesc",
+    "en": "[them] cannot afford Ayotimiwa Salvage License.",
+    "zh": "[them]买不起阿尤提米瓦回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeCheckOKLGLicensed",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] for a valid Ayotimiwa Salvage License.",
+    "zh": "[us]要求[them]出示有效的阿尤提米瓦回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeDenyOKLGLicensed",
+    "field": "strDesc",
+    "en": "Access denied. An Ayotimiwa Salvage License is required for access to this service.\nPlease purchase an Ayotimiwa Salvage License here first.",
+    "zh": "拒绝访问。使用此服务需要阿尤提米瓦回收许可证。\n请先在这里购买阿尤提米瓦回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeDenyOKLGLicensedExpiredCheck",
+    "field": "strDesc",
+    "en": "[us] [presents] [us-pos] Salvage License to [them].",
+    "zh": "[us]向[them]出示了[us-pos]回收许可证。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeDenyOKLGLicensedExpired",
+    "field": "strDesc",
+    "en": "Access denied. Ayotimiwa Salvage License is expired.\nPlease purchase a new Ayotimiwa Salvage License here to resume trading.",
+    "zh": "拒绝访问。阿尤提米瓦回收许可证已过期。\n请在这里购买新的阿尤提米瓦回收许可证，以便继续交易。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeKiosk",
+    "field": "strDesc",
+    "en": "[us] [browses] [them]'s inventory.",
+    "zh": "[us]正在浏览[them]的库存。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIBulkTraderPodTrade",
+    "field": "strDesc",
+    "en": "[us] [browses] [them]'s inventory.",
+    "zh": "[us]正在浏览[them]的库存。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeUIOpen",
+    "field": "strDesc",
+    "en": "[us] [opens] UI.",
+    "zh": "[us]打开了交易界面。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSBuy100",
+    "field": "strDesc",
+    "en": "[us] [exchanges] common currency for 100 CCRE scrip.",
+    "zh": "[us]用通用货币兑换了 100 枚 CCRE 代币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSBuy1000",
+    "field": "strDesc",
+    "en": "[us] [exchanges] common currency for 1000 CCRE scrip.",
+    "zh": "[us]用通用货币兑换了 1000 枚 CCRE 代币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERBuy100",
+    "field": "strDesc",
+    "en": "[us] [exchanges] common currency for 100 scrip with the Galilean Confederacy.",
+    "zh": "[us]用通用货币兑换了 100 枚伽利略邦联代币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERBuy1000",
+    "field": "strDesc",
+    "en": "[us] [exchanges] common currency for 1000 scrip with the Galilean Confederacy.",
+    "zh": "[us]用通用货币兑换了 1000 枚伽利略邦联代币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSSell100",
+    "field": "strDesc",
+    "en": "[us] [exchanges] 100 CCRE scrip for common currency.",
+    "zh": "[us]把 100 枚 CCRE 代币换成了通用货币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCRSSell1000",
+    "field": "strDesc",
+    "en": "[us] [exchanges] 1000 CCRE scrip for common currency.",
+    "zh": "[us]把 1000 枚 CCRE 代币换成了通用货币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERSell100",
+    "field": "strDesc",
+    "en": "[us] [exchanges] 100 scrip with the Galilean Confederacy for common currency.",
+    "zh": "[us]把 100 枚伽利略邦联代币换成了通用货币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITradeScripBCERSell1000",
+    "field": "strDesc",
+    "en": "[us] [exchanges] 1000 scrip with the Galilean Confederacy for common currency.",
+    "zh": "[us]把 1000 枚伽利略邦联代币换成了通用货币。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITransit",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITransponder",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them-pos] panel.",
+    "zh": "[us]打开了[them-pos]面板。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITransponderAllow",
+    "field": "strDesc",
+    "en": "[them] [checks] the wiring.",
+    "zh": "[them]正在检查接线。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUITransitAllow",
+    "field": "strDesc",
+    "en": "[them] [steps] into the tram.",
+    "zh": "[them]登上了站内列车。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIFeatureVote",
+    "field": "strDesc",
+    "en": "[us] [accesses] [them].",
+    "zh": "[us]开始使用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "GUIFeatureVoteAllow",
+    "field": "strDesc",
+    "en": "[us] [shows] [them] [us]'s services.",
+    "zh": "[us]向[them]展示了[us]提供的服务。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "HoverMenacingly",
+    "field": "strDesc",
+    "en": "[us] [lurks] menacingly around [them], looking for someone.",
+    "zh": "[us]在[them]附近虎视眈眈地徘徊，像是在找人。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Inventory",
+    "field": "strDesc",
+    "en": "[us] [scans] [them]'s inventory.",
+    "zh": "[us]查看了[them]里存放的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTInventoryPryAllow",
+    "field": "strDesc",
+    "en": "[us] [pries] open and [scans] [them]'s inventory.",
+    "zh": "[us]撬开[them]，查看里面存放的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonItemAllow",
+    "field": "strDesc",
+    "en": "[them] [jettisons] [us].",
+    "zh": "[them]把[us]抛到了舱外。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonItem",
+    "field": "strDesc",
+    "en": "[us] [is] going to jettison [them]",
+    "zh": "[us]准备把[them]抛到舱外。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "UnjamWeapon",
+    "field": "strDesc",
+    "en": "[us] [unjams] [them]",
+    "zh": "[us]排除了[them]的卡弹故障。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DeployStructureCCRE",
+    "field": "strDesc",
+    "en": "[us] [deploys] [them]",
+    "zh": "[us]部署了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DeployStructureGalileanConfederacy",
+    "field": "strDesc",
+    "en": "[us] [deploys] [them]",
+    "zh": "[us]部署了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonCorpse",
+    "field": "strDesc",
+    "en": "[us] [jettisons] [them]",
+    "zh": "[us]把[them]抛到了舱外。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "JettisonRobot",
+    "field": "strDesc",
+    "en": "[us] [jettisons] [them]",
+    "zh": "[us]把[them]抛到了舱外。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStart",
+    "field": "strDesc",
+    "en": "[us] [is] going to drag [them].",
+    "zh": "[us]准备拖拽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStartNPCPledge",
+    "field": "strDesc",
+    "en": "[us] [is] going to drag [them].",
+    "zh": "[us]准备拖拽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragAllow",
+    "field": "strDesc",
+    "en": "[them] [is] dragging [us].",
+    "zh": "[them]正在拖拽[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupDragStop",
+    "field": "strDesc",
+    "en": "[us] [is] going to stop dragging.",
+    "zh": "[us]准备停止拖拽。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DropCorpse",
+    "field": "strDesc",
+    "en": "[us] [drops] [them].",
+    "zh": "[us]放下了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ShakeOff",
+    "field": "strDesc",
+    "en": "[us] [shakes] items off [them].",
+    "zh": "[us]甩掉了[them]拖拽的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItem",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备拿起[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemAllow",
+    "field": "strDesc",
+    "en": "[them] [takes] [us].",
+    "zh": "[them]拾起了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemStack",
+    "field": "strDesc",
+    "en": "[us] [is] going to get [them].",
+    "zh": "[us]准备拿起[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PickupItemStackAllow",
+    "field": "strDesc",
+    "en": "[them] [takes] [us].",
+    "zh": "[them]拾起了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekAchievement",
+    "field": "strDesc",
+    "en": "[us] [thinks] back to a time [us-subj] cheated death, and [tries] to make [us-reflexive] feel more accomplished.",
+    "zh": "[us]想起了[us-subj]曾经死里逃生的经历，试着让[us-reflexive]多些成就感。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecation",
+    "field": "strDesc",
+    "en": "[us] [is] looking for a place to defecate.",
+    "zh": "[us]正在找地方排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecationNoNeed",
+    "field": "strDesc",
+    "en": "[us] [is] looking for a place to defecate.",
+    "zh": "[us]正在找地方排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDefecationAllow",
+    "field": "strDesc",
+    "en": "[us] [allows] [them] to defecate in [us].",
+    "zh": "[us]允许[them]在[us]里排便。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrink",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them].",
+    "zh": "[us]决定喝[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkHydratorNotThirstyPlayer",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them].",
+    "zh": "[us]决定喝[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkLiquor",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them].",
+    "zh": "[us]决定喝[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkLiquorPlayerDrunk",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them] even though they are already drunk.",
+    "zh": "[us]已经喝醉了，还是决定再喝点[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkLiquorPlayerTemperate",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them].",
+    "zh": "[us]决定喝[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkBlood",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them].",
+    "zh": "[us]决定喝[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkGluttonously",
+    "field": "strDesc",
+    "en": "[us] [decides] to drink [them] gluttonously.",
+    "zh": "[us]决定大口猛灌[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllow",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us].",
+    "zh": "[them]喝下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllowBloodDrinker",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us]. It is lovely. A vibrant, sacred solace. Welcoming a lost imprint of humanity home from the void.",
+    "zh": "[them]喝下了[us]。真美妙。那是一份鲜活而神圣的慰藉，仿佛迎回了一缕迷失在虚空中的人性印记。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllowBloodNotDrinker",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us]. It is not refreshing, but nevertheless feels almost sacred.",
+    "zh": "[them]喝下了[us]。并不解渴，却隐约有种神圣的感觉。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllowBloodMeat",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us]. It's thoroughly disgusting and does not sit well in the gut, but is also oddly enlivening.",
+    "zh": "[them]喝下了[us]。恶心得要命，胃里直翻腾，却又奇异地让人精神一振。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllowCoffee",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us].",
+    "zh": "[them]喝下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllowLiquor",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us].",
+    "zh": "[them]喝下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAllowWater",
+    "field": "strDesc",
+    "en": "[them] [drinks] [us].",
+    "zh": "[them]喝下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkDeny",
+    "field": "strDesc",
+    "en": "[them] can't drink [us].",
+    "zh": "[them]喝不了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDenyTemperateUnderTheInfluenceShim",
+    "field": "strDesc",
+    "en": "[us] [is] too temperate to want to do that right now.",
+    "zh": "[us]一向节制，现在不想这么做。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDenyTemperateUnderTheInfluenceNicotineShim",
+    "field": "strDesc",
+    "en": "[us] [is] too temperate to want to smoke more while already buzzed.",
+    "zh": "[us]一向节制，烟劲已经上来了，不想再抽了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDenyTemperateUnderTheInfluenceHighShim",
+    "field": "strDesc",
+    "en": "[us] [is] too temperate to want to smoke more while already high.",
+    "zh": "[us]一向节制，已经飘飘然了，不想再抽了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDenyTemperateUnderTheInfluence",
+    "field": "strDesc",
+    "en": "[them] [is] too temperate to want to do that right now.",
+    "zh": "[them]一向节制，现在不想这么做。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDenyTemperateUnderTheInfluenceLiquor",
+    "field": "strDesc",
+    "en": "[them] [is] too temperate to want to drink more while already tipsy.",
+    "zh": "[them]一向节制，已经有些微醺，不想再喝了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDenyTemperate",
+    "field": "strDesc",
+    "en": "[them] [is] too temperate to want to do that right now.",
+    "zh": "[them]一向节制，现在不想这么做。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumeDenyAirtight",
+    "field": "strDesc",
+    "en": "[them] can't consume [us] while airtight.",
+    "zh": "[them]穿着密封的防护服，无法摄入[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumeFoodAirtight",
+    "field": "strDesc",
+    "en": "[them] [uses] the access port to eat [us] while airtight.",
+    "zh": "[them]在保持气密的情况下，通过进食口吃下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumeMeatBlobAirtight",
+    "field": "strDesc",
+    "en": "[them] [uses] the access port to eat [us] while airtight.",
+    "zh": "[them]在保持气密的情况下，通过进食口吃下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumeAntibioticPrescAirtight",
+    "field": "strDesc",
+    "en": "[them] [uses] the access port to take [us] while airtight.",
+    "zh": "[them]在保持气密的情况下，通过进食口服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumeAntiNauseaAirtight",
+    "field": "strDesc",
+    "en": "[them] [uses] the access port to take [us] while airtight.",
+    "zh": "[them]在保持气密的情况下，通过进食口服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumePainkillerPrescAirtight",
+    "field": "strDesc",
+    "en": "[them] [uses] the access port to take [us] while airtight.",
+    "zh": "[them]在保持气密的情况下，通过进食口服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekConsumePainkillerMinorAirtight",
+    "field": "strDesc",
+    "en": "[them] [uses] the access port to take [us] while airtight.",
+    "zh": "[them]在保持气密的情况下，通过进食口服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrinkAirtight",
+    "field": "strDesc",
+    "en": "[them] [readies] [them-pos] helmet port to consume [us] while airtight.",
+    "zh": "[them]正在调整[them-pos]头盔接口，准备在保持气密的情况下喝下[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntibioticPrescDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定服用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntibioticPrescDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [eats] [us].",
+    "zh": "[them]服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to inject [them].",
+    "zh": "[us]决定注射[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [injects] [us].",
+    "zh": "[them]注射了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirectAllowDone",
+    "field": "strDesc",
+    "en": "[them] [tosses] expended [us] away as trash.",
+    "zh": "[them]把用完的[us]当垃圾丢掉了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiGravPrescDirectDeny",
+    "field": "strDesc",
+    "en": "[them] can't inject [us] until the previous injection runs out.",
+    "zh": "上一针的药效还没过，[them]暂时不能注射[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiNauseaDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定服用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiNauseaDirectNoNeed",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定服用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiNauseaDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [eats] [us].",
+    "zh": "[them]服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiHypoVPrescDirect",
+    "field": "strDesc",
+    "en": "[us] decides to inject [them].",
+    "zh": "[us]决定注射[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiHypoVPrescDirectAllow",
+    "field": "strDesc",
+    "en": "[them] injects [us].",
+    "zh": "[them]注射了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiHypoVPrescDirectAllowDone",
+    "field": "strDesc",
+    "en": "[them] tosses expended [us] away as trash.",
+    "zh": "[them]把用完的[us]当垃圾丢掉了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiHypoVPrescDirectDeny",
+    "field": "strDesc",
+    "en": "[them] can't inject [us] until the previous injection runs out.",
+    "zh": "上一针的药效还没过，[them]暂时不能注射[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiHypoVPrescDirectDenyCured",
+    "field": "strDesc",
+    "en": "[them] doesn't need to inject [us] because they don't suffer from micro-g hypovolemia.",
+    "zh": "[them]没有微重力引起的低血容量症状，无需注射[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiRadPrescDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to inject [them].",
+    "zh": "[us]决定注射[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiRadPrescDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [injects] [us].",
+    "zh": "[them]注射了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiRadPrescDirectAllowDone",
+    "field": "strDesc",
+    "en": "[them] [tosses] expended [us] away as trash.",
+    "zh": "[them]把用完的[us]当垃圾丢掉了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugAntiRadPrescDirectDeny",
+    "field": "strDesc",
+    "en": "[them] can't inject [us] until the previous injection runs out.",
+    "zh": "上一针的药效还没过，[them]暂时不能注射[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugBoneDensityPrescDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to inject [them].",
+    "zh": "[us]决定注射[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugBoneDensityPrescDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [injects] [us].",
+    "zh": "[them]注射了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugBoneDensityPrescDirectAllowDone",
+    "field": "strDesc",
+    "en": "[them] [tosses] expended [us] away as trash.",
+    "zh": "[them]把用完的[us]当垃圾丢掉了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugBoneDensityPrescDirectDeny",
+    "field": "strDesc",
+    "en": "[them] can't inject [us] until the previous injection runs out.",
+    "zh": "上一针的药效还没过，[them]暂时不能注射[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugPainkillerPrescDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定服用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugPainkillerPrescDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [eats] [us].",
+    "zh": "[them]服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugPainkillerMinorDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定服用[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrugPainkillerMinorDirectAllow",
+    "field": "strDesc",
+    "en": "[them] [eats] [us].",
+    "zh": "[them]服用了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFamily",
+    "field": "strDesc",
+    "en": "[us] [stares] longingly at an old photo.",
+    "zh": "[us]凝望着一张旧照片，眼里满是思念。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirect",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定吃下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirectLowNeed",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them] even though they're not hungry.",
+    "zh": "[us]虽然不饿，还是决定吃下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirectGlutton",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them] gluttonously.",
+    "zh": "[us]决定把[them]狼吞虎咽地吃下去。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDirectMeatBlob",
+    "field": "strDesc",
+    "en": "[us] [decides] to eat [them].",
+    "zh": "[us]决定吃下[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodItem",
+    "field": "strDesc",
+    "en": "[us] [looks] for some food in [them].",
+    "zh": "[us]在[them]里找吃的。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodAllowDirect",
+    "field": "strDesc",
+    "en": "[them] [eats] [us].",
+    "zh": "[them]吃下了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodAllowDirectPrepared",
+    "field": "strDesc",
+    "en": "[them] [eats] [us], savoring the warm delight of authentic food.",
+    "zh": "[them]吃下了[us]，细细品味着热乎乎的正经饭菜带来的满足。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodAllowDirectMeatBlob",
+    "field": "strDesc",
+    "en": "[them] [eats] [us]. It tastes off but oddly invigorating. Eating slimy, raw meat is disgusting and will likely lead to an upset stomach.",
+    "zh": "[them]吃下了[us]。味道不太对劲，却又出奇地提神。黏糊糊的生肉实在恶心，吃下去多半要闹肚子。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodAllowItem",
+    "field": "strDesc",
+    "en": "[them] [grabs] some food from [us].",
+    "zh": "[them]从[us]里拿了些吃的。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekFoodDeny",
+    "field": "strDesc",
+    "en": "[them] can't eat right now.",
+    "zh": "[them]现在吃不了东西。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekOxygen",
+    "field": "strDesc",
+    "en": "[us] [tries] to find an O2 sensor showing safe O2 levels.",
+    "zh": "[us]试图找到一台显示 O2 浓度处于安全范围的 O2 传感器。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekOxygenAllow",
+    "field": "strDesc",
+    "en": "[us] [is] re-oxygenating.",
+    "zh": "[us]正在补充氧气。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy",
+    "field": "strDesc",
+    "en": "[us] [is] finding it all a bit overwhelming.",
+    "zh": "[us]觉得这一切有点让人喘不过气。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2",
+    "field": "strDesc",
+    "en": "[us] [tries] to find some peace and quiet.",
+    "zh": "[us]想找个清静的地方。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2Allow",
+    "field": "strDesc",
+    "en": "[us] [is] taking a moment to get away from everyone.",
+    "zh": "[us]暂时避开众人，独处片刻。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekPrivacy2Deny",
+    "field": "strDesc",
+    "en": "[us] can't take a moment to get away from everyone.",
+    "zh": "[us]找不到机会避开众人，独处片刻。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSecurity",
+    "field": "strDesc",
+    "en": "[us] [relaxes] and [calms] down.",
+    "zh": "[us]放松下来，心情也平静了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekSecurityChair",
+    "field": "strDesc",
+    "en": "[us] [tries] to relax on [them].",
+    "zh": "[us]试着在[them]上放松一下。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekSecurityChairAllow",
+    "field": "strDesc",
+    "en": "[us] [is] relaxing.",
+    "zh": "[us]正在放松。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekSecurityChairDeny",
+    "field": "strDesc",
+    "en": "[us] [is] unable to relax.",
+    "zh": "[us]放松不下来。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimple",
+    "field": "strDesc",
+    "en": "[us] [tries] to get some sleep on [them].",
+    "zh": "[us]想在[them]上睡一会儿。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleAllow",
+    "field": "strDesc",
+    "en": "[us] [is] sleeping.",
+    "zh": "[us]正在睡觉。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleCont",
+    "field": "strDesc",
+    "en": "[us] [is] sleeping.",
+    "zh": "[us]正在睡觉。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleKO",
+    "field": "strDesc",
+    "en": "[us] [is] knocked-out.",
+    "zh": "[us]昏了过去。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleDeny",
+    "field": "strDesc",
+    "en": "[us] [has] trouble falling asleep.",
+    "zh": "[us]难以入睡。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleDenySocialCombat",
+    "field": "strDesc",
+    "en": "[us] can't fall asleep while in high stakes conversation.",
+    "zh": "[us]正忙着应付一场事关重大的谈话，没法入睡。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleDenyAirtight",
+    "field": "strDesc",
+    "en": "[us] can't fall asleep while wearing a helmet.",
+    "zh": "[us]戴着头盔，没法入睡。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleWake",
+    "field": "strDesc",
+    "en": "[us] [wakes] up.",
+    "zh": "[us]醒了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleCancel",
+    "field": "strDesc",
+    "en": "[us] [wakes] up.",
+    "zh": "[us]醒了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleLieDown",
+    "field": "strDesc",
+    "en": "[us] [lies] down on [them].",
+    "zh": "[us]躺到了[them]上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleLieDownComfortable",
+    "field": "strDesc",
+    "en": "[us] [lies] down comfortably on [them].",
+    "zh": "[us]舒舒服服地躺到了[them]上。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSleepSimpleLieDownMedical",
+    "field": "strDesc",
+    "en": "[us] [lies] down to recuperate on [them].",
+    "zh": "[us]躺到[them]上静养。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateDroneDecoy",
+    "field": "strDesc",
+    "en": "[us] [decides] to activate [them] to attract drones.",
+    "zh": "[us]决定启动[them]来吸引无人机。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateDroneDecoyAllow",
+    "field": "strDesc",
+    "en": "[us] [activates] [them].",
+    "zh": "[us]启动了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateOxygenCandle",
+    "field": "strDesc",
+    "en": "[us] [decides] to activate [them] to produce oxygen.",
+    "zh": "[us]决定启动[them]来制氧。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTActivateOxygenCandleAllow",
+    "field": "strDesc",
+    "en": "[us] [activates] [them].",
+    "zh": "[us]启动了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRouseSleeper",
+    "field": "strDesc",
+    "en": "[us] [attempts] to rouse [them] from sleep.",
+    "zh": "[us]试着叫醒熟睡的[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTRouseSleeperSurprise",
+    "field": "strDesc",
+    "en": "[them] [is] startled from sleep by [us].",
+    "zh": "[them]被[us]从睡梦中惊醒。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekSocialDeny",
+    "field": "strDesc",
+    "en": "[us] [is] coping with a social deficiency.",
+    "zh": "[us]正努力应付缺少社交带来的不适。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SOCComplainAboutWork",
+    "field": "strDesc",
+    "en": "[us] [mutters] something about work problems to [us-reflexive].",
+    "zh": "[us]对着[us-reflexive]嘟囔了几句，抱怨工作上的麻烦。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SocialCombat",
+    "field": "strDesc",
+    "en": "[us] [gets] [them-pos] attention.",
+    "zh": "[us]引起了[them-pos]注意。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SocialCombatNPC",
+    "field": "strDesc",
+    "en": "[us] [gets] [them-pos] attention.",
+    "zh": "[us]引起了[them-pos]注意。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Strip",
+    "field": "strDesc",
+    "en": "[us] [is] going to strip [them].",
+    "zh": "[us]准备取走[them]身上的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "StripSucceed",
+    "field": "strDesc",
+    "en": "[them] [is] stripped by [us].",
+    "zh": "[them]身上的物品被[us]取走了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "StripDeny",
+    "field": "strDesc",
+    "en": "[us] [refuses] to be stripped by [them].",
+    "zh": "[us]不让[them]取走身上的物品。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobot",
+    "field": "strDesc",
+    "en": "[us] [is] going to scrap [them].",
+    "zh": "[us]准备把[them]拆成废料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobotSucceed",
+    "field": "strDesc",
+    "en": "[us] [starts] scrapping [them].",
+    "zh": "[us]开始把[them]拆成废料。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobotSucceedRemove01",
+    "field": "strDesc",
+    "en": "[them] [is] eliminated by [us].",
+    "zh": "[them]被[us]销毁了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobotSucceedRemove02",
+    "field": "strDesc",
+    "en": "[them] [is] eliminated by [us].",
+    "zh": "[them]被[us]销毁了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DismantleRobotDeny",
+    "field": "strDesc",
+    "en": "[us] cannot dismantle [them].",
+    "zh": "[us]无法拆解[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "TASKCourseCorrection",
+    "field": "strDesc",
+    "en": "[us] [sits] down at [them-pos] control panel.",
+    "zh": "[us]在[them-pos]控制面板前坐下。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "TASKCourseCorrectionOperate",
+    "field": "strDesc",
+    "en": "[us] [monitors] the [them].",
+    "zh": "[us]正密切关注[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Unconscious",
+    "field": "strDesc",
+    "en": "[us] [goes] limp.",
+    "zh": "[us]浑身一软，瘫了下去。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Undraft",
+    "field": "strDesc",
+    "en": "[us] [releases] [them] from direct control.",
+    "zh": "[us]解除了对[them]的直接指挥。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "UndraftAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees].",
+    "zh": "[us]同意了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Wait",
+    "field": "strDesc",
+    "en": "[us] [is] waiting for a moment.",
+    "zh": "[us]停下来等了一会儿。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QuickWait",
+    "field": "strDesc",
+    "en": "[us] [is] waiting for a brief moment.",
+    "zh": "[us]稍等了片刻。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "QuickWaitWork",
+    "field": "strDesc",
+    "en": "[us] [is] making work plans.",
+    "zh": "[us]正在安排工作。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Walk",
+    "field": "strDesc",
+    "en": "[us] [is] walking.",
+    "zh": "[us]正在行走。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Wander",
+    "field": "strDesc",
+    "en": "[us] [is] wandering.",
+    "zh": "[us]正在四处闲逛。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "WanderSoon",
+    "field": "strDesc",
+    "en": "[us] [is] about to wander.",
+    "zh": "[us]准备四处逛逛。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDrawCigDeny",
+    "field": "strDesc",
+    "en": "[us] [doesn't] have a cigarette to draw.",
+    "zh": "[us]没有香烟可拿。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekDrawCigDenyAirtight",
+    "field": "strDesc",
+    "en": "[them] can't reach [them-pos] mouth while airtight.",
+    "zh": "[them]的防护服处于密封状态，手碰不到[them-pos]嘴。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "DrawCig",
+    "field": "strDesc",
+    "en": "[us] [is] going to draw an unlit cigarette.",
+    "zh": "[us]准备取出一支尚未点燃的香烟。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTDrawCigAllow",
+    "field": "strDesc",
+    "en": "[them] [draws] [us].",
+    "zh": "[them]取出了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCigDeny",
+    "field": "strDesc",
+    "en": "[them] can't light [us]. Perhaps it's not equipped?",
+    "zh": "[them]点不着[us]。也许还没装备上？"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCig",
+    "field": "strDesc",
+    "en": "[us] [decides] to light [them].",
+    "zh": "[us]决定点燃[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCigViceroyAllow",
+    "field": "strDesc",
+    "en": "[them] [finishes] lighting [us].",
+    "zh": "[them]点燃了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCigViceroy02Allow",
+    "field": "strDesc",
+    "en": "[them] [finishes] lighting [us].",
+    "zh": "[them]点燃了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCigDamaskRoseAllow",
+    "field": "strDesc",
+    "en": "[them] [finishes] lighting [us].",
+    "zh": "[them]点燃了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTLightCigUnicornDreamAllow",
+    "field": "strDesc",
+    "en": "[them] [finishes] lighting [us].",
+    "zh": "[them]点燃了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSnuffCigDeny",
+    "field": "strDesc",
+    "en": "[them] can't snuff [us].",
+    "zh": "[them]没法掐灭[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSnuffCig",
+    "field": "strDesc",
+    "en": "[us] [decides] to snuff [them].",
+    "zh": "[us]决定掐灭[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSnuffCigAllow",
+    "field": "strDesc",
+    "en": "[them] [snuffs] [us].",
+    "zh": "[them]掐灭了[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCigDeny",
+    "field": "strDesc",
+    "en": "[us] can't smoke [them].",
+    "zh": "[us]没法抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCigStubDeny",
+    "field": "strDesc",
+    "en": "[us] can't smoke [them].",
+    "zh": "[us]没法抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCig",
+    "field": "strDesc",
+    "en": "[us] [is] going to smoke [them].",
+    "zh": "[us]准备抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCigViceroyAllow",
+    "field": "strDesc",
+    "en": "[us] [smokes] [them].",
+    "zh": "[us]正在抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCigViceroy02Allow",
+    "field": "strDesc",
+    "en": "[us] [smokes] [them].",
+    "zh": "[us]正在抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCigDamaskRoseAllow",
+    "field": "strDesc",
+    "en": "[us] [smokes] [them].",
+    "zh": "[us]正在抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSmokeCigUnicornDreamAllow",
+    "field": "strDesc",
+    "en": "[us] [smokes] [them].",
+    "zh": "[us]正在抽[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneDeny",
+    "field": "strDesc",
+    "en": "[them] can't use [us] for freshening up.",
+    "zh": "[them]无法用[us]清洁身体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygiene",
+    "field": "strDesc",
+    "en": "[us] [decides] to freshen up using [them].",
+    "zh": "[us]决定用[them]清洁身体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneLowNeed",
+    "field": "strDesc",
+    "en": "[us] [decides] to freshen up using [them], even though they don't really need to.",
+    "zh": "[us]其实不太需要清洁身体，但还是决定用[them]清洁一下。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneAllowTrash",
+    "field": "strDesc",
+    "en": "[us] [freshens] up by using up [them].",
+    "zh": "[us]清洁了身体，也用完了[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneAllowTrashDone",
+    "field": "strDesc",
+    "en": "[them] [tosses] [us] away as trash.",
+    "zh": "[them]把[us]当垃圾丢掉了。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneTeeth",
+    "field": "strDesc",
+    "en": "[us] [decides] to brush [us-pos] teeth using [them].",
+    "zh": "[us]决定用[them]刷[us-pos]牙。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneTeethAllow",
+    "field": "strDesc",
+    "en": "[them] [brushes] [us-pos] teeth with [us].",
+    "zh": "[them]用[us]刷了[us-pos]牙。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneTeethAllow2",
+    "field": "strDesc",
+    "en": "[us] [brushes] [us-pos] teeth with [them].",
+    "zh": "[us]正用[them]刷[us-pos]牙。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneTeethAllowEnd",
+    "field": "strDesc",
+    "en": "[us] [finishes] brushing [us-pos] teeth with [them].",
+    "zh": "[us]用[them]刷完了[us-pos]牙。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneTeethDenyCooldown",
+    "field": "strDesc",
+    "en": "[them] [uses] [us] to brush their teeth, but since they are decently fresh already, it doesn't help much more.",
+    "zh": "[them]用[us]刷了牙，不过口腔本来就很清爽，没什么额外效果。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneTeethDenyAirtight",
+    "field": "strDesc",
+    "en": "[them] can't use [us] while airtight.",
+    "zh": "[them]穿着密封的防护服，无法使用[us]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "SeekHygieneWater",
+    "field": "strDesc",
+    "en": "[us] [decides] to freshen up using [them].",
+    "zh": "[us]决定用[them]清洁身体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneAllowWater",
+    "field": "strDesc",
+    "en": "[us] [uses] [them] to freshen up.",
+    "zh": "[us]正用[them]清洁身体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTSeekHygieneAllowWaterDone",
+    "field": "strDesc",
+    "en": "[them] [finishes] using [us] to freshen up.",
+    "zh": "[them]用[us]清洁完了身体。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Placeholder",
+    "field": "strTitle",
+    "en": "Placeholder Swap",
+    "zh": "安装设备"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "Placeholder",
+    "field": "strDesc",
+    "en": "[us] [goes] to install [them].",
+    "zh": "[us]正要去安装[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "PlaceholderAllow",
+    "field": "strDesc",
+    "en": "[us] [replaces] itself with [them].",
+    "zh": "[us]已替换为[them]。"
+  },
+  {
+    "file": "interactions/interactions.json",
+    "id": "ACTExcerciseSimpleAIReserve",
+    "field": "strTooltip",
+    "en": "Reserving target for use so multiple users don't overlap.",
+    "zh": "先占用这台器械，避免多人同时使用。"
+  }
+]

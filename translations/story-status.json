@@ -1,0 +1,1010 @@
+[
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedMen",
+    "field": "strDesc",
+    "en": "[us] [is] attracted to men.",
+    "zh": "[us]会被男性吸引。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedNB",
+    "field": "strDesc",
+    "en": "[us] [is] attracted to non-binary people.",
+    "zh": "[us]会被非二元性别者吸引。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedWomen",
+    "field": "strDesc",
+    "en": "[us] [is] attracted to women.",
+    "zh": "[us]会被女性吸引。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedNone",
+    "field": "strDesc",
+    "en": "[us] [is] not attracted to anyone.",
+    "zh": "[us]不会被任何人吸引。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedMono",
+    "field": "strDesc",
+    "en": "[us] [wants] only one partner.",
+    "zh": "[us]只想有一位伴侣。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsAttractedPoly",
+    "field": "strDesc",
+    "en": "[us] [wants] many partners.",
+    "zh": "[us]希望同时拥有多位伴侣。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritterStartedThem",
+    "field": "strDesc",
+    "en": "This vent occasionally rattles and shakes.",
+    "zh": "这个通风口偶尔会咔哒作响，抖个不停。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter01Them",
+    "field": "strDesc",
+    "en": "Exuding the pungent aromas of urine and wet animal. Adorned with chaotic scratches.",
+    "zh": "一股刺鼻的尿骚味，混着动物皮毛打湿后的腥臊气。到处都是乱七八糟的抓痕。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Dog",
+    "field": "strDesc",
+    "en": "[us] occasionally houses an eager pup.",
+    "zh": "[us]里偶尔会住着一只热情的小狗。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Cat",
+    "field": "strDesc",
+    "en": "[us] occasionally houses a cozy kitty.",
+    "zh": "[us]里偶尔会住着一只爱窝着的小猫。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Rat",
+    "field": "strDesc",
+    "en": "[us] occasionally houses a roly-poly rat.",
+    "zh": "[us]里偶尔会住着一只圆滚滚的老鼠。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter04Dragon",
+    "field": "strDesc",
+    "en": "[us] occasionally houses a knowing bearded dragon.",
+    "zh": "[us]里偶尔会住着一只颇通人性的鬃狮蜥。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "PlotOKLGCritter05Hungry",
+    "field": "strDesc",
+    "en": "[us] should bring some more food to the hungry critter before it can play again.",
+    "zh": "[us]得再给饥饿的小家伙带些吃的，才能继续陪它玩。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound00",
+    "field": "strDesc",
+    "en": "Zero clues have been found in this case.",
+    "zh": "此案尚未找到任何线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound01",
+    "field": "strDesc",
+    "en": "One clue has been found in this case.",
+    "zh": "此案已找到一条线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound02",
+    "field": "strDesc",
+    "en": "Two clues have been found in this case.",
+    "zh": "此案已找到两条线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound03",
+    "field": "strDesc",
+    "en": "Three clues have been found in this case.",
+    "zh": "此案已找到三条线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound04",
+    "field": "strDesc",
+    "en": "Four clues have been found in this case.",
+    "zh": "此案已找到四条线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound05",
+    "field": "strDesc",
+    "en": "Five clues have been found in this case.",
+    "zh": "此案已找到五条线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlot_Whodunnit_CluesFound06",
+    "field": "strDesc",
+    "en": "More than five clues have been found in this case.",
+    "zh": "此案已找到超过五条线索。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_CollectedBlood",
+    "field": "strDesc",
+    "en": "Whodunnit [us] collected blood from a murder scene.",
+    "zh": "疑案：[us]在凶案现场采集了血样。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AnalyzedBlood",
+    "field": "strDesc",
+    "en": "Whodunnit [us] analyzed blood from a murder scene.",
+    "zh": "疑案：[us]分析了凶案现场的血样。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_CollectedDNA",
+    "field": "strDesc",
+    "en": "Whodunnit [us] collected DNA samples from a murder scene.",
+    "zh": "疑案：[us]在凶案现场采集了 DNA 样本。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AnalyzedDNA",
+    "field": "strDesc",
+    "en": "Whodunnit [us] analyzed DNA samples from a murder scene.",
+    "zh": "疑案：[us]分析了凶案现场的 DNA 样本。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Shipbreaker",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a shipbreaker.",
+    "zh": "有线索表明，凶手是拆船人。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Criminal",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a criminal.",
+    "zh": "有线索表明，凶手是罪犯。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Manager",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a manager.",
+    "zh": "有线索表明，凶手是管理人员。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_LEO",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is an AyoSec law enforcement officer/security contractor.",
+    "zh": "有线索表明，凶手是阿尤提米瓦安保的执法人员或安保承包商。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Pirate",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a pirate.",
+    "zh": "有线索表明，凶手是海盗。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Other",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is not any typical careers.",
+    "zh": "有线索表明，凶手从事的并非常见职业。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Male",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is male.",
+    "zh": "有线索表明，凶手是男性。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_NB",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is non-binary.",
+    "zh": "有线索表明，凶手是非二元性别者。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_Female",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is female.",
+    "zh": "有线索表明，凶手是女性。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldMercury",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near.",
+    "zh": "有线索表明，凶手在水星一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldVenus",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near Venus.",
+    "zh": "有线索表明，凶手在金星一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldEarth",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near Earth.",
+    "zh": "有线索表明，凶手在地球一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldLuna",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near Luna.",
+    "zh": "有线索表明，凶手在月球一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldMars",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near Mars.",
+    "zh": "有线索表明，凶手在火星一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeCCRE",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near the CCRE (Ceres or the asteroid belt).",
+    "zh": "有线索表明，凶手在 CCRE 辖区（谷神星或小行星带）一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldJupiter",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near Jupiter.",
+    "zh": "有线索表明，凶手在木星一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeworldSaturn",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near Saturn or beyond.",
+    "zh": "有线索表明，凶手在土星一带或更远的地方长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeOKLG",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on or near K-Leg Station.",
+    "zh": "有线索表明，凶手在 K-Leg 站一带长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeAtlantis",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up in Atlantis.",
+    "zh": "有线索表明，凶手在亚特兰蒂斯长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeFortSimpson",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up in Fort Simpson.",
+    "zh": "有线索表明，凶手在辛普森堡长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeCalicoCity",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up in Calico City.",
+    "zh": "有线索表明，凶手在卡利科城长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeRingStation",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Quanzhan/Ring Station.",
+    "zh": "有线索表明，凶手在圈站（环形空间站）长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeVoltaire",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Voltaire.",
+    "zh": "有线索表明，凶手在伏尔泰长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeHangzhou",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Hangzhou Orbital.",
+    "zh": "有线索表明，凶手在杭州宫长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeSuzhou",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Suzhou Orbital.",
+    "zh": "有线索表明，凶手在苏州宫长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeTharsis",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up in Tharsis Landing.",
+    "zh": "有线索表明，凶手在塔寺津长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeLabyrinth",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up in the Labyrinth.",
+    "zh": "有线索表明，凶手在迷宫区长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeJadeRabbit",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Jade Rabbit.",
+    "zh": "有线索表明，凶手在玉兔长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeNewcal",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Newcal Station.",
+    "zh": "有线索表明，凶手在新加州站长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeCloudbreak",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Cloudbreak Station.",
+    "zh": "有线索表明，凶手在破云城长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeEncantado",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Encantado Station.",
+    "zh": "有线索表明，凶手在恩坎塔多站长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomePortoNuevo",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Porto Nuevo Station.",
+    "zh": "有线索表明，凶手在新港站长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeQincheng",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on Qincheng Station/Prokofiev Penal Colony.",
+    "zh": "有线索表明，凶手在秦城站（普罗科菲耶夫流放地）长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeVirginia",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up in Virginia.",
+    "zh": "有线索表明，凶手在弗吉尼亚市长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_HomeVessel",
+    "field": "strDesc",
+    "en": "A clue indicates the killer grew up on an independent vessel.",
+    "zh": "有线索表明，凶手在一艘独立飞船上长大。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BODragons",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a fan of the New Xian Dragons Breakout Team.",
+    "zh": "有线索表明，凶手是突围赛新西安龙队的球迷。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOGods",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a fan of Breakout Team Gods of Olympus Breakout Team.",
+    "zh": "有线索表明，凶手是突围赛奥林匹斯众神队的球迷。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BORioters",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a fan of the Ceres Rioters Breakout Team.",
+    "zh": "有线索表明，凶手是突围赛谷神星暴徒队的球迷。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOShooters",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a fan of the Ceres Shooters Breakout Team.",
+    "zh": "有线索表明，凶手是突围赛谷神星射手队的球迷。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOTimberwolves",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a fan of the Tharsis Timber Wolves Breakout Team.",
+    "zh": "有线索表明，凶手是突围赛塔尔西斯森林狼队的球迷。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_ClueKiller_BOWarriors",
+    "field": "strDesc",
+    "en": "A clue indicates the killer is a fan of the Ganymede Warriors Breakout Team.",
+    "zh": "有线索表明，凶手是突围赛木卫三勇士队的球迷。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_CluesFoundConfession",
+    "field": "strDesc",
+    "en": "A confession has been collected in a murder investigation.",
+    "zh": "凶案调查已取得一份口供。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyRemorseAccident",
+    "field": "strDesc",
+    "en": "A confession claiming an accidental motive in a murder investigation.",
+    "zh": "据凶案口供，这起命案纯属意外。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyRemorse",
+    "field": "strDesc",
+    "en": "A confession claiming an emotional motive in a murder investigation.",
+    "zh": "据凶案口供，凶手是一时冲动才杀了人。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplySelfDefense",
+    "field": "strDesc",
+    "en": "A confession claiming a self-defense motive in a murder investigation.",
+    "zh": "据凶案口供，凶手自称出于正当防卫。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyVengeance",
+    "field": "strDesc",
+    "en": "A confession claiming vengeance as a motive in a murder investigation.",
+    "zh": "据凶案口供，凶手杀人是为了复仇。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_Whodunnit_AccuseMurderEnoughReplyVigilante",
+    "field": "strDesc",
+    "en": "A confession claiming vigilante justice as a motive in a murder investigation.",
+    "zh": "据凶案口供，凶手自称是在替天行道。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlotLonesome02",
+    "field": "strDesc",
+    "en": "[us] [wonders] how long it has been since [us-subj] touched anyone, really. [us-contractHas] been going to bed alone and waking up wanting. If nothing changes, this can only get worse, right?",
+    "zh": "[us]不禁想，[us-subj]到底有多久没跟谁有过真正的肌肤之亲了？[us-subj]夜夜独自入睡，醒来时总觉得少了点什么。再这么下去，只会越来越难熬吧？"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlotLonesome03",
+    "field": "strDesc",
+    "en": "[us] [wants] to feel wanted. It seems like everyone else has a special someone, but not [us-obj].\n\n[us-contractIs] getting desperate for the faintest touch of warm skin, for momentary smoldering eyes or flirtatious words directed [us-pos] way.",
+    "zh": "[us]渴望有人需要自己。别人好像都有个心上人，唯独[us-obj]没有。\n\n[us-subj]越来越迫切地盼着有人用温暖的肌肤轻轻碰一下自己，哪怕只是朝[us-pos]方向投来一瞬炽热的目光，或是说上几句调情的话也好。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcPlotLonesome04",
+    "field": "strDesc",
+    "en": "\"Dry spell\" would be putting it lightly. [us] [burns] with a persistent gnawing need and constant envy.\n\n[us-subj] [assumes] everyone else's laugh and smile is laced with a romantic satisfaction that eludes [us-obj]. Others hold hands, share drinks, fix the life support together.\n\n[us] [feels] doomed to be alone forever.",
+    "zh": "只说是“感情空窗期”，未免太轻描淡写了。渴望啃噬着[us]，没完没了的嫉妒烧得人心里发疼。\n\n[us-subj]总觉得，别人每一声欢笑、每一个笑容里，都透着那份与[us-obj]无缘的甜蜜。人家手牵着手，分着喝一杯酒，连修生命维持系统都成双成对。\n\n[us]觉得自己注定要孤独终老。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsDecoratedAmorously",
+    "field": "strDesc",
+    "en": "[us] [is] adorned with at least one amorous or suggestive figure.",
+    "zh": "[us]上至少装饰着一幅含情脉脉或带有挑逗意味的人物图像。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "ReplyLoverCooldown",
+    "field": "strDesc",
+    "en": "[us] [has] been talked about as a lover recently and can't do so again for a few seconds.",
+    "zh": "刚才聊到恋人时已经提过[us]，得等几秒钟才能再提。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistFishersOfMen",
+    "field": "strDesc",
+    "en": "[us] is a member of the Fishers of Men, a Korean-influenced fundamentalist Christian group originating in Kapyong Station in Martian orbit. Notorious for protests against GMO and bioengineering efforts.",
+    "zh": "[us]是“得人渔夫”的成员。这个深受韩国文化影响的基督教原教旨主义团体发源于火星轨道上的加平空间站，因经常抗议转基因和生物工程项目而臭名昭著。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistMeat",
+    "field": "strDesc",
+    "en": "[us] has seen the Oblique Eyes, tasted their raw, freeing Truth, and is now committed to the cause of the Goat Without End.",
+    "zh": "[us]见过那一双双斜瞳，品尝过其中赤裸而又令人解脱的真理，如今已决心为无终之羊献身。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistPsychic",
+    "field": "strDesc",
+    "en": "[us] is a disciple of the famous psychic Phillip Barry, seeker of those with psychic aptitude, popular throughout the inner planets and the Belt.",
+    "zh": "[us]是著名灵媒菲利普·巴里的门徒。巴里四处寻访有通灵天赋的人，在内太阳系诸行星和小行星带广受欢迎。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsCultistMariner",
+    "field": "strDesc",
+    "en": "[us] is a firm believer in and seeker of the legendary Mariner.",
+    "zh": "[us]坚信传说中的“水手”确有其人，并一直在寻觅其踪迹。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsMeatModerate",
+    "field": "strDesc",
+    "en": "[us] is pragmatic about bioengineering and genetic experimentation with living organisms.",
+    "zh": "[us]对生物工程和活体基因实验持务实态度。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsMeatMutated",
+    "field": "strDesc",
+    "en": "[us] has been permanently touched by the Gift of the King Without End.",
+    "zh": "无终之王的恩赐在[us]身上留下了永久的印记。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcAntiMeat01",
+    "field": "strDesc",
+    "en": "\"Infestations\" will no longer spread around [us].",
+    "zh": "[us]周围的“侵染物”不再蔓延。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcAntiMeat02",
+    "field": "strDesc",
+    "en": "\"Infestations\" will slowly take damage around [us].",
+    "zh": "[us]周围的“侵染物”会逐渐受到损伤。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DcAntiMeat03",
+    "field": "strDesc",
+    "en": "\"Infestations\" will quickly die off around [us].",
+    "zh": "[us]周围的“侵染物”会迅速死亡。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsLeadDetective",
+    "field": "strDesc",
+    "en": "[us] is the lead detective in the Camellia Middlemist case.",
+    "zh": "[us]是卡梅莉亚·米德尔米斯特案的主办警探。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsSuperfan",
+    "field": "strDesc",
+    "en": "[us] is a superfan of Camellia Middlemist and a suspect in her murder case.",
+    "zh": "[us]是卡梅莉亚·米德尔米斯特的狂热粉丝，也是她遇害案的嫌疑人之一。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsMogul",
+    "field": "strDesc",
+    "en": "[us] is a business mogul and a suspect in the Camellia Middlemist case.",
+    "zh": "[us]是商界巨头，也是卡梅莉亚·米德尔米斯特案的嫌疑人之一。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsJournalist",
+    "field": "strDesc",
+    "en": "[us] is a tabloid journalist and a suspect in the Camellia Middlemist case.",
+    "zh": "[us]是小报记者，也是卡梅莉亚·米德尔米斯特案的嫌疑人之一。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "IsRacingIcon",
+    "field": "strDesc",
+    "en": "[us] is a racing icon, spouse to Camellia Middlemist, and a suspect in her murder case.",
+    "zh": "[us]是赛艇巨星，卡梅莉亚·米德尔米斯特的配偶，也是她遇害案的嫌疑人之一。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltLeadDetective",
+    "field": "strDesc",
+    "en": "[us] is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，[us]的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltSuperfan",
+    "field": "strDesc",
+    "en": "[us] is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，[us]的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltMogul",
+    "field": "strDesc",
+    "en": "[us] is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，[us]的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltJournalist",
+    "field": "strDesc",
+    "en": "[us] is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，[us]的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltMiddlemist",
+    "field": "strDesc",
+    "en": "Camellia Middlemist herself is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，卡梅莉亚·米德尔米斯特本人的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltRacingIcon",
+    "field": "strDesc",
+    "en": "[us] is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，[us]的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "GuiltTanner",
+    "field": "strDesc",
+    "en": "Detective Josephus Tanner is further suspected in the Camellia Middlemist case.",
+    "zh": "在卡梅莉亚·米德尔米斯特案中，约瑟夫斯·坦纳警探的嫌疑进一步加重。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "DeathHandprint",
+    "field": "strDesc",
+    "en": "[us] died due to necrotized skin in the shape of a hand with elongated fingers.",
+    "zh": "[us]死于皮肤坏死。坏死部位呈手印状，五指异乎寻常地修长。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_ScavFetch_OKLGCollector",
+    "field": "strDesc",
+    "en": "[us] collects salvaged parts for engineering research.",
+    "zh": "[us]收集打捞来的零件，用于工程研究。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_VLAFetch_Collector",
+    "field": "strDesc",
+    "en": "[us] collects salvaged parts for aerostat development.",
+    "zh": "[us]收集打捞来的零件，用于浮空城研发。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsTitanAgent",
+    "field": "strDesc",
+    "en": "Is an Agent of GalCon",
+    "zh": "为伽利略邦联效力的特工。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsXinhuaAgent",
+    "field": "strDesc",
+    "en": "Is an Agent of Xinhua",
+    "zh": "为新华效力的特工。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsSuspiciousLocal_Titan",
+    "field": "strDesc",
+    "en": "Is Acting Suspiciously in GalCon Space",
+    "zh": "在伽利略邦联空域内行迹可疑。"
+  },
+  {
+    "file": "conditions/conditions_plots.json",
+    "id": "Plot_IsSuspiciousLocal_Xinhua",
+    "field": "strDesc",
+    "en": "Is Acting Suspiciously in Xinhua Space",
+    "zh": "在新华空域内行迹可疑。"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Virginia, Titan.",
+    "zh": "[us]仍被土卫六弗吉尼亚市当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Virginia, Titan LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被土卫六弗吉尼亚市执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Virginia, Titan for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被土卫六弗吉尼亚市当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_SVIR.json",
+    "id": "CrimeSVIRNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Virginia, Titan for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被土卫六弗吉尼亚市当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Voltaire, Deimos.",
+    "zh": "[us]仍被火卫二伏尔泰当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Voltaire LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被伏尔泰执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Voltaire for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被伏尔泰当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MVOL.json",
+    "id": "CrimeMVOLNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Voltaire for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被伏尔泰当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Tharsis Landing.",
+    "zh": "[us]仍被塔寺津当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Tharsis Landing LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被塔寺津执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Tharsis Landing for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被塔寺津当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MTRS.json",
+    "id": "CrimeMTRSNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Tharsis Landing for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被塔寺津当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Suzhou.",
+    "zh": "[us]仍被苏州宫当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Suzhou LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被苏州宫执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Suzhou for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被苏州宫当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MSUZ.json",
+    "id": "CrimeMSUZNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Suzhou for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被苏州宫当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Hangzhou.",
+    "zh": "[us]仍被杭州宫当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Hangzhou LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被杭州宫执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Hangzhou for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被杭州宫当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_MHNG.json",
+    "id": "CrimeMHNGNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Hangzhou for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被杭州宫当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Fort Simpson.",
+    "zh": "[us]仍被辛普森堡当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Fort Simpson LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被辛普森堡执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Fort Simpson for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被辛普森堡当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_JFTS.json",
+    "id": "CrimeJFTSNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Fort Simpson for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被辛普森堡当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Atlantis.",
+    "zh": "[us]仍被亚特兰蒂斯当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Atlantis LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被亚特兰蒂斯执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Atlantis for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被亚特兰蒂斯当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_JATL.json",
+    "id": "CrimeJATLNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Atlantis for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被亚特兰蒂斯当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Qincheng.",
+    "zh": "[us]仍被秦城站当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Qincheng LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被秦城站执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Qincheng for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被秦城站当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_HQCH.json",
+    "id": "CrimeHQCHNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Qincheng for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被秦城站当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Jade Rabbit.",
+    "zh": "[us]仍被玉兔当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Jade Rabbit LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被玉兔执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with Jade Rabbit for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被玉兔当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_EJDR.json",
+    "id": "CrimeEJDRNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in Jade Rabbit for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被玉兔当局通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConArrest",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in the Galilean Confederacy.",
+    "zh": "[us]仍被伽利略邦联通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConThreat",
+    "field": "strDesc",
+    "en": "[us] [is] wanted dead or alive by Galilean Confederacy LAs, and [is] considered a Public Enemy.",
+    "zh": "[us]被伽利略邦联执法部门列为公敌，正遭通缉，死活不论。"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConStolenShip",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant with the Galilean Confederacy for Stealing a Ship",
+    "zh": "[us]因盗窃飞船被伽利略邦联通缉。"
+  },
+  {
+    "file": "conditions/conditions_crime_BCER.json",
+    "id": "CrimeGalConNoUndock",
+    "field": "strDesc",
+    "en": "[us] [has] an outstanding arrest warrant in the Galilean Confederacy for Failure to Undock During Officer Inspection",
+    "zh": "[us]因在执法人员检查时未脱离对接而被伽利略邦联通缉。"
+  }
+]

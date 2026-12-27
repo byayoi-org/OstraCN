@@ -1,0 +1,163 @@
+[
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreStartDate",
+    "field": "strBody",
+    "en": "\nOstranauts takes place in 2079, after an ablation cascade rendered Earth's orbit too dangerous to traverse.",
+    "zh": "\n《Ostranauts》的故事发生在 2079 年。太空碎片接连碰撞，地球轨道已危险到无法通行。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreLuscaDiscovery",
+    "field": "strBody",
+    "en": "\nIn 2035 the research expedition Nereus-3 discovered the first extraterrestrial life in the System: a biomarine ecosystem of long, thin sea creatures populating an enormous thermal vent deep below the frozen oceans of Europa.\n\nThe beings were named Lusca.",
+    "zh": "\n2035 年，“涅柔斯 3 号”科考队在太阳系内首次发现地外生命。在木卫二冰层下的深海中，有一处巨大的热液喷口。成群细长的海洋生物栖息于此，形成了一个完整的生态系统。\n\n人们给这些生物取名为“卢斯卡”。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreAtlantisBlockade",
+    "field": "strBody",
+    "en": "\nAfter the Ganymede Coup, the Confederacy established a blockade at Porto Nuevo designed to sanction offworld trade with Atlantis, the submarine colony beneath the frozen oceans of Europa.",
+    "zh": "\n木卫三政变后，邦联封锁了新港（Porto Nuevo），限制亚特兰蒂斯与外界的贸易往来。亚特兰蒂斯是木卫二冰封海洋下的一座海底殖民地。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreAtlantisStructure",
+    "field": "strBody",
+    "en": "\nBecause the oceans of Europa are so deep, the Atlantis submarine colony consists of a series of modular habitats anchored to ice sheets sometimes hundreds of kilometers above the sea floor.",
+    "zh": "\n木卫二的海洋深不见底。亚特兰蒂斯的居民把一座座模块化居住舱锚定在冰层下，有些居住舱离海底足有几百公里。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreFortSimpson",
+    "field": "strBody",
+    "en": "\nFort Simpson was established in 2054 after the Ganymede Coup and represents the capital colony of The Galilean Confederacy.\n\nWhile the revolutionary American government maintains control of the region, it remains fractured into dozens of settlements, many of which still claim sovereignty.",
+    "zh": "\n木卫三政变后，辛普森堡于 2054 年建成，成为伽利略邦联的首府。\n\n美国革命政府虽掌控着这一地区，当地几十个聚居地却依然各自为政，其中不少至今仍宣称拥有主权。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreHangzhouGeneral",
+    "field": "strBody",
+    "en": "\nThe Hangzhou Orbital (Hangzhou Gong, 杭州宫) is an O'Neill Cylinder space habitat located at Mars' 5th Lagrange point.\n\nThe colony is designed to resemble, and even improve on, Earth environments, from its near 1G spin gravity, its 24-hour Earth day, and its sustainable, symbiotic ecosystem.",
+    "zh": "\n杭州宫是一座奥尼尔圆筒式太空城，位于火星的第五拉格朗日点（L5）。\n\n设计者希望在这里重现地球的环境，甚至让它更宜居。太空城靠自转产生近 1G 的重力，昼夜交替的周期和地球一样是 24 小时。城内各种生物相互依存，共同维系着这里的生态系统。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreHangzhouWorkers",
+    "field": "strBody",
+    "en": "\nPermanent work visas to Hangzhou Orbital were originally created to grant entry to engineers and construction workers for station maintenance.\n\nIn practice, however, they are used for indentured servitude, as the living standards are so high on the colony that demand for residency far outweighs the supply.",
+    "zh": "\n杭州宫最初签发永久工作签证，是为了让工程师和建筑工人进站维护设施。\n\n这里的生活条件实在太好，定居名额远远不够分。永久工签也就成了迫使人们签下卖身契的手段。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreWestLakeHousing",
+    "field": "strBody",
+    "en": "\nThe West Lake region of the Martian Hangzhou Orbital is — bar none — the most expensive real estate in the System.\n\nThe median sale value for a house on West Lake has remained at nearly two hundred times the average yearly salary of an apprenticed technician, or a junior non-commissioned officer in the Tharsis Navy.",
+    "zh": "\n全太阳系房价最高的地方，非火星杭州宫的西湖区莫属。\n\n西湖房屋成交价的中位数一直居高不下。按技术学徒或塔尔西斯海军初级军士的平均年薪来算，得攒上将近两百年才买得起一套。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreWestLakeJetty",
+    "field": "strBody",
+    "en": "\nA sign of great status in the highly coveted West Lake region of the Martian Hangzhou Orbital is owning a private jetty extending into the lake itself so that one may fish.\n\nThe law there is as it is in the rest of the System: what you can catch, you keep.",
+    "zh": "\n火星杭州宫的西湖区，多少人挤破头也住不进去。在这里，能有一座伸入湖中的私人码头供自己垂钓，才算真正有头有脸。\n\n这里的法律和太阳系其他地方一样，鱼归钓到它的人所有。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreJadeRabbitGeneral",
+    "field": "strBody",
+    "en": "\nJade Rabbit (Yutu, 玉兔) on Earth's moon Luna is the oldest offworld colony in the System besides the International Space Station. It began as a research base established in 2021, shortly after the completion of China's space elevator.\n\nIt was named for the Chinese lunar rover, which was itself named for the pet rabbit of Chang'e, the goddess of the Moon in Chinese mythology.",
+    "zh": "\n除国际空间站外，月球上的玉兔是太阳系最古老的地外殖民地。2021 年，中国的太空电梯刚建成不久，一座科研基地便在这里落成。这就是玉兔的前身。\n\n这座殖民地沿用了中国月球车“玉兔号”的名字。而月球车得名于中国神话中月神嫦娥身边的那只兔子。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreLunaGeneral",
+    "field": "strBody",
+    "en": "\nMuch of the infrastructure on Earth's moon Luna was left unfinished and abandoned as business interests left for Mars and the Belt.\n\nWorkers walked off excavation sites mid-development, leaving wiring exposed, enormous mining drones idle or even actively digging, processed meals and card games lying in tableaux to gather dust, preserved by vacuum.",
+    "zh": "\n随着商家把生意转向火星和小行星带，月球上的许多基础设施只建了一半就被遗弃了。\n\n工人们干到一半就离开了矿场。电线裸露在外，巨型采矿无人机有的停在原地，有的甚至还在挖。吃剩的速食餐、没打完的牌局都在真空中保留着原样，慢慢蒙上了灰。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreMareIbrium",
+    "field": "strBody",
+    "en": "\nThe Hotel Mare Imbrium on Earth's abandoned moon Luna was a thriving site of space tourism before it experienced several freak, high-profile episodes of mass psychosis and death.",
+    "zh": "\n如今荒废的月球上，雨海酒店曾是热门的太空旅游胜地。后来，那里接连发生了几起离奇的集体精神失常和死亡事件，轰动一时。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreOKLGGeneral",
+    "field": "strBody",
+    "en": "\nK-Leg station was established in 2032 as a stopover point for Ayotimiwa, a Nigerian shipping company.\n\nThe settlement consisted of five structures: a refueling station, a fuel and supply dump, a bubble dormitory, and a bar called Mescaform. Of the original settlement, only the refueling station and the bar remain.",
+    "zh": "\n2032 年，尼日利亚航运公司阿尤提米瓦设立了 K-Leg 空间站，供旗下船只中途停靠。\n\n空间站起初只有五座建筑，包括加注站、燃料和物资仓库、气泡式宿舍，还有一家叫“梅斯卡福姆”的酒吧。留存至今的只有加注站和酒吧。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreNewCalGeneral",
+    "field": "strBody",
+    "en": "\nNew California, Newcal, is the de facto capital of Venus's aerostat colonies, and the only one large enough to be considered a metropolitan area.\n\nThe city is a modern aerostat designed after the first wave of experimental habitats in Venus's upper atmosphere.",
+    "zh": "\n新加利福尼亚，简称新加州（Newcal），是金星各浮空殖民地事实上的首府，也是其中唯一称得上大都市的地方。\n\n这座现代浮空城的设计借鉴了金星高层大气中首批试验性居住站的经验。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreStevieNicks",
+    "field": "strBody",
+    "en": "\nThe Venusian aerostat Newcal declared its independence from the Old United States in 2062 after the NCN Stevie Nicks, while attempting to make contact with the US government on Earth, was destroyed by automated defences in Low Earth Orbit.\n\nSurviving astronauts reported failure to raise USNORTHCOM on comms multiple times before the attack. It remains the position of the Newcal government that the US command structure has been compromised.",
+    "zh": "\n2062 年，NCN“史蒂维·尼克斯号”试图与地球上的美国政府取得联系，却被近地轨道的自动防御系统击毁。此后，金星浮空城新加州宣布脱离旧美国，独立建国。\n\n据幸存的宇航员回忆，遇袭前他们曾多次呼叫美国北方司令部，始终无人应答。新加州政府至今仍坚持认为，美国的指挥体系出了问题。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreNewcalPirateTactics",
+    "field": "strBody",
+    "en": "\nUsing small, fast, fixed-wing attack craft and hit & run tactics, the pirates of Venus are able to force anything less than heavily guarded shipments into an unpleasant choice: cede control of the shipment to the pirates, or be 'sunk', forced down into the crushing atmosphere at Venus's surface.",
+    "zh": "\n金星海盗驾驶小巧高速的固定翼攻击机，打了就跑。除非有重兵护航，否则运输船要么交出货物，要么就会被“击沉”——被一路逼向金星地表，直至巨大的气压把船压扁。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreNewcalPirates",
+    "field": "strBody",
+    "en": "\nThe Venusian aerostat Newcal suffers from piracy directed at shipments of resources and new colonists.\n\nStriking from a hidden base, pirates hit the major atmo-to-orbit transfers and local Venus trade.\n\nOther aerostat colonies afflicted include Encantado, an early Brazilian colony, and Cloudbreak, owned and run by a contract research organisation of the same name researching the Venusian surface.",
+    "zh": "\n运送物资和新移民前往金星浮空城新加州的船只，常遭海盗袭击。\n\n海盗从秘密基地出击，专挑往返大气层与轨道的主要运输航线下手，也劫掠金星本地的商船。\n\n同样深受其害的还有巴西早期殖民地恩坎塔多，以及破云城。破云城的所有者和运营方是一家同名的科研机构，专门承接金星地表研究项目。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreVoltaire",
+    "field": "strBody",
+    "en": "\nVoltaire is a network of research facilities on Mars' moon Deimos, which is owned and run by Chinese technology corporation Brave New World.\n\nBesides maintaining the facilities and conducting its own research, BNW rents research spaces, services them for other technology giants including Renbao and Zhuangzi, manufactures high-tech electronic components, and supports the private university, the Voltaire University of Science and Technology.",
+    "zh": "\n伏尔泰是火卫二上的一系列科研设施，由中国科技企业刚劲新世界（BNW）拥有并运营。\n\n除了维护设施、开展自有研究，BNW 还向仁宝、庄子等科技巨头出租实验场地并提供配套服务。它也生产高端电子元件，并资助私立的伏尔泰科技大学。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreVirginia",
+    "field": "strBody",
+    "en": "\nVirginia is the capital city of Titan, the moon of Saturn. An offworld territory of the United States, Titan is known for its technological superiority, the abundance of its natural resources, and its aggressive foreign policy.",
+    "zh": "\n弗吉尼亚市是土卫六的首府。土卫六是美国的地外领地，以领先的科技、丰富的自然资源和咄咄逼人的外交政策闻名。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreTitanGeneral",
+    "field": "strBody",
+    "en": "\nTitan's growth throughout the colony rush is popularly attributed to a nationwide reaffirmation of American exceptionalism, and the realisation of an intergenerational promise of space travel particular to Americans since the first Moon landing.\n\nA double digit growth of the US GDP in 2032 was linked to the promise of the space colony, as well as then-recent revival of rust belt states like Michigan.",
+    "zh": "\n人们普遍认为，殖民热潮中土卫六的崛起，得益于“美国例外论”再度风行全国。自首次登月以来，几代美国人对太空旅行的憧憬也终于在这里成了现实。\n\n2032 年，美国国内生产总值实现了两位数增长。人们把这归功于太空殖民的美好前景，以及此前不久密歇根州等“铁锈地带”各州的经济复苏。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreTitanShips",
+    "field": "strBody",
+    "en": "\nTitan ships and habitats are state of the art, and the wealth of scientific and engineering acumen on Virginia and other Titan-controlled colonies exceeded the rest of the System until very recently.\n\nThe United States military-industrial complex - multinational military contractors like Weber Tools & Oil and Smartlink, as well as NASA's Outer Space Command - made Titan its offworld headquarters.",
+    "zh": "\n土卫六的飞船和居住站都采用最先进的技术。直到不久前，弗吉尼亚市和土卫六管辖的其他殖民地在科研与工程技术方面的实力仍领先于太阳系各地。\n\n美国军工联合体把地外总部设在了土卫六。成员既有韦伯工具与石油公司、智联等跨国军工承包商，也有美国国家航空航天局下属的外太空司令部。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreFixer1",
+    "field": "strBody",
+    "en": "\nThere are rumours of a black market trader buying and selling ship parts for better prices than the port kiosks, somewhere on OKLG station.",
+    "zh": "\n听说 OKLG 空间站里藏着个倒腾飞船零件的黑市商人。无论买卖，找他都比去港口自助终端划算。"
+  },
+  {
+    "file": "tips/tips.json",
+    "id": "TipLoreFixer2",
+    "field": "strBody",
+    "en": "\nHarbourmaster Adeyemi vehemently denies the existence of a black market trade on OKLG.\n\n\"I run a tight ship. The only rats here are the ones I keep as pets\".",
+    "zh": "\n港务长阿德耶米坚决否认 OKLG 存在黑市交易。\n\n“我这儿管得严着呢。真要找耗子，也就我当宠物养的那几只。”"
+  }
+]

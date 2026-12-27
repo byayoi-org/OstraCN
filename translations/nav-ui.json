@@ -1,0 +1,847 @@
+[
+  {
+    "key": "GUI_NAV_AERO_ANGLE",
+    "en": "Current ship facing relative to atmospheric drag",
+    "zh": "飞船当前朝向与大气阻力方向之间的夹角。"
+  },
+  {
+    "key": "GUI_NAV_AERO_ANGLE_TITLE",
+    "en": "Angle of Attack",
+    "zh": "攻角"
+  },
+  {
+    "key": "GUI_NAV_AERO_DRAG",
+    "en": "Current drag induced by atmospheric density and relative speed",
+    "zh": "当前大气密度和相对速度下，飞船受到的空气阻力。"
+  },
+  {
+    "key": "GUI_NAV_AERO_DRAG_TITLE",
+    "en": "Drag",
+    "zh": "阻力"
+  },
+  {
+    "key": "GUI_NAV_AERO_EXTPRESSURE",
+    "en": "Current external atmospheric pressure",
+    "zh": "当前船外的大气压。"
+  },
+  {
+    "key": "GUI_NAV_AERO_EXTPRESSURE_TITLE",
+    "en": "External Pressure",
+    "zh": "外部气压"
+  },
+  {
+    "key": "GUI_NAV_AERO_GRAV",
+    "en": "Current gravitational force imposed on ship",
+    "zh": "飞船当前受到的引力。"
+  },
+  {
+    "key": "GUI_NAV_AERO_GRAV_TITLE",
+    "en": "Gravity",
+    "zh": "引力"
+  },
+  {
+    "key": "GUI_NAV_AERO_LIFT",
+    "en": "Current lift produced by installed aerodynamic parts",
+    "zh": "已安装的气动部件当前产生的升力。"
+  },
+  {
+    "key": "GUI_NAV_AERO_LIFT_TITLE",
+    "en": "Lift",
+    "zh": "升力"
+  },
+  {
+    "key": "GUI_NAV_ALERT_ANTFAULT",
+    "en": "Damaged or missing antenna is impeding transponder broadcast",
+    "zh": "天线损坏或缺失，影响应答器信号的发送。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_ANTFAULT_TITLE",
+    "en": "Antenna Fault",
+    "zh": "天线故障"
+  },
+  {
+    "key": "GUI_NAV_ALERT_CLAMPS",
+    "en": "This ship is currently docked to another vessel",
+    "zh": "本船目前与另一艘飞船对接。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_CLAMPS_TITLE",
+    "en": "Docking Clamps Engaged",
+    "zh": "对接夹已锁定"
+  },
+  {
+    "key": "GUI_NAV_ALERT_NOWAKEZONE",
+    "en": "All torch thrust (cycling open) is prohibited because this ship is within a no wake zone near an inhabited station",
+    "zh": "本船位于有人值守的空间站附近的禁推区内，禁止打开喷口产生火炬推力。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_NOWAKEZONE_TITLE",
+    "en": "No Wake Zone Alert",
+    "zh": "禁推区警报"
+  },
+  {
+    "key": "GUI_NAV_ALERT_PROX",
+    "en": "Ship is within dangerously close range of another ship or object",
+    "zh": "本船与其他飞船或物体距离过近，有碰撞危险。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_PROX_CLEAR",
+    "en": "Cancel the current related proximity alert",
+    "zh": "解除当前接近警报。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_PROX_CLEAR_TITLE",
+    "en": "Silence Proximity Alert",
+    "zh": "接近警报静音"
+  },
+  {
+    "key": "GUI_NAV_ALERT_PROX_TITLE",
+    "en": "Proximity Alert",
+    "zh": "接近警报"
+  },
+  {
+    "key": "GUI_NAV_ALERT_PROX_TOGGLE",
+    "en": "Activate/Deactivate all proximity alarms",
+    "zh": "开启或关闭所有接近警报。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_PROX_TOGGLE_TITLE",
+    "en": "Toggle Proximity Alert",
+    "zh": "接近警报开关"
+  },
+  {
+    "key": "GUI_NAV_ALERT_TRACK",
+    "en": "This ship is being tracked and pursued by a local authority ship",
+    "zh": "当地执法船正在跟踪并追赶本船。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_TRACK_CLEAR",
+    "en": "Cancel the current tracking alert",
+    "zh": "解除当前追踪警报。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_TRACK_CLEAR_TITLE",
+    "en": "Silence Tracking Alert",
+    "zh": "追踪警报静音"
+  },
+  {
+    "key": "GUI_NAV_ALERT_TRACK_TITLE",
+    "en": "Tracking Alert",
+    "zh": "追踪警报"
+  },
+  {
+    "key": "GUI_NAV_ALERT_XPDRFAULT",
+    "en": "Damaged or missing transponder is impeding transponder broadcast",
+    "zh": "应答器损坏或缺失，无法正常发送信号。"
+  },
+  {
+    "key": "GUI_NAV_ALERT_XPDRFAULT_TITLE",
+    "en": "Transponder Fault",
+    "zh": "应答器故障"
+  },
+  {
+    "key": "GUI_NAV_FFWDMAP",
+    "en": "How far into the future the map currently displays forecasted positions",
+    "zh": "星图上显示的是多久以后的预计位置。"
+  },
+  {
+    "key": "GUI_NAV_FFWDMAP_RESET",
+    "en": "Reset map to display current positions now",
+    "zh": "让星图回到现在，显示各目标的实时位置。"
+  },
+  {
+    "key": "GUI_NAV_FFWDMAP_RESET_TIME",
+    "en": "Reset Map To Present",
+    "zh": "回到现在"
+  },
+  {
+    "key": "GUI_NAV_FFWDMAP_SCRUB",
+    "en": "Drag left/right to predict forward or reverse displayed map positions into the future",
+    "zh": "向左拖动可回拨，向右拖动可快进，查看星图上各目标的预计位置。"
+  },
+  {
+    "key": "GUI_NAV_FFWDMAP_SCRUB_TITLE",
+    "en": "Move Forecast Time",
+    "zh": "调整推演时间"
+  },
+  {
+    "key": "GUI_NAV_FFWDMAP_TITLE",
+    "en": "Forecast Displayed",
+    "zh": "推演时长"
+  },
+  {
+    "key": "GUI_NAV_FOCUS",
+    "en": "Toggle between following the target or barycenter",
+    "zh": "在目标和系统质心之间切换星图焦点。"
+  },
+  {
+    "key": "GUI_NAV_FOCUS_TITLE",
+    "en": "Focus Mode",
+    "zh": "星图焦点"
+  },
+  {
+    "key": "GUI_NAV_LEFT",
+    "en": "Left Panel",
+    "zh": "左侧面板"
+  },
+  {
+    "key": "GUI_NAV_LOGS_PIN",
+    "en": " PIN set to: ",
+    "zh": " 密码已设为： "
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_DOWN",
+    "en": "Maneuver rearward",
+    "zh": "让飞船后退。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_DOWN_TITLE",
+    "en": "Rear Thrust",
+    "zh": "向后推进"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_LEFT",
+    "en": "Maneuver left",
+    "zh": "让飞船向左平移。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_LEFT_TITLE",
+    "en": "Left Thrust",
+    "zh": "向左推进"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_RIGHT",
+    "en": "Maneuver right",
+    "zh": "让飞船向右平移。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_RIGHT_TITLE",
+    "en": "Right Thrust",
+    "zh": "向右推进"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_ROTATECOUNTERCW",
+    "en": "Rotate counterclocwise",
+    "zh": "让飞船逆时针旋转。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_ROTATECOUNTERCW_TITLE",
+    "en": "Counterclocwise Thrust",
+    "zh": "逆时针旋转"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_ROTATECW",
+    "en": "Rotate clocwise",
+    "zh": "让飞船顺时针旋转。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_ROTATECW_TITLE",
+    "en": "Clocwise Thrust",
+    "zh": "顺时针旋转"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_STATIONKEEPING",
+    "en": "Toggle to automatically match speed with selected target",
+    "zh": "开启后，飞船会自动匹配所选目标的速度。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_STATIONKEEPING_TITLE",
+    "en": "Station-keeping",
+    "zh": "匹配速度"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_STOPROTATION",
+    "en": "Stop all rotation",
+    "zh": "让飞船完全停止旋转。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_STOPROTATION_TITLE",
+    "en": "Stop Rotation",
+    "zh": "停止旋转"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_UP",
+    "en": "Maneuver forward",
+    "zh": "让飞船前进。"
+  },
+  {
+    "key": "GUI_NAV_MANEUVER_UP_TITLE",
+    "en": "Forward Thrust",
+    "zh": "向前推进"
+  },
+  {
+    "key": "GUI_NAV_NAVMODE",
+    "en": "Toggle behavior of control keys (WASD): maneuvering the ship (RCS Maneuvers) or panning the map (Map Controls)",
+    "zh": "切换导航模式，选择用 WASD 键控制飞船（姿控机动，RCS）或平移地图（地图控制）。"
+  },
+  {
+    "key": "GUI_NAV_NAVMODE_TITLE",
+    "en": "Controls Mode",
+    "zh": "导航模式"
+  },
+  {
+    "key": "GUI_NAV_NOWAKEZONES",
+    "en": "Toggle map display of zones which prohibit fusion torch use",
+    "zh": "在星图上显示或隐藏禁推区。区内禁止使用聚变火炬引擎。"
+  },
+  {
+    "key": "GUI_NAV_NOWAKEZONES_TITLE",
+    "en": "Toggle Map Zones",
+    "zh": "显示／隐藏禁推区"
+  },
+  {
+    "key": "GUI_NAV_PLOT_ACCEL",
+    "en": "Configure maximum acceleration allowed for auto-pilot maneuvers. Higher accel is more fuel efficient, but can damage ship parts or harm crew",
+    "zh": "设置自动驾驶时允许的最大加速度。加速度越高越省燃料，但也可能损坏飞船部件或导致船员受伤。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_ACCEL_TITLE",
+    "en": "Set Max Accel",
+    "zh": "设置加速度上限"
+  },
+  {
+    "key": "GUI_NAV_PLOT_DRIFT",
+    "en": "Configure short or long drift phase between acceleration and deceleration phases of a course. Shorter drift uses more fuel but less time",
+    "zh": "设置加速与减速之间的滑行时长。缩短滑行时间能更快抵达目的地，但更费燃料。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_DRIFT_TITLE",
+    "en": "Set Drift Phase",
+    "zh": "设置滑行时长"
+  },
+  {
+    "key": "GUI_NAV_PLOT_DURATION",
+    "en": "Time required to complete the plotted course",
+    "zh": "飞完规划航线所需的时间。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_DURATION_TITLE",
+    "en": "Time Required",
+    "zh": "所需时间"
+  },
+  {
+    "key": "GUI_NAV_PLOT_ENGAGE",
+    "en": "Engage auto-pilot to perform currently plotted course (must be still be near plotted start point)",
+    "zh": "启动自动驾驶，沿已规划的航线飞行。飞船必须仍在航线起点附近。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_ENGAGE_TITLE",
+    "en": "Engage Auto-pilot",
+    "zh": "启动自动驾驶"
+  },
+  {
+    "key": "GUI_NAV_PLOT_FUELUSED",
+    "en": "Reactor fuel required to complete the plotted course",
+    "zh": "飞完规划航线所需的反应堆燃料。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_FUELUSED_TITLE",
+    "en": "Reactor Fuel Required",
+    "zh": "所需反应堆燃料"
+  },
+  {
+    "key": "GUI_NAV_PLOT_MAXACCEL",
+    "en": "Maximum acceleration G-forces felt during the plotted course",
+    "zh": "沿规划航线飞行时预计承受的最大过载（G）。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_MAXACCEL_TITLE",
+    "en": "Max G-forces Projected",
+    "zh": "预计最大过载"
+  },
+  {
+    "key": "GUI_NAV_PLOT_PLOTCOURSE",
+    "en": "Plot long-range torch-drive course to target cursor",
+    "zh": "以目标光标所指的位置为终点，规划火炬引擎的远程航线。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_PLOTCOURSE_TITLE",
+    "en": "Plot Course",
+    "zh": "规划航线"
+  },
+  {
+    "key": "GUI_NAV_PLOT_RCSUSED",
+    "en": "RCS fuel required to complete the plotted course",
+    "zh": "飞完规划航线所需的 RCS 燃料。"
+  },
+  {
+    "key": "GUI_NAV_PLOT_RCSUSED_TITLE",
+    "en": "RCS Fuel Required",
+    "zh": "所需 RCS 燃料"
+  },
+  {
+    "key": "GUI_NAV_RESCUE",
+    "en": "Access debug fast travel (Warning: Use can cause bugs)",
+    "zh": "使用调试功能快速旅行。警告：此操作可能导致游戏异常。"
+  },
+  {
+    "key": "GUI_NAV_RESCUE_TITLE",
+    "en": "Debug Travel",
+    "zh": "调试传送"
+  },
+  {
+    "key": "GUI_NAV_RIGHT",
+    "en": "Right Panel",
+    "zh": "右侧面板"
+  },
+  {
+    "key": "GUI_NAV_ROTOR_EFFICIENCY",
+    "en": "Current rotor efficiency based on atmosphere density",
+    "zh": "当前大气密度下的旋翼效率。"
+  },
+  {
+    "key": "GUI_NAV_ROTOR_EFFICIENCY_TITLE",
+    "en": "Rotor efficiency",
+    "zh": "旋翼效率"
+  },
+  {
+    "key": "GUI_NAV_SHIP_LOGS",
+    "en": "Displays lock codes for ship doors and crates",
+    "zh": "查看飞船舱门和储物箱的开锁密码。"
+  },
+  {
+    "key": "GUI_NAV_SHIP_LOGS_TITLE",
+    "en": "Toggle Logs",
+    "zh": "显示／隐藏日志"
+  },
+  {
+    "key": "GUI_NAV_SHIP_STATUS",
+    "en": "Displays ship status data such as power, fuel, thrust, and life support",
+    "zh": "查看飞船的电力、燃料、推力和生命维持系统等状态。"
+  },
+  {
+    "key": "GUI_NAV_SHIP_STATUS_TITLE",
+    "en": "Toggle Status",
+    "zh": "显示／隐藏状态"
+  },
+  {
+    "key": "GUI_NAV_SHIPLABELS",
+    "en": "Toggle display settings on nav map: None (Off), Callsign, Name, or alternate both",
+    "zh": "选择星图上显示的飞船标签。可关闭标签、只显示呼号或船名，或交替显示两者。"
+  },
+  {
+    "key": "GUI_NAV_SHIPLABELS_TITLE",
+    "en": "Map Labels",
+    "zh": "飞船标签"
+  },
+  {
+    "key": "GUI_NAV_SWITCH",
+    "en": "Switch To ",
+    "zh": "切换到 "
+  },
+  {
+    "key": "GUI_NAV_SWITCHTODOCKING",
+    "en": "Switch to Comms/Docking Controls UI",
+    "zh": "切换到通信面板，申请对接或脱离对接。"
+  },
+  {
+    "key": "GUI_NAV_SWITCHTODOCKING_TITLE",
+    "en": "To Comms/Docking UI",
+    "zh": "切换到通信面板"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_DOWN",
+    "en": "Move target cursor down on the map",
+    "zh": "在地图上向下移动目标光标。"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_DOWN_TITLE",
+    "en": "Move Cursor Down",
+    "zh": "光标下移"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_LEFT",
+    "en": "Move target cursor left on the map",
+    "zh": "在地图上向左移动目标光标。"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_LEFT_TITLE",
+    "en": "Move Cursor Left",
+    "zh": "光标左移"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_RESET",
+    "en": "Center target cursor on selected object",
+    "zh": "将目标光标移至所选物体的中心。"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_RESET_TITLE",
+    "en": "Center On Selected",
+    "zh": "对准所选目标"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_RIGHT",
+    "en": "Move target cursor right on the map",
+    "zh": "在地图上向右移动目标光标。"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_RIGHT_TITLE",
+    "en": "Move Cursor Right",
+    "zh": "光标右移"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_UP",
+    "en": "Move target cursor up on the map",
+    "zh": "在地图上向上移动目标光标。"
+  },
+  {
+    "key": "GUI_NAV_TARGETCURSOR_UP_TITLE",
+    "en": "Move Cursor Up",
+    "zh": "光标上移"
+  },
+  {
+    "key": "GUI_NAV_THROTTLE",
+    "en": "Increase or decrease RCS throttle for more/less maneuvering thrust",
+    "zh": "调大或调小 RCS 油门，改变机动推力。"
+  },
+  {
+    "key": "GUI_NAV_THROTTLE_TITLE",
+    "en": "Throttle",
+    "zh": "油门"
+  },
+  {
+    "key": "GUI_NAV_THRUST_TYPE",
+    "en": "Toggle RCS vs rotor maneuver thrust",
+    "zh": "在 RCS 推力和旋翼推力之间切换。"
+  },
+  {
+    "key": "GUI_NAV_THRUST_TYPE_TITLE",
+    "en": "Thust Type",
+    "zh": "推力类型"
+  },
+  {
+    "key": "GUI_NAV_TORCH_ACCELEROMETER",
+    "en": "Current G-forces felt by the ship and humans on board (acceleration and gravitational pull)",
+    "zh": "飞船和船上人员当前承受的过载（G），包括加速度和引力的影响。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_ACCELEROMETER_TITLE",
+    "en": "Felt G-forces",
+    "zh": "实际过载"
+  },
+  {
+    "key": "GUI_NAV_TORCH_CYCLE",
+    "en": "Current reactor discharge thrust (Automatically set by auto-pilot during Course Engage. Adjusting ends auto-pilot's engaged course)",
+    "zh": "反应堆当前排出等离子体产生的推力。自动驾驶期间由系统调节喷口开度（CYCLE），手动调整会中止当前航线的自动驾驶。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_CYCLE_TITLE",
+    "en": "Current Torch Thrust",
+    "zh": "当前火炬推力"
+  },
+  {
+    "key": "GUI_NAV_TORCH_FLOW",
+    "en": "Current reactor pellet flow (Automatically set by auto-pilot during Course Engage. Adjusting ends auto-pilot's engaged course)",
+    "zh": "反应堆当前的燃料丸供料流量（FLOW）。自动驾驶期间由系统调节，手动调整会中止当前航线的自动驾驶。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_FLOW_TITLE",
+    "en": "Current Torch Flow",
+    "zh": "当前供料流量"
+  },
+  {
+    "key": "GUI_NAV_TORCH_PAPER",
+    "en": "Show/hide piloting basics tip sheet",
+    "zh": "展开或收起导航台上的驾驶速查便签。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_PAPER_TITLE",
+    "en": "Piloting Tips",
+    "zh": "驾驶速查便签"
+  },
+  {
+    "key": "GUI_NAV_TORCH_REACTANTREMAIN",
+    "en": "Current hours of torch fuel remaining at current level of flow and cycle",
+    "zh": "按当前供料流量（FLOW）和喷口开度（CYCLE）计算，火炬引擎的剩余燃料还能用多少小时。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_REACTANTREMAIN_TITLE",
+    "en": "Torch Fuel Supply",
+    "zh": "火炬燃料余量"
+  },
+  {
+    "key": "GUI_NAV_TORCH_SAFETY",
+    "en": "Indicates whether torch thrust limiter is active or overridden",
+    "zh": "显示火炬推力限制器的状态：已启用或已手动解除。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_SAFETY_TITLE",
+    "en": "Torch Limiter Alert",
+    "zh": "推力限制器警报"
+  },
+  {
+    "key": "GUI_NAV_TORCH_SAFETY_TOGGLE",
+    "en": "Toggle torch thrust limiter override to scale up reactor flow and cycle to levels potentially unsafe for humans",
+    "zh": "解除或恢复火炬推力限制。解除后，可将供料流量和喷口开度调至可能危及人身安全的水平。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_SAFETY_TOGGLE_TITLE",
+    "en": "Torch Safety Toggle",
+    "zh": "火炬安全开关"
+  },
+  {
+    "key": "GUI_NAV_TORCH_SHUTDOWN",
+    "en": "Immediately shut down the fusion reactor (Useful if the core is leaking radiation)",
+    "zh": "立即关闭聚变反应堆。堆芯发生辐射泄漏时可用。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_SHUTDOWN_TITLE",
+    "en": "Emergency Reactor Shutdown",
+    "zh": "反应堆紧急停机"
+  },
+  {
+    "key": "GUI_NAV_TORCH_TEMP",
+    "en": "Current temperature of the fusion reaction in the reactor core",
+    "zh": "堆芯当前的聚变反应温度。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_TEMP_TITLE",
+    "en": "Reaction Temperature",
+    "zh": "反应温度"
+  },
+  {
+    "key": "GUI_NAV_TORCH_THRUST_ACTIVE",
+    "en": "Indicates whether torch thrust cycle is active/permitted (Cycling open torch thrust is not permitted in No Wake Zones near inhabited stations)",
+    "zh": "显示火炬推力是否已开启、是否允许开启。有人值守的空间站附近设有禁推区，区内禁止打开喷口产生火炬推力。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_THRUST_ACTIVE_TITLE",
+    "en": "Torch Thrust Alert",
+    "zh": "火炬推力警报"
+  },
+  {
+    "key": "GUI_NAV_TORCH_THRUST_ACTIVE_TOGGLE",
+    "en": "Toggle on/of torch thrust (Cycling open torch thrust is not permitted in No Wake Zones near inhabited stations)",
+    "zh": "开启或关闭火炬推力。有人值守的空间站附近设有禁推区，区内禁止打开喷口产生火炬推力。"
+  },
+  {
+    "key": "GUI_NAV_TORCH_THRUST_ACTIVE_TOGGLE_TITLE",
+    "en": "Torch Thrust Toggle",
+    "zh": "火炬推力开关"
+  },
+  {
+    "key": "GUI_NAV_TRACKING",
+    "en": "Set Nav map to follow this ship or the selected target",
+    "zh": "让星图跟踪本船或所选目标。"
+  },
+  {
+    "key": "GUI_NAV_TRACKING_TITLE",
+    "en": "Tracking Mode",
+    "zh": "跟踪模式"
+  },
+  {
+    "key": "GUI_NAV_XPDR_Display",
+    "en": "Ship information currently broadcasted by transponder",
+    "zh": "应答器当前对外广播的飞船信息。"
+  },
+  {
+    "key": "GUI_NAV_XPDR_Display_TITLE",
+    "en": "Transponder Info",
+    "zh": "应答器信息"
+  },
+  {
+    "key": "GUI_NAV_XPDR_TOGGLE",
+    "en": "Toggles on/of transponder for public signal broadcast",
+    "zh": "开启或关闭应答器的公开信号广播。"
+  },
+  {
+    "key": "GUI_NAV_XPDR_TOGGLE_TITLE",
+    "en": "Toggle Transponder",
+    "zh": "应答器开关"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_ATC",
+    "en": "Quick zoom to local Air Traffic Control (ATC) region scale",
+    "zh": "将星图缩放至当地空管区（ATC）范围。"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_ATC_TITLE",
+    "en": "Region Zoom",
+    "zh": "空管区视图"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_IN",
+    "en": "Reduce display map range",
+    "zh": "缩小地图显示的范围。"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_IN_TITLE",
+    "en": "Zoom In",
+    "zh": "放大"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_INR",
+    "en": "Quick zoom to inner planets scale",
+    "zh": "将星图缩放至内行星（INR）的轨道范围。"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_INR_TITLE",
+    "en": "Inner System Zoom",
+    "zh": "内行星视图"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_OUT",
+    "en": "Expand display map range",
+    "zh": "扩大地图显示的范围。"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_OUT_TITLE",
+    "en": "Zoom Out",
+    "zh": "缩小"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_PLA",
+    "en": "Quick zoom to local planet scale",
+    "zh": "将星图缩放至附近行星（PLA）的尺度。"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_PLA_TITLE",
+    "en": "Planet Zoom",
+    "zh": "行星视图"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_STN",
+    "en": "Quick zoom map to local station scale",
+    "zh": "将星图缩放至附近空间站（STN）的尺度。"
+  },
+  {
+    "key": "GUI_NAV_ZOOM_STN_TITLE",
+    "en": "Station Zoom",
+    "zh": "空间站视图"
+  },
+  {
+    "key": "GUI_ORBIT_ERROR",
+    "en": "SYSTEM ERROR. PLEASE RUN DEBUG SEQUENCE OR CONTACT POLARIS ASTRONAUTICS LTD.  ",
+    "zh": "系统错误。请运行调试程序或联系北极星航天有限公司。  "
+  },
+  {
+    "key": "GUI_ORBIT_NAG_DESC",
+    "en": "UNREGISTERED USER DETECTED\n\nPLEASE VISIT THE OGISO'S REGISTER KIOSK AT YOUR NEAREST STATION TO RESOLVE YOUR OWNER REGISTRATION ISSUE FOR THIS VESSEL",
+    "zh": "检测到未登记用户\n\n请到最近的空间站，在奥吉索登记局（OGISO）的自助终端办理本船的所有权登记。"
+  },
+  {
+    "key": "GUI_ORBIT_NAG_TITLE",
+    "en": "OGISO'S NOTICE",
+    "zh": "奥吉索登记局通知"
+  },
+  {
+    "key": "GUI_ORBIT_STATUS_LOG_TITLE",
+    "en": "SHIP LOG",
+    "zh": "飞船日志"
+  },
+  {
+    "key": "GUI_ORBIT_STATUS_REPORT_TITLE",
+    "en": "SHIP SYSTEMS STATUS REPORT",
+    "zh": "飞船系统状态报告"
+  },
+  {
+    "key": "GUI_ORBIT_USER_UNKNOWN",
+    "en": "UNKNOWN USER",
+    "zh": "未知用户"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_CLAMP",
+    "en": "<color=#AA2200>WARNING: DISENGAGE DOCKING CLAMP BEFORE ENGAGING COURSE</color>",
+    "zh": "<color=#AA2200>警告：启动自动驾驶前，请先松开对接夹。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_CYCLE_SAFETY",
+    "en": "<color=#AA2200>ERROR: THRUST CYCLING IS OFF. Toggle Thrust Cycling to ACTIVE Before Engaging This Course.</color>",
+    "zh": "<color=#AA2200>错误：火炬推力已关闭。启用本航线前，请将 THRUST 设为 ACTIVE。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_DISTANCE",
+    "en": "<color=#AA2200>ERROR: VESSEL TOO FAR From Plotted Course. Realign Ship With Course, or Re-Plot Course From Current Position.</color>",
+    "zh": "<color=#AA2200>错误：飞船偏离规划航线太远。请将飞船驶回航线，或从当前位置重新规划航线。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_INVALIDATED",
+    "en": "<color=#AA2200>WARNING: COURSE OUTDATED. Reactor output has changed significantly since course plot. Course is no longer valid.</color>",
+    "zh": "<color=#AA2200>警告：航线已失效。自规划航线以来，反应堆输出已发生显著变化。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_MINDISTANCE",
+    "en": "<color=#AA2200>ERROR: COURSE TOO SHORT. Min course length: 5000km</color>",
+    "zh": "<color=#AA2200>错误：航线过短。航线长度至少为 5000 km。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_NOPLAN",
+    "en": "<color=#AA2200>ERROR: NO COURSE PLOTTED</color>",
+    "zh": "<color=#AA2200>错误：尚未规划航线。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_NOPLOT",
+    "en": "<color=#AA2200>ERROR: NO VALID COURSE FOUND</color>",
+    "zh": "<color=#AA2200>错误：找不到可行的航线。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_NWZ",
+    "en": "<color=#AA2200>Vessel Is Within NO-WAKE ZONE. Reposition Vessel Outside Of No-Wake Zone Before Igniting Torch Drive.</color>",
+    "zh": "<color=#AA2200>飞船位于禁推区内。请先驶离禁推区，再点燃火炬引擎。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_RCS",
+    "en": "<color=#AA2200>ERROR: LOW RCS. Not enough RCS fuel for planned trip.</color>",
+    "zh": "<color=#AA2200>错误：RCS 燃料不足，无法完成计划航程。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_REACTOR",
+    "en": "<color=#AA2200>ERROR: REACTOR OFFLINE. Restart Reactor Before Engaging AutoPilot.</color>",
+    "zh": "<color=#AA2200>错误：反应堆已离线。启动自动驾驶前，请先重启反应堆。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_AUTOPILOT_TOO_CLOSE",
+    "en": "<color=#AA2200>ERROR: TOO CLOSE. Target is too close</color>",
+    "zh": "<color=#AA2200>错误：目标距离过近。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_CLAMP",
+    "en": "<color=#AA2200>WARNING: DISENGAGE DOCKING CLAMP BEFORE ENGAGING RCS TO PREVENT CATASTROPHIC DAMAGE TO VESSEL(S)</color>",
+    "zh": "<color=#AA2200>警告：启用 RCS 前，请先松开对接夹，否则可能导致对接的飞船严重损毁。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_CRYO_OFF",
+    "en": "<color=#AA2200>WARNING: OVERHEAT LIKELY. Cryo system offline. Reaction may overheat during autopilot.</color>",
+    "zh": "<color=#AA2200>警告：冷却系统已离线，自动驾驶期间反应堆很可能过热。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_CYCLE_SAFETY",
+    "en": "<color=#AA2200>ERROR: THRUST CYCLING IS OFF. Toggle Thrust Cycling to ACTIVE to adjust reactor CYCLE setting.</color>",
+    "zh": "<color=#AA2200>错误：火炬推力已关闭。请先将 THRUST 设为 ACTIVE，再调节反应堆的喷口开度（CYCLE）。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_FLOW_MAX",
+    "en": "<color=#AA2200>WARNING: FLAME-OUT LIKELY. Reactor components may not be able to supply this CYCLE level indefinitely.</color>",
+    "zh": "<color=#AA2200>警告：有熄火风险。反应堆部件可能无法长期维持当前的喷口开度（CYCLE）。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_PAUSED",
+    "en": "<color=#AA2200>WARNING: CANNOT MANEUVER WHILE GAME IS PAUSED</color>",
+    "zh": "<color=#AA2200>警告：游戏暂停时无法操纵飞船。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_STATIONKEEP",
+    "en": "<color=#AA2200>WARNING: NO VALID TARGET SELECTED</color>",
+    "zh": "<color=#AA2200>警告：未选中有效目标。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_WARN_TORCH",
+    "en": "<color=#AA2200>ERROR: Factory default PSNC firmware prevents access to its Fusion Reactor Drive Systems.\nTo access these systems please obtain override softwares from local air traffic authorities.</color>",
+    "zh": "<color=#AA2200>错误：PSNC 的出厂固件禁止访问聚变反应堆推进系统。\n如需使用，请向当地空管部门获取解除限制的软件。</color>"
+  },
+  {
+    "key": "GUI_ORBIT_XPDR_OFF",
+    "en": "<color=#F33F2E>XPDR/IFF: OFF</color>",
+    "zh": "<color=#F33F2E>XPDR/IFF：关</color>"
+  },
+  {
+    "key": "GUI_ORBIT_XPDR_ON",
+    "en": "<color=#4AFFB2>XPDR/IFF: ON</color>\n",
+    "zh": "<color=#4AFFB2>XPDR/IFF：开</color>\n"
+  },
+  {
+    "key": "GUI_ORBIT_XPDR_ON_1",
+    "en": "<color=#4AFFB2>REG ID: ",
+    "zh": "<color=#4AFFB2>登记号： "
+  }
+]

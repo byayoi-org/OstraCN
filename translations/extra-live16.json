@@ -1,0 +1,22 @@
+[
+  {"asset":"level0","pathID":2526,"en":"总电力\nTOTAL","zh":"电力\n总计"},
+  {"asset":"level0","pathID":2537,"en":"最大 / MAX","zh":"最大值"},
+  {"asset":"level0","pathID":2538,"en":"功率 / POWER (TW)","zh":"功率（TW）"},
+  {"asset":"level0","pathID":2572,"en":"发射\nLAUNCH","zh":"发\n射"},
+  {"asset":"level0","pathID":2573,"en":"取消\nCANCEL","zh":"取\n消"},
+  {"asset":"level0","pathID":2599,"en":"零 / ZERO","zh":"零"},
+  {"asset":"level0","pathID":2611,"en":"面前\nFWD","zh":"前\n部"},
+  {"asset":"level0","pathID":2660,"en":"流量\nFLOW","zh":"流\n量"},
+  {"asset":"level0","pathID":2666,"en":"前置\nFWD","zh":"前\n部"},
+  {"asset":"level0","pathID":2783,"en":"TESTING>","zh":"测试>"},
+  {"asset":"resources.assets","pathID":34459,"en":"SHE\nHER","zh":"她\n女性"},
+  {"asset":"resources.assets","pathID":38186,"en":"警报\nWARN","zh":"警\n报"},
+  {"asset":"resources.assets","pathID":39102,"en":"NAME","zh":"名字"},
+  {"asset":"resources.assets","pathID":39347,"en":"A<#A59D92>C</color><#B2ABA1>C</color><#A59D92>E</color><#756D62>P</color>T","zh":"接<#A59D92></color><#B2ABA1>受</color><#A59D92></color><#756D62></color>"},
+  {"asset":"resources.assets","pathID":42782,"en":"THEY\nTHEM","zh":"TA\n非二元"},
+  {"asset":"resources.assets","pathID":42955,"en":"就绪\nREADY","zh":"就\n绪"},
+  {"asset":"resources.assets","pathID":43860,"en":"User is able to notice details better than most.","zh":"比大多数人更善于察觉细节。"},
+  {"asset":"resources.assets","pathID":44959,"en":"Captain/Selected Name","zh":"船长／所选船员"},
+  {"asset":"resources.assets","pathID":45336,"en":"HE\nHIM","zh":"他\n男性"},
+  {"asset":"resources.assets","pathID":45479,"en":"压力门\nPRESSURE  DOOR","zh":"气密\n舱门"}
+]

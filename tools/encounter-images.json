@@ -1,0 +1,162 @@
+{
+  "encounters/ENC79au.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "DE4399E9E7621D6A66811B0491BBBD566FEF7A0E675FBFE21E00D251A3414613"
+  },
+  "encounters/ENCCrime.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "D2C31D35C9F3B87D39734D06008D2CD8836F11ED4A4583AFC66CA3F7361D6DE6"
+  },
+  "encounters/ENCFerryPickup.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "6F09BD1117DFE4943B24C8EA1097968188ACECA7D596BD6795EDA9530AC1D819"
+  },
+  "encounters/ENCFirstDockAtlantis.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "C17599E8061E3CE9E8C2385E1B3AA14E0FF8762277FFB489E604FEB1BC6ED30B"
+  },
+  "encounters/EncFirstDockDerelict.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "6E9172DFC82974860977F6AEC22DE5DA98A37509734C81C677B761D8469819AB"
+  },
+  "encounters/ENCFirstDockEJDR.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "8E6D1BC8209028FE6D125A0A73BF140587F763C9B660EEF278B696F5ABD464C6"
+  },
+  "encounters/ENCFirstDockMHNG.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "2A9FEC15B71A63DB6D6BCA69284FF98947B04DC502ED89C50EE8A282BC5F9D4E"
+  },
+  "encounters/ENCFirstDockNewcal.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "07BB7675697317319D72756A1E93BD7EBE0D05AEEBC70B3310E4059C11B92826"
+  },
+  "encounters/EncFirstDockOKLG.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "F0D2857D68819DAF7C10D0995AE3CA71730A307ED9266586D1BF7518E5E300F4"
+  },
+  "encounters/EncFirstDockOKLG_BIZ.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "CD4DFB575DCF03CE50E6C27934ED6E99E2A6397B1671A5078AB48E234483ACBA"
+  },
+  "encounters/EncFirstDockOKLG_MES.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "B9B5202CE5144600C621A6D2B52974EB4D78B926ADD544C3DDA1CBE919AC1B09"
+  },
+  "encounters/ENCFirstDockSVIR.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9B966F9E2081DAEA56FEACC9CA67BD0DDCCFD43E06872AA4539A9CC1845228B8"
+  },
+  "encounters/ENCFirstDockTharsisLanding.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "B96D6B1909C963C050E9C11F703AF127813153BCC81D95BC4331D0CDA48B0992"
+  },
+  "encounters/ENCFirstDockVenus.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9527D2D5CF67343702F0C2559C5F315B4B26AF44FDB9A764A6A2889E1A19C0ED"
+  },
+  "encounters/ENCFirstDockVORB.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "B3291B3DC170E347EBB74371A13E562FF19CE217104C98A9EC4F4CD3507FC5C6"
+  },
+  "encounters/EncFirstUndockFees.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "DDECDEB2B9B1D910702B10F82E93FBD4E4D8F9827BCD5998F9470E2B84F460BF"
+  },
+  "encounters/ENCFirstUntime.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "0316DA0F36B8801BE017F95F509E0C9BB924880252688CA786BFA8570535B88F"
+  },
+  "encounters/ENCFlotilla.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "AAAB43C63285B894ABC56BA7DA3E44EAA7CD71952078FBDF77E8E996612D183D"
+  },
+  "encounters/ENCGettingMugged.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "06A888F06F9EC30CE0E06639C19982826F95383F6B464D1A79AF8F0BA6C98A29"
+  },
+  "encounters/ENCGoatman.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "6E303FF604460E960CEF8DC71CF2505EF0C21E98093369BB170FA162859D4637"
+  },
+  "encounters/ENCHandset.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "1C99386B134242F18491D895319C65F64D7AB8CA73C6B94066A72EEB5CA297C5"
+  },
+  "encounters/ENCHyunLeePetware.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "529E2B61A7AF867E29567522ABDC52C50AAD4D0FFBFF4570B833BFA2FE2BEEC6"
+  },
+  "encounters/ENCImprisoned.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "522A9B41E5EAAC9EC384A29288DF33C74F344D9CBE1394C3F0F36516AD888970"
+  },
+  "encounters/ENCInterior.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "4F36A77171FA06A43274B4011AB77887BDD3DAB18687937B5F8A35B111304784"
+  },
+  "encounters/EncLaunchShip.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "ACA0A4D2423C4F9FC7CE90D46E553620013DFD6740C17DAC63D86467063ED8B6"
+  },
+  "encounters/ENCLusca.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "CD5FF5D1A353AE0F1C0B652EC563009FFC9A445DAEC3DA7F27DD52BC50BA384C"
+  },
+  "encounters/ENCMergaCleaner.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "69F3A4513BF373C40F6BA5865EE54698C7351041C46CBB17FF25614431826582"
+  },
+  "encounters/EncOKLGShipyard.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "15F59F488920972DB9479019E2D0EB1E1B15A6D6E8926FB4E13DE37F47FDC003"
+  },
+  "encounters/ENCPlanetSunrise.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "844BC0FDFB9587633C7649E223B7E6A123213AF481AE7F166832154F77F2C665"
+  },
+  "encounters/EncPurpleSuit.png": {
+    "width": 1280,
+    "height": 720,
+    "sha256": "41551D7A91A04075457A5C30F1D54CA0D8FB177089E254359CD4FE73F49B77C6"
+  },
+  "encounters/ENCRacingInfo.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "A7CC8F4130D3C4936A3F14DF74BACEC7C0921BB640B2A1BB3C57CA111BFA3554"
+  },
+  "encounters/ENGFirstDockJadeRabbit.png": {
+    "width": 1920,
+    "height": 1080,
+    "sha256": "24F408AED18441F9F56E8AD02F0E242195849740527DC03B58A94820A078DAE9"
+  }
+}

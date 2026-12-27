@@ -1,0 +1,590 @@
+[
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDNDColaHistory",
+    "field": "strTitle",
+    "en": "DND Cola History",
+    "zh": "DND 可乐的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIDNDColaHistory",
+    "field": "strDesc",
+    "en": "Product safety requirements were one of the slowest-traveling of Earth's laws in the colony rush, and chemist Jens Nyburg capitalised on it. In a vat borrowed from his company, he brewed a cola derivative mixed with methylphenidate, and sold the drink to his working group. Its explosive popularity attracted the attention of distributors, and Nyburg sold his creation to Lagom Holdings.\n\n<b>Marketing:</b>\n\nThe unconventional brand styling was designed by creative marketing agency Fast Times.\n\nWhen regulatory agencies caught up with the colonisation effort, prohibition proved impossible due to the entrenched popularity of the beverage, then called MPD Cola. A compromise agreement led to prominent health warnings being displayed on the can. Fast Times' marketing strategy turned the agreement on its head, making the health risks and warnings the product's unique selling point. A combination of continually weakening regulatory bodies, corporate influence, and public fondness for the product, has postponed further regulation.",
+    "zh": "殖民热潮中，地球的各项法律陆续在殖民地施行，产品安全法规却姗姗来迟。化学家延斯·尼堡抓住了这个机会。他从公司借来一口大罐子，调制了一种掺有哌甲酯的可乐饮料，卖给同组的工友。饮料一炮而红，引来了经销商的注意。尼堡把自己的发明卖给了拉戈姆控股公司。\n\n<b>市场营销</b>\n\n这套不走寻常路的品牌设计出自创意营销公司“快时代”之手。\n\n等监管机构终于赶上殖民扩张的脚步，这款当时叫作 MPD 可乐的饮料早已深入人心，根本禁不掉了。双方各退一步，约定在罐身的醒目位置标出健康警告。“快时代”却将计就计，把健康风险和警告本身变成了这款饮料独一无二的卖点。监管机构的权力日渐削弱，加上企业的影响力和公众对产品的偏爱，后续监管措施一再搁浅。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHyunLeePetware",
+    "field": "strTitle",
+    "en": "Hyun Lee Petware",
+    "zh": "Hyun Lee Petware 宠物公司"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHyunLeePetware",
+    "field": "strDesc",
+    "en": "Hyun Lee Petware Inc. is an applied genetics company which specialises in the synthesis and artificial cultivation of animals. Petware’s designs are considered state of the art and their products are highly sought after. In spite of high demand, Petware makes bespoke animals, which has led to many imitators.\n <b>Product:</b> Artificial animals & pets\n <b>Origin:</b> Kapyong Station\n <b>Key people:</b> Alice Ding (CEO), Park Hyun Lee (CDO, majority shareholder)\n <b>Ticker Symbol:</b> HPET",
+    "zh": "Hyun Lee Petware 是一家应用遗传学公司，专门从事动物合成与人工培育。它的设计被公认为业界顶尖，产品也炙手可热。尽管需求旺盛，这家公司仍然只按客户要求定制动物，给众多仿效者留下了市场。\n <b>产品</b>　人造动物和宠物\n <b>发源地</b>　加平空间站\n <b>主要人物</b>　艾丽斯·丁（首席执行官）、Park Hyun Lee（CDO、控股股东）\n <b>股票代码</b>　HPET"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHyunLeePetwareHistory",
+    "field": "strTitle",
+    "en": "Hyun Lee Petware History",
+    "zh": "Hyun Lee Petware 的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHyunLeePetwareHistory",
+    "field": "strDesc",
+    "en": "Park Hyun Lee first gained public notoriety as a professor of genetics at the Korean School for Biotechnology, when his views and unsanctioned experiments on animals and gene splicing were made public. Shortly thereafter his experiments were terminated and his doctorate was revoked. Notably, and perhaps ironically, his residence was vandalised with goat’s blood. Choosing to emigrate off world, Hyun Lee continued his work privately in the relaxed legal environment of Kapyong Station. Future CEO Alice Ding, then a financial analyst, overheard about Hyun Lee in station rumours. She approached him and offered him six months of work for free, and made a personal commitment to reverse his image. Hyun Lee was disinterested but afraid of running afoul of yet more controversy, and so accepted her offer. Six months later, proceeds from Hyun Lee Petware’s IPO on the ISSX rose to $5 billion.",
+    "zh": "Park Hyun Lee 在韩国生物技术学院担任遗传学教授时，有关动物和基因拼接的主张以及未经批准的实验遭到曝光，他也就此声名狼藉。没过多久，实验被叫停，博士学位也被撤销。颇有讽刺意味的是，还有人往他家泼了山羊血。他决定移居地外，在法规宽松的加平空间站私下继续研究。日后出任公司首席执行官的艾丽斯·丁当时还是一名金融分析师。她从站里的闲言碎语中听说了这位教授的事，便主动登门，提出免费替他工作半年，并亲口承诺要扭转他的公众形象。教授对此兴趣不大，但也怕再惹上什么争议，就答应了她。半年后，Hyun Lee Petware 在 ISSX 首次公开募股，募资额高达五十亿美元（$5 billion）。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHyunLeePetwareCatalogue",
+    "field": "strTitle",
+    "en": "Hyun Lee Petware Catalogue",
+    "zh": "Hyun Lee Petware 产品目录"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIHyunLeePetwareCatalogue",
+    "field": "strDesc",
+    "en": "This list is representative but not exhaustive: <b>Canines:</b>\nClassic Golden Retriever: micro-G capable, no-shed\nStaffie: placid\nWelsh Corgi: intelligent, micro-G capable\nPitbull: loyal, for home defense\nData Dog: Fits all your data in one dog!\nFighting Fox: The only scarf that protects you from cold AND would-be muggers.\n\n<b>Felines:</b>\nClassic tabby: intelligent\nBurmese\nCalico: micro-G capable\n\nCollapsible: Folds up in a handbag for carrying convenience.<b>Equines:</b>\nPalomino racing horse\nShire draft horse, extra strong\n\n<b>Snakes:</b>\nClassic python\nBoa constrictor\nBlack snake: extra poisonous, for home defense\n\n<b>Other:</b>\nRhinoctopus: We were crazy enough to create it, you're crazy enough to buy it.\nEco Fish: Fire the pool boy. The Eco Fish eats your filth to live!",
+    "zh": "以下仅列举部分代表性产品。<b>犬科</b>\n经典金毛寻回犬　适应微重力，不掉毛\n斯塔福郡斗牛梗　性情温顺\n威尔士柯基犬　聪明，适应微重力\n比特犬　忠诚，适合看家护院\n数据犬　你的全部数据，一条狗就装得下！\n斗狐　世上唯一一条既能御寒，又能防劫匪的围巾。\n\n<b>猫科</b>\n经典虎斑猫　聪明\n缅甸猫\n三花猫　适应微重力\n\n折叠猫　折好就能装进手提包，携带方便。　<b>马科</b>\n帕洛米诺赛马\n夏尔挽马　力气格外大\n\n<b>蛇类</b>\n经典蟒蛇\n红尾蚺\n黑蛇　毒性极强，适合看家护院\n\n<b>其他</b>\n犀牛章鱼　我们疯到敢造，你也疯到敢买。\n生态鱼　让泳池清洁工走人吧。生态鱼就靠吃你留下的脏东西过活！"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIMorettiCoffee",
+    "field": "strTitle",
+    "en": "Moretti Coffee",
+    "zh": "莫雷蒂咖啡"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIMorettiCoffee",
+    "field": "strDesc",
+    "en": "The Moretti brand was established in 2023. Moretti Coffee today is a rebranding of Pan Euspresso, which was a rebranding of the original Moretti Coffee. The brand was subject to prevailing opinion on the cohesion of the European Union. It was rebranded first to appeal to a reaffirmed, reunited Europe, then changed back during Europe's decline, in the hope that the Moretti name still sold coffee. To the surprise of investors, it did.\n\n<b>Product:</b> Coffee\n<b>Manufacturer:</b> Moretti Coffee Company\n<b>Country of origin:</b> societas Europaea\n<b>Ticker symbol:</b> MORC\n\n<b>Slogans:</b>\nRich, dark, the way you like it.\nHave more. Have Moretti.\nWhen you can choose, you choose Moretti.\nSpecial brew, just for you.\nOur blend. Your brew.",
+    "zh": "莫雷蒂品牌创立于 2023 年。如今的莫雷蒂咖啡，由“泛欧浓缩咖啡”（Pan Euspresso）改名而来。再往前追，泛欧浓缩咖啡也曾叫莫雷蒂咖啡。欧盟究竟有多团结，舆论的风向左右着这个品牌的名字。起初改名，是为了迎合重拾信心、再度团结的欧洲。后来欧洲走向衰落，公司又把名字改了回去，盼着“莫雷蒂”这块老招牌还能卖得动咖啡。出乎投资者意料，还真能。\n\n<b>产品</b>　咖啡\n<b>制造商</b>　莫雷蒂咖啡公司\n<b>原产地</b>　欧洲股份公司（Societas Europaea）\n<b>股票代码</b>　MORC\n\n<b>广告语</b>\n浓郁，深醇，正合你意。\n想再来一杯？来杯莫雷蒂。\n有得选，就选莫雷蒂。\n特别冲调，只为你。\n我们拼配，你来冲泡。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIMorettiCoffeeHistory",
+    "field": "strTitle",
+    "en": "Moretti Coffee Marketing",
+    "zh": "莫雷蒂咖啡的营销"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIMorettiCoffeeHistory",
+    "field": "strDesc",
+    "en": "Moretti is a personification used as the brand's mascot. In the twenties he spread across social media by streaming regular 'fireside chats' set in a snowed-in chalet. Moretti shuffled around the chalet as he made coffee, told stories, and played checkers against viewers. Today Moretti Coffee Company sells hologram sims of Moretti designed to keep coffee drinkers company, or regale audiences with dynamically generated stories of the old country.\n\nThe coffee is a Robusta blend targeted at high-income consumers. Moretti Coffee is partnered with upmarket cafe culture and supplies large scale corporate demands.",
+    "zh": "莫雷蒂先生是品牌的拟人化吉祥物。二十年代，他在一座被大雪围困的山间木屋里定期直播“炉边谈话”，在社交媒体上走红。他拖着步子在木屋里来回走动，边煮咖啡边讲故事，还会跟观众下西洋跳棋。如今，莫雷蒂咖啡公司出售莫雷蒂先生的全息模拟像，既能陪你喝咖啡，也能现场编出一个个老家故事，逗得听众兴致盎然。\n\n这款咖啡以罗布斯塔豆拼配而成，面向高收入消费者。莫雷蒂咖啡与高档咖啡馆文化紧密相连，也承接企业的大宗订单。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegister",
+    "field": "strTitle",
+    "en": "Ogiso's Register",
+    "zh": "奥吉索船籍登记处"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegister",
+    "field": "strDesc",
+    "en": "Ogiso's Register is an insurance marketplace, the largest insurance service for space travel-related ventures in the System. Members of Ogiso's provide capital to underwrite the insurance policies, and come together in syndicates to spread risk. Ogiso's Brokers facilitate the risk transfer between syndicates and policyholders. Ogiso's also assesses the maintenance and worthiness of vessels and stations and publishes these assessments in a titular Register of Ships. Discrete, unincorporated members of the marketplace are known and referred to in media as Agencies. Ogiso's Register is reputed both for honouring its contracts and recovering the debts it is owed.\n\n<b>Industry:</b> Insurance\n<b>Country of origin:</b> Nigeria\n<b>Key people:</b> Adaku Temile (CEO)\n<b>Headquarters:</b> Lombardy, Suzhou Orbital\n<b>Ticker symbol:</b> OGIS\n\n<b>Slogans:</b>\n\nPrimum inter pares ('First among peers')\n\nLong arms and deep pockets",
+    "zh": "奥吉索船籍登记处是一个保险交易市场，也是太阳系最大的航天业务保险服务机构。登记处的会员出资承保，并组成承保团分散风险。奥吉索经纪人则协助投保人将风险转移给承保团。登记处还评估飞船和空间站的保养情况及适航性，并将结果刊载于《船舶登记册》。登记处正是由此得名。市场中独立经营、未注册为法人的会员，在业内和媒体上通称“承保机构”。奥吉索船籍登记处以信守合约著称，追讨欠款的本事也同样出名。\n\n<b>行业</b>　保险\n<b>发源国</b>　尼日利亚\n<b>主要人物</b>　阿达库·特米莱（首席执行官）\n<b>总部</b>　苏州宫，伦巴第区\n<b>股票代码</b>　OGIS\n\n<b>广告语</b>\n\nPrimum inter pares（同侪之首）\n\n手伸得远，口袋够深"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegisterHistory",
+    "field": "strTitle",
+    "en": "Ogiso's Register History",
+    "zh": "奥吉索船籍登记处的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegisterHistory",
+    "field": "strDesc",
+    "en": "The construction of the African space elevator at the planned city of Ogiso made it a natural hub for space-bound travellers, shipping, construction, and insurance companies. Though the first voyages were underwritten by national banks, or directly by private interests, a group of Nigerian brokers sought to emulate the success of older financial institutions by establishing the Register of Ships. While other insurance companies would follow, Ogiso's Register became the first off world focused insurance marketplace. Today nearly one half of all off world insurance premiums are accounted through Ogiso's Register.\n\nOgiso's Register faced a setback when the incomplete aerostat Algiers vanished without a trace inside Venus' atmosphere. Ogiso's was forced to launch a suit against six hundred Agencies who refused to pay out the cover, as they demanded a public investigation. A spokesperson for the defendants claimed that the cause of the loss was most likely piracy or sabotage for which the aerostat was not insured, as the contract was created before the Venusian atmosphere's susceptibility to piracy became a known quantity. The legal battle, and the search for evidence of Algiers' fate, is ongoing.",
+    "zh": "非洲太空电梯选址在规划新城奥吉索。电梯一建，这里自然就成了太空旅客的集散地，航运、建筑和保险公司也纷纷聚集于此。最初几趟航程由各国银行承保，或由私人投资者直接担保。后来，一批尼日利亚经纪人希望效仿老牌金融机构的成功经验，创办了船籍登记处。尽管日后其他保险公司也相继跟进，奥吉索船籍登记处却是第一家专做地外业务的保险交易市场。如今，地外保险的全部保费中，近一半经由奥吉索船籍登记处结算。\n\n尚未完工的阿尔及尔浮空城在金星大气层中消失得无影无踪，奥吉索船籍登记处也因此遭受重挫。六百家承保机构拒绝赔付，要求公开调查，登记处只得将它们告上法庭。被告方发言人称，浮空城失踪最可能是海盗劫掠或人为破坏所致。这两项风险都不在承保范围内，因为签合同时，谁也没料到金星大气层内的海盗会如此猖獗。时至今日，这场官司仍在继续，有关阿尔及尔浮空城下落的证据也仍在搜寻之中。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegisterInsurance",
+    "field": "strTitle",
+    "en": "Ogiso's Register Insurance",
+    "zh": "奥吉索船籍登记处的保险业务"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegisterInsurance",
+    "field": "strDesc",
+    "en": "Ogiso's Register offers a wide range of MAT insurance policies beyond the scope of this article. The list below is not comprehensive.\n\n<b>Total Loss Only</b>\nA form of insurance which only pays damages when the insured cargo or vessel is totally destroyed. TLO policies are considerably cheaper than other policies given the rarity of a) the event occurring b) the claimants surviving and c) proving the loss. Ogiso's contracts typically include, as part of its TLO Policy, Constructive Total Loss, when the vessel survives but repair costs are estimated to be greater than the vessel's value.\nDespite this, going without TLO can lead to millions, billions, in some case trillions' worth of loss. For this reason it is a very common policy off world.\n\n<b>Cargo</b>\nCargo coverage pays damages commensurate to the value of the cargo. More comprehensive cover includes situations such as damages caused during loading and unloading.\n\n<b>Hull</b>\nHull coverage pays for damages to the hull in the event of allision (damage from an interplanetary body, micrometeroids, or debris) or running down (damage from contact with another ship).\n\n<b>Voyage</b>\nVoyage policies last from the point of departure to the destination, the most common policy to apply to cargo.\n\n<b>Time</b>\nA time-based policy lasts for a particular period. A standard maritime contract lasts for one year. Policies covering time and voyage are 'mixed'.\n\n<b>Valued or Unvalued/Open</b>\nIn a valued policy, the value of the consignment is assessed and reimbursement is defined. In an unvalued or 'open' policy, reimbursement is only performed after any losses have been inspected and valued.\n\n<b>Port Risk</b>\nPork risk policies insure the safety of the vessel while it is stationed in port. Some ports, such as Athabasca in the Belt, the Register categorically will not cover due to the high rate of losses, accidental and otherwise.\n\n<b>Strikes, Riots, and Civil Commotion</b>\nMost policies do not cover SR&CC, so these riders must be negotiated separately.\n\n<b>War Risk</b>\nCovers damage due to acts of war, including invasion, insurrection, rebellion and hijacking.",
+    "zh": "奥吉索船籍登记处提供种类繁多的海运、航空与运输保险（MAT），本文篇幅有限，以下仅介绍其中一部分。\n\n<b>仅保全损险</b>\n只有投保的货物或飞船全部毁损，这种保险才会赔付。仅保全损险（TLO）的保费远低于其他险种，因为全损事故本就罕见，索赔人能活下来的更少，能拿出全损证明的就更少了。奥吉索的 TLO 合同通常也涵盖推定全损，即飞船虽未全毁，但预计维修费用已经超过船本身的价值。\n即便如此，不投保 TLO 仍可能带来数百万、数十亿甚至数万亿的损失。因此，这类保单在地外极为普遍。\n\n<b>货物险</b>\n货物险按货物价值赔付损失。保障更全面的保单还涵盖装卸过程中造成的损坏等情形。\n\n<b>船体险</b>\n船体险赔付触碰事故（撞上行星际天体、微流星体或碎片）或船舶碰撞事故（与另一艘船接触）造成的船体损失。\n\n<b>航程险</b>\n航程险从出发地一直保到目的地，是货物最常投保的险种。\n\n<b>定期险</b>\n定期险在约定期限内有效。标准海事保险合同的期限为一年。同时约定期限和航程的保单称为混合保单。\n\n<b>定值险与不定值险（开放式保单）</b>\n定值保单会预先评估托运货物的价值，约定赔偿金额。不定值保单又称“开放式”保单，须在损失发生后查勘估价，方可赔付。\n\n<b>港内险</b>\n港内险承保船舶停靠在港期间的风险。有些港口，如小行星带的阿萨巴斯卡港，无论意外还是人为造成的损失都太过频繁，登记处一概拒保。\n\n<b>罢工、暴乱及民众骚乱险</b>\n多数保单不涵盖罢工、暴乱及民众骚乱（SR&CC），投保这些附加险须另行协商。\n\n<b>战争险</b>\n承保战争行为造成的损失，包括入侵、起义、叛乱及劫持。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegisterShipRatings",
+    "field": "strTitle",
+    "en": "Ogiso's Register Ship Ratings",
+    "zh": "奥吉索船籍登记处的飞船评级"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOgisosRegisterShipRatings",
+    "field": "strDesc",
+    "en": "Ships are assessed first based on two maintenance criteria: the quality and maintenance of the hull, or the Vessel rating, and the quality and maintenance of the systems, or the Materials Rating. First Class maintenance receives an 'A' rating, which proceeds A-B-C-D-E, where 'E' is worst. The middle number indicates specialized spaces, usually pressurized, while the last letter assesses handling and agility, proceeding A-B-C-D-E in the same manner as maintenance.",
+    "zh": "飞船评级首先看两项保养指标。船体的质量和保养状况决定船体评级，船载系统的质量和保养状况决定设备评级。等级由高至低依次为 A-B-C-D-E，保养一流的评为 A 级，最差的评为 E 级。中间的数字表示专用舱室的情况，这类舱室通常经过加压。末尾的字母表示操控性和灵活性，同样按 A-B-C-D-E 从高到低排列。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOssifexPen",
+    "field": "strTitle",
+    "en": "Ossifex Pen",
+    "zh": "Ossifex 注射笔"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOssifexPen",
+    "field": "strDesc",
+    "en": "Ossifex is a brand name combination drug composed of antiresorptive agents. It is commonly used to promote bone homeostasis during long spaceflights. It can also be used as a treatment for mild bone loss. Ossifex is a typically a preventative medicine and is considered a key part of the medical regimen for space workers and long haulers. The standard delivery method is by subcutaneous injector pen.\n\n<b>Product:</b> Medicine (aerospace)\n<b>Manufacturer:</b> Van Buren Pharmaceuticals\n<b>Origin:</b> Hangzhou Orbital\n\n<b>Slogans:</b>\nWe've got your back\nFor stronger, healthier bones\nOsteoclasts are things of the past!",
+    "zh": "Ossifex 是一种复方药物的商品名。这种药由多种骨吸收抑制剂组成，常用于维持长途太空飞行期间的骨代谢平衡，也可用于治疗轻度骨量流失。Ossifex 通常用于预防，是太空作业人员和长途货运船员日常医疗方案的重要组成部分。标准给药方式是使用皮下注射笔。\n\n<b>产品</b>　航天药品\n<b>制造商</b>　范布伦制药\n<b>发源地</b>　杭州宫\n\n<b>广告语</b>\n你的脊梁，我们来撑。\n让骨骼更强健。\n破骨细胞，从此作古！"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOssifexPenHistory",
+    "field": "strTitle",
+    "en": "Ossifex Pen History",
+    "zh": "Ossifex 注射笔的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOssifexPenHistory",
+    "field": "strDesc",
+    "en": "Van Buren Pharmaceuticals and marketing agency Lyon Global are infamous for the controversial 'Control Group' campaign. Ten paid volunteers were put in a microgravity environment for six months, where five of the group were regularly administered Ossifex, while the others received a 'well-known brand competitor'. Livelogs were uploaded by the participants at regular intervals.\n\nAfter two months, the campaign was suspended indefinitely as freak bone growths inflicted four out of the five participants in the control group. A subsequent lawsuit by the five members of the control group was settled out of court. In the meantime, despite popular opinion condemning Van Buren Pharmaceuticals and disparaging the campaign, Ossifex' sales soared.",
+    "zh": "范布伦制药与营销机构里昂环球因一场名为“对照组”的争议宣传活动而声名狼藉。十名有偿志愿者按计划要在微重力环境中生活半年，其中五人定期使用 Ossifex，另一半则使用“某知名竞争品牌”的产品。参与者定期上传自己的生活实录。\n\n两个月后，对照组的五名参与者中有四人出现骨骼异常增生，活动被无限期叫停。随后，对照组五人提起诉讼，双方最终庭外和解。与此同时，尽管舆论纷纷谴责范布伦制药，嘲讽这场宣传活动，Ossifex 的销量却一路飙升。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNG",
+    "field": "strTitle",
+    "en": "OWNG Overview",
+    "zh": "OWNG 概况"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNG",
+    "field": "strDesc",
+    "en": "The Off World News Group (OWNG) is a wireless network news service owned by Olympus Networks, a division of Harper Xiang. It was created by media couple Buddy Harper and Xiaomei Xiang to be the first off world based news service, and to oppose local affiliates owned by and reporting to Earth based elite media. OWNG is the default news service for over one hundred million devices connected with Inner System wireless networks.\n\n<b>Industry:</b> News media\n<b>Origin:</b> Mars\n<b>Parent Company:</b> Olympus Networks\n<b>Ticker symbol:</b> OWNG\n\n<b>Slogans:</b>\nTrusted and Verified\nThe New Home of The News",
+    "zh": "地外新闻集团（OWNG）是一家通过无线网络提供新闻服务的机构，归哈珀·向集团旗下的奥林匹斯网络公司所有。传媒界夫妇巴迪·哈珀和向小梅创办了这家首个立足地外的新闻机构，想与那些隶属地球精英媒体、向地球总部汇报的地方分支机构抗衡。在内太阳系的无线网络上，超过一亿台设备默认使用 OWNG 的新闻服务。\n\n<b>行业</b>　新闻传媒\n<b>发源地</b>　火星\n<b>母公司</b>　奥林匹斯网络\n<b>股票代码</b>　OWNG\n\n<b>广告语</b>\n值得信赖，经得起核实。\n新闻的新家。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGHistory",
+    "field": "strTitle",
+    "en": "OWNG History",
+    "zh": "OWNG 的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGHistory",
+    "field": "strDesc",
+    "en": "The Off World News Group launched with Olympus Networks' first rollout of unified wireless network coverage to Tharsis Landing in 2035. The launch was preceded by both the merger of Harper Communications with Shanghai News Limited to create Harper Xiang, and the celebrity wedding of the media moguls in charge. OWNG began with its flagship 24-hour news service 'Channel One', and has since begun Channel Two and Channel Three for entertainment and live sports respectively.",
+    "zh": "2035 年，奥林匹斯网络首次将统一无线网络铺到塔寺津，地外新闻集团也随之开播。此前，哈珀通信与上海新闻有限公司合并，成立了哈珀·向集团。分别执掌两家公司的传媒大亨也举办了一场万众瞩目的婚礼。OWNG 以全天 24 小时播报新闻的旗舰频道“第一频道”起家，后来又开设了主打娱乐的第二频道和直播体育赛事的第三频道。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGControversy",
+    "field": "strTitle",
+    "en": "OWNG Controversy",
+    "zh": "围绕 OWNG 的争议"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGControversy",
+    "field": "strDesc",
+    "en": "OWNG news is given priority transmission status on all Harper Xiang owned networks such as the Aphrodite-series fixed service satellites. Other sources are frequently deprioritized or even halted completely, such as the live coverage of the Meridian riots by rival news service The New Times in favour of Channel One's interview with Maurice Kapur.\n\nHarper Xiang does not respond to content throttling complaints.",
+    "zh": "在包括阿佛洛狄忒系列固定通信卫星在内的所有哈珀·向集团网络上，OWNG 的新闻都享有优先传输权。其他消息来源的优先级常被调低，甚至会遭到彻底切断。竞争对手《新时报》对梅里迪安暴乱的现场直播，就曾被中断，好给第一频道的莫里斯·卡普尔专访让路。\n\n对于限制内容传输的投诉，哈珀·向集团从不回应。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGAnalucia",
+    "field": "strTitle",
+    "en": "OWNG Analucia",
+    "zh": "OWNG 与安娜露西亚事件"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGAnalucia",
+    "field": "strDesc",
+    "en": "After a short bombardment, the mining bubble Analucia in the Chasma Boreale on Mars was terminated and its colonists forcibly exiled by Jiangsu Energy Group, an extraction company with a prior claim to the territory. The exiles were refused access to transport or sufficient cold weather gear, and were left with no choice but to march the thirty-eight kilometres to a nearby research outpost. Despite being intercepted en route, only three of the fifty colonists survived the ordeal.\n\nThe coverage of Analucia by Warren Kilbride caused the JEG to lobby for his removal. Shortly thereafter, Kilbride stepped away from OWNG, and his slot was filled by Kate Tian.",
+    "zh": "江苏能源集团是一家采掘企业，早已对火星北极峡谷的一片土地提出权利主张。经过一轮短暂的炮击，这家公司摧毁了当地的安娜露西亚采矿穹顶，并强行驱逐了殖民者。被逐的人既不准使用交通工具，也领不到足够的御寒装备，只能徒步走三十八公里，前往附近的一座科研哨站。尽管途中有人拦下了他们，五十名殖民者中也仅有三人活了下来。\n\n沃伦·基尔布赖德报道了安娜露西亚事件，江苏能源集团（JEG）随即四处游说，要求撤换他。不久之后，基尔布赖德离开了 OWNG，原来的节目时段由凯特·田接手。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGChannelOneBroadcastSchedule",
+    "field": "strTitle",
+    "en": "OWNG Analucia",
+    "zh": "OWNG 第一频道节目表"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIOWNGChannelOneBroadcastSchedule",
+    "field": "strDesc",
+    "en": "Times are in MTC (Coordinated Mars Time).\n\n06:00 - Mars Sunup: Dawn service for Mars. Prayer services on demand.\n06:05 - Red Dawn with Anne Marie Yee: Current affairs breakfast programming\n07:00 - Off World Sports: The (off) world in sports. Highlights, team dramas, profiles on athletes. Hosted by Sri 'Boxer' Fritriani\n08:00 - Morning News Update: Channel One's premiere news package featuring Trever Bank and Weihan Wing\n08:25 - News in brief: Today's headlines, condensed\n08:30 - Newsroom: The long tail of news, focused on analysis and discussion. Trever and Weihan are joined by celebrity reporters\n10:00 - Finance with Fairuz Abdullah: The (off) world in finance\n11:00 - Spotlight: A dedicated profile / interview slot\n12:00 - Shift change: The lighter sides of the news discussed by a comedian panel\n13:00 - The Orozco Report: Callum Fost interviews victims on location after natural disasters, acts of God, etc\n14:00 - Above the Belt: News from the Belt and beyond. Hosted by Mair Ni Laugharne\n15:00 - This Actually Happened: Viral or candid content curated from OWNG user submissions\n16:00 - The Worlds Around Us: Natgeo style tech and environmental programming aimed at younger demographics\n18:00 - Earth Sundown: Dusk service for Earth. Prayer services on demand\n18:05 - Evening News Update: Channel One's premiere news package featuring Trever Bank and Weihan Wing\n18:30 - Newsroom: Comparatively relaxed analysis and discussion. Trever and Weihan are joined by celebrity reporters\n19:30 - Off World Sports: The evening sports update\n20:00 - Wilcox: Political anchor Pierce Wilcox's slot hosting the newsroom\n21:00 - Redline: Hard-hitting investigative reporting\n22:00 - Late News: Final general news program of the Mars sol\n23:00 - The Shipping News: Industry-focused space travel news\n00:00 - Kate Tian's War: Guerilla reporting from the System's conflict zones\n01:00 - Newsroom: First newsroom of the sol\n02:00 - Regional affiliate slot: Local language services. Important off world.\n03:00 - Regional affiliate slot: Local language services. Important off world.\n04:00 - Newsroom: Tends toward off world news given sleeping Mars viewers\n05:00 - Off The Grid with Alain Kasongo: Alain unleashes his acerbic personality upon his guests",
+    "zh": "以下均为火星协调时（MTC）。\n\n06:00 - 《火星日出》　火星晨祷，可按需点播祷告仪式。\n06:05 - 《红色黎明》　安妮·玛丽·易主持的早餐时事节目。\n07:00 - 《地外体育》　放眼地外体坛，回顾精彩瞬间，追踪球队风波，走近运动健儿。由绰号“拳手”的斯里·菲特里亚尼主持。\n08:00 - 《早间新闻快报》　第一频道的旗舰新闻节目，由特雷弗·班克和魏翰·温主持。\n08:25 - 《新闻简报》　浓缩今日头条。\n08:30 - 《新闻编辑室》　追踪新闻余波，着重分析和讨论。特雷弗和魏翰邀请明星记者共话时事。\n10:00 - 《费鲁兹·阿卜杜拉谈财经》　放眼地外财经。\n11:00 - 《聚光灯》　人物特写与专访时段。\n12:00 - 《交接班》　喜剧演员围坐一堂，聊聊新闻中轻松的一面。\n13:00 - 《奥罗斯科报道》　卡勒姆·福斯特奔赴现场，采访天灾等不可抗力事件的受害者。\n14:00 - 《带外纵览》　小行星带及更远地区的新闻，由梅尔·尼·劳恩主持。\n15:00 - 《真有这回事》　从 OWNG 用户投稿中精选的热门视频与抓拍片段。\n16:00 - 《身边的世界》　面向年轻观众的科技与环境节目，风格近似《国家地理》。\n18:00 - 《地球日落》　地球晚祷，可按需点播祷告仪式。\n18:05 - 《晚间新闻快报》　第一频道的旗舰新闻节目，由特雷弗·班克和魏翰·温主持。\n18:30 - 《新闻编辑室》　气氛较轻松的新闻分析与讨论，特雷弗和魏翰邀请明星记者做客。\n19:30 - 《地外体育》　晚间体坛快报。\n20:00 - 《威尔科克斯》　政治新闻主播皮尔斯·威尔科克斯坐镇新闻编辑室。\n21:00 - 《红线》　直击要害的调查报道。\n22:00 - 《深夜新闻》　每个火星日的最后一档综合新闻。\n23:00 - 《航运新闻》　面向业内人士的太空航运资讯。\n00:00 - 《凯特·田的战争》　深入太阳系各处冲突地带的游击式报道。\n01:00 - 《新闻编辑室》　新一个火星日的首期节目。\n02:00 - 地方分台时段　提供本地语言服务，在地外尤其重要。\n03:00 - 地方分台时段　提供本地语言服务，在地外尤其重要。\n04:00 - 《新闻编辑室》　火星观众多半还在睡觉，因此偏重其他星球的新闻。\n05:00 - 《离线时间》　阿兰·卡松戈面对嘉宾，尽显尖酸刻薄的本色。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPASS",
+    "field": "strTitle",
+    "en": "Pacific Airlines Space Service",
+    "zh": "太平洋航空太空客运"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPASS",
+    "field": "strDesc",
+    "en": "Pacific Airlines Space Service (PASS) is an interplanetary shuttle service which operates in the Mars/Venus, Mars/Belt, and Luna/Mars transfers. It is the unofficial flag carrier of the Inner System, while its parent company Pacific Airlines is the flag carrier of the Old Philippines.\n\n<b>Service:</b> Airline, interplanetary shuttle\n<b>Country of origin:</b> Old Philippines\n<b>Key people:</b> Althea Torres (CEO)\n<b>Parent Company:</b> Pacific Airlines\n<b>Ticker symbol:</b> IPAC\n\n<b>Slogans:</b>\nBegin brand new in the off world colonies... (on Earth, defunct)\nHome is one ticket away... (off world, defunct)\nFrom sea to sky, we fly",
+    "zh": "太平洋航空太空客运（PASS）经营行星际接驳业务，往返于火星与金星、火星与小行星带以及月球与火星之间。它被视为内太阳系非官方的旗舰航空公司，其母公司太平洋航空则是旧菲律宾的国家航空公司。\n\n<b>业务</b>　航空运输、行星际接驳\n<b>发源国</b>　旧菲律宾\n<b>主要人物</b>　阿尔西娅·托雷斯（首席执行官）\n<b>母公司</b>　太平洋航空\n<b>股票代码</b>　IPAC\n\n<b>广告语</b>\n来地外殖民地，开启全新人生……（曾用于地球，已停用）\n离家只差一张票……（曾用于地外，已停用）\n从大海到星空，我们带你飞。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPASSHistory",
+    "field": "strTitle",
+    "en": "PASS History",
+    "zh": "PASS 的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPASSHistory",
+    "field": "strDesc",
+    "en": "PASS was established by Pacific Airlines in 2021 to operate the Yunti space elevator. In partnership with Renske Hotel International it opened the Hotel Mare Imbrium on the surface of Luna in 2025. When the colonisation rush led to a historic demand for affordable interplanetary travel, PASS was well placed to service the Inner System, and soon offered a package service which took clients from Earth's major cities all the way to Mars' surface.\n\nThe loss of Earth to Kessler Syndrome has upset PASS's hold on the market. Without the steady business of the space elevator, the Earth-Luna-Mars corridor has effectively closed. PASS is in the midst of an aggressive pivot to Mars/Venus and Mars/Belt transfers, though it faces stiff competition from more established services in the region.",
+    "zh": "2021 年，太平洋航空成立了 PASS，负责运营“云梯”太空电梯。2025 年，PASS 与伦斯克国际酒店集团合作，在月球表面开设了雨海酒店。殖民热潮让平价行星际旅行的需求空前高涨。PASS 在内太阳系占尽先机，很快就推出了一站式服务，把旅客从地球各大城市一路送到火星地表。\n\n凯斯勒效应让地球变得遥不可及，也动摇了 PASS 的市场地位。失去太空电梯带来的稳定客源后，地球经月球至火星的航线实际上已经停运。PASS 正全力转向火星至金星、火星至小行星带的客运业务，但早已在当地站稳脚跟的同行让它面临激烈竞争。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPASSMarketing",
+    "field": "strTitle",
+    "en": "PASS Marketing",
+    "zh": "PASS 的营销"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPASSMarketing",
+    "field": "strDesc",
+    "en": "At the Xi Jinping Terminal at Mars, PASS maintain the largest advertising system in the known universe, an enormous screen called the Panascope. At five hundred metres tall by two kilometres wide, it is visible to the human eye from approaching vessels for several hours before the rest of the station, and as such is frequently used as a navigation marker. Besides broadcasting PASS advertising material, it is an advertising venue highly sought after by other corporations. Through rental revenue, the Panascope is expected to recoup its enormous construction costs early next century.",
+    "zh": "在火星的习近平航站楼，PASS 运营着已知宇宙中最大的广告系统，一块名叫“全景屏”的巨型显示屏。它高五百米，宽两公里。乘船靠近时，用肉眼就能看到它，再过好几个小时，空间站其余部分才会进入视野。因此，它常被用作导航地标。除了播送 PASS 自家的广告，这块屏幕也是其他公司争相求租的广告位。按目前的租金收入估算，全景屏有望在下世纪初收回巨额建造成本。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPeacockPictures",
+    "field": "strTitle",
+    "en": "Peacock Pictures",
+    "zh": "孔雀影业"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPeacockPictures",
+    "field": "strDesc",
+    "en": "Peacock Pictures Incorporated is a Xinhuan media studio, production company, and distributor. It is one of the biggest media companies in the System, and a hybrid producer of 'new' and 'old' media. It is most well-known for its feature films, and for its association with a group of directors, actors, and technical directors known as 右岸派, or 'Right Bankers'.\n\nType: Media producer, distributor\nAlternate names: Kongque Yingye Youxian Gongsi (孔雀影业有限公司)\n<b>Country of origin:</b> Xinhua, Mars\n<b>Headquarters:</b> Pavonis Mons\n<b>Key people:</b> Wei Cheng (president), Di Yaote (chief creative officer)\n<b>Ticker symbol:</b> PECK\n\n<b>Films and Taglines:</b>\n\nThose With Loaded Guns\n'Take the secret to the grave.'\n\nThe Disconnect\n'Those who know don't talk. And those that talk don't know.'\n\nTimelock\n'It was just a simple heist. Now it's anything but.'\n\nDiamonds in the Rough\n'He loved she who loved only money.'\n\nSouthern Highland\n'There's a long long way to fall.'",
+    "zh": "孔雀影业有限公司是新华的一家传媒公司，集摄影棚运营、影视制作与发行于一身。它是太阳系规模最大的传媒公司之一，兼做“新媒体”和“旧媒体”。公司以制作电影长片闻名，与一群被称为“右岸派”的导演、演员和技术指导合作密切，这段渊源也广为人知。\n\n类型　传媒制作与发行\n别名　Kongque Yingye Youxian Gongsi（孔雀影业有限公司）\n<b>原产地</b>　火星，新华\n<b>总部</b>　帕弗尼斯山\n<b>主要人物</b>　魏澄（总裁）、狄耀特（首席创意官）\n<b>股票代码</b>　PECK\n\n<b>影片及宣传语</b>\n\n《枪已上膛》\n“把秘密带进坟墓。”\n\n《失联》\n“知情的人闭口不言。开口的人一无所知。”\n\n《时间锁》\n“本来只想简单抢一票。现在可好，什么都简单不了。”\n\n《璞玉》\n“他爱上了她，而她只爱钱。”\n\n《南方高地》\n“从这里坠落，要很久，很久。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPeacockPicturesHistory",
+    "field": "strTitle",
+    "en": "Peacock Pictures History",
+    "zh": "孔雀影业的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPeacockPicturesHistory",
+    "field": "strDesc",
+    "en": "Peacock Pictures was founded by Xinhua Arts Council to attract filmmakers in Pavonis Mons with the promise of funding assistance and creative freedom. For years the project was deemed a failure by Xinhua representatives, and president Wei Cheng was threatened with removal fourteen times while resisting the influence of her government. In press statements she referred to this period as 'riding the tiger'.\n\nThe project's success was gradual rather than overnight. Its growth continued long after becoming profitable. Helping the climb was its growing stable of creative producers, the Right Bank, including directors like Di Yaote and Zhou Feifei, and the acting power couple Benedict Lam and Dalisay. The breakout success of plains thriller Those With Loaded Guns is regarded as Peacock Pictures' watershed moment, and the codification if not the origin of the 'plains' genre.",
+    "zh": "新华艺术委员会创办了孔雀影业，承诺提供资金支持和创作自由，以此吸引帕弗尼斯山的电影人。一连多年，新华的代表都认定这个项目失败了。总裁魏澄为抵制政府干预，先后十四次受到免职威胁。她在新闻发布会上形容那段日子是“骑虎难下”。\n\n孔雀影业的成功来之不易。即使在开始盈利很久以后，它仍在不断壮大。推动公司崛起的，是不断吸纳新人的“右岸派”创作班底，其中有狄耀特、周菲菲等导演，也有本尼迪克特·林和达莉赛这对影坛伉俪。平原惊悚片《枪已上膛》一举成名，成为孔雀影业公认的转折点。即便“平原片”并非由此开创，这一类型的章法也就此定了下来。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPeacockPicturesMarketing",
+    "field": "strTitle",
+    "en": "Peacock Pictures Marketing",
+    "zh": "孔雀影业的营销"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIPeacockPicturesMarketing",
+    "field": "strDesc",
+    "en": "The creative freedom of Peacock allowed it license and a budget to do as it pleased, in spite of voices in the Arts Council demanding historical dramas and 'classic science fiction' to compete with the output of the Western studios. Wei Cheng wanted to establish a visual language and a foundation myth for new generations living on Mars. She forced the internal ideological battle into the public eye, where it struck a chord with Martian colonists.\n\nThe lives of the creatives are subject to constant tabloid scrutiny, paparazzi, and social media debate. This is encouraged by Peacock, who curate fandoms, inviting audiences into the production process and behind the scenes. The effect is that celebrities seem like close friends of their fans, and in some cases, they are.",
+    "zh": "艺术委员会内部一直有人主张拍历史剧和“经典科幻片”，好跟西方制片厂打擂台。孔雀影业靠着当初争取到的创作自由，既有权拍自己想拍的东西，也有钱拍。魏澄想为在火星长大的新一代创造一套自己的视觉语言，讲一个属于他们的创世神话。她硬是把这场内部理念之争摆到了公众面前，引起了火星殖民者的共鸣。\n\n主创人员的私生活时刻受到小报和狗仔队的追逐，社交媒体上也总有人为此争论不休。孔雀影业乐见其成，主动经营影迷社群，邀请观众参与制作、一窥幕后。于是，明星仿佛成了影迷身边的密友。有时候，还真成了。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRenbao",
+    "field": "strTitle",
+    "en": "Renbao Smart Technologies",
+    "zh": "仁宝智能科技公司"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRenbao",
+    "field": "strDesc",
+    "en": "Renbao Smart Technologies Inc. (RST) is an unbordered technology company headquartered in Shenzhen and Suzhou Orbital, with operations in over two hundred countries, off world colonies, and corporate territories. RST's design philosophy is led by the principles of neuromorphology, interconnectivity, and user symbiosis. Its hardware products include the Portal smartphone, the 机 ('Engine' or 'G series') laptop, the 牖 ('Lattice') tablet, and their associated augmented reality peripherals. RST is the leading subsidiary of the Renbao conglomerate.\n\n<b>Industry:</b> Consumer electronics\n<b>Country of origin:</b> Old China\n<b>Key people:</b> Xu Xiang (CEO), Cheng Xiaoli (CFO), Lai Ying Ho (CDO)\n<b>Parent Company:</b> Renbao\n<b>Ticker symbol:</b> REST\n\n<b>Slogans:</b>\nRST. The future's key.",
+    "zh": "仁宝智能科技公司（RST）是一家跨国界科技企业，总部设在深圳和苏州宫，业务遍及两百多个国家、地外殖民地和企业领地。RST 的设计理念遵循三项原则，分别是神经形态学、互联互通和用户共生。其硬件产品包括“传送门”智能手机、“机”（Engine，又称 G 系列）笔记本电脑、“牖”（Lattice）平板电脑，以及配套的增强现实外设。RST 是仁宝集团旗下最重要的子公司。\n\n<b>行业</b>　消费电子\n<b>原产地</b>　旧中国\n<b>主要人物</b>　徐翔（首席执行官）、程晓莉（首席财务官）、何丽英（CDO）\n<b>母公司</b>　仁宝\n<b>股票代码</b>　REST\n\n<b>广告语</b>\nRST，开启未来的钥匙。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRenbaoHistory",
+    "field": "strTitle",
+    "en": "Renbao History",
+    "zh": "仁宝的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIRenbaoHistory",
+    "field": "strDesc",
+    "en": "RST was founded in 2027 by Renbao Semiconductor Fabrication at the tail of the 20s fab boom. Its goal was to explore alternative computing architecture in the face of the rising costs of lithographic processes. While designing tests for a system in development, Lai Ying Ho, then a Junior Engineer, developed the predictive-priority-interface as a tool to assist her own work, populating it with surveillance data taken of herself. Her tool was soon in use by her coworkers. Anecdotal accounts have an unknown manager misunderstanding the interface's origin and threatening to fire the entire floor for corporate espionage. When the directors realised the interface could become a mainstream success, they integrated it into their next-generation flagship devices. RST's first major release, the 公式 ('Formula') smartphone, leapfrogged competition, setting industry standards of usability and performance.\n\nRST soon expanded into disparate software and hardware fields such as artificial intelligence, cloud computing, high velocity data, cryptography, cybernetics, and wearable technologies. In 2050 Renbao Semiconductor Fabrication restructured itself to refocus the company's mission, renaming itself 'Renbao' and giving RST the remit to pursue its focus on the consumer electronics environment. Renbao was one of the major investors in the construction of Suzhou Orbital, and today monopolises 6% of its interior surface area.",
+    "zh": "2027 年，20 年代的晶圆厂建设热潮接近尾声，仁宝半导体制造公司成立了 RST。光刻工艺成本节节攀升，公司希望探索其他计算架构。当时还是初级工程师的何丽英，正在为一套研发中的系统设计测试方案。为方便工作，她做了一个能预测操作优先级的界面，导入了监测自己日常行为所得的数据。同事们很快也用上了这件工具。据传，有位不知名的经理误会了界面的来历，认定这是商业间谍活动，扬言要开掉整层楼的人。董事们看出这套界面有望风靡大众市场，便将它整合进下一代旗舰设备。RST 首款重磅产品“公式”（Formula）智能手机一举超越竞争对手，树立了易用性和性能方面的行业标准。\n\nRST 很快进军了人工智能、云计算、高速数据处理、密码学、控制论和可穿戴技术等多个软硬件领域。2050 年，为了重新明确业务重心，仁宝半导体制造公司进行了重组，更名为“仁宝”，授权 RST 专注于消费电子领域。仁宝是苏州宫建设的主要投资者之一，如今独占其内壁面积的 6%。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKISunguraViceroys",
+    "field": "strTitle",
+    "en": "Sungura Viceroys",
+    "zh": "松古拉总督牌香烟"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKISunguraViceroys",
+    "field": "strDesc",
+    "en": "Sungura Viceroys is a brand of cigarettes manufactured by Sungura Limited, a company from Old Kenya. Viceroys are known for their raw cut and flavour, Sungura's distinctive mascot, and the \"Viceroy's orders\" gesture associated with their use.\n\n<b>Product:</b> Cigarette\n<b>Manufacturer:</b> Sungura Limited\n<b>Country of origin:</b> Old Kenya\n<b>Variants:</b> Viceroy's Menthols, Viceroy's Greens\n<b>Ticker symbol:</b> SUNG\n\n<b>Slogans:</b>Smoke break. Viceroy's orders.\nFor the long burn home.\nYou earned a break.nSweeter than oxygen.",
+    "zh": "总督牌香烟由旧肯尼亚的松古拉有限公司生产。粗切的烟丝、浓烈的原味、松古拉独特的吉祥物，还有烟民间流行的“总督有令”手势，都是这个牌子的标志。\n\n<b>产品</b>　香烟\n<b>制造商</b>　松古拉有限公司\n<b>原产地</b>　旧肯尼亚\n<b>系列</b>　总督牌薄荷香烟、总督牌绿装香烟\n<b>股票代码</b>　SUNG\n\n<b>广告语</b>　歇会儿，抽根烟。总督有令。\n漫漫归途，一路燃到家。\n你辛苦了，该歇会儿了。　比氧气还甜。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKISunguraViceroysHistory",
+    "field": "strTitle",
+    "en": "Sungura Viceroys History",
+    "zh": "松古拉总督牌的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKISunguraViceroysHistory",
+    "field": "strDesc",
+    "en": "The Viceroys brand was created during the Central African States' economic boom in the early colonisation rush. Urbanization and international investment into areas like Nairobi, Kinshasa, and Dar es Salaam created a new suburban working class. Sungura targeted their line of cigarettes at this new market.\n\nMass emigration from Africa brought Viceroys to space workers and long haul workers. In 2062 the Colonial Trade Commission investigated the popularity of the cigarette among environmental technicians, and a correlation between the cigarette's increasing market share and the rising maintenance costs and failure rates of CO2 scrubbers. The investigation is ongoing, though no action has been taken against Sungura over this issue.",
+    "zh": "殖民热潮初起，中非各国经济蓬勃发展，总督牌也在此时问世。内罗毕、金沙萨和达累斯萨拉姆等地的城市化进程和国际投资催生了一个新的郊区工人阶层。松古拉的香烟系列瞄准的就是这片新市场。\n\n非洲人口大批外迁，总督牌也跟着传到了太空工人和长途货运人员手里。2062 年，殖民地贸易委员会开始调查这种香烟为何如此受环境技术员欢迎，以及它的市场份额上升与 CO2 净化器维护费用和故障率攀升之间的关联。调查仍在进行，目前尚未就此对松古拉采取任何行动。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKISunguraViceroysMarketing",
+    "field": "strTitle",
+    "en": "Sungura Viceroys Marketing",
+    "zh": "松古拉总督牌的营销"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKISunguraViceroysMarketing",
+    "field": "strDesc",
+    "en": "Viceroys' packaging and advertising often feature Sungura's mascot, the eponymous red hare, and the company's cast of stock characters. Though he is portrayed as a trickster, he is good natured and reasonable, and punishes pomposity. His ears form the red V in 'Viceroys' on the cigarette cartons.\n\nThe cigarette is filterless and rough. It presents itself as the preferred brand of smokers who want raw flavour after hard shift work. The brand's slogan 'Viceroy's orders' has become common parlance in working communities to mean a smoke break, often accompanied by a V hand gesture and/or thumb over the shoulder.",
+    "zh": "总督牌的包装和广告上经常出现松古拉的吉祥物，也就是那只名叫“总督”的红野兔，以及公司旗下的一班固定角色。这只兔子虽然爱捉弄人，倒也心地善良、通情达理，专治装腔作势的家伙。整条香烟的外包装上，牌名 Viceroys 中那个红色的 V 就是它的一双长耳朵。\n\n这款烟没有滤嘴，抽起来很呛。它自称是那些辛苦干完一班活就想抽口原味烟的人的首选。品牌口号“总督有令”在工人之间成了歇会儿抽根烟的意思。说话时，人们常比个 V 字手势，或是竖起拇指朝身后一指，有时两个动作一起来。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchers",
+    "field": "strTitle",
+    "en": "Trenchers",
+    "zh": "Trenchers 口粮"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchers",
+    "field": "strDesc",
+    "en": "Trenchers are a trademarked brand of pre-packaged meals designed for long haul. They require no preparation, cleanup, and are designed to be usable under thrust or in microgravity. Taking after their namesake, most of the packaging is edible, although eating it is considered taboo among space workers.\n\nType: Long life food product\n<b>Manufacturer:</b> Future Foods Company\n<b>Country of origin:</b> Old United States\n<b>Ticker symbol:</b> FUFO\n\n<b>Slogans:</b>\nHungry enough to eat the table?\nAlmost too easy.\nYou can't say you aren't full.\n\"100% edible.\"",
+    "zh": "Trenchers 是一个注册品牌，旗下的预包装餐食专为长途航行而设计。这种口粮开袋即食，吃完不用收拾，在飞船加速或微重力环境下都能食用。它得名于古时用来盛菜的面包盘，连大部分包装也都能吃，不过太空工人忌讳吃包装。\n\n类型　长保质期食品\n<b>制造商</b>　未来食品公司\n<b>原产地</b>　旧美国\n<b>股票代码</b>　FUFO\n\n<b>广告语</b>\n饿得连桌子都能吃下去？\n简单得有点过头。\n这下总不能说没吃饱了吧。\n“100% 可食用。”"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchersHistory",
+    "field": "strTitle",
+    "en": "Trenchers History",
+    "zh": "Trenchers 口粮的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchersHistory",
+    "field": "strDesc",
+    "en": "Trenchers began as a skunkworks project to deliver maximum nutritional value inside a specific volume and mass, intended for long haul operations. The result was an MRE packet which was itself edible, made of a proprietary digestible fibre. After months of product research, the fibre was dyed white and dubbed StyrofauxmTM.",
+    "zh": "Trenchers 最初是一个秘密研发项目，目标是在给定的体积和质量限制内，为长途作业人员提供尽可能多的营养。成果是一份即食口粮（MRE），连包装袋都能吃。袋子用的是公司专有的可消化纤维。经过几个月的产品研究，这种纤维被染成白色，取名为 Styrofauxm™。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchersMarketing",
+    "field": "strTitle",
+    "en": "Trenchers Marketing",
+    "zh": "Trenchers 口粮的营销"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchersMarketing",
+    "field": "strDesc",
+    "en": "Astronauts living with thin profit margins and unreliable conditions during the colonisation rush caused a race to the bottom for food staples, which led to the creation of Trenchers. Recognising both the utility and unappealing nature of Trenchers, Future Foods embraced an anti-marketing strategy, portraying their product as a life-saving necessity to be endured rather than enjoyed. A survey conducted by Future Foods revealed that 71% of consumers appreciated honesty in Trenchers' marketing, and that 43% of consumers who bought Trenchers would buy Trenchers again.\n\nA legal dispute over stock prices led to an article in The System Analyst Finance section comically titled \"Future Foods' futures feud\". The title received over eight thousand complaints.",
+    "zh": "殖民热潮中，太空人赚头微薄，生活条件也没个准。主食供应商竞相压低成本，Trenchers 口粮应运而生。未来食品深知这种口粮既实用又让人提不起胃口，索性反其道而行之，直言这是救命的必需品，吃的时候得忍一忍，别指望享受。未来食品自己的调查显示，71% 的消费者欣赏 Trenchers 广告里的这份坦诚，买过 Trenchers 的消费者中有 43% 愿意再买。\n\n一场围绕股价的官司惹得《太阳系分析家》财经版发了一篇文章，标题故意绕口，叫《未来食品为未来期货起纷争》。光是这个标题就招来了八千多起投诉。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchersSurvivor",
+    "field": "strTitle",
+    "en": "Trenchers Survivor Sensation",
+    "zh": "靠 Trenchers 口粮生还的轰动新闻"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITrenchersSurvivor",
+    "field": "strDesc",
+    "en": "Trenchers were the subject of media attention during the recovery of an arm of the Nautilus Station lost in the L3 disaster. Synchronisation engineer Radhu Laghari-Paul survived nearly six months trapped inside the arm surviving off Trenchers and grey water. Future Foods exploited a trend where media updates of Laghari-Paul's status coincided with spikes in demand for Trenchers System-wide.",
+    "zh": "鹦鹉螺空间站的一条舱臂在 L3 灾难中失踪。回收这条舱臂时，Trenchers 口粮成了媒体关注的焦点。同步工程师拉杜·拉加里-保罗被困在里面，靠 Trenchers 口粮和回收的生活废水撑了将近半年。每逢媒体更新拉加里-保罗的近况，整个太阳系对 Trenchers 的需求就会猛增，未来食品也就势大做文章。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripura",
+    "field": "strTitle",
+    "en": "Tripura Supreme Blend",
+    "zh": "特里普拉至尊拼配茶"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripura",
+    "field": "strDesc",
+    "en": "Tripura is an Indian manufacturer and distributer of tea that has been in continuous operation for over two hundred years.\n\n<b>Product:</b> Tea\n<b>Manufacturer:</b> Tripura Tea Incorporated\n<b>Country of origin:</b> Old India\n<b>Variants:</b> Tripura Breakfast Tea, Tripura Ceremonial Tea, Tripura Cleansing Blend\n<b>Produced in:</b> Old India, Xinhua, Mars\n<b>Ticker symbol:</b> TRIP\n<b>Slogans:</b>\nDiscover bliss\nTea brewed with love",
+    "zh": "特里普拉是一家印度茶叶生产和经销企业，连续经营至今已有两百多年。\n\n<b>产品</b>　茶叶\n<b>制造商</b>　特里普拉茶业股份有限公司\n<b>原产地</b>　旧印度\n<b>系列</b>　特里普拉早餐茶、特里普拉仪式茶、特里普拉清净拼配茶\n<b>生产地</b>　旧印度、火星新华\n<b>股票代码</b>　TRIP\n<b>广告语</b>\n寻得至乐。\n用爱沏成的茶。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripuraHistory",
+    "field": "strTitle",
+    "en": "Tripura History",
+    "zh": "特里普拉的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripuraHistory",
+    "field": "strDesc",
+    "en": "Tripura was established by the British Raj before the First Opium War. Afraid of losing access to China's tea supply, the British began growing tea in India, attempting to break the Qing dynasty's monopoly. When the outcome of the First Opium War proved favourable for Britain, many tea growers including those in the isolated state of Tripura were all-but forgotten. In the 20th century the ownership of Tripura Tea passed to an Indian family for the first time in its history.\n\nBorder tension with Old Bangladesh in the 2030s convinced Tripura's Board of Directors of the need to relocate operations outside India. In partnership with ISRO, India's space agency, Tripura bought a stake in the Mangalyaan 7 voyage to Mars. They were allocated 100kg of the voyage's payload which Tripura used to send seed stock and scientific equipment. The expedition's botanists confirmed that with minor alteration tea leaves would grow in Mars' soil.",
+    "zh": "第一次鸦片战争爆发前，英属印度当局创办了特里普拉。英国人担心中国的茶叶供应中断，开始在印度种茶，企图打破清朝的垄断。第一次鸦片战争以有利于英国的结果告终后，许多茶农几乎被人遗忘，其中就有地处偏远的特里普拉邦的茶农。到了 20 世纪，特里普拉茶业有史以来第一次归一个印度家族所有。\n\n到了 2030 年代，与旧孟加拉国的边境局势日趋紧张，特里普拉董事会确信有必要把业务迁往印度境外。公司与印度空间研究组织（ISRO）合作，出资参与“曼加里安 7 号”火星航行计划。分得的 100 公斤载荷配额被用来运送种子和科研设备。考察队的植物学家证实，只需稍加调整，茶树就能在火星土壤中生长。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripuraMarketing",
+    "field": "strTitle",
+    "en": "Tripura Marketing",
+    "zh": "特里普拉的营销"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripuraMarketing",
+    "field": "strDesc",
+    "en": "All Tripura packaging is rendered with the goddess Tripura Sundari in metallic leaf against Sri Nagara, the city of the mother's residence, painted in the Kalamkari style. Viewed through an augmented reality lens, the 2D renderings become windows into deep, evolving landscapes which change with each viewing, created by the artist known as Macchar. According to the artist, one may stroll endlessly through the streets of Sri Nagara, toward but without ever quite reaching the city centre, where the mother dwells.",
+    "zh": "特里普拉的所有包装上都用金属箔勾勒出三界美神特里普拉·孙达里的形象。背景以卡拉姆卡里画风描绘了圣母居住的圣城斯里纳加拉。透过增强现实镜片，这些 2D 画面就成了一扇扇窗，窗外的景色深远无尽，变幻不休，每次看都各有不同。作品出自一位名叫马查尔的艺术家之手。据他说，人可以在斯里纳加拉的街道上一直漫步，朝圣母居住的城中心走去，却永远差那么一点才能抵达。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripuraVision",
+    "field": "strTitle",
+    "en": "Tripura Marketing Vision",
+    "zh": "特里普拉的品牌理念"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKITripuraVision",
+    "field": "strDesc",
+    "en": "<b>Common Branding:</b>\n\nBrewed with 100% natural ingredients and love, our teas bring you to a higher plane of CONSCIOUSNESS and WELL-BEING with every cup :) Each hand-picked tea blossom is the result of hours of CARE and ATTENTION by our venerable growers :) So you know that when you buy from TRIPURA you are buying PEACE OF MIND\n\nTRIPURA: There are THREE CITIES of God's creation. The PHYSICAL, the ASTRAL, and the CAUSAL. SUNDARI: BEAUTY without parallel. TRIPURA SUNDARI is the GREAT COSMIC WISDOM who manifests the fundamental aspects of DIVINITY. She is with you while you WAKE, when you DREAM, when you SLEEP WITHOUT DREAMING. Whether you drink Tripura for a PURE MIND or PEACEFUL SLEEP, you enter a COMMUNE with the SUPREME BEAUTY OF PURE PERCEPTION",
+    "zh": "<b>全系列品牌文案</b>\n\n我们用 100% 天然原料和满满的爱沏茶。每喝一杯，都带你走向更高层次的觉知与安乐 :) 每一朵手摘茶花，都凝聚着我们敬爱的茶农数小时的精心呵护 :) 所以你知道，选特里普拉，买的就是一份安心\n\n特里普拉，意为神所创造的三座城，分属物质界、星光界与因果界。孙达里，意为无与伦比的美。特里普拉·孙达里即宇宙大智慧，在她身上，神性的根本面貌得以显现。你醒着，她与你同在。你入梦，她与你同在。你酣睡无梦，她依然与你同在。无论你喝特里普拉是为澄净心灵，还是为一夜安眠，你都将在此刻与纯粹觉知的至高之美相通"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIUbiqMobile",
+    "field": "strTitle",
+    "en": "Ubiq Mobile",
+    "zh": "Ubiq 移动通信"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIUbiqMobile",
+    "field": "strDesc",
+    "en": "Ubiq Mobile is a telecommunications company and Wireless Internet Service Provider (WISP) which provides internet services for colonies and corporate territories across the Inner System. Its core product is the 'grid', the manufacture and maintenance of hundreds of thousands of dedicated network nodes which form the backbone of a network topology. Because of their mass produced regularity, Ubiq refers to its nodes as the 'Joe Chip'.\n\n<b>Service:</b> WISP\n<b>Origin:</b> Mars\n\n<b>Slogan:</b>\nWe're your everywhere",
+    "zh": "Ubiq 移动通信是一家电信公司兼无线互联网服务提供商（WISP），为内太阳系各处的殖民地和企业领地提供互联网服务。其核心产品是“网格”。Ubiq 负责制造和维护数十万个专用通信节点，由这些节点构成通信网络的骨架。因为批量生产的节点个个长得一样，Ubiq 管它们叫“路人甲芯片”（Joe Chip）。\n\n<b>业务</b>　无线互联网服务（WISP）\n<b>发源地</b>　火星\n\n<b>广告语</b>\n你到哪里，我们就在哪里。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIUbiqMobileRole",
+    "field": "strTitle",
+    "en": "Ubiq Mobile Role in Communications",
+    "zh": "Ubiq 在通信网络中的角色"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIUbiqMobileRole",
+    "field": "strDesc",
+    "en": "Ubiq Mobile, and large WISPs generally, sit beside and above the base layer of point to point communications and ad-hoc mesh networks, and below the regional or interplanetary services like Olympus Networks. Compared with the first mesh networks of the colonisation rush and early settlements, Ubiq is both liable and reliable, offering contractual guarantees for both security and coverage to network customers.\n\nFollowing the Tianbian pact, Ubiq refrains from building a competing satellite network across Mars and the Belt, and is forbidden from operating in the Tharsis trunk.",
+    "zh": "点对点通信和临时组建的网状网络构成了通信的基础层。Ubiq 移动通信与其他大型无线互联网服务商一样，服务范围既与这一层重叠，也向上延伸，但仍低于奥林匹斯网络这类地区性或行星际服务商。与殖民热潮和早期定居点的第一批网状网络相比，Ubiq 的服务更可靠，出了问题也有人负责。它通过合同向客户保证网络的安全性和覆盖范围。\n\n根据《天边协定》（Tianbian Pact），Ubiq 不再建设横跨火星和小行星带的竞争性卫星网络，也不得在塔尔西斯通信干线上开展业务。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIUbiqMobileTechnology",
+    "field": "strTitle",
+    "en": "Ubiq Mobile Technology",
+    "zh": "Ubiq 移动通信的技术"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIUbiqMobileTechnology",
+    "field": "strDesc",
+    "en": "Nodes in the grid are processors with a radio transceiver, photovoltaic cell, and battery. The nodes are small, durable, and low mass. When Ubiq detects network congestion, failure, or sees the potential of increased traffic, thousands of nodes are airdropped to carpet the area, either to repopulate or oversaturate the mesh network. In environments where redundancy is key, like spacecraft or mom and pop stations, Ubiq lay cable to supplement the grid.",
+    "zh": "网格中的每个节点都是一枚配有无线电收发器、光伏电池和蓄电池的处理器。节点小巧、轻便、耐用。每当 Ubiq 发现网络拥堵、故障，或预判通信量可能上升，就会向有关地区密集空投数千个节点，补足网状网络中缺失的节点，或让节点数量远超实际需要。在飞船或家庭经营的小型空间站等尤其需要备用线路的地方，Ubiq 还会铺设线缆，作为网格的补充。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIZhuangzi",
+    "field": "strTitle",
+    "en": "Zhuangzi Phenomenology",
+    "zh": "庄子现象学公司"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIZhuangzi",
+    "field": "strDesc",
+    "en": "Zhuangzi Phenomenology is an advanced communications company formed to deliver faster-than-light information transfer speeds to its customers. Zhuangzi's proprietary technology exploits recent developments in quantum entanglement (QE) and the controlled observation of quantum bits (qubits). All attempts by competitors to reverse engineer this functionality have failed. Accordingly, Zhuangzi has a private monopoly on FTL communications.\n\n<b>Service:</b> Communications (superluminal)\n<b>Origin:</b> Henan Station\n<b>Parent Company:</b> Zhuangzi\n<b>Ticker symbol:</b> ZHZI\n\n<b>Slogans:</b>\nLimitless communication\nWe did the impossible. We're dreaming the inconceivable.",
+    "zh": "庄子现象学是一家先进通信公司，创立的目标是让客户能以超光速传递信息。庄子的专有技术利用了量子纠缠（QE）和量子比特（qubit）受控观测方面的最新进展。竞争对手试图通过逆向工程弄清这项功能的原理，无一成功。因此，庄子一直垄断着超光速通信（FTL）业务。\n\n<b>业务</b>　超光速通信\n<b>发源地</b>　河南空间站\n<b>母公司</b>　庄子\n<b>股票代码</b>　ZHZI\n\n<b>广告语</b>\n沟通无界。\n我们做到了不可能之事，正梦见不可想象之境。"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIZhuangziHistory",
+    "field": "strTitle",
+    "en": "Zhuangzi History",
+    "zh": "庄子的历史"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIZhuangziHistory",
+    "field": "strDesc",
+    "en": "Zhuangzi Phenomenology is a division of Zhuangzi, Xinhua's oldest surviving tech giant.\n\n\"The wise man looks into space and does not regard the small as too little, nor the great as too big, for he knows that there is no limit to dimensions.\"\n--Master Zhuang",
+    "zh": "庄子现象学隶属于庄子集团。庄子是新华现存历史最悠久的科技巨头。\n\n“大知观于远近，故小而不寡，大而不多，知量无穷。”\n——庄子"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIZhuangziTechnology",
+    "field": "strTitle",
+    "en": "Zhuangzi Technical Capabilities",
+    "zh": "庄子的技术能力"
+  },
+  {
+    "file": "interactions/interactions_datafiles.json",
+    "id": "DataWIKIZhuangziTechnology",
+    "field": "strDesc",
+    "en": "Zhuangzi's veil of secrecy around its network's design, and its refusal to publish definitive operational data, has led to public speculation about the capabilities and limitations of the product. According to Claudia Vasconcelos at the High Energy Research Institute of Ganymede, their technology is not 'true' FTL in the sense that it does not appear to break relativity.\n\nFor a current-gen node, the bandwidth achieved in a point to point exchange is judged by third-party observers at under 0.5 kb/s, or around 200 words per minute. Higher demand is satisfied by adding additional nodes in parallel.\n\nTransmission rates have been steadily improving since the product's launch, during which a node could deliver around 40wpm. Some theorise that instead of technological innovation, Zhuangzi instead artificially limited their own product, and are slowly ramping up its capacity.",
+    "zh": "庄子对网络设计严加保密，又拒绝公布确切的运行数据，引得公众纷纷猜测，这项产品究竟能做什么，又有什么局限。木卫三高能研究所的克劳迪娅·瓦斯孔塞洛斯认为，这项技术似乎并未违背相对论，从这个意义上说，还算不上“真正的”超光速通信。\n\n据第三方观察者估计，当前一代节点在点对点通信中能达到的带宽不足 0.5 kb/s，约合每分钟 200 个单词。若需要更大的通信容量，就得增加并联节点。\n\n产品刚推出时，一个节点每分钟只能传送约 40 个单词。此后，传输速率一直稳步提升。有人猜测，这种提升与技术创新无关，庄子早先故意给自家产品设了上限，如今才一点点放开。"
+  }
+]

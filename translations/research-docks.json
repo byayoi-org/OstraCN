@@ -1,0 +1,86 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJFTS",
+    "field": "strTitle",
+    "en": "Fort Simpson, Ganymede",
+    "zh": "木卫三，辛普森堡"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJFTS",
+    "field": "strDesc",
+    "en": "Welcome one and all to Fort Simpson! The capitol of the brand new capital of the Galilean Confederacy.\n\nWhere other colonies have resources, administrative acumen, and earned diplomatic clout, Fort Simpson thrives in spirit and eager optimism. The population here is eager, clamoring, and uneasy.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "zh": "欢迎各位来到辛普森堡！这里是伽利略邦联新首都的权力中心。\n\n别的殖民地有资源，有治政之才，有多年积攒的外交分量。辛普森堡靠的是一股子干劲和满腔的乐观。这里的人个个跃跃欲试，吵吵嚷嚷，又有些惴惴不安。\n\n也许再过些日子，除了停靠和贸易，访客还能获准参与更多当地活动。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJPTN",
+    "field": "strTitle",
+    "en": "Porto Nuevo Station",
+    "zh": "新港空间站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJPTN",
+    "field": "strDesc",
+    "en": "Stepping into the space elevator terminal, you feel watched. Porto Nuevo seems paradoxically both empty and brimming with surveillance. What people you do spot look either uneasy or annoyed.\n\nDuring the Ganymede Coup, citizens of Atlantis remained neutral. Opinion polls conducted by the Atlantean Census Bureau found that only 11% of citizens held strong beliefs about the ongoing conflict in the other Galilean moons, and only 26% were even aware of the issue at all.\n\nThis isolationism drew the ire of the nascent Galilean Confederacy, who ordered a blockade on the space elevator to dampen trade to the colony. The effect of the blockade is assumed by many to be minimal, owing to Atlantis's self-sufficience. And many see it as a gesture only useful in creating illicit opportunity. As a result, everyone here is assumed to be a smuggler, a traitor, or an oppressor, and has the demeanor to match.",
+    "zh": "一踏进太空电梯航站楼，你就觉得有人在盯着你。新港（Porto Nuevo）这地方真矛盾，明明空空荡荡，却又到处都是监视的眼睛。偶尔碰见几个人，看上去要么心神不宁，要么一脸不耐烦。\n\n木卫三政变期间，亚特兰蒂斯的公民保持中立。亚特兰蒂斯人口普查局的民调显示，对于其他伽利略卫星上正在发生的冲突，只有 11% 的公民持鲜明立场，甚至只有 26% 的人知道有这回事。\n\n这种孤立主义激怒了刚刚成立的伽利略邦联。邦联下令封锁太空电梯，限制与这座殖民地的贸易往来。许多人认为，亚特兰蒂斯能够自给自足，封锁几乎不起作用。还有不少人觉得，此举纯属摆姿态，唯一的用处就是给违法买卖提供机会。结果，到了这里，谁都被当成走私犯、叛徒或压迫者。看他们的神情举止，倒也都挺像。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMHNG",
+    "field": "strTitle",
+    "en": "Hangzhou Orbital",
+    "zh": "杭州宫"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMHNG",
+    "field": "strDesc",
+    "en": "Welcome to Hangzhou! Humanities' finest and grandest achievement. Decades in the making. The first and likely the only Earth-like paradise among the stars.\n\nHangzhou Orbital offers health and leisure available nowhere else in the System, but as to be expected, immigration is therefore formidable and unflinching.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "zh": "欢迎来到杭州宫！人类最精美、最宏伟的成就，历时数十年方才建成。这是群星之间第一座宛如地球的乐园，也很可能是唯一的一座。\n\n杭州宫的康养和休闲设施在整个太阳系独一无二。可想而知，移民的门槛也极高，半点通融的余地都没有。\n\n也许再过些日子，除了停靠和贸易，访客还能获准参与更多当地活动。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMLAB",
+    "field": "strTitle",
+    "en": "The Labyrinth, Mars",
+    "zh": "火星，迷宫区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMLAB",
+    "field": "strDesc",
+    "en": "Stepping onto the station you see two people, hand in hand, escorted by four armed guards. The pair seem exhausted, their hair matted with sweat and grime, their clothes shabby. Bright red dust clings to their pant legs near their shoes and climbs nearly to their waists. Looking down at their clasped hands, you see matching bracelets. Loopmates, then. As they approach a corner, one of the guards directs the pair by jamming the muzzle of his gun into one of their shoulders. They seem to be carrying everything they own on their backs.\n\nThis is the Noctis Regional Processing Facility, where illegal immigrants from the Martian colonies are issued the first of what will become dozens, hundreds, even thousands of documents describing their latest fate. Ahead of you, a snaking barrier indicates the waiting room is prepared for long lines, the kind that forms when LEOs interdict Lunamax class freighters helmed by human smugglers.",
+    "zh": "一踏上空间站，你就看见两个人手牵着手，在四名武装警卫的押送下走着。两人都已筋疲力尽，头发被汗水和污垢黏成一绺一绺，衣服也破旧不堪。鲜红的尘土沾满了裤腿，从鞋面一路往上，几乎到了腰际。你低头看向他们紧握的双手，两人腕上戴着一对手环。原来是结了环的伴侣。快到拐角时，一个警卫把枪口往其中一人肩头一戳，示意他们转弯。看样子，他们的全部家当都背在身上。\n\n这里是诺克提斯地区处理中心。来自火星各殖民地的非法移民会在这里领到第一份决定自己命运的文书。往后，每有新进展，又会有一份。几十份，几百份，甚至几千份。前方的隔离栏蜿蜒盘绕，等候大厅显然早就做好了排长队的准备。每当执法人员截获一艘由人口走私犯掌舵的 Lunamax 级货船，这里就会排起那样的长队。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMLAB01",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMLAB01",
+    "field": "strDesc",
+    "en": "In 2033, Tharsis opened the NRPF at the then-terminus of the maglev line in the Noctis Labyrinthus. Over the next two years of expansion and construction, 50,000 illegal immigrants in Tharsis and nearby Martian colonies were relocated to Noctis Facility for processing and incarceration, ostensibly until deportation to Earth could be arranged.\n\nThese 50,000 were later dubbed \"The First Intake.\" Though the costs of deportation realistically prevented it from happening, tens of thousands more \"illegals\" were identified, captured, and sent to Noctis Facility under this pretense. Since the First Intake, the population has bloomed to over two million.\n\nThe Noctis Regional Processing Facility quickly became known as the Labyrinth, a moniker that aptly describes both the landscape and the plight of its inhabitants. The processing-facility-turned-improvised-city is distributed throughout the Noctis Labyrinthus region of the Tharsis uplands, a sprawling maze-like network deep, stonewalled valleys formed by volcanic faulting and landslides many researchers attribute to a single cataclysmic event deep in the planet's past.",
+    "zh": "2033 年，塔尔西斯当局在夜迷宫设立了诺克提斯地区处理中心（NRPF）。那里当时是磁悬浮线路的终点站。在随后两年的扩建期间，塔尔西斯及火星邻近殖民地的 50,000 名非法移民被迁往中心，接受审查和羁押。官方的说法是，等安排妥当就把他们遣返回地球。\n\n这 50,000 人后来被称为“首批收容者”。实际上，遣返的费用高得根本没人负担得起，可当局仍以此为由，又查出、逮捕并送来了数万名“非法分子”。自首批移民被收容以来，这里的人口已激增至两百多万。\n\n诺克提斯地区处理中心很快就有了个外号，叫“迷宫”。这名字既贴合当地的地貌，也道尽了居民的困境。由收容中心仓促扩建而成的城市遍布塔尔西斯高原的夜迷宫地区。这里石壁陡立，深谷交错，绵延成一座巨大的迷宫。火山活动引起的断层运动和山体滑坡造就了这片地貌，许多研究者认为，两者都源于火星远古时期的同一场浩劫。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMLAB02",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockMLAB02",
+    "field": "strDesc",
+    "en": "Regardless of the cause, the effect on the landscape and culture is clear: catastrophe frozen in time, a single moment stretched towards infinity, an eternal present haunted by the past and plagued by the maddening possibility of change in the future.\n\nLife in the Lab is perpetually temporary, a series of makeshift decisions based on what level of the interminable bureaucracy one happens to find themselves in. A ditch becomes a lean-to becomes a tent, the cloth structure reluctantly reinforced with sheet metal and fitted with makeshift amenities as the forged and found family living within spend their years awaiting news of their last appeal or application.",
+    "zh": "不管起因如何，这场浩劫在地貌和文化上留下的痕迹都清晰可见。灾难凝固在时间里，一瞬间被拉长到近乎永恒。人们活在无休无止的当下，过去阴魂不散，未来又偏偏还有一丝改变的可能，直叫人发疯。\n\n在迷宫区，日子永远是临时凑合着过的。至于怎么凑合，全看那套没完没了的审批手续把你卡在了哪一关。起先是一条沟，后来搭成窝棚，再后来支起了帐篷。萍水相逢的陌生人在篷子里过成了一家人，一年年等着上一次申诉或申请的回音，终于还是不情不愿地给篷布钉上了金属板，又添了些东拼西凑的生活设施。"
+  }
+]

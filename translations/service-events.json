@@ -1,0 +1,1780 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstUndockFees",
+    "field": "strTitle",
+    "en": "First Undocking Fees",
+    "zh": "首次脱离对接时的费用"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstUndockFees",
+    "field": "strDesc",
+    "en": "A slight pang of humiliation rushes through you, as the audible buzzer announces your permission is denied. Unpaid docking fees.\n\n\"I'm sure it happens all the time,\" you assure yourself. Surely they won't assume you were trying to skip town without paying?\n\nIn any case, you'll need to pay those fees before you're going anywhere. Either click your money total for the Finances ledger, or use one of the ubiquitous orange station kiosks.\n\nThat, or find someone at the Port Authority desk who might just let you slide this one time...",
+    "zh": "蜂鸣器刺耳地响了一声。离港申请被拒，原因是对接费还没交。你脸上一阵发烫。\n\n“这种事肯定天天都有。”你这样安慰自己。他们总不至于以为你想赖账溜号吧？\n\n想离港就得先把钱交了。点击余额打开财务账本，或者去站里找台橙色终端缴费。那种终端到处都是。\n\n要不就去港务局柜台碰碰运气，说不定有人肯破例放你一马……"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstUntime",
+    "field": "strTitle",
+    "en": "Untime",
+    "zh": "非工作时段（Untime）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstUntime",
+    "field": "strDesc",
+    "en": "Fourth shift ends and the change in the atmosphere is unmistakable. Shipbreakers stop sparking their hand torches. Long-armed construction waldos drop their grip and drift away from wrecked hulls. Two clicks out, a cargo hauler cuts its reactor and the entire rig burns down like a cold ember in the dark.\n\nUntime: the closest anyone out here will ever get to a Sabbath. Twenty minutes and fifty-eight glorious seconds welded to the end of shift four, a seemingly insignificant stretch of time remaining like loose change after the rest of the hours are divided, counted and spent.\n\nIn the beginning, Untime was merely a quirk of the New Celestial Calendar, a more even way to divide the year now that Humanity had uncoupled itself from Earth and its overwrought lunar calendar. But that was decades ago. These days, Untime is for rest, for conversation, for anything at all that won't turn a buck for the bosses.\n\nAs for the managers who choose not to observe this fine tradition? Two weeks ago one of them \"fell\" from a labor barge and hit every ship on the way down.",
+    "zh": "第四班一结束，周围的气氛立刻就变了。拆船人手里的焊炬不再迸出火花，施工用的长臂遥控机械手松开残破的船壳，缓缓飘远。两公里外，一艘货船关掉反应堆，整艘船的光芒在黑暗里渐渐熄灭，像一粒冷却的余烬。\n\n非工作时段，或者叫 Untime。这大概是这地方最接近安息日的东西了。整整二十分钟零五十八秒的好光阴，就这么焊在第四班的末尾。一天里的其他时间都给分好、数清、花光了，唯独剩下这么一点不起眼的零头。\n\n起初，这段空当不过是新天历的一个小插曲。人类脱离了地球，也摆脱了那套繁琐的阴历，总算能把一年分得更均匀些。可那都是几十年前的事了。如今，这段时间用来歇脚、聊天，干什么都行，只要别让老板从中赚到一分钱。\n\n至于那些不肯守这条好规矩的经理呢？两周前就有一位从劳工驳船上“摔”了下去，沿途的飞船一艘不落，全让他撞了个遍。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHauledHome",
+    "field": "strTitle",
+    "en": "Returned",
+    "zh": "已返回"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHauledHome",
+    "field": "strDesc",
+    "en": "Welcome aboard! Your vessel was successfully towed to its target station. Please standby momentarily, while our docking system is securing your ship",
+    "zh": "欢迎登船！您的飞船已顺利拖到目标空间站。对接系统正在固定船身，请稍候。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateLBto00",
+    "field": "strTitle",
+    "en": "Transit Bridge to LA Construction District",
+    "zh": "经连桥前往洛杉矶施工区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateLBto00",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction District.",
+    "zh": "[us]前往洛杉矶施工区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateLBto00Allow",
+    "field": "strTitle",
+    "en": "Transit Bridge to LA Construction District",
+    "zh": "经连桥前往洛杉矶施工区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateLBto00Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction District.",
+    "zh": "[us]前往洛杉矶施工区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateDeny",
+    "field": "strTitle",
+    "en": "Cannot Transit",
+    "zh": "无法通行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateDeny",
+    "field": "strDesc",
+    "en": "[us] cannot make that transit right now.",
+    "zh": "[us]现在无法前往该地点。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00toLB",
+    "field": "strTitle",
+    "en": "Return to Long Beach terminal",
+    "zh": "返回长滩终点站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00toLB",
+    "field": "strDesc",
+    "en": "[us] [transits] to Long Beach terminal.",
+    "zh": "[us]前往长滩终点站。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00toLBAllow",
+    "field": "strTitle",
+    "en": "Return to Long Beach terminal",
+    "zh": "返回长滩终点站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00toLBAllow",
+    "field": "strDesc",
+    "en": "[us] [transits] to Long Beach terminal.",
+    "zh": "[us]前往长滩终点站。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateUpDeny",
+    "field": "strTitle",
+    "en": "Cannot Transit",
+    "zh": "无法通行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateUpDeny",
+    "field": "strDesc",
+    "en": "[us] cannot make that transit right now.",
+    "zh": "[us]现在无法前往该地点。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00to01",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 01",
+    "zh": "前往洛杉矶 01 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00to01",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 01.",
+    "zh": "[us]前往洛杉矶施工区 01 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00to01Allow",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 01",
+    "zh": "前往洛杉矶 01 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate00to01Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 01.",
+    "zh": "[us]前往洛杉矶施工区 01 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to00",
+    "field": "strTitle",
+    "en": "Return to LA Bridge",
+    "zh": "返回洛杉矶连桥"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to00",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone Bridge.",
+    "zh": "[us]前往洛杉矶施工区连桥。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to00Allow",
+    "field": "strTitle",
+    "en": "Return to LA Bridge",
+    "zh": "返回洛杉矶连桥"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to00Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone Bridge.",
+    "zh": "[us]前往洛杉矶施工区连桥。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to02",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 02",
+    "zh": "前往洛杉矶 02 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to02",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 02.",
+    "zh": "[us]前往洛杉矶施工区 02 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to02Allow",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 02",
+    "zh": "前往洛杉矶 02 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to02Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 02.",
+    "zh": "[us]前往洛杉矶施工区 02 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to01",
+    "field": "strTitle",
+    "en": "Return to LA Zone 01",
+    "zh": "返回洛杉矶 01 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to01",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 01.",
+    "zh": "[us]前往洛杉矶施工区 01 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to01Allow",
+    "field": "strTitle",
+    "en": "Return to LA Zone 01",
+    "zh": "返回洛杉矶 01 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to01Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 01.",
+    "zh": "[us]前往洛杉矶施工区 01 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to03",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 03",
+    "zh": "前往洛杉矶 03 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to03",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 03.",
+    "zh": "[us]前往洛杉矶施工区 03 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to03Allow",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 03",
+    "zh": "前往洛杉矶 03 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate02to03Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 03.",
+    "zh": "[us]前往洛杉矶施工区 03 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to02",
+    "field": "strTitle",
+    "en": "Return to LA Zone 02",
+    "zh": "返回洛杉矶 02 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to02",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 02.",
+    "zh": "[us]前往洛杉矶施工区 02 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to02Allow",
+    "field": "strTitle",
+    "en": "Return to LA Zone 02",
+    "zh": "返回洛杉矶 02 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to02Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 02.",
+    "zh": "[us]前往洛杉矶施工区 02 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to04",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 04",
+    "zh": "前往洛杉矶 04 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to04",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 04.",
+    "zh": "[us]前往洛杉矶施工区 04 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to04Allow",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 04",
+    "zh": "前往洛杉矶 04 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate03to04Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 04.",
+    "zh": "[us]前往洛杉矶施工区 04 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to03",
+    "field": "strTitle",
+    "en": "Return to LA Zone 03",
+    "zh": "返回洛杉矶 03 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to03",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 03.",
+    "zh": "[us]前往洛杉矶施工区 03 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to03Allow",
+    "field": "strTitle",
+    "en": "Return to LA Zone 03",
+    "zh": "返回洛杉矶 03 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to03Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 03.",
+    "zh": "[us]前往洛杉矶施工区 03 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to05",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 05",
+    "zh": "前往洛杉矶 05 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to05",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 05.",
+    "zh": "[us]前往洛杉矶施工区 05 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to05Allow",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 05",
+    "zh": "前往洛杉矶 05 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate04to05Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 05.",
+    "zh": "[us]前往洛杉矶施工区 05 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to04",
+    "field": "strTitle",
+    "en": "Return to LA Zone 04",
+    "zh": "返回洛杉矶 04 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to04",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 04.",
+    "zh": "[us]前往洛杉矶施工区 04 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to04Allow",
+    "field": "strTitle",
+    "en": "Return to LA Zone 04",
+    "zh": "返回洛杉矶 04 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to04Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 04.",
+    "zh": "[us]前往洛杉矶施工区 04 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to05",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 05",
+    "zh": "前往洛杉矶 05 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to05",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 05.",
+    "zh": "[us]前往洛杉矶施工区 05 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to05Allow",
+    "field": "strTitle",
+    "en": "Transit to LA Zone 05",
+    "zh": "前往洛杉矶 05 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate01to05Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 05.",
+    "zh": "[us]前往洛杉矶施工区 05 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateExpressDeny",
+    "field": "strTitle",
+    "en": "Cannot Transit",
+    "zh": "无法通行"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigateExpressDeny",
+    "field": "strDesc",
+    "en": "[us] cannot make that transit right now.",
+    "zh": "[us]现在无法前往该地点。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to01",
+    "field": "strTitle",
+    "en": "Return to LA Zone 01",
+    "zh": "返回洛杉矶 01 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to01",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 01.",
+    "zh": "[us]前往洛杉矶施工区 01 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to01Allow",
+    "field": "strTitle",
+    "en": "Return to LA Zone 01",
+    "zh": "返回洛杉矶 01 区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLANavigate05to01Allow",
+    "field": "strDesc",
+    "en": "[us] [transits] to LA Construction Zone 01.",
+    "zh": "[us]前往洛杉矶施工区 01 区。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock01",
+    "field": "strTitle",
+    "en": "Unlock Express access to LA Zone 01",
+    "zh": "解锁洛杉矶 01 区直达路线"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock01",
+    "field": "strDesc",
+    "en": "[us] [unlocks] express transit to Zone 01.",
+    "zh": "[us]解锁了前往 01 区的直达路线。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock01Allow",
+    "field": "strTitle",
+    "en": "Unlock Express access to LA Zone 01",
+    "zh": "解锁洛杉矶 01 区直达路线"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock01Allow",
+    "field": "strDesc",
+    "en": "[them] can now express transit to this location.",
+    "zh": "[them]现在可以直达此处了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock05",
+    "field": "strTitle",
+    "en": "Unlock Express access to LA Zone 05",
+    "zh": "解锁洛杉矶 05 区直达路线"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock05",
+    "field": "strDesc",
+    "en": "[us] [unlocks] express transit to Zone 05.",
+    "zh": "[us]解锁了前往 05 区的直达路线。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock05Allow",
+    "field": "strTitle",
+    "en": "Unlock Express access to LA Zone 05",
+    "zh": "解锁洛杉矶 05 区直达路线"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCVLAUnlock05Allow",
+    "field": "strDesc",
+    "en": "[them] can now express transit to this location.",
+    "zh": "[them]现在可以直达此处了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLaunchShip",
+    "field": "strTitle",
+    "en": "Find Your Derelict",
+    "zh": "挑一艘废船当座驾"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLaunchShip",
+    "field": "strDesc",
+    "en": "With one last look back at the barracks you've called home all these years, you step through the threshold into your salvage pod. It won't get far on its own, but you know of at least a few derelicts, out there in the K-Leg boneyard, that might be candidates for your next ship.\n\nStart checking the derelicts out, and choose one to make your own.",
+    "zh": "你最后回头看了一眼住了这么多年的集体宿舍，迈过门槛，钻进自己的回收舱。光靠这只小舱可飞不了多远。好在你知道，K-Leg 废船场里至少有几艘船还值得一试。\n\n去看看那些废船，挑一艘当自己的座驾吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLaunchShipDone",
+    "field": "strTitle",
+    "en": "Find Your Derelict",
+    "zh": "挑一艘废船当座驾"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCLaunchShipDone",
+    "field": "strDesc",
+    "en": "With one last look back at the barracks you've called home all these years, you step through the threshold into your salvage pod. It won't get far on its own, but you know of at least a few derelicts, out there in the K-Leg boneyard, that might be candidates for your next ship.\n\nStart checking the derelicts out, and choose one to make your own.",
+    "zh": "你最后回头看了一眼住了这么多年的集体宿舍，迈过门槛，钻进自己的回收舱。光靠这只小舱可飞不了多远。好在你知道，K-Leg 废船场里至少有几艘船还值得一试。\n\n去看看那些废船，挑一艘当自己的座驾吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before an AyoSec magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Azikiwe Brig for a year or three of hard labor.",
+    "zh": "他们把你押到阿尤提米瓦安保的裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去阿齐基韦监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "你简直怀疑他们就盼着你犯事，好从你身上多榨点罚款。\n\n手铐勒得生疼，你就这样签完了厚厚一摞文件。\n\n这跟坐牢有什么两样？无非是脖子上又多了副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "你简直怀疑他们就盼着你犯事，好让你欠下的利息越滚越多。\n\n手铐勒得生疼，你就这样签完了厚厚一摞文件。\n\n这跟坐牢有什么两样？无非是脖子上又多了副枷锁。\n\n新增债务 $15,000，每个班次都得还一笔。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the OKLG Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了 OKLG 安保办公室门外。要是被捕时你的船没停在空间站，恐怕得用 PDA 叫艘 PASS 渡船送你回去了。但愿你的船还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Azikiwe Brig",
+    "zh": "押往阿齐基韦监狱"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Azikiwe Brig.",
+    "zh": "你被押往阿齐基韦监狱。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...",
+    "zh": "你和一群被社会抛弃的人一起干了好几个月的苦活，没拿到一分钱。他们当中有些人老实巴交，有些人却危险得很。你和将近一百个人挤在一间宿舍里，像一捆捆引火柴似的，码在三层高的铺位上。\n\n可就算在这种鬼地方，也不是全无机会。你听到些风声，认识了些人，卷进几场纷争，也交了几个朋友。等到刑满那天，你觉得自己像是活了十几辈子，身上的疤就是证据。\n\n再说了，还包吃包住。换个角度看，说不定也值了……"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatAyoSecPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the OKLG Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了 OKLG 安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a CCRE magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to Ring Station Brig for a year or three of hard labor.",
+    "zh": "他们把你押到 CCRE 的裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去环形空间站监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "你简直怀疑他们就盼着你犯事，好从你身上多榨点罚款。\n\n手铐勒得生疼，你就这样签完了厚厚一摞文件。\n\n这跟坐牢有什么两样？无非是脖子上又多了副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "你简直怀疑他们就盼着你犯事，好让你欠下的利息越滚越多。\n\n手铐勒得生疼，你就这样签完了厚厚一摞文件。\n\n这跟坐牢有什么两样？无非是脖子上又多了副枷锁。\n\n新增债务 $15,000，每个班次都得还一笔。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the CCRE Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了 CCRE 安保办公室门外。要是被捕时你的船没停在空间站，恐怕得用 PDA 叫艘 PASS 渡船送你回去了。但愿你的船还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREPrisonStart",
+    "field": "strTitle",
+    "en": "Off to Ring Station Brig",
+    "zh": "押往环形空间站监狱"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to Ring Station Brig.",
+    "zh": "你被押往环形空间站监狱。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it ...",
+    "zh": "你和一群被社会抛弃的人一起干了好几个月的苦活，没拿到一分钱。他们当中有些人老实巴交，有些人却危险得很。你和将近一百个人挤在一间宿舍里，像一捆捆引火柴似的，码在三层高的铺位上。\n\n可就算在这种鬼地方，也不是全无机会。你听到些风声，认识了些人，卷进几场纷争，也交了几个朋友。等到刑满那天，你觉得自己像是活了十几辈子，身上的疤就是证据。\n\n再说了，还包吃包住。换个角度看，说不定也值了……"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatCCREPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the CCRE Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了 CCRE 安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusBustedStart",
+    "field": "strTitle",
+    "en": "Busted",
+    "zh": "被捕"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusBustedStart",
+    "field": "strDesc",
+    "en": "They haul you before a magistrate for judgement, leaving your ship and gear behind.\n\nAt the hearing, you can beg for just a fine- $15,000 payable in full or installments- or it's off to NewCal Brig for a year or three of hard labor.",
+    "zh": "他们把你押到裁判官面前受审，飞船和装备全都留在了原地。\n\n听证会上，你可以求情，争取只交 $15,000 罚款，一次付清或分期都行。否则就得去新加州监狱服上一到三年苦役。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusFineEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Lump Sum)",
+    "zh": "求情改处罚款（一次付清）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusFineEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can extract more fines from you.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 fine added.",
+    "zh": "你简直怀疑他们就盼着你犯事，好从你身上多榨点罚款。\n\n手铐勒得生疼，你就这样签完了厚厚一摞文件。\n\n这跟坐牢有什么两样？无非是脖子上又多了副枷锁。\n\n新增罚款 $15,000。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusFineDebtEnd",
+    "field": "strTitle",
+    "en": "Plead for a fine (Paid in installments)",
+    "zh": "求情改处罚款（分期缴纳）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusFineDebtEnd",
+    "field": "strDesc",
+    "en": "It's almost like they want you to break the rules so they can lock you deeper in interest payments.\n\nYou sign reams of paperwork in tight cuffs.\n\nIt's a prison sentence of another sort. Another weight hanging around your neck.\n\nNew $15,000 debt added, with payment due each shift.",
+    "zh": "你简直怀疑他们就盼着你犯事，好让你欠下的利息越滚越多。\n\n手铐勒得生疼，你就这样签完了厚厚一摞文件。\n\n这跟坐牢有什么两样？无非是脖子上又多了副枷锁。\n\n新增债务 $15,000，每个班次都得还一笔。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENVHeatVenusImmunityStart",
+    "field": "strTitle",
+    "en": "Leverage Departmental Contacts",
+    "zh": "动用部门里的人脉"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENVHeatVenusImmunityStart",
+    "field": "strDesc",
+    "en": "After all your work cracking the Camellia Middlemist case, you and the DA might as well be close personal friends. That is made very clear during the pre-trial hearing, when a Very Important Somebody approaches the magistrate during your plea.\n\n You're let off the hook without another word. Nothing better than having friends in high places.",
+    "zh": "当初你为侦破卡梅莉亚·米德尔米斯特案出了那么多力，跟地方检察官都快成老朋友了。庭前听证会上，你正忙着求情，一位大人物走到了裁判官跟前。这下，谁都看得出你们交情有多深了。\n\n对方二话没说就放了你。上头有人就是好。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusFineFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusFineFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the Venusian Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了金星安保办公室门外。要是被捕时你的船没停在空间站，恐怕得用 PDA 叫艘 PASS 渡船送你回去了。但愿你的船还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusImmuneFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusImmuneFinish",
+    "field": "strDesc",
+    "en": "After processing, you are escorted outside the NCPD Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被护送到了 NCPD 安保办公室门外。要是被捕时你的船没停在空间站，恐怕得用 PDA 叫艘 PASS 渡船送你回去了。但愿你的船还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusPrisonStart",
+    "field": "strTitle",
+    "en": "Off to NCPD Brig",
+    "zh": "押往 NCPD 监狱"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusPrisonStart",
+    "field": "strDesc",
+    "en": "You are hauled off to NewCal Brig.",
+    "zh": "你被押往新加州监狱。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusPrisonEnd",
+    "field": "strTitle",
+    "en": "Serve Hard Time",
+    "zh": "服苦役"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusPrisonEnd",
+    "field": "strDesc",
+    "en": "You spend months laboring without wage among outcasts both meek and dangerous. You share a dorm with nearly a hundred other souls, all of you stacked like kindling on triple high bunks.\n\nBut even a hell like this is not without opportunity. You hear things. You meet people. You get in a few scrapes, you find a few friends. By the end of your term you've lived a dozen lives and you have all the scars to prove it.\n\nPlus, free room and board. In a certain light, it might all be worth it...",
+    "zh": "你和一群被社会抛弃的人一起干了好几个月的苦活，没拿到一分钱。他们当中有些人老实巴交，有些人却危险得很。你和将近一百个人挤在一间宿舍里，像一捆捆引火柴似的，码在三层高的铺位上。\n\n可就算在这种鬼地方，也不是全无机会。你听到些风声，认识了些人，卷进几场纷争，也交了几个朋友。等到刑满那天，你觉得自己像是活了十几辈子，身上的疤就是证据。\n\n再说了，还包吃包住。换个角度看，说不定也值了……"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusPrisonFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCHeatVenusPrisonFinish",
+    "field": "strDesc",
+    "en": "After processing, you are unceremoniously dumped outside the NewCal Security Office. If you weren't docked at station when you were arrested, you may need to use the PASS ferry service (on your PDA) to reach your ship again. Hopefully it's still there.\n\nTime to get back on your feet.",
+    "zh": "手续办完，你就被毫不客气地扔到了新加州安保办公室门外。如果被捕时你的船没停靠在空间站，可能得用 PDA 叫一趟 PASS 渡船才能回到船上。但愿它还在原地。\n\n该重新振作起来了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServicesKiosk",
+    "field": "strTitle",
+    "en": "Medical Services",
+    "zh": "医疗服务"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServicesKiosk",
+    "field": "strTooltip",
+    "en": "Pay for first aid or treatments that can remove chronic ailments.",
+    "zh": "付费接受急救，或治疗慢性疾病。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServicesKioskAdv",
+    "field": "strTitle",
+    "en": "Medical Services",
+    "zh": "医疗服务"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServicesKioskAdv",
+    "field": "strTooltip",
+    "en": "Pay for premium first aid or treatments that can remove chronic ailments.",
+    "zh": "付费接受高级急救，或治疗慢性疾病。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServicesStart",
+    "field": "strTitle",
+    "en": "Spacer Medical Services",
+    "zh": "太空人医疗服务"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServicesStart",
+    "field": "strDesc",
+    "en": "You know all of this is more like a placebo or bandaid compared to the state-of-the-art treatments rich folks enjoy on Hangzhou or Mars.\n\nIt's painful, probably not sterile, and beyond the budgets of most spacers, but it's the only option around for helping your space-wracked body become a little less of a mess.",
+    "zh": "你心里明白，跟杭州宫或火星上的有钱人享用的尖端疗法比起来，这点治疗顶多算是吃片安慰剂、贴张创可贴。\n\n治起来很疼，消毒多半也不到位，大多数太空人还付不起这笔钱。可你这副被太空折腾得千疮百孔的身子，想稍微好受一点，在这附近也只有这个办法了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServices",
+    "field": "strTitle",
+    "en": "Select Medical Services",
+    "zh": "选择医疗服务"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServices",
+    "field": "strDesc",
+    "en": "You see before you a selection of medical treatments available to those who can pay.",
+    "zh": "眼前列着一系列治疗项目，只要付得起钱就能享用。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServicesAdvStart",
+    "field": "strTitle",
+    "en": "Premium Medical Services",
+    "zh": "高级医疗服务"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServicesAdvStart",
+    "field": "strDesc",
+    "en": "Unlike in most other parts of the Solar System, you can count on these state-of-the-art biomedical treatments to be sterile, well-researched (or at least well-marketed), and excessively priced: The best option around for helping your space-wracked body become more perfect, more desirable, more human.",
+    "zh": "太阳系里大多数地方可没这等待遇。这里的尖端生物医学疗法保证无菌、研究充分（至少宣传很到位），而且贵得离谱。要让你这副饱受太空摧残的身躯更完美、更迷人、更像个人，这就是附近最好的选择。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceNanoFirstAid",
+    "field": "strTitle",
+    "en": "Nanorobotic First Aid ($2.5k, 4hr)",
+    "zh": "纳米机器人急救（$2.5k，4 小时）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceNanoFirstAid",
+    "field": "strDesc",
+    "en": "Cost: $2,500 (4 hours)\n\nTreat injuries with a nanorobotic injection that stimulates wound healing and immune response to infection and some diseases for a handful of hours.\n\n(Only options you can afford are available)",
+    "zh": "费用：$2,500（4 小时）\n\n注射纳米机器人治疗伤势，在接下来的几个小时内促进伤口愈合，并增强免疫系统对感染和某些疾病的反应。\n\n（只能选择你付得起的项目）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceNanoFirstAidAccept",
+    "field": "strTitle",
+    "en": "Pay for Nanorobotic First Aid",
+    "zh": "支付纳米机器人急救费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceNanoFirstAidAccept",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，放弃对天价收费和任何潜在副作用提出异议的权利，随后咬紧牙关，熬完了该做的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceNanoFirstAidAlready",
+    "field": "strTitle",
+    "en": "Check Active Nanorobotic First Aid Status",
+    "zh": "查看纳米机器人急救是否仍在生效"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceNanoFirstAidAlready",
+    "field": "strDesc",
+    "en": "You are already benefiting from a round of active nanorobotic first aid, and cannot recieve it again until it wears off.",
+    "zh": "上一轮纳米机器人急救仍在生效。效果消退前，无法再次接受治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceNanoFirstAidAdv",
+    "field": "strTitle",
+    "en": "Nanorobotic First Aid ($25k, 24hr)",
+    "zh": "纳米机器人急救（$25k，24 小时）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceNanoFirstAidAdv",
+    "field": "strDesc",
+    "en": "Cost: $25,000 (24 hours)\n\nTreat injuries with a nanorobotic injection that stimulates wound healing and immune response to infection and some diseases for 24 hours.\n\n(Only options you can afford are available)",
+    "zh": "费用：$25,000（24 小时）\n\n注射纳米机器人治疗伤势，在接下来的 24 小时内促进伤口愈合，并增强免疫系统对感染和某些疾病的反应。\n\n（只能选择你付得起的项目）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceNanoFirstAidAdvAccept",
+    "field": "strTitle",
+    "en": "Pay for Nanorobotic First Aid",
+    "zh": "支付纳米机器人急救费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceNanoFirstAidAdvAccept",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，放弃对天价收费和任何潜在副作用提出异议的权利，随后咬紧牙关，熬完了该做的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceNanoFirstAidAdvAlready",
+    "field": "strTitle",
+    "en": "Check Active Nanorobotic First Aid Status",
+    "zh": "查看纳米机器人急救是否仍在生效"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceNanoFirstAidAdvAlready",
+    "field": "strDesc",
+    "en": "You are already benefiting from a round of active nanorobotic first aid, and cannot recieve it again until it wears off.",
+    "zh": "上一轮纳米机器人急救仍在生效。效果消退前，无法再次接受治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAntiHypoV",
+    "field": "strTitle",
+    "en": "Buy Anti-Hypovolemia Dose ($1mil)",
+    "zh": "购买抗低血容量药物（$1mil）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAntiHypoV",
+    "field": "strDesc",
+    "en": "Cost: $1,000,000\n\n(Voltaire Legal Strata required)\n\nPurchase an injectable dose of experimental treatment that reverses micro-gravity hypovolemia, stimulating healthy blood production.\n\nFull Course: 5 doses (Each dose lasts 72 hours)\n\n(Only options you can afford and for which you qualify are available)",
+    "zh": "费用：$1,000,000\n\n（须具备伏尔泰法定身份）\n\n购买一剂试验性注射药物，通过促进正常造血，逆转微重力导致的低血容量症。\n\n完整疗程：5 剂（每剂药效持续 72 小时）\n\n（只能选择你付得起且符合资格的项目）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAntiHypoVAccept",
+    "field": "strTitle",
+    "en": "Pay for Anti-Hypovolemia Dose",
+    "zh": "支付抗低血容量药费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAntiHypoVAccept",
+    "field": "strDesc",
+    "en": "You sign away your right to hold the provider liable for both the exorbitant prices and any potential side effects, then take your precious injector. Guard it with your life.",
+    "zh": "你签了字，承诺不因天价收费或任何潜在副作用追究服务方的责任，随后接过珍贵的注射器。拼了命也得保管好它。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeat",
+    "field": "strTitle",
+    "en": "Experimental Viral Treatment",
+    "zh": "试验性病毒疗法"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeat",
+    "field": "strDesc",
+    "en": "Cost: $500\n\nDeliberately infects the user with a highly contagious but otherwise harmless virus which is especially lethal against parasites, bacteria, and cloven-hoofed ruminant mammals.\n\n(Only options you can afford are available)",
+    "zh": "费用：$500\n\n治疗时，医生会让你感染一种传染性极强的病毒。它能杀死寄生虫、细菌和偶蹄类反刍哺乳动物，除此之外倒是无害。\n\n（只能选择你付得起的项目）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept00",
+    "field": "strTitle",
+    "en": "Pay for Experimental Viral Treatment",
+    "zh": "支付试验性病毒治疗费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept00",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了这场试验性病毒治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept01",
+    "field": "strTitle",
+    "en": "Pay for Experimental Viral Treatment",
+    "zh": "支付试验性病毒治疗费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept01",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了这场试验性病毒治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept02",
+    "field": "strTitle",
+    "en": "Pay for Experimental Viral Treatment",
+    "zh": "支付试验性病毒治疗费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept02",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了这场试验性病毒治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept03",
+    "field": "strTitle",
+    "en": "Pay for Experimental Viral Treatment",
+    "zh": "支付试验性病毒治疗费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceAntiMeatAccept03",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了这场试验性病毒治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceRemoveChronic",
+    "field": "strTitle",
+    "en": "Remove Scar or Chronic Ailment",
+    "zh": "祛除伤疤或治疗慢性疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServiceRemoveChronic",
+    "field": "strDesc",
+    "en": "Cost: $250,000\n\nYou don't have to know how they do it, you just transfer the payment and hope for an easier tomorrow.\n\nWhat work would you have done?\n\n(Only options you can currently afford are available)",
+    "zh": "费用：$250,000\n\n至于他们怎么办到的，你不必过问。把钱转过去，盼着明天能好过一点就行了。\n\n你想接受哪项治疗？\n\n（只能选择你目前付得起的项目）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAsthma",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAsthma",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对哮喘的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceEmphysema",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceEmphysema",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对肺气肿的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceSilicosis",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceSilicosis",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对矽肺的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceCPOD",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceCPOD",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对慢性阻塞性肺病的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTuberculosis",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTuberculosis",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对肺结核的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAllergicSensitivity",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceAllergicSensitivity",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对过敏体质的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceHerniatedDisc",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceHerniatedDisc",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对椎间盘突出的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceMangledHand",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceMangledHand",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对手部重伤的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTornACL",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTornACL",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对前交叉韧带撕裂的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTornMCL",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTornMCL",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对内侧副韧带撕裂的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTornMeniscus",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTornMeniscus",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对半月板撕裂的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServicePatellerTendonitis",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServicePatellerTendonitis",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对髌腱炎的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceCarpalTunnelSyndrome",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceCarpalTunnelSyndrome",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对腕管综合征的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTendonitis",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceTendonitis",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对肌腱炎的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceArthritis",
+    "field": "strTitle",
+    "en": "Pay to remove Ailment",
+    "zh": "付费治疗疾病"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceArthritis",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。随后，你咬紧牙关，熬完了针对关节炎的治疗。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarKnife",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarKnife",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了刀伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarGunshot",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarGunshot",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了枪伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCrossbow",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCrossbow",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了弩箭伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarFightClub",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarFightClub",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了斗殴留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarSnooker",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarSnooker",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了台球事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarDart",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarDart",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了飞镖伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarAppendectomy",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarAppendectomy",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了阑尾切除术留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarHeartSurgery",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarHeartSurgery",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了心脏手术留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBrainSurgery",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBrainSurgery",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了脑部手术留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCyberneticsSurgery",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCyberneticsSurgery",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了义体手术留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarSkinGraftSurgery",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarSkinGraftSurgery",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了植皮手术留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCuffs",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCuffs",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了手铐勒伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBurns",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBurns",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了严重烧伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarHuntCat",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarHuntCat",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了猎猫受伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarHardTransfer",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarHardTransfer",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了防护不足的真空转移留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarSports",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarSports",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了运动事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBreakout",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBreakout",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了突围受伤留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarRacing",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarRacing",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了竞速事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCargo",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCargo",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了货运事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarAirlock",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarAirlock",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了气闸舱事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarMining",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarMining",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了采矿事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarIndustrial",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarIndustrial",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了工业事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCooking",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarCooking",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了烹饪事故留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarActivism",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarActivism",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了执法人员施暴留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBotchedCosmetic",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBotchedCosmetic",
+    "field": "strDesc",
+    "en": "You sign away your right to protest both the exorbitant prices and any potential side effects, then grit your teeth and suffer through the necessary procedures.",
+    "zh": "你签了字，承诺不对天价收费和可能出现的副作用提出异议。你咬紧牙关，忍着疼让他们祛掉了改造手术失败留下的疤。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBrandThief",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBrandThief",
+    "field": "strDesc",
+    "en": "You are regretfully informed that nobody is available who is willing to risk the legal liability of removing this kind of scar.",
+    "zh": "对方很遗憾地告诉你，这里没人愿意冒着吃官司的风险替你去掉“小偷”烙印。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBrandPiracy",
+    "field": "strTitle",
+    "en": "Pay to remove Scar",
+    "zh": "付费祛除伤疤"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCMedServiceScarBrandPiracy",
+    "field": "strDesc",
+    "en": "You are regretfully informed that nobody is available who is willing to risk the legal liability of removing this kind of scar.",
+    "zh": "对方很遗憾地告诉你，这里没人愿意冒着吃官司的风险替你去掉“海盗”烙印。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServicesLeave",
+    "field": "strTitle",
+    "en": "Leave",
+    "zh": "离开"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCOKLGMedServicesLeave",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你继续游戏。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCRobbedStart",
+    "field": "strTitle",
+    "en": "Robbed!",
+    "zh": "遭遇抢劫！"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCRobbedStart",
+    "field": "strDesc",
+    "en": "You're at their mercy, and they are not gentle. They loot your pockets and admire your former valuables.\n\nThat annoying part of your mind asserts it could be worse. At least they didn't bother taking your ship, dumping you in the void, or both.\n\nWhat's left, and what happens next?",
+    "zh": "你只能任人摆布，而这帮家伙可没手下留情。他们掏空了你的口袋，兴致勃勃地欣赏起那些曾经属于你的宝贝。\n\n脑子里那个讨人厌的声音还在提醒你，事情本可以更糟。他们大可以抢走你的船，把你扔进太空，甚至两件事都干。\n\n你还剩下什么？接下来又该怎么办？"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCRobbedFinish",
+    "field": "strTitle",
+    "en": "Live Another Day",
+    "zh": "又活过一天"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCRobbedFinish",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你继续游戏。"
+  }
+]

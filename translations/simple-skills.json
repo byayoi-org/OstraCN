@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "IsStrataHangzhouE2B",
+    "name": "Hangzhou E2B Holder",
+    "desc": "[us] [is] an E2B Visa holder on Hangzhou station.",
+    "zhName": "杭州宫 E2B 签证持有人",
+    "zhDesc": "[us]持有杭州宫的 E2B 签证。"
+  },
+  {
+    "id": "IsStrataHangzhouIllegal",
+    "name": "Hangzhou Illegal",
+    "desc": "[us] [is] an illegal alien of Hangzhou station.",
+    "zhName": "杭州宫非法移民",
+    "zhDesc": "[us]是杭州宫的非法移民。"
+  },
+  {
+    "id": "IsStrataKLegIllegal",
+    "name": "K-Leg Illegal",
+    "desc": "[us] [is] an illegal alien of K-Leg.",
+    "zhName": "K-LEG 非法移民",
+    "zhDesc": "[us]是 K-LEG 的非法移民。"
+  },
+  {
+    "id": "IsStrataKLegPermRes",
+    "name": "K-Leg Permanent Resident",
+    "desc": "[us] [is] a legal permanent resident of K-Leg.",
+    "zhName": "K-LEG 永久居民",
+    "zhDesc": "[us]是 K-LEG 的合法永久居民。"
+  },
+  {
+    "id": "IsStrataLunaSquatter",
+    "name": "Luna Squatter",
+    "desc": "[us] [is] an illegal squatter on Luna.",
+    "zhName": "月球非法定居者",
+    "zhDesc": "[us]在月球非法定居。"
+  },
+  {
+    "id": "IsStrataNewcalCitizen",
+    "name": "Newcal Citizen",
+    "desc": "[us] [is] a citizen of Newcal aerostat.",
+    "zhName": "新加州公民",
+    "zhDesc": "[us]是新加州浮空城的公民。"
+  },
+  {
+    "id": "IsStrataNewcalIllegal",
+    "name": "Newcal Illegal",
+    "desc": "[us] [is] an illegal alien of Newcal aerostat.",
+    "zhName": "新加州非法移民",
+    "zhDesc": "[us]是新加州浮空城的非法移民。"
+  },
+  {
+    "id": "IsStrataNewcalPermRes",
+    "name": "Newcal Resident",
+    "desc": "[us] [is] a legal permanent resident of Newcal aerostat.",
+    "zhName": "新加州永久居民",
+    "zhDesc": "[us]是新加州浮空城的合法永久居民。"
+  },
+  {
+    "id": "IsStrataProkofievPermRes",
+    "name": "Prokofiev Resident",
+    "desc": "[us] [is] a legal permanent resident of Prokofiev station.",
+    "zhName": "普罗科菲耶夫永久居民",
+    "zhDesc": "[us]是普罗科菲耶夫空间站的合法永久居民。"
+  },
+  {
+    "id": "IsStrataSuzhouCitizen",
+    "name": "Suzhou Citizen",
+    "desc": "[us] [is] a citizen of Suzhou station.",
+    "zhName": "苏州宫公民",
+    "zhDesc": "[us]是苏州宫的公民。"
+  },
+  {
+    "id": "IsStrataSuzhouE2B",
+    "name": "Suzhou E2B Holder",
+    "desc": "[us] [is] an E2B Visa holder on Suzhou station.",
+    "zhName": "苏州宫 E2B 签证持有人",
+    "zhDesc": "[us]持有苏州宫的 E2B 签证。"
+  },
+  {
+    "id": "IsStrataSuzhouIllegal",
+    "name": "Suzhou Illegal",
+    "desc": "[us] [is] an illegal alien of Suzhou station.",
+    "zhName": "苏州宫非法移民",
+    "zhDesc": "[us]是苏州宫的非法移民。"
+  },
+  {
+    "id": "IsStrataUSCitizen",
+    "name": "US Citizen",
+    "desc": "[us] [is] a citizen of the United States.",
+    "zhName": "美国公民",
+    "zhDesc": "[us]是美国的公民。"
+  },
+  {
+    "id": "IsStrataUSIllegal",
+    "name": "US Illegal",
+    "desc": "[us] [is] an illegal alien of the United States.",
+    "zhName": "美国非法移民",
+    "zhDesc": "[us]是美国的非法移民。"
+  },
+  {
+    "id": "IsStrataUSPermRes",
+    "name": "US Resident",
+    "desc": "[us] [is] a legal permanent resident of the United States.",
+    "zhName": "美国永久居民",
+    "zhDesc": "[us]是美国的合法永久居民。"
+  },
+  {
+    "id": "IsStrataVoltaireCitizen",
+    "name": "Voltaire Citizen",
+    "desc": "[us] [is] a citizen of Voltaire.",
+    "zhName": "伏尔泰公民",
+    "zhDesc": "[us]是伏尔泰的公民。"
+  },
+  {
+    "id": "IsStrataVoltaireIllegal",
+    "name": "Voltaire Illegal",
+    "desc": "[us] [is] an illegal alien of Voltaire.",
+    "zhName": "伏尔泰非法移民",
+    "zhDesc": "[us]是伏尔泰的非法移民。"
+  },
+  {
+    "id": "IsStrataVoltairePermRes",
+    "name": "Voltaire Resident",
+    "desc": "[us] [is] a legal permanent resident of Voltaire.",
+    "zhName": "伏尔泰永久居民",
+    "zhDesc": "[us]是伏尔泰的合法永久居民。"
+  },
+  {
+    "id": "IsStrataXinhuaCitizen",
+    "name": "Xinhua Citizen",
+    "desc": "[us] [is] a citizen of Xinhua.",
+    "zhName": "新华公民",
+    "zhDesc": "[us]是新华的公民。"
+  },
+  {
+    "id": "IsStrataXinhuaIllegal",
+    "name": "Xinhua Illegal",
+    "desc": "[us] [is] an illegal alien of Xinhua.",
+    "zhName": "新华非法移民",
+    "zhDesc": "[us]是新华的非法移民。"
+  },
+  {
+    "id": "IsStrataXinhuaPermRes",
+    "name": "Xinhua Resident",
+    "desc": "[us] [is] a legal permanent resident of Xinhua.",
+    "zhName": "新华永久居民",
+    "zhDesc": "[us]是新华的合法永久居民。"
+  },
+  {
+    "id": "IsStrut",
+    "name": "Strut",
+    "desc": "[us] [is] a strut.",
+    "zhName": "支柱",
+    "zhDesc": "[us]是一根支柱。"
+  },
+  {
+    "id": "IsSulaiman",
+    "name": "Sulaiman",
+    "desc": "[us] [is] a Sulaiman brand item.",
+    "zhName": "苏莱曼",
+    "zhDesc": "[us]是苏莱曼牌产品。"
+  },
+  {
+    "id": "IsSungura",
+    "name": "Sungura",
+    "desc": "[us] [is] a Sungura brand product.",
+    "zhName": "松古拉",
+    "zhDesc": "[us]是松古拉牌产品。"
+  },
+  {
+    "id": "IsTable",
+    "name": "Table",
+    "desc": "[us] [is] a table.",
+    "zhName": "桌子",
+    "zhDesc": "[us]是一张桌子。"
+  },
+  {
+    "id": "IsTelecomRelay",
+    "name": "Telecom Relay",
+    "desc": "[us] [is] a telecom relay item for distant communications and networking.",
+    "zhName": "通信中继器",
+    "zhDesc": "[us]是用于远距离通信和组网的中继设备。"
+  },
+  {
+    "id": "IsTempInsulator",
+    "name": "Temp Insulator",
+    "desc": "[us] [is] insulated against outside temperature.",
+    "zhName": "隔热",
+    "zhDesc": "[us]能隔绝外界温度的影响。"
+  },
+  {
+    "id": "IsThread",
+    "name": "Thread",
+    "desc": "[us] [is] thread-like.",
+    "zhName": "线状",
+    "zhDesc": "[us]呈细线状。"
+  },
+  {
+    "id": "IsTitanShipyards",
+    "name": "Titan Shipyards",
+    "desc": "[us] [is] a Titan Shipyards item.",
+    "zhName": "土卫六造船厂",
+    "zhDesc": "[us]是土卫六造船厂的产品。"
+  },
+  {
+    "id": "IsToilet01",
+    "name": "Toilet",
+    "desc": "[us] [is] a toilet.",
+    "zhName": "马桶",
+    "zhDesc": "[us]是一个马桶。"
+  },
+  {
+    "id": "IsToolBox",
+    "name": "Toolbox",
+    "desc": "[us] [is] a toolbox.",
+    "zhName": "工具箱",
+    "zhDesc": "[us]是一个工具箱。"
+  },
+  {
+    "id": "IsToolBoring",
+    "name": "Boring Tool",
+    "desc": "[us] [is] a hole-boring tool.",
+    "zhName": "钻孔工具",
+    "zhDesc": "[us]是用于钻孔的工具。"
+  },
+  {
+    "id": "IsToolBuffing",
+    "name": "Buffing Tool",
+    "desc": "[us] [is] a buffing, polishing, or sharpening tool.",
+    "zhName": "抛光工具",
+    "zhDesc": "[us]是用于打磨、抛光或磨刃的工具。"
+  },
+  {
+    "id": "IsToolFireExtinguisher",
+    "name": "Fire Extinguisher",
+    "desc": "[us] [is] a fire extinguisher.",
+    "zhName": "灭火器",
+    "zhDesc": "[us]是一具灭火器。"
+  },
+  {
+    "id": "IsToolFlathead",
+    "name": "Flathead Screwdriver",
+    "desc": "[us] [is] a flathead screwdriver.",
+    "zhName": "一字螺丝刀",
+    "zhDesc": "[us]是一把一字螺丝刀。"
+  },
+  {
+    "id": "IsToolMortorq",
+    "name": "Mortorq Screwdriver",
+    "desc": "[us] [is] a Mortorq-head screwdriver.",
+    "zhName": "Mortorq 螺丝刀",
+    "zhDesc": "[us]是一把 Mortorq 型螺丝刀。"
+  },
+  {
+    "id": "IsToolPhilips",
+    "name": "Philips Screwdriver",
+    "desc": "[us] [is] a Philips-head screwdriver.",
+    "zhName": "十字螺丝刀",
+    "zhDesc": "[us]是一把十字螺丝刀。"
+  },
+  {
+    "id": "IsToolPliers",
+    "name": "Pliers",
+    "desc": "[us] [is] a lever grip or pliers.",
+    "zhName": "钳子",
+    "zhDesc": "[us]是杠杆夹具或钳子。"
+  },
+  {
+    "id": "IsToolSoldering",
+    "name": "Soldering Tool",
+    "desc": "[us] [is] a soldering tool.",
+    "zhName": "锡焊工具",
+    "zhDesc": "[us]是用于锡焊的工具。"
+  },
+  {
+    "id": "IsToolStructureCutter",
+    "name": "Structure Cutter",
+    "desc": "[us] [is] a structural cutter.",
+    "zhName": "结构切割器",
+    "zhDesc": "[us]是用于切割结构件的工具。"
+  },
+  {
+    "id": "IsToolWelding",
+    "name": "Welding Tool",
+    "desc": "[us] [is] a welding tool.",
+    "zhName": "焊接工具",
+    "zhDesc": "[us]是用于焊接的工具。"
+  },
+  {
+    "id": "IsToolWireCutter",
+    "name": "Wire Cutter",
+    "desc": "[us] [is] a wire cutter.",
+    "zhName": "剪线钳",
+    "zhDesc": "[us]是一把剪线钳。"
+  },
+  {
+    "id": "IsToy",
+    "name": "Toy",
+    "desc": "[us] [is] a toy or other play object.",
+    "zhName": "玩具",
+    "zhDesc": "[us]是玩具或其他可供玩耍的物品。"
+  },
+  {
+    "id": "IsTraderNPC",
+    "name": "Trader",
+    "desc": "[us] [is] an NPC that can trade.",
+    "zhName": "商人",
+    "zhDesc": "[us]是可以交易的非玩家角色。"
+  },
+  {
+    "id": "IsTrash",
+    "name": "Trash",
+    "desc": "[us] [is] trash of little value.",
+    "zhName": "垃圾",
+    "zhDesc": "[us]是不值钱的垃圾。"
+  },
+  {
+    "id": "IsTransit",
+    "name": "Transit",
+    "desc": "[us] [is] a transit system terminal.",
+    "zhName": "交通终端",
+    "zhDesc": "[us]是交通系统终端。"
+  },
+  {
+    "id": "IsTransitLift",
+    "name": "Transit Lift",
+    "desc": "[us] [is] a transit system lift.",
+    "zhName": "交通梯",
+    "zhDesc": "[us]是交通系统的升降梯。"
+  },
+  {
+    "id": "IsTransponder",
+    "name": "Transponder",
+    "desc": "[us] [is] a transponder item.",
+    "zhName": "应答器",
+    "zhDesc": "[us]是一台应答器。"
+  },
+  {
+    "id": "IsAntennaXPDR",
+    "name": "Transponder Antenna",
+    "desc": "[us] [is] a transponder transmitter/receiver.",
+    "zhName": "应答器天线",
+    "zhDesc": "[us]用于收发应答器信号。"
+  },
+  {
+    "id": "IsTerminal",
+    "name": "Terminal",
+    "desc": "[us] [is] a generic terminal.",
+    "zhName": "终端",
+    "zhDesc": "[us]是一台通用终端。"
+  },
+  {
+    "id": "IsTechnology",
+    "name": "Technology",
+    "desc": "[us] [is] a piece of technology.",
+    "zhName": "科技设备",
+    "zhDesc": "[us]是一件科技设备。"
+  },
+  {
+    "id": "IsTSDO",
+    "name": "Testudo",
+    "desc": "[us] [is] a Testudo brand item.",
+    "zhName": "特斯图多",
+    "zhDesc": "[us]是特斯图多牌产品。"
+  },
+  {
+    "id": "IsTudykosaurusTex",
+    "name": "Tudykosaurus Tex",
+    "desc": "[us] [is] a Tudykosaurus Tex dinosaur.",
+    "zhName": "图迪克霸王龙",
+    "zhDesc": "[us]是一只图迪克霸王龙。"
+  },
+  {
+    "id": "IsTutorialHallwayConduit",
+    "name": "Hallway Conduit",
+    "desc": "[us] [is] a tutorial conduit in an OKLG hallway.",
+    "zhName": "走廊电缆",
+    "zhDesc": "[us]是 OKLG 走廊里供教学用的电缆。"
+  },
+  {
+    "id": "IsTutorialDormSwitch",
+    "name": "Dorm Switch",
+    "desc": "[us] [is] a switch in the starting character dorm on OKLG.",
+    "zhName": "宿舍开关",
+    "zhDesc": "[us]是 OKLG 初始宿舍里的开关。"
+  },
+  {
+    "id": "IsTutorialHallwaySwitch",
+    "name": "Hallway Switch",
+    "desc": "[us] [is] a tutorial switch in an OKLG hallway.",
+    "zhName": "走廊开关",
+    "zhDesc": "[us]是 OKLG 走廊里供教学用的开关。"
+  },
+  {
+    "id": "IsTutorialHallwayCrowbar",
+    "name": "Hallway Crowbar",
+    "desc": "[us] [is] a hidden crowbar in an OKLG alcove.",
+    "zhName": "走廊撬棍",
+    "zhDesc": "[us]是藏在 OKLG 壁龛里的一根撬棍。"
+  },
+  {
+    "id": "IsTutorialHallwayRack",
+    "name": "Hallway Rack",
+    "desc": "[us] [is] a rack in an alcove off an OKLG hallway.",
+    "zhName": "走廊置物架",
+    "zhDesc": "[us]是 OKLG 走廊旁壁龛里的置物架。"
+  },
+  {
+    "id": "IsTutorialDormRack",
+    "name": "Tutorial Rack",
+    "desc": "[us] [is] a rack in a your dorm on OKLG.",
+    "zhName": "教学置物架",
+    "zhDesc": "[us]是你在 OKLG 宿舍里的置物架。"
+  },
+  {
+    "id": "IsTwoHanded",
+    "name": "Two Handed",
+    "desc": "[us] [requires] two hands to use.",
+    "zhName": "双手使用",
+    "zhDesc": "[us]需要双手才能使用。"
+  },
+  {
+    "id": "IsTypeA",
+    "name": "Type A",
+    "desc": "[us] [is] variant type A.",
+    "zhName": "A 型",
+    "zhDesc": "[us]属于 A 型变体。"
+  },
+  {
+    "id": "IsTypeB",
+    "name": "Type B",
+    "desc": "[us] [is] variant type B.",
+    "zhName": "B 型",
+    "zhDesc": "[us]属于 B 型变体。"
+  },
+  {
+    "id": "IsTypeC",
+    "name": "Type C",
+    "desc": "[us] [is] variant type C.",
+    "zhName": "C 型",
+    "zhDesc": "[us]属于 C 型变体。"
+  },
+  {
+    "id": "IsTypeD",
+    "name": "Type D",
+    "desc": "[us] [is] variant type D.",
+    "zhName": "D 型",
+    "zhDesc": "[us]属于 D 型变体。"
+  },
+  {
+    "id": "IsTypeE",
+    "name": "Type E",
+    "desc": "[us] [is] variant type E.",
+    "zhName": "E 型",
+    "zhDesc": "[us]属于 E 型变体。"
+  },
+  {
+    "id": "IsTypeF",
+    "name": "Type F",
+    "desc": "[us] [is] variant type F.",
+    "zhName": "F 型",
+    "zhDesc": "[us]属于 F 型变体。"
+  },
+  {
+    "id": "IsTypeG",
+    "name": "Type G",
+    "desc": "[us] [is] variant type G.",
+    "zhName": "G 型",
+    "zhDesc": "[us]属于 G 型变体。"
+  },
+  {
+    "id": "IsTypeH",
+    "name": "Type H",
+    "desc": "[us] [is] variant type H.",
+    "zhName": "H 型",
+    "zhDesc": "[us]属于 H 型变体。"
+  },
+  {
+    "id": "IsTypeI",
+    "name": "Type I",
+    "desc": "[us] [is] variant type I.",
+    "zhName": "I 型",
+    "zhDesc": "[us]属于 I 型变体。"
+  },
+  {
+    "id": "IsTypeJ",
+    "name": "Type J",
+    "desc": "[us] [is] variant type J.",
+    "zhName": "J 型",
+    "zhDesc": "[us]属于 J 型变体。"
+  },
+  {
+    "id": "IsTypeK",
+    "name": "Type K",
+    "desc": "[us] [is] variant type K.",
+    "zhName": "K 型",
+    "zhDesc": "[us]属于 K 型变体。"
+  },
+  {
+    "id": "IsTypeX",
+    "name": "Type X",
+    "desc": "[us] [is] variant type X.",
+    "zhName": "X 型",
+    "zhDesc": "[us]属于 X 型变体。"
+  },
+  {
+    "id": "IsUsed",
+    "name": "Used",
+    "desc": "[us] [is] not brand new.",
+    "zhName": "用过的",
+    "zhDesc": "[us]并非全新物品。"
+  },
+  {
+    "id": "IsUbiq",
+    "name": "Ubiq",
+    "desc": "[us] [is] a Ubiq brand item.",
+    "zhName": "Ubiq",
+    "zhDesc": "[us]是 Ubiq 牌产品。"
+  },
+  {
+    "id": "IsVessel01",
+    "name": "Vessel 01",
+    "desc": "[us] [is] an 01 vessel.",
+    "zhName": "01 容器",
+    "zhDesc": "[us]是 01 容器。"
+  },
+  {
+    "id": "IsVesselH2",
+    "name": "Vessel H2",
+    "desc": "[us] [is] an H2 vessel.",
+    "zhName": "H2 容器",
+    "zhDesc": "[us]是 H2 容器。"
+  },
+  {
+    "id": "IsVesselHe",
+    "name": "Vessel He",
+    "desc": "[us] [is] an He vessel.",
+    "zhName": "He 容器",
+    "zhDesc": "[us]是 He 容器。"
+  },
+  {
+    "id": "IsVesselHe3",
+    "name": "Vessel He3",
+    "desc": "[us] [is] an He3 vessel.",
+    "zhName": "He3 容器",
+    "zhDesc": "[us]是 He3 容器。"
+  },
+  {
+    "id": "IsVesselCO2",
+    "name": "Vessel CO2",
+    "desc": "[us] [is] a CO2 vessel.",
+    "zhName": "CO2 容器",
+    "zhDesc": "[us]是 CO2 容器。"
+  },
+  {
+    "id": "IsVesselO2",
+    "name": "Vessel O2",
+    "desc": "[us] [is] an O2 vessel.",
+    "zhName": "O2 容器",
+    "zhDesc": "[us]是 O2 容器。"
+  },
+  {
+    "id": "IsVesselN2",
+    "name": "Vessel N2",
+    "desc": "[us] [is] an N2 vessel.",
+    "zhName": "N2 容器",
+    "zhDesc": "[us]是 N2 容器。"
+  },
+  {
+    "id": "IsVB",
+    "name": "Van Buren",
+    "desc": "[us] [is] a Van Buren brand item.",
+    "zhName": "范布伦",
+    "zhDesc": "[us]是范布伦牌产品。"
+  },
+  {
+    "id": "IsVH",
+    "name": "Van Hummel",
+    "desc": "[us] [is] a Van Hummel brand item.",
+    "zhName": "范·胡梅尔",
+    "zhDesc": "[us]是范·胡梅尔牌产品。"
+  },
+  {
+    "id": "IsWall",
+    "name": "Wall",
+    "desc": "[us] [is] a wall.",
+    "zhName": "舱壁",
+    "zhDesc": "[us]是一面舱壁。"
+  },
+  {
+    "id": "IsWallThin",
+    "name": "Whipple Frame",
+    "desc": "[us] [is] a whipple framework.",
+    "zhName": "惠普尔防护框架",
+    "zhDesc": "[us]是惠普尔防护框架。"
+  },
+  {
+    "id": "IsWall1x1",
+    "name": "1x1 Wall",
+    "desc": "[us] [is] a 1x1 wall.",
+    "zhName": "1×1 舱壁",
+    "zhDesc": "[us]是 1×1 舱壁。"
+  },
+  {
+    "id": "IsWallAero1x1",
+    "name": "1x1 Aero Wall",
+    "desc": "[us] [is] a 1x1 aerodynamic wall.",
+    "zhName": "1×1 流线型舱壁",
+    "zhDesc": "[us]是 1×1 流线型舱壁。"
+  },
+  {
+    "id": "IsWallAero1x1Slant",
+    "name": "1x1 Aero Slant Wall",
+    "desc": "[us] [is] a 1x1 aerodynamic slant wall.",
+    "zhName": "1×1 流线型斜舱壁",
+    "zhDesc": "[us]是 1×1 流线型斜舱壁。"
+  },
+  {
+    "id": "IsWallAero1x2Slant",
+    "name": "1x2 Aero Slant Wall",
+    "desc": "[us] [is] a 1x2 aerodynamic slant wall.",
+    "zhName": "1×2 流线型斜舱壁",
+    "zhDesc": "[us]是 1×2 流线型斜舱壁。"
+  },
+  {
+    "id": "IsWallAero1x3Slant",
+    "name": "1x3 Aero Slant Wall",
+    "desc": "[us] [is] a 1x3 aerodynamic slant wall.",
+    "zhName": "1×3 流线型斜舱壁",
+    "zhDesc": "[us]是 1×3 流线型斜舱壁。"
+  },
+  {
+    "id": "IsWallDeco",
+    "name": "Wall Deco",
+    "desc": "[us] [is] a wall decoration.",
+    "zhName": "舱壁装饰",
+    "zhDesc": "[us]是舱壁装饰品。"
+  },
+  {
+    "id": "IsWallPlastic1x1",
+    "name": "1x1 Plastic Wall",
+    "desc": "[us] [is] a 1x1 plastic wall.",
+    "zhName": "1×1 塑料舱壁",
+    "zhDesc": "[us]是 1×1 塑料舱壁。"
+  },
+  {
+    "id": "IsWallThin1x1",
+    "name": "1x1 Whipple Frame",
+    "desc": "[us] [is] a 1x1 whipple framework.",
+    "zhName": "1×1 惠普尔防护框架",
+    "zhDesc": "[us]是 1×1 惠普尔防护框架。"
+  },
+  {
+    "id": "IsWallWindow1x1",
+    "name": "1x1 Window Wall",
+    "desc": "[us] [is] a 1x1 window wall.",
+    "zhName": "1×1 带窗舱壁",
+    "zhDesc": "[us]是 1×1 带窗舱壁。"
+  },
+  {
+    "id": "IsWallWindow1x1Slant",
+    "name": "1x1 Window Slant Wall",
+    "desc": "[us] [is] a 1x1 window slant wall.",
+    "zhName": "1×1 带窗斜舱壁",
+    "zhDesc": "[us]是 1×1 带窗斜舱壁。"
+  },
+  {
+    "id": "IsWater",
+    "name": "Water",
+    "desc": "[us] [is] water.",
+    "zhName": "水",
+    "zhDesc": "[us]是水。"
+  },
+  {
+    "id": "IsWaterproof",
+    "name": "Waterproof",
+    "desc": "[us] both holds, and [is] unaffected by, water.",
+    "zhName": "防水",
+    "zhDesc": "[us]既能盛水，也不会因接触水而受损。"
+  },
+  {
+    "id": "IsWeapon",
+    "name": "Weapon",
+    "desc": "[us] [is] a weapon.",
+    "zhName": "武器",
+    "zhDesc": "[us]是一件武器。"
+  },
+  {
+    "id": "IsWeaponEnergy",
+    "name": "Energy Weapon",
+    "desc": "[us] [is] an energy weapon.",
+    "zhName": "能量武器",
+    "zhDesc": "[us]是一件能量武器。"
+  },
+  {
+    "id": "IsWeaponMelee",
+    "name": "Melee Weapon",
+    "desc": "[us] [is] a weapon intended for close quarters combat.",
+    "zhName": "近战武器",
+    "zhDesc": "[us]是用于近身格斗的武器。"
+  },
+  {
+    "id": "IsWeaponRanged",
+    "name": "Ranged Weapon",
+    "desc": "[us] [is] a weapon intended for use at range.",
+    "zhName": "远程武器",
+    "zhDesc": "[us]是用于远距离攻击的武器。"
+  },
+  {
+    "id": "IsWeaponSpread",
+    "name": "Spread Weapon",
+    "desc": "[us] [is] a weapon that fires a spread of shots.",
+    "zhName": "散射武器",
+    "zhDesc": "[us]是能散射多枚弹丸的武器。"
+  },
+  {
+    "id": "IsWeaponStun",
+    "name": "Stun Weapon",
+    "desc": "[us] [is] a weapon that incapacitates targets.",
+    "zhName": "致晕武器",
+    "zhDesc": "[us]是能使目标丧失行动能力的武器。"
+  },
+  {
+    "id": "IsWearingSuitCooled",
+    "name": "Wearing Cooled Suit",
+    "desc": "[us] [is] wearing a suit with built-in cooling.",
+    "zhName": "穿着冷却服",
+    "zhDesc": "[us]正穿着内置冷却系统的防护服。"
+  },
+  {
+    "id": "IsWeber",
+    "name": "Weber",
+    "desc": "[us] [is] a Weber brand item.",
+    "zhName": "韦伯",
+    "zhDesc": "[us]是韦伯牌产品。"
+  },
+  {
+    "id": "IsWedge",
+    "name": "Wedge",
+    "desc": "[us] [is] a wedge.",
+    "zhName": "楔子",
+    "zhDesc": "[us]是一枚楔子。"
+  },
+  {
+    "id": "IsWet",
+    "name": "Wet",
+    "desc": "[us] [is] wet.",
+    "zhName": "潮湿",
+    "zhDesc": "[us]已经湿了。"
+  },
+  {
+    "id": "IsWhite",
+    "name": "White",
+    "desc": "[us] [is] white.",
+    "zhName": "白色",
+    "zhDesc": "[us]是白色的。"
+  },
+  {
+    "id": "IsWieldingRanged",
+    "name": "Wielding Ranged Weapon",
+    "desc": "[us] [is] wielding a ranged weapon.",
+    "zhName": "手持远程武器",
+    "zhDesc": "[us]正手持远程武器。"
+  },
+  {
+    "id": "IsWood",
+    "name": "Wood",
+    "desc": "[us] [is] wooden.",
+    "zhName": "木制",
+    "zhDesc": "[us]是木制品。"
+  },
+  {
+    "id": "IsWorkLamp01",
+    "name": "Work Lamp",
+    "desc": "[us] [is] a work lamp.",
+    "zhName": "工作灯",
+    "zhDesc": "[us]是一盏工作灯。"
+  },
+  {
+    "id": "IsZoneBarter",
+    "name": "Zone: Barter",
+    "desc": "[us] [is] a tile containing barter items.",
+    "zhName": "区域：交易",
+    "zhDesc": "[us]是存放交易物品的地块。"
+  },
+  {
+    "id": "IsZoneStockpile",
+    "name": "Stockpile",
+    "desc": "[us] [is] a tile where items can get stored .",
+    "zhName": "储物区",
+    "zhDesc": "[us]是可存放物品的地块。"
+  },
+  {
+    "id": "IsZoneForbid",
+    "name": "Zone: Forbid",
+    "desc": "Passage is forbidden on this tile by player.",
+    "zhName": "区域：禁行",
+    "zhDesc": "玩家禁止在此地块通行。"
+  },
+  {
+    "id": "RELAcquaintance",
+    "name": "Acquaintance",
+    "desc": "[us] [has] met someone before, but that's about it.",
+    "zhName": "熟人",
+    "zhDesc": "[us]跟对方有过一面之缘，仅此而已。"
+  },
+  {
+    "id": "RELBioChild",
+    "name": "Biological Child",
+    "desc": "[us] [is] the biological child of someone.",
+    "zhName": "亲生子女",
+    "zhDesc": "[us]是对方的亲生子女。"
+  },
+  {
+    "id": "RELBioFather",
+    "name": "Biological Father",
+    "desc": "[us] [is] the biological father of someone.",
+    "zhName": "生父",
+    "zhDesc": "[us]是对方的亲生父亲。"
+  },
+  {
+    "id": "RELBioMother",
+    "name": "Biological Mother",
+    "desc": "[us] [is] the biological mother of someone.",
+    "zhName": "生母",
+    "zhDesc": "[us]是对方的亲生母亲。"
+  },
+  {
+    "id": "RELBioSibling",
+    "name": "Biological Sibling",
+    "desc": "[us] [is] the biological sibling of someone.",
+    "zhName": "亲兄弟姐妹",
+    "zhDesc": "[us]与对方是有血缘关系的兄弟姐妹。"
+  },
+  {
+    "id": "RELCaptain",
+    "name": "Captain",
+    "desc": "[us] [is] the captain of someone.",
+    "zhName": "船长",
+    "zhDesc": "[us]是对方的船长。"
+  },
+  {
+    "id": "RELContact",
+    "name": "Contact",
+    "desc": "[us] [is] a reliable contact of someone.",
+    "zhName": "联系人",
+    "zhDesc": "[us]是对方信得过的联系人。"
+  },
+  {
+    "id": "RELCrew",
+    "name": "Crew",
+    "desc": "[us] [is] a crewmate of someone.",
+    "zhName": "同船船员",
+    "zhDesc": "[us]和对方在同一艘船上共事。"
+  },
+  {
+    "id": "RELEnemy",
+    "name": "Enemy",
+    "desc": "[us] [is] someone's enemy, and will thwart them when convenient.",
+    "zhName": "敌人",
+    "zhDesc": "[us]是对方的敌人，有机会就会给对方使绊子。"
+  },
+  {
+    "id": "RELFriend",
+    "name": "Friend",
+    "desc": "[us] [is] a close friend of someone.",
+    "zhName": "好友",
+    "zhDesc": "[us]是对方的挚友。"
+  },
+  {
+    "id": "RELLover",
+    "name": "Crush",
+    "desc": "[us] [is] someone's crush.",
+    "zhName": "暗恋对象",
+    "zhDesc": "[us]是对方暗恋的人。"
+  },
+  {
+    "id": "RELLoverEx",
+    "name": "Ex-Crush",
+    "desc": "[us] used to be someone's crush.",
+    "zhName": "曾经的暗恋对象",
+    "zhDesc": "[us]曾是对方暗恋的人。"
+  },
+  {
+    "id": "RELNemesis",
+    "name": "Nemesis",
+    "desc": "[us] [is] someone's nemesis, and will actively seek out ways to thwart them.",
+    "zhName": "死敌",
+    "zhDesc": "[us]是对方的死敌，会主动设法阻挠对方。"
+  },
+  {
+    "id": "RELPartner",
+    "name": "Loopmate",
+    "desc": "[us] [is] someone's loopmate.",
+    "zhName": "伴侣",
+    "zhDesc": "[us]是对方的伴侣。"
+  },
+  {
+    "id": "RELPartnerEx",
+    "name": "Ex-Loopmate",
+    "desc": "[us] used to be someone's loopmate.",
+    "zhName": "前伴侣",
+    "zhDesc": "[us]曾是对方的伴侣。"
+  },
+  {
+    "id": "RELStranger",
+    "name": "Stranger",
+    "desc": "[us] [is] a complete stranger to someone.",
+    "zhName": "陌生人",
+    "zhDesc": "[us]与对方素不相识。"
+  },
+  {
+    "id": "RELInvestigationVictim",
+    "name": "Investigation Victim",
+    "desc": "[us] [is] investigating someone's suspicious death.",
+    "zhName": "调查对象：死者",
+    "zhDesc": "[us]正在调查对方的可疑死因。"
+  },
+  {
+    "id": "SkillAcrobatics",
+    "name": "Skilled in Acrobatics",
+    "desc": "[us] [is] skilled in complex physical movements and aerial feats.",
+    "zhName": "杂技",
+    "zhDesc": "[us]擅长完成复杂的肢体动作和空中特技。"
+  },
+  {
+    "id": "SkillActing",
+    "name": "Skilled in Acting",
+    "desc": "[us] [is] skilled in portraying other people through words and movement.",
+    "zhName": "表演",
+    "zhDesc": "[us]擅长通过言语和动作扮演不同的人物。"
+  },
+  {
+    "id": "SkillAdmin",
+    "name": "Skilled in Business Admin",
+    "desc": "[us] [is] skilled in the operations of business.",
+    "zhName": "工商管理",
+    "zhDesc": "[us]熟悉企业的日常经营与管理。"
+  },
+  {
+    "id": "SkillAnimalHandling",
+    "name": "Skilled in Animal Handling",
+    "desc": "[us] [is] skilled in handling and training animals.",
+    "zhName": "动物驯养",
+    "zhDesc": "[us]擅长照管和训练动物。"
+  },
+  {
+    "id": "SkillClimbing",
+    "name": "Skilled in Climbing",
+    "desc": "[us] [is] skilled in traversing rough surfaces, including against gravity.",
+    "zhName": "攀爬",
+    "zhDesc": "[us]能在崎岖的地形上移动，也擅长向上攀爬。"
+  },
+  {
+    "id": "SkillCooking",
+    "name": "Skilled in Cooking",
+    "desc": "[us] [is] skilled in preparing palatable and nutritious foods.",
+    "zhName": "烹饪",
+    "zhDesc": "[us]擅长制作美味又营养的食物。"
+  },
+  {
+    "id": "SkillDance",
+    "name": "Skilled in Dance",
+    "desc": "[us] [is] a skilled dancer.",
+    "zhName": "舞蹈",
+    "zhDesc": "[us]舞技娴熟。"
+  },
+  {
+    "id": "SkillEngJeweler",
+    "name": "Skilled Jeweler",
+    "desc": "[us] [is] skilled in designing and building jewelry.",
+    "zhName": "珠宝制作",
+    "zhDesc": "[us]擅长设计和制作珠宝首饰。"
+  },
+  {
+    "id": "SkillEnglish",
+    "name": "Fluent in English",
+    "desc": "[us] [is] able to speak English fluently.",
+    "zhName": "英语",
+    "zhDesc": "[us]能说一口流利的英语。"
+  },
+  {
+    "id": "SkillEngMachining",
+    "name": "Skilled in Machining",
+    "desc": "[us] [is] skilled in cutting materials into refined shapes.",
+    "zhName": "机械加工",
+    "zhDesc": "[us]擅长将材料精密切削成形。"
+  },
+  {
+    "id": "SkillEngMasonry",
+    "name": "Skilled in Masonry",
+    "desc": "[us] [is] skilled in planning and laying stone and brick structures.",
+    "zhName": "砖石砌筑",
+    "zhDesc": "[us]擅长设计和砌筑砖石结构。"
+  },
+  {
+    "id": "SkillEtiquetteFolk",
+    "name": "Skilled in Folk Etiquette",
+    "desc": "[us] [is] able to blend in among working class people.",
+    "zhName": "平民礼仪",
+    "zhDesc": "[us]能自然地融入工薪阶层。"
+  },
+  {
+    "id": "SkillEtiquetteMilitary",
+    "name": "Skilled in Military Etiquette",
+    "desc": "[us] [is] able to blend in among military personnel.",
+    "zhName": "军中礼仪",
+    "zhDesc": "[us]能自然地融入军人群体。"
+  },
+  {
+    "id": "SkillEtiquetteOligarch",
+    "name": "Skilled in Oligarch Etiquette",
+    "desc": "[us] [is] able to blend in among the wealthy class.",
+    "zhName": "权贵礼仪",
+    "zhDesc": "[us]能自然地融入富人圈子。"
+  },
+  {
+    "id": "SkillEtiquetteSpacefarer",
+    "name": "Skilled in Spacefarer Etiquette",
+    "desc": "[us] [is] able to blend in among spacefaring types.",
+    "zhName": "航天圈礼仪",
+    "zhDesc": "[us]能自然地融入太空航行者的圈子。"
+  },
+  {
+    "id": "SkillEtiquetteStreet",
+    "name": "Skilled in Street Etiquette",
+    "desc": "[us] [is] able to blend in among the criminal element.",
+    "zhName": "街头规矩",
+    "zhDesc": "[us]能自然地混进犯罪分子的圈子。"
+  },
+  {
+    "id": "SkillForgery",
+    "name": "Skilled in Forgery",
+    "desc": "[us] [is] skilled in faking official documents.",
+    "zhName": "文书伪造",
+    "zhDesc": "[us]擅长伪造官方文件。"
+  },
+  {
+    "id": "SkillGambling",
+    "name": "Skilled in Gambling",
+    "desc": "[us] [is] skilled in playing games of chance.",
+    "zhName": "赌博",
+    "zhDesc": "[us]擅长各种靠运气定输赢的游戏。"
+  },
+  {
+    "id": "SkillInstruction",
+    "name": "Skilled in Instruction",
+    "desc": "[us] [is] skilled in training others.",
+    "zhName": "教学",
+    "zhDesc": "[us]擅长培训他人。"
+  },
+  {
+    "id": "SkillInterrogate",
+    "name": "Skilled in Interrogate",
+    "desc": "[us] [is] skilled in extracting information from people.",
+    "zhName": "审讯",
+    "zhDesc": "[us]擅长从他人口中问出情报。"
+  },
+  {
+    "id": "SkillIntrusion",
+    "name": "Skilled in Intrusion",
+    "desc": "[us] [is] skilled in gaining unauthorized access to physical security systems.",
+    "zhName": "潜入",
+    "zhDesc": "[us]擅长绕过安防设施，潜入受限区域。"
+  },
+  {
+    "id": "SkillLegalPractice",
+    "name": "Skilled in Legal Practice",
+    "desc": "[us] [is] skilled in the knowledge and practice of laws and regulations.",
+    "zhName": "法律实务",
+    "zhDesc": "[us]熟悉法律法规，擅长在实际事务中运用。"
+  },
+  {
+    "id": "SkillMandarin",
+    "name": "Fluent in Mandarin",
+    "desc": "[us] [is] able to speak Mandarin fluently.",
+    "zhName": "普通话",
+    "zhDesc": "[us]能说一口流利的普通话。"
+  },
+  {
+    "id": "SkillMarketing",
+    "name": "Skilled in Marketing",
+    "desc": "[us] [is] skilled in increasing brand awareness.",
+    "zhName": "市场营销",
+    "zhDesc": "[us]擅长提升品牌知名度。"
+  },
+  {
+    "id": "SkillMedicalDiagnostics",
+    "name": "Skilled in Diagnostic Medicine",
+    "desc": "[us] [is] skilled in using symptoms to determine medical conditions.",
+    "zhName": "诊断学",
+    "zhDesc": "[us]擅长根据症状判断病情。"
+  },
+  {
+    "id": "SkillMedicalTrauma",
+    "name": "Skilled Trauma Medic",
+    "desc": "[us] [is] skilled in stabilizing and treating major traumatic injuries.",
+    "zhName": "创伤急救",
+    "zhDesc": "[us]擅长稳定重伤员的伤情并实施救治。"
+  },
+  {
+    "id": "SkillMedicalSurgery",
+    "name": "Skilled in Surgery",
+    "desc": "[us] [is] skilled in treatment of patients using invasive techniques.",
+    "zhName": "外科手术",
+    "zhDesc": "[us]擅长运用手术等有创手段治疗患者。"
+  },
+  {
+    "id": "SkillMedicalInternal",
+    "name": "Skilled in Internal Medicine",
+    "desc": "[us] [is] skilled in prevention and treatment of diseases.",
+    "zhName": "内科医学",
+    "zhDesc": "[us]擅长预防和治疗疾病。"
+  },
+  {
+    "id": "SkillMedicalService",
+    "name": "Skilled in Medical Ops",
+    "desc": "[us] [is] skilled in medical facility operations.",
+    "zhName": "医疗机构运营",
+    "zhDesc": "[us]熟悉医疗机构的日常运作。"
+  },
+  {
+    "id": "SkillMedicalNursing",
+    "name": "Skilled in Nursing",
+    "desc": "[us] [is] skilled in providing care for the sick or injured.",
+    "zhName": "护理",
+    "zhDesc": "[us]擅长照料伤病员。"
+  },
+  {
+    "id": "SkillMedicalVeterinarian",
+    "name": "Skilled in Veterinarian Medicine",
+    "desc": "[us] [is] skilled in diagnosis and treatment of animals.",
+    "zhName": "兽医学",
+    "zhDesc": "[us]擅长为动物诊断和治疗疾病。"
+  },
+  {
+    "id": "SkillMusic",
+    "name": "Skilled in Music",
+    "desc": "[us] [is] skilled in composing and performing instrumental music.",
+    "zhName": "器乐",
+    "zhDesc": "[us]擅长谱写和演奏器乐曲。"
+  },
+  {
+    "id": "SkillNavigationSpace",
+    "name": "Skilled in Space Navigation",
+    "desc": "[us] [is] skilled in space navigation.",
+    "zhName": "太空导航",
+    "zhDesc": "[us]擅长在太空中导航。"
+  },
+  {
+    "id": "SkillNavigationSurface",
+    "name": "Skilled in Surface Navigation",
+    "desc": "[us] [is] skilled in surface navigation.",
+    "zhName": "地表导航",
+    "zhDesc": "[us]擅长在星球表面导航。"
+  },
+  {
+    "id": "SkillOpsComms",
+    "name": "Skilled in Comms Ops",
+    "desc": "[us] [is] skilled in operating communications equipment.",
+    "zhName": "通信设备操作",
+    "zhDesc": "[us]能熟练操作通信设备。"
+  },
+  {
+    "id": "SkillOpsDrone",
+    "name": "Skilled in Drone Ops",
+    "desc": "[us] [is] skilled in operating drone equipment.",
+    "zhName": "无人机操控",
+    "zhDesc": "[us]能熟练操控无人机。"
+  },
+  {
+    "id": "SkillOpsFixedWing",
+    "name": "Skilled in Fixed Wing Piloting",
+    "desc": "[us] [is] skilled in piloting fixed-wing aircraft.",
+    "zhName": "固定翼飞机驾驶",
+    "zhDesc": "[us]擅长驾驶固定翼飞机。"
+  },
+  {
+    "id": "SkillOpsGroundVehicle",
+    "name": "Skilled in Ground Vehicle",
+    "desc": "[us] [is] skilled in piloting ground vehicles.",
+    "zhName": "地面车辆驾驶",
+    "zhDesc": "[us]擅长驾驶地面车辆。"
+  },
+  {
+    "id": "SkillOpsGunnery",
+    "name": "Skilled in Gunnery",
+    "desc": "[us] [is] skilled in operating on-board weapons systems.",
+    "zhName": "舰炮操作",
+    "zhDesc": "[us]能熟练操作舰载武器系统。"
+  },
+  {
+    "id": "SkillOpsRotorWing",
+    "name": "Skilled in Rotor Wing Piloting",
+    "desc": "[us] [is] skilled in piloting rotary-wing aircraft.",
+    "zhName": "旋翼机驾驶",
+    "zhDesc": "[us]擅长驾驶旋翼飞行器。"
+  },
+  {
+    "id": "SkillOpsSensors",
+    "name": "Skilled in Sensor Ops",
+    "desc": "[us] [is] skilled in operating sensor equipment.",
+    "zhName": "传感器操作",
+    "zhDesc": "[us]能熟练操作各类传感器。"
+  },
+  {
+    "id": "SkillOpsZeroG",
+    "name": "Skilled in Zero-g Ops",
+    "desc": "[us] [is] skilled in zero-g movement and operations.",
+    "zhName": "零重力作业",
+    "zhDesc": "[us]能在零重力环境下灵活移动、熟练作业。"
+  },
+  {
+    "id": "SkillPainting",
+    "name": "Skilled in Painting",
+    "desc": "[us] [is] skilled in creating 2D visual art.",
+    "zhName": "绘画",
+    "zhDesc": "[us]擅长创作 2D 视觉艺术作品。"
+  },
+  {
+    "id": "SkillPersuade",
+    "name": "Skilled in Persuasion",
+    "desc": "[us] [is] skilled in persuading others to change their mind.",
+    "zhName": "说服",
+    "zhDesc": "[us]擅长说服他人改变主意。"
+  },
+  {
+    "id": "SkillRangedArchery",
+    "name": "Skilled in Archery",
+    "desc": "[us] [is] skilled in mechanically propelled ranged weapons.",
+    "zhName": "弓弩射击",
+    "zhDesc": "[us]擅长使用弓弩等靠机械力发射的远程武器。"
+  },
+  {
+    "id": "SkillRangedEnergy",
+    "name": "Skilled in Ranged Energy Weapons",
+    "desc": "[us] [is] skilled in energy-based ranged weapons.",
+    "zhName": "能量武器",
+    "zhDesc": "[us]擅长使用能量型远程武器。"
+  },
+  {
+    "id": "SkillRangedGunpowder",
+    "name": "Skilled in Ranged Gunpowder Weapons",
+    "desc": "[us] [is] skilled in gunpowder-based ranged weapons.",
+    "zhName": "火药武器",
+    "zhDesc": "[us]擅长使用以火药为动力的远程武器。"
+  },
+  {
+    "id": "SkillRangedHeavy",
+    "name": "Skilled in Ranged Heavy Weapons",
+    "desc": "[us] [is] skilled in heavy ranged weapons.",
+    "zhName": "重型远程武器",
+    "zhDesc": "[us]擅长使用重型远程武器。"
+  },
+  {
+    "id": "SkillRangedThrown",
+    "name": "Skilled in Thrown Weapons",
+    "desc": "[us] [is] skilled in thrown weapons.",
+    "zhName": "投掷武器",
+    "zhDesc": "[us]擅长使用投掷武器。"
+  },
+  {
+    "id": "SkillScienceBiology",
+    "name": "Skilled in Biology",
+    "desc": "[us] [is] skilled in biology.",
+    "zhName": "生物学",
+    "zhDesc": "[us]精通生物学。"
+  },
+  {
+    "id": "SkillScienceChemistry",
+    "name": "Skilled in Chemistry",
+    "desc": "[us] [has] a degree in chemistry.",
+    "zhName": "化学",
+    "zhDesc": "[us]拥有化学学位。"
+  },
+  {
+    "id": "SkillScienceForensic",
+    "name": "Skilled in Forensic Science",
+    "desc": "[us] [is] skilled in forensic science.",
+    "zhName": "法证科学",
+    "zhDesc": "[us]擅长运用科学方法鉴定物证。"
+  },
+  {
+    "id": "SkillScienceGenetics",
+    "name": "Skilled in Genetics",
+    "desc": "[us] [is] skilled in genetic analysis and manipulation.",
+    "zhName": "遗传学",
+    "zhDesc": "[us]擅长遗传分析和基因操作。"
+  },
+  {
+    "id": "SkillScienceGeology",
+    "name": "Skilled in Geology",
+    "desc": "[us] [has] a degree in geology.",
+    "zhName": "地质学",
+    "zhDesc": "[us]拥有地质学学位。"
+  },
+  {
+    "id": "SkillScienceHistory",
+    "name": "Skilled in History",
+    "desc": "[us] [has] a degree in history.",
+    "zhName": "历史学",
+    "zhDesc": "[us]拥有历史学学位。"
+  },
+  {
+    "id": "SkillScienceMeteorology",
+    "name": "Skilled in Meteorology",
+    "desc": "[us] [has] a degree in meteorology",
+    "zhName": "气象学",
+    "zhDesc": "[us]拥有气象学学位。"
+  },
+  {
+    "id": "SkillSciencePhysics",
+    "name": "Skilled in Physics",
+    "desc": "[us] [has] a degree in physics.",
+    "zhName": "物理学",
+    "zhDesc": "[us]拥有物理学学位。"
+  },
+  {
+    "id": "SkillSciencePsychology",
+    "name": "Skilled in Psychology",
+    "desc": "[us] [is] skilled in diagnosing and treating mental illnesses.",
+    "zhName": "心理学",
+    "zhDesc": "[us]擅长诊断和治疗精神疾病。"
+  },
+  {
+    "id": "SkillScienceResearch",
+    "name": "Skilled in Research",
+    "desc": "[us] [is] skilled in the methods of rigorous research.",
+    "zhName": "科研方法",
+    "zhDesc": "[us]掌握了严谨的科学研究方法。"
+  },
+  {
+    "id": "SkillSculpture",
+    "name": "Skilled in Sculpture",
+    "desc": "[us] [is] skilled in creating 3D works of art.",
+    "zhName": "雕塑",
+    "zhDesc": "[us]擅长创作 3D 艺术作品。"
+  },
+  {
+    "id": "SkillSong",
+    "name": "Skilled in Song",
+    "desc": "[us] [is] skilled in composing and performing vocal music",
+    "zhName": "声乐",
+    "zhDesc": "[us]擅长创作和演唱歌曲。"
+  },
+  {
+    "id": "SkillSports",
+    "name": "Skilled in Sports",
+    "desc": "[us] [is] skilled in competitive sports.",
+    "zhName": "竞技体育",
+    "zhDesc": "[us]擅长竞技体育。"
+  },
+  {
+    "id": "SkillStealth",
+    "name": "Skilled in Stealth",
+    "desc": "[us] [is] skilled in physically hiding and remaining undetected.",
+    "zhName": "潜行",
+    "zhDesc": "[us]擅长隐蔽行踪，避开他人的视线。"
+  },
+  {
+    "id": "SkillTacticsFleet",
+    "name": "Skilled in Fleet Tactics",
+    "desc": "[us] [is] skilled in spacecraft fleet warfare.",
+    "zhName": "舰队战术",
+    "zhDesc": "[us]擅长指挥太空舰队作战。"
+  },
+  {
+    "id": "SkillTacticsGround",
+    "name": "Skilled in Ground Tactics",
+    "desc": "[us] [is] skilled in ground unit warfare.",
+    "zhName": "地面战术",
+    "zhDesc": "[us]擅长指挥地面部队作战。"
+  },
+  {
+    "id": "SkillTacticsSpaceship",
+    "name": "Skilled in Spaceship Tactics",
+    "desc": "[us] [is] skilled in individual spacecraft warfare.",
+    "zhName": "飞船战术",
+    "zhDesc": "[us]擅长指挥单艘飞船作战。"
+  },
+  {
+    "id": "SkillTracking",
+    "name": "Skilled in Tracking",
+    "desc": "[us] [is] skilled in finding and following others.",
+    "zhName": "追踪",
+    "zhDesc": "[us]擅长搜寻和追踪他人。"
+  },
+  {
+    "id": "SkillVisualArt",
+    "name": "Skilled in Visual Arts",
+    "desc": "[us] [is] skilled in making visual art.",
+    "zhName": "视觉艺术",
+    "zhDesc": "[us]擅长创作视觉艺术作品。"
+  },
+  {
+    "id": "TinglingExtremeties",
+    "name": "TinglingExtremeties",
+    "desc": "[us] [is] feeling numbness and tingling in [us-pos] extremities.",
+    "zhName": "四肢麻木刺痛",
+    "zhDesc": "[us]感觉[us-pos]四肢发麻、刺痛。"
+  },
+  {
+    "id": "IsTreadmill",
+    "name": "Treadmill",
+    "desc": "[us] [is] a cardio-training running machine.",
+    "zhName": "跑步机",
+    "zhDesc": "[us]是用于心肺训练的跑步机。"
+  },
+  {
+    "id": "IsStrengthTrainer",
+    "name": "Strength Trainer",
+    "desc": "[us] [is] a micro-g, resistance strength-training device.",
+    "zhName": "力量训练器",
+    "zhDesc": "[us]是微重力环境下用来进行抗阻力量训练的设备。"
+  },
+  {
+    "id": "VisitedBCER",
+    "name": "Visited: BCER",
+    "desc": "[us] [has] visited Calico City, Ceres (BCER).",
+    "zhName": "到访：BCER",
+    "zhDesc": "[us]去过谷神星的卡利科城（BCER）。"
+  },
+  {
+    "id": "VisitedBCRS",
+    "name": "Visited: BCRS",
+    "desc": "[us] [has] visited Ring Station, Ceres (BCRS).",
+    "zhName": "到访：BCRS",
+    "zhDesc": "[us]去过谷神星的圈站（BCRS）。"
+  },
+  {
+    "id": "VisitedBWVN",
+    "name": "Visited: VENC",
+    "desc": "[us] [has] visited Weaver's Needle (BWVN).",
+    "zhName": "到访：BWVN",
+    "zhDesc": "[us]去过织工之针（BWVN）。"
+  },
+  {
+    "id": "VisitedEJDR",
+    "name": "Visited: EJDR",
+    "desc": "[us] [has] visited Jade Rabbit, Luna moon of Earth (EJDR).",
+    "zhName": "到访：EJDR",
+    "zhDesc": "[us]去过月球上的玉兔（EJDR）。"
+  },
+  {
+    "id": "VisitedERTH",
+    "name": "Visited: ERTH",
+    "desc": "[us] [has] visited Earth (ERTH).",
+    "zhName": "到访：ERTH",
+    "zhDesc": "[us]去过地球（ERTH）。"
+  },
+  {
+    "id": "VisitedHQCH",
+    "name": "Visited: HQCH",
+    "desc": "[us] [has] visited Qincheng Station, Mercury (HQCH).",
+    "zhName": "到访：HQCH",
+    "zhDesc": "[us]去过水星的秦城空间站（HQCH）。"
+  },
+  {
+    "id": "VisitedJATL",
+    "name": "Visited: JATL",
+    "desc": "[us] [has] visited Atlantis, Europa moon of Jupiter (JATL).",
+    "zhName": "到访：JATL",
+    "zhDesc": "[us]去过木卫二的亚特兰蒂斯（JATL）。"
+  },
+  {
+    "id": "VisitedJFTS",
+    "name": "Visited: JFTS",
+    "desc": "[us] [has] visited Fort Simpson, Ganymede moon of Jupiter (JFTS).",
+    "zhName": "到访：JFTS",
+    "zhDesc": "[us]去过木卫三的辛普森堡（JFTS）。"
+  },
+  {
+    "id": "VisitedJPTN",
+    "name": "Visited: JPTN",
+    "desc": "[us] [has] visited Porto Nuevo Station (JPTN).",
+    "zhName": "到访：JPTN",
+    "zhDesc": "[us]去过新港站（JPTN）。"
+  },
+  {
+    "id": "VisitedMHNG",
+    "name": "Visited: MHNG",
+    "desc": "[us] [has] visited Hangzhou Orbital, Mars L5 (MHNG).",
+    "zhName": "到访：MHNG",
+    "zhDesc": "[us]去过火星 L5 点的杭州宫（MHNG）。"
+  },
+  {
+    "id": "VisitedMLAB",
+    "name": "Visited: MLAB",
+    "desc": "[us] [has] visited The Labyrinth, Mars (MLAB).",
+    "zhName": "到访：MLAB",
+    "zhDesc": "[us]去过火星的夜迷宫（MLAB）。"
+  },
+  {
+    "id": "VisitedMSUZ",
+    "name": "Visited: MSUZ",
+    "desc": "[us] [has] visited Suzhou Orbital, Mars L4 (MSUZ).",
+    "zhName": "到访：MSUZ",
+    "zhDesc": "[us]去过火星 L4 点的苏州宫（MSUZ）。"
+  },
+  {
+    "id": "VisitedMTRS",
+    "name": "Visited: MTRS",
+    "desc": "[us] [has] visited Tharsis Landing, Mars (MTRS).",
+    "zhName": "到访：MTRS",
+    "zhDesc": "[us]去过火星的塔寺津（MTRS）。"
+  },
+  {
+    "id": "VisitedMVOL",
+    "name": "Visited: MVOL",
+    "desc": "[us] [has] visited Voltaire, Deimos moon of Mars (Voltaire).",
+    "zhName": "到访：MVOL",
+    "zhDesc": "[us]去过火卫二的伏尔泰（Voltaire）。"
+  },
+  {
+    "id": "VisitedOFLT",
+    "name": "Visited: OFLT",
+    "desc": "[us] [has] visited the Flotilla (Flotilla).",
+    "zhName": "到访：OFLT",
+    "zhDesc": "[us]去过船队（Flotilla）。"
+  },
+  {
+    "id": "VisitedSVIR",
+    "name": "Visited: SVIR",
+    "desc": "[us] [has] visited Virginia, Titan moon of Saturn (SVIR).",
+    "zhName": "到访：SVIR",
+    "zhDesc": "[us]去过土卫六的弗吉尼亚市（SVIR）。"
+  },
+  {
+    "id": "VisitedVCBR",
+    "name": "Visited: VCBR",
+    "desc": "[us] [has] visited Cloudbreak aerostat (VCBR).",
+    "zhName": "到访：VCBR",
+    "zhDesc": "[us]去过破云浮空城（VCBR）。"
+  },
+  {
+    "id": "VisitedVENC",
+    "name": "Visited: VENC",
+    "desc": "[us] [has] visited Encantado aerostat (VENC).",
+    "zhName": "到访：VENC",
+    "zhDesc": "[us]去过恩坎塔多浮空城（VENC）。"
+  },
+  {
+    "id": "VisitedVNCA",
+    "name": "Visited: VNCA",
+    "desc": "[us] [has] visited NewCal aerostat (VNCA).",
+    "zhName": "到访：VNCA",
+    "zhDesc": "[us]去过新加州浮空城（VNCA）。"
+  },
+  {
+    "id": "VisitedVORB",
+    "name": "Visited: VORB",
+    "desc": "[us] [has] visited Venus Orbital (VORB).",
+    "zhName": "到访：VORB",
+    "zhDesc": "[us]去过金星轨道空间站（VORB）。"
+  },
+  {
+    "id": "IsYellow",
+    "name": "Yellow",
+    "desc": "[us] [is] yellow.",
+    "zhName": "黄色",
+    "zhDesc": "[us]是黄色的。"
+  },
+  {
+    "id": "IsZhuangzi",
+    "name": "Zhuangzi",
+    "desc": "[us] [is] a Zhuangzi brand item.",
+    "zhName": "庄子",
+    "zhDesc": "[us]是庄子牌产品。"
+  },
+  {
+    "id": "IsNicotine",
+    "name": "Nicotine",
+    "desc": "[us] [is] a nicotine item.",
+    "zhName": "尼古丁",
+    "zhDesc": "[us]是含尼古丁的制品。"
+  },
+  {
+    "id": "IsCannabis",
+    "name": "Cannabis",
+    "desc": "[us] [is] a cannabis item.",
+    "zhName": "大麻",
+    "zhDesc": "[us]是大麻制品。"
+  },
+  {
+    "id": "IsViceroy",
+    "name": "Viceroy",
+    "desc": "[us] [is] a Viceroy-brand item.",
+    "zhName": "总督牌",
+    "zhDesc": "[us]是总督牌产品。"
+  },
+  {
+    "id": "IsUnfiltered",
+    "name": "Unfiltered",
+    "desc": "[us] [is] unfiltered.",
+    "zhName": "无过滤嘴",
+    "zhDesc": "[us]没有过滤嘴。"
+  },
+  {
+    "id": "IsMenthol",
+    "name": "Menthol",
+    "desc": "[us] [is] a Menthol-flavored item.",
+    "zhName": "薄荷味",
+    "zhDesc": "[us]是薄荷味的。"
+  },
+  {
+    "id": "IsDamaskRose",
+    "name": "Damask Rose",
+    "desc": "[us] [is] a Damask Rose brand item.",
+    "zhName": "大马士革玫瑰",
+    "zhDesc": "[us]是大马士革玫瑰牌产品。"
+  },
+  {
+    "id": "IsUnicornDream",
+    "name": "Unicorn Dream",
+    "desc": "[us] [is] a Unicorn Dream brand item.",
+    "zhName": "独角兽之梦",
+    "zhDesc": "[us]是独角兽之梦牌产品。"
+  },
+  {
+    "id": "IsLit",
+    "name": "Is Lit",
+    "desc": "[us] [is] a lit cigarette.",
+    "zhName": "已点燃",
+    "zhDesc": "[us]是一支点燃的香烟。"
+  },
+  {
+    "id": "IsStub",
+    "name": "Stub",
+    "desc": "[us] [is] a cigarette stub.",
+    "zhName": "烟头",
+    "zhDesc": "[us]是个烟头。"
+  },
+  {
+    "id": "IsHygieneItem",
+    "name": "Hygiene Item",
+    "desc": "[us] can be used to freshen up a body's hygiene needs.",
+    "zhName": "卫生用品",
+    "zhDesc": "[us]可用于清洁身体。"
+  },
+  {
+    "id": "IsToolMining",
+    "name": "Mining Tool",
+    "desc": "[us] [is] a mining tool.",
+    "zhName": "采矿工具",
+    "zhDesc": "[us]是一件采矿工具。"
+  },
+  {
+    "id": "IsToolDrillMining02",
+    "name": "Laser Mining Tool",
+    "desc": "[us] [is] a laser mining tool.",
+    "zhName": "激光采矿工具",
+    "zhDesc": "[us]是用于采矿的激光工具。"
+  },
+  {
+    "id": "IsExplosion",
+    "name": "Explosion",
+    "desc": "[us] [is] an explosion.",
+    "zhName": "爆炸",
+    "zhDesc": "[us]是一次爆炸。"
+  },
+  {
+    "id": "IsExplosiveCharge01",
+    "name": "Large Explosive Charge",
+    "desc": "[us] [is] a dangerous explosive charge.",
+    "zhName": "大型爆破装药",
+    "zhDesc": "[us]是危险的爆破装药。"
+  },
+  {
+    "id": "IsExplosiveCharge02",
+    "name": "Small Explosive Mining Charge",
+    "desc": "[us] [is] a small explosive charge.",
+    "zhName": "小型采矿装药",
+    "zhDesc": "[us]是小型爆破装药。"
+  },
+  {
+    "id": "IsExplosiveArmable",
+    "name": "Armable Explosive",
+    "desc": "[us] [is] an armable explosive charge.",
+    "zhName": "可启动的炸药",
+    "zhDesc": "[us]是可以启动引信的爆破装药。"
+  },
+  {
+    "id": "IsExplosiveArmed",
+    "name": "Armed Explosive",
+    "desc": "[us] [is] an armed explosive charge.",
+    "zhName": "已启动的炸药",
+    "zhDesc": "[us]是已启动引信的爆破装药。"
+  },
+  {
+    "id": "IsMineable",
+    "name": "IsMineable",
+    "desc": "[us] [is] can be mined.",
+    "zhName": "可开采",
+    "zhDesc": "[us]可以开采。"
+  },
+  {
+    "id": "IsOre",
+    "name": "Ore",
+    "desc": "[us] [is] raw ore.",
+    "zhName": "矿石",
+    "zhDesc": "[us]是未经加工的矿石。"
+  },
+  {
+    "id": "IsOreDeposit",
+    "name": "Ore deposit",
+    "desc": "[us] [is] rich ore deposit.",
+    "zhName": "矿床",
+    "zhDesc": "[us]是一处富矿床。"
+  },
+  {
+    "id": "IsFloorRock",
+    "name": "Rocky Floor",
+    "desc": "[us] [is] walkable rock.",
+    "zhName": "岩石地面",
+    "zhDesc": "[us]是可供行走的岩面。"
+  },
+  {
+    "id": "IsFloorRock011x1",
+    "name": "FloorRock011x1",
+    "desc": "[us] [is] a small walkable rocky tile.",
+    "zhName": "岩石地面 01（1×1）",
+    "zhDesc": "[us]是一小块可供行走的岩石地面。"
+  },
+  {
+    "id": "IsFloorRock021x1",
+    "name": "FloorRock02",
+    "desc": "[us] [is] a smoothed rock floor.",
+    "zhName": "岩石地面 02",
+    "zhDesc": "[us]是平整的岩石地面。"
+  },
+  {
+    "id": "IsFloorRock022x2",
+    "name": "light albedo stony asteroid floor",
+    "desc": "[us] [is] a square of excavated stony asteroid floor.",
+    "zhName": "高反照率石质小行星地面",
+    "zhDesc": "[us]是在石质小行星上挖出的一块方形地面。"
+  },
+  {
+    "id": "IsFloorRock022x2C",
+    "name": "dark albedo asteroid floor",
+    "desc": "[us] [is] a square of excavated rocky asteroid floor.",
+    "zhName": "低反照率小行星地面",
+    "zhDesc": "[us]是在岩质小行星上挖出的一块方形地面。"
+  },
+  {
+    "id": "IsFloorRock022x2M",
+    "name": "light albedo metallic asteroid floor",
+    "desc": "[us] [is] a square of excavated shiny asteroid floor.",
+    "zhName": "高反照率金属小行星地面",
+    "zhDesc": "[us]是在小行星上挖出的一块方形地面，泛着金属光泽。"
+  },
+  {
+    "id": "IsWallRock011x1Dmg",
+    "name": "WallRock011x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 rock wall.",
+    "zhName": "岩壁 01（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock011x1",
+    "name": "WallRock011x1",
+    "desc": "[us] [is] a 1x1 rock wall.",
+    "zhName": "岩壁 01（1×1）",
+    "zhDesc": "[us]是一面 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock021x1Dmg",
+    "name": "WallRock021x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 rock wall.",
+    "zhName": "岩壁 02（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock021x1",
+    "name": "WallRock021x1",
+    "desc": "[us] [is] a 1x1 rock wall.",
+    "zhName": "岩壁 02（1×1）",
+    "zhDesc": "[us]是一面 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock031x1Dmg",
+    "name": "WallRock031x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 rock wall.",
+    "zhName": "岩壁 03（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock031x1",
+    "name": "WallRock031x1",
+    "desc": "[us] [is] a 1x1 rock wall.",
+    "zhName": "岩壁 03（1×1）",
+    "zhDesc": "[us]是一面 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock041x1Dmg",
+    "name": "WallRock041x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 rock wall.",
+    "zhName": "岩壁 04（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock041x1",
+    "name": "WallRock041x1",
+    "desc": "[us] [is] a 1x1 rock wall.",
+    "zhName": "岩壁 04（1×1）",
+    "zhDesc": "[us]是一面 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock051x1Dmg",
+    "name": "WallRock051x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 rock wall.",
+    "zhName": "岩壁 05（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock051x1",
+    "name": "WallRock051x1",
+    "desc": "[us] [is] a 1x1 rock wall.",
+    "zhName": "岩壁 05（1×1）",
+    "zhDesc": "[us]是一面 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock061x1Dmg",
+    "name": "WallRock061x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 rock wall.",
+    "zhName": "岩壁 06（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 岩壁。"
+  },
+  {
+    "id": "IsWallRock061x1",
+    "name": "WallRock061x1",
+    "desc": "[us] [is] a 1x1 rock wall.",
+    "zhName": "岩壁 06（1×1）",
+    "zhDesc": "[us]是一面 1×1 岩壁。"
+  },
+  {
+    "id": "IsMineral",
+    "name": "Mineral",
+    "desc": "[us] [is] a mineral.",
+    "zhName": "矿物",
+    "zhDesc": "[us]是一种矿物。"
+  },
+  {
+    "id": "IsMineral01",
+    "name": "Iron Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "铁矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral02",
+    "name": "Magnesium Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "镁矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral03",
+    "name": "Carbon",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "碳",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral04",
+    "name": "Silicates",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "硅酸盐",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral05",
+    "name": "Platinum Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "铂矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral06",
+    "name": "Iridium Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "铱矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral07",
+    "name": "Palladium Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "钯矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral08",
+    "name": "Cobalt Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "钴矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral09",
+    "name": "Gold Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "金矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral10",
+    "name": "Wolfram Ore",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "钨矿石",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral11",
+    "name": "Hydrates",
+    "desc": "[us] [is] a loose mineral ore.",
+    "zhName": "水合物",
+    "zhDesc": "[us]是一块散落的矿石。"
+  },
+  {
+    "id": "IsMineral79",
+    "name": "Ore",
+    "desc": "[us] [is] a loose strange ore.",
+    "zhName": "矿石",
+    "zhDesc": "[us]是一块散落的奇异矿石。"
+  },
+  {
+    "id": "IsMineralStone01",
+    "name": "MineralStone01",
+    "desc": "[us] [is] loose, broken rock leftover from mining.",
+    "zhName": "碎石 01",
+    "zhDesc": "[us]是开采后散落的碎石。"
+  },
+  {
+    "id": "IsMiningTrash",
+    "name": "MiningTrash",
+    "desc": "[us] [is] mining debris of little value.",
+    "zhName": "采矿废料",
+    "zhDesc": "[us]是采矿留下的不值钱的碎屑。"
+  },
+  {
+    "id": "IsFloorIce021x1",
+    "name": "FloorIce02",
+    "desc": "[us] [is] a smoothed ice floor.",
+    "zhName": "冰面 02",
+    "zhDesc": "[us]是平整的冰面。"
+  },
+  {
+    "id": "IsFloorIce022x2",
+    "name": "FloorIce022x2",
+    "desc": "[us] [is] a square of smoothed ice floor.",
+    "zhName": "冰面 02（2×2）",
+    "zhDesc": "[us]是一块平整的方形冰面。"
+  },
+  {
+    "id": "IsWallIce011x1",
+    "name": "WallIce011x1",
+    "desc": "[us] [is] a 1x1 ice wall.",
+    "zhName": "冰壁 01（1×1）",
+    "zhDesc": "[us]是一面 1×1 冰壁。"
+  },
+  {
+    "id": "IsWallIce011x1Dmg",
+    "name": "WallIce011x1Dmg",
+    "desc": "[us] [is] a cracked 1x1 ice wall.",
+    "zhName": "冰壁 01（1×1，开裂）",
+    "zhDesc": "[us]是一面开裂的 1×1 冰壁。"
+  },
+  {
+    "id": "IsIce",
+    "name": "Ice",
+    "desc": "[us] [is] ice.",
+    "zhName": "冰",
+    "zhDesc": "[us]是冰。"
+  },
+  {
+    "id": "IsIce01",
+    "name": "Water Ice",
+    "desc": "[us] [is] water ice.",
+    "zhName": "水冰",
+    "zhDesc": "[us]是水冰。"
+  },
+  {
+    "id": "IsIce02",
+    "name": "Methane Ice",
+    "desc": "[us] [is] methane ice.",
+    "zhName": "甲烷冰",
+    "zhDesc": "[us]是甲烷冰。"
+  },
+  {
+    "id": "IsIce01Loose",
+    "name": "Ice01Loose",
+    "desc": "[us] [is] a loose ice piece.",
+    "zhName": "冰块 01（散落）",
+    "zhDesc": "[us]是一块散落的冰。"
+  },
+  {
+    "id": "IsIceTrash",
+    "name": "MiningTrash",
+    "desc": "[us] [is] debris from ice mining, of little value.",
+    "zhName": "采矿废料",
+    "zhDesc": "[us]是采冰留下的不值钱的碎屑。"
+  }
+]

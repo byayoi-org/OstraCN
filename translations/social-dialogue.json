@@ -1,0 +1,4748 @@
+[
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBrowseSocialApp",
+    "field": "strTitle",
+    "en": "Browse Social App",
+    "zh": "浏览社交应用"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBrowseSocialApp",
+    "field": "strDesc",
+    "en": "[us] [flicks] through the local social networks on [us-pos] PDA.",
+    "zh": "[us]在[us-pos] PDA 上翻看本地社交网络的动态。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOrgToDos",
+    "field": "strTitle",
+    "en": "Organize To-Dos",
+    "zh": "整理待办事项"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOrgToDos",
+    "field": "strDesc",
+    "en": "[us] [pulls] up [us-pos] schedule and [updates] [us-pos] to-do list.",
+    "zh": "[us]调出[us-pos]日程表，更新了[us-pos]待办清单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOrgToDosWithPDANotes",
+    "field": "strTitle",
+    "en": "Organize To-Dos (w/Note)",
+    "zh": "整理待办事项（附笔记）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOrgToDosWithPDANotes",
+    "field": "strDesc",
+    "en": "[us] [pulls] up [us-pos] schedule and [updates] [us-pos] to-do list.",
+    "zh": "[us]调出[us-pos]日程表，更新了[us-pos]待办清单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSobQuietly",
+    "field": "strTitle",
+    "en": "Sob Quietly",
+    "zh": "低声抽泣"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSobQuietly",
+    "field": "strDesc",
+    "en": "[us] [sobs] quietly to [us-reflexive].",
+    "zh": "[us]放任[us-reflexive]低声抽泣了一会儿。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWriteHome",
+    "field": "strTitle",
+    "en": "Write Home",
+    "zh": "写家书"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWriteHome",
+    "field": "strDesc",
+    "en": "[us] [pauses] to add a line to a long letter home on [us-pos] PDA.",
+    "zh": "[us]停下手头的活，在[us-pos] PDA 上给那封长长的家书又添了一行。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekCaffeine",
+    "field": "strTitle",
+    "en": "Make Coffee",
+    "zh": "煮咖啡"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekCaffeine",
+    "field": "strDesc",
+    "en": "[us] [loads] the [them] with a coffee puck.",
+    "zh": "[us]往[them]里放了一块压好的咖啡粉饼。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "EmitCoffeeFlavouredWater",
+    "field": "strDesc",
+    "en": "The [us] emits a jet of coffee flavoured water into [them-pos] canteen.",
+    "zh": "[us]朝[them-pos]水壶里喷出一股带咖啡味的水。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "FirstSip",
+    "field": "strDesc",
+    "en": "[us] [savours] the first sip of coffee.",
+    "zh": "[us]细细品味着第一口咖啡。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "OnTheFritzCoffee",
+    "field": "strDesc",
+    "en": "Something inside the housing whirrs, then grinds, then fizzles. [them] [sighs]. The damned [us] is on the fritz again.",
+    "zh": "机壳里先是嗡嗡作响，接着嘎吱嘎吱地磨了几下，最后嘶的一声，没动静了。[them]叹了口气。该死的[us]又坏了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "PercussiveMaintenance",
+    "field": "strDesc",
+    "en": "[us] [hits] the bloody [them] to get it to work again.",
+    "zh": "[us]狠狠拍了几下那该死的[them]，想让它重新运转。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "OnTheFritzCoffeeStill",
+    "field": "strDesc",
+    "en": "The [us] shudders and sputters, drooling liquid. It's still broken.",
+    "zh": "[us]一阵哆嗦，噗噗地往外滴了几滴水。还是坏的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "Rewire",
+    "field": "strDesc",
+    "en": "[us] [flips] open the [them-pos] housing and [sets] about fixing it.",
+    "zh": "[us]掀开[them-pos]外壳，动手修了起来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "InexplicablyStartWorkingAgain",
+    "field": "strDesc",
+    "en": "The [us] [starts] working again, and [them] [places] their canteen in the socket in the nick of time.",
+    "zh": "[us]突然又运转起来了，[them]赶紧把水壶塞进槽里。好险，差点没赶上！"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "BreakPermanently",
+    "field": "strDesc",
+    "en": "Something inside the [us] crunches pitifully, suggesting that the [us] is now broken beyond immediate repair.",
+    "zh": "[us]里头咔嚓一声，听着都让人心疼。看样子，[us]一时半会儿是修不好了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "GiveUp",
+    "field": "strDesc",
+    "en": "[us] [throws] up [us-pos] hands. Coffee isn't happening. Everyone had better stay out of [us-pos] way.",
+    "zh": "[us]无奈地摊开[us-pos]双手。咖啡是喝不成了。现在谁都最好别挡[us-pos]路。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferHelp",
+    "field": "strTitle",
+    "en": "Offer Help",
+    "zh": "主动帮忙"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferHelp",
+    "field": "strDesc",
+    "en": "[us] [offers] to help [them] out.",
+    "zh": "[us]主动提出帮[them]一把。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferStepAside",
+    "field": "strTitle",
+    "en": "Step Aside",
+    "zh": "让到一旁"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferStepAside",
+    "field": "strDesc",
+    "en": "[us] [steps] aside, to make room for [them].",
+    "zh": "[us]退到一旁，给[them]让出位置。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWarnOff",
+    "field": "strTitle",
+    "en": "Warn Off",
+    "zh": "警告对方别靠近"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWarnOff",
+    "field": "strDesc",
+    "en": "[us] [warns] [them] off.",
+    "zh": "[us]警告[them]别靠近。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCoverShift",
+    "field": "strTitle",
+    "en": "Cover Shift",
+    "zh": "替人顶班"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCoverShift",
+    "field": "strDesc",
+    "en": "[us] [offers] to cover [them-pos] shift for a bit.",
+    "zh": "[us]主动提出接替[them-pos]工作，帮忙顶一会儿班。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferThank",
+    "field": "strTitle",
+    "en": "Thank",
+    "zh": "道谢"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferThank",
+    "field": "strDesc",
+    "en": "[us] [thanks] [them] and gladly [us-accepts] the offer.",
+    "zh": "[us]向[them]道谢，欣然接受了这番好意。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferNoThanks",
+    "field": "strTitle",
+    "en": "No Thanks",
+    "zh": "不用了，谢谢"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferNoThanks",
+    "field": "strDesc",
+    "en": "[us] [shakes] [us-pos] head and [waves] [them] away.",
+    "zh": "[us]摇了摇[us-pos]头，摆手让[them]走开。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDefy",
+    "field": "strTitle",
+    "en": "Defy",
+    "zh": "反抗"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDefy",
+    "field": "strDesc",
+    "en": "[us] [defies] [them].",
+    "zh": "[us]公然反抗[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCGiveUp",
+    "field": "strTitle",
+    "en": "Give Up",
+    "zh": "放弃"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCGiveUp",
+    "field": "strDesc",
+    "en": "[us] [throws] up [us-pos] hands and [gives] up.",
+    "zh": "[us]无奈地摊开[us-pos]双手，放弃了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCIntimidate",
+    "field": "strTitle",
+    "en": "Intimidate",
+    "zh": "威吓"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCIntimidate",
+    "field": "strDesc",
+    "en": "[us] [steps] towards [them], threateningly.",
+    "zh": "[us]朝[them]逼近一步，摆出一副不好惹的架势。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCIntimidateLEO",
+    "field": "strTitle",
+    "en": "Intimidate",
+    "zh": "威吓"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCIntimidateLEO",
+    "field": "strDesc",
+    "en": "[us] [steps] towards [them], threateningly, displaying symbols of authority.",
+    "zh": "[us]亮出证件，气势汹汹地朝[them]逼近一步。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCIntimidate2LEO",
+    "field": "strTitle",
+    "en": "Threaten Jail Time",
+    "zh": "威胁要送对方坐牢"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCIntimidate2LEO",
+    "field": "strDesc",
+    "en": "[us] [makes] threats to [them] about earning time in Azikiwe Brig.",
+    "zh": "[us]威胁[them]，说要送对方去阿齐基韦监狱蹲上一阵子。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWhatsUp",
+    "field": "strTitle",
+    "en": "Ask What's Up?",
+    "zh": "最近有什么新鲜事？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWhatsUp",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what's up.",
+    "zh": "[us]问[them]最近有什么新鲜事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCShootBreeze",
+    "field": "strTitle",
+    "en": "Shoot the Breeze",
+    "zh": "闲聊"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCShootBreeze",
+    "field": "strDesc",
+    "en": "[us] [shoots] the breeze with [them].",
+    "zh": "[us]和[them]闲扯了几句。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSnub",
+    "field": "strTitle",
+    "en": "Snub",
+    "zh": "不予理睬"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSnub",
+    "field": "strDesc",
+    "en": "[us] [snubs] [them], and [us-walks] away.",
+    "zh": "[us]理都没理[them]，径直走了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNotMuch",
+    "field": "strTitle",
+    "en": "Not Much",
+    "zh": "没什么新鲜事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNotMuch",
+    "field": "strDesc",
+    "en": "[us] [shrugs] and [says] not much.",
+    "zh": "[us]耸耸肩，说没什么新鲜事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferSmoke",
+    "field": "strTitle",
+    "en": "Offer Smoke",
+    "zh": "递烟"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOfferSmoke",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] a smoke.",
+    "zh": "[us]递给[them]一支烟。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeCutShort",
+    "field": "strTitle",
+    "en": "Cut Smoke Short",
+    "zh": "提前掐灭香烟"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeCutShort",
+    "field": "strDesc",
+    "en": "[us] [grows] a little agitated, and [stamps] [us-pos] butt under foot.",
+    "zh": "[us]有些烦躁，一脚踩灭了[us-pos]烟头。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeAccept",
+    "field": "strTitle",
+    "en": "Accept Smoke",
+    "zh": "接过香烟"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeAccept",
+    "field": "strDesc",
+    "en": "[us] [accepts] the cigarette and [them-pos] offered light.",
+    "zh": "[us]接过香烟，借[them-pos]火点上了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeAcceptPlayer",
+    "field": "strTitle",
+    "en": "Accept Smoke",
+    "zh": "接过香烟"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeAcceptPlayer",
+    "field": "strDesc",
+    "en": "[us] [accepts] the cigarette and [them-pos] offered light.",
+    "zh": "[us]接过香烟，借[them-pos]火点上了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeNotInterested",
+    "field": "strTitle",
+    "en": "Not Interested",
+    "zh": "不想抽烟"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeNotInterested",
+    "field": "strDesc",
+    "en": "[us] [isn't] interested in smoking.",
+    "zh": "[us]对抽烟没兴趣。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeQuietBreak",
+    "field": "strTitle",
+    "en": "Quiet Smoke Break",
+    "zh": "安静地抽根烟"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeQuietBreak",
+    "field": "strDesc",
+    "en": "[us] and [them] enjoy their smoking session in a comfortable silence.",
+    "zh": "[us]和[them]静静地抽着烟。谁也没开口，两人倒都很自在。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeBanterBreak",
+    "field": "strTitle",
+    "en": "Chatty Smoke Break",
+    "zh": "边抽烟边聊天"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeBanterBreak",
+    "field": "strDesc",
+    "en": "[us] and [them] enjoy a smoking session full of cordial banter.",
+    "zh": "[us]和[them]边抽烟边说笑，聊得很投机。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeSaucyBreakAllow",
+    "field": "strTitle",
+    "en": "Spicy Smoke Break",
+    "zh": "边抽烟边调情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeSaucyBreakAllow",
+    "field": "strDesc",
+    "en": "[us] and [them] enjoy close proximity, sensuous glances, shared breath, and a lick of double entendre as they smoke.",
+    "zh": "[us]和[them]挨得很近，连呼吸都交织在一起。两人边抽烟边眉目传情，话里还藏着几分挑逗。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeStayQuiet",
+    "field": "strTitle",
+    "en": "Stay Quiet",
+    "zh": "保持沉默"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeStayQuiet",
+    "field": "strDesc",
+    "en": "[us-pos] conversation falters, and ends with [us] and [them] in silent reflection, puffing away.",
+    "zh": "[us-pos]话渐渐少了。到最后，[us]和[them]只是闷头抽烟，各想各的心事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeWrongBrand",
+    "field": "strTitle",
+    "en": "Wrong Brand of Smoke",
+    "zh": "不抽这个牌子"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmokeWrongBrand",
+    "field": "strDesc",
+    "en": "[us] [waves] the offered Viceroy away. It's not [us-pos] brand.",
+    "zh": "[us]一看递来的是总督牌香烟，便摆了摆手。这牌子不合[us-pos]口味。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCShowTrick",
+    "field": "strTitle",
+    "en": "Show Trick",
+    "zh": "露一手"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCShowTrick",
+    "field": "strDesc",
+    "en": "[us] [does] a stupid trick for [them].",
+    "zh": "[us]给[them]表演了个傻里傻气的小把戏。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFashionNoPants",
+    "field": "strTitle",
+    "en": "No pants?",
+    "zh": "没穿裤子？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFashionNoPants",
+    "field": "strDesc",
+    "en": "[us] [eyes] [them] and [scoffs], \"Decided it was a no pants day today?\"",
+    "zh": "[us]打量了[them]一眼，嗤笑道：“今天决定不穿裤子出门了？”"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFashionNotClean",
+    "field": "strTitle",
+    "en": "Criticize Poor Hygiene",
+    "zh": "嫌对方不讲卫生"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFashionNotClean",
+    "field": "strDesc",
+    "en": "[us] [makes] a disgusted face at [them]. \"Ugh, you're a mess!\"",
+    "zh": "[us]冲[them]一脸嫌弃地说：“咦，你也太邋遢了吧！”"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCYay",
+    "field": "strTitle",
+    "en": "Yay!",
+    "zh": "好耶！"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCYay",
+    "field": "strDesc",
+    "en": "[us] [exclaims] excitedly.",
+    "zh": "[us]兴奋地欢呼起来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSlowClap",
+    "field": "strTitle",
+    "en": "Slow Clap",
+    "zh": "慢悠悠地鼓掌"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSlowClap",
+    "field": "strDesc",
+    "en": "[us] slow [claps] while shaking [us-pos] head, then [turns] away.",
+    "zh": "[us]慢悠悠地鼓着掌，摇了摇[us-pos]头，转身走了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTechJargon",
+    "field": "strTitle",
+    "en": "Tech Jargon",
+    "zh": "卖弄行话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTechJargon",
+    "field": "strDesc",
+    "en": "[us] [recites] some jargon to [them], demonstrating [us-pos] technical expertise.",
+    "zh": "[us]冲[them]甩出一串行话，卖弄[us-pos]技术功底。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCListenIntently",
+    "field": "strTitle",
+    "en": "Listen",
+    "zh": "倾听"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCListenIntently",
+    "field": "strDesc",
+    "en": "[us] [nods] and [listens] intently.",
+    "zh": "[us]一边点头，一边专心听着。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCZoneOut",
+    "field": "strTitle",
+    "en": "Zone Out",
+    "zh": "走神"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCZoneOut",
+    "field": "strDesc",
+    "en": "[us-pos] eyes glaze over a little.",
+    "zh": "[us-pos]目光有些发直。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWhoCares",
+    "field": "strTitle",
+    "en": "Who Cares?",
+    "zh": "谁在乎啊？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWhoCares",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to spare [us-subj] the details. Who cares?",
+    "zh": "[us]跟[them]说，细节就免了，[us-subj]才懒得听呢。谁在乎啊？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTechJargonOneUp",
+    "field": "strTitle",
+    "en": "One-Up",
+    "zh": "压对方一头"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTechJargonOneUp",
+    "field": "strDesc",
+    "en": "Not to be outdone, [us] [fires] back using even more esoteric technical jargon.",
+    "zh": "[us]不甘示弱，也甩出一串更晦涩的行话。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReminisce",
+    "field": "strTitle",
+    "en": "Reminisce",
+    "zh": "追忆往事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReminisce",
+    "field": "strDesc",
+    "en": "[us] [starts] telling [them] old war stories.",
+    "zh": "[us]给[them]讲起了当年那些险象环生的往事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCShareAnotherStory",
+    "field": "strTitle",
+    "en": "Tell A Riveting Tale",
+    "zh": "讲个精彩的故事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCShareAnotherStory",
+    "field": "strDesc",
+    "en": "[us] [is] reminded of a strange, compelling story and [us-subj] [tells] it at length.",
+    "zh": "[us]忽然想起一桩奇闻。[us-subj]讲得绘声绘色，一讲就是老半天。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCRollEyes",
+    "field": "strTitle",
+    "en": "Roll Eyes",
+    "zh": "翻白眼"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCRollEyes",
+    "field": "strDesc",
+    "en": "[us] [rolls] [us-pos] eyes and sighs.",
+    "zh": "[us]翻了个白眼，[us-pos]叹气声里满是不耐烦。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutBanter",
+    "field": "strTitle",
+    "en": "Banter: Breakout",
+    "zh": "聊突围赛"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutBanter",
+    "field": "strDesc",
+    "en": "[us] [banters] with [them] about a recent Breakout match.",
+    "zh": "[us]和[them]说笑着聊起了最近的一场突围赛。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutThrowPass",
+    "field": "strTitle",
+    "en": "Throw a Pass",
+    "zh": "传球"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutThrowPass",
+    "field": "strDesc",
+    "en": "[us] [reenacts] a play from the last game, hurling an imaginary ball to [them].",
+    "zh": "[us]模仿上一场比赛的传球动作，假装把球猛地抛给[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutWarriorsSuck",
+    "field": "strTitle",
+    "en": "Warriors suck. Go Shooters!",
+    "zh": "勇士队真烂，射手队加油！"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutWarriorsSuck",
+    "field": "strDesc",
+    "en": "[us] and [them] reminisce about how the Shooters destroyed the Warriors.'",
+    "zh": "[us]和[them]又聊起射手队把勇士队打得落花流水的那场比赛。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutShootersSuck",
+    "field": "strTitle",
+    "en": "Shooters suck. Go Warriors!",
+    "zh": "射手队真烂，勇士队加油！"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutShootersSuck",
+    "field": "strDesc",
+    "en": "[us] [gloats] to [them] about how the Warriors destroyed [them-pos] precious Shooters.",
+    "zh": "[us]得意地跟[them]说，勇士队把[them-pos]宝贝射手队打了个落花流水。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutPretendCatch",
+    "field": "strTitle",
+    "en": "Pretend to Catch",
+    "zh": "假装接球"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutPretendCatch",
+    "field": "strDesc",
+    "en": "[us] [catches] the ball. Dipping and juking, [us-subj] [beats] three defenders and [shoots] at a bulkhead for the goal.",
+    "zh": "[us]接住了球。一阵闪转腾挪后，[us-subj]晃过三名防守队员，冲着当球门的舱壁来了一记劲射。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutDidntCatchGame",
+    "field": "strTitle",
+    "en": "Didn't Catch Game",
+    "zh": "有阵子没看了"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutDidntCatchGame",
+    "field": "strDesc",
+    "en": "[us] [admits] that [us-subj] haven't watched Breakout in a while.",
+    "zh": "[us]承认，[us-subj]已经有阵子没看突围赛了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutFumble",
+    "field": "strTitle",
+    "en": "Pretend to Fumble.",
+    "zh": "假装没接住球"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBreakoutFumble",
+    "field": "strDesc",
+    "en": "[us] spectacularly [fumbles] the ball. [them] [boos].",
+    "zh": "[us]假装没接住球，动作夸张得很。[them]当场喝了声倒彩。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtStartAllow",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtStartAllow",
+    "field": "strDesc",
+    "en": "[us] [raises] [us-pos] eyebrows suggestively at [them].",
+    "zh": "[us]挑了挑[us-pos]眉毛，向[them]暗送秋波。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtStartPlayerAllow",
+    "field": "strTitle",
+    "en": "Flirt",
+    "zh": "调情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtStartPlayerAllow",
+    "field": "strDesc",
+    "en": "[us] [raises] [us-pos] eyebrows suggestively at [them].",
+    "zh": "[us]挑了挑[us-pos]眉毛，向[them]暗送秋波。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtContinueAllow",
+    "field": "strTitle",
+    "en": "Flirt Reply",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtContinueAllow",
+    "field": "strDesc",
+    "en": "[us] [flirts] with [them].",
+    "zh": "[us]也跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtContinuePlayerAllow",
+    "field": "strTitle",
+    "en": "Flirt Reply",
+    "zh": "回应调情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFlirtContinuePlayerAllow",
+    "field": "strDesc",
+    "en": "[us] [flirts] with [them].",
+    "zh": "[us]也跟[them]调起情来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCGagShiver",
+    "field": "strTitle",
+    "en": "Gag and Shiver",
+    "zh": "干呕一声，假装打颤"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCGagShiver",
+    "field": "strDesc",
+    "en": "[us] [gags] and [feigns] a shiver.",
+    "zh": "[us]干呕一声，装模作样地打了个哆嗦。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInviteDrinkAllow",
+    "field": "strTitle",
+    "en": "Invite for Drink",
+    "zh": "约对方喝一杯"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInviteDrinkAllow",
+    "field": "strDesc",
+    "en": "[us] [asks] if [them] would like to get a drink.",
+    "zh": "[us]问[them]要不要一起去喝一杯。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLeadTheWayAllow",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "你带路吧"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLeadTheWayAllow",
+    "field": "strDesc",
+    "en": "[us] [shrugs] and [tells] [them] to lead the way.",
+    "zh": "[us]耸了耸肩，示意[them]在前面带路。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLeadTheWayEnthusedAllow",
+    "field": "strTitle",
+    "en": "Lead the Way",
+    "zh": "跟我来"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLeadTheWayEnthusedAllow",
+    "field": "strDesc",
+    "en": "[us] [smiles] and [leads] the way.",
+    "zh": "[us]笑了笑，主动走到前面带路。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNoThanks",
+    "field": "strTitle",
+    "en": "No Thanks",
+    "zh": "不用了，谢谢"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNoThanks",
+    "field": "strDesc",
+    "en": "[us] [isn't] interested.",
+    "zh": "[us]婉言谢绝，表示自己没兴趣。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNoThanksNotInterestedMen",
+    "field": "strTitle",
+    "en": "Not Interested in Men",
+    "zh": "对男性没兴趣"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNoThanksNotInterestedMen",
+    "field": "strDesc",
+    "en": "[us] [isn't] into men, romantically speaking.",
+    "zh": "[us]没兴趣跟男人谈恋爱。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKillAllow",
+    "field": "strTitle",
+    "en": "Die",
+    "zh": "死亡"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKillAllow",
+    "field": "strDesc",
+    "en": "[us] [dies].",
+    "zh": "[us]死了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKillDeny",
+    "field": "strTitle",
+    "en": "Don't Die",
+    "zh": "幸存"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKillDeny",
+    "field": "strDesc",
+    "en": "[us] [doesn't] die.",
+    "zh": "[us]活了下来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKillTarget",
+    "field": "strTitle",
+    "en": "Kill",
+    "zh": "杀死"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKillTarget",
+    "field": "strDesc",
+    "en": "[us] [tries] to kill [them].",
+    "zh": "[us]试图杀死[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKOTarget",
+    "field": "strTitle",
+    "en": "Knock Out",
+    "zh": "击昏"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKOTarget",
+    "field": "strDesc",
+    "en": "[us] [tries] to hit [them].",
+    "zh": "[us]试图击打[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKOTarget100",
+    "field": "strTitle",
+    "en": "Knock Out",
+    "zh": "击昏"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKOTarget100",
+    "field": "strDesc",
+    "en": "[us] [tries] to hit [them].",
+    "zh": "[us]试图击打[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKOAllow",
+    "field": "strTitle",
+    "en": "KO",
+    "zh": "被击昏"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKOAllow",
+    "field": "strDesc",
+    "en": "[us] [is] KO'd.",
+    "zh": "[us]被击昏了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKODeny",
+    "field": "strTitle",
+    "en": "Don't KO",
+    "zh": "避免昏迷"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SeekKODeny",
+    "field": "strDesc",
+    "en": "[us] [doesn't] get KO'd.",
+    "zh": "[us]没有被击昏。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCommiserate",
+    "field": "strTitle",
+    "en": "Commiserate",
+    "zh": "诉苦"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCommiserate",
+    "field": "strDesc",
+    "en": "[us] [laments] [us-pos] pointless existence to [them].",
+    "zh": "[us]向[them]大倒苦水，说[us-pos]人生毫无意义。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInspirePurpose",
+    "field": "strTitle",
+    "en": "Inspire with Purpose",
+    "zh": "鼓舞斗志"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInspirePurpose",
+    "field": "strDesc",
+    "en": "[us] [gives] a pep talk that inspires [them] with purpose.",
+    "zh": "[us]一番话说得[them]干劲十足，心里也有了奔头。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAgreeDismissively",
+    "field": "strTitle",
+    "en": "Agree Dismissively",
+    "zh": "敷衍地附和"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAgreeDismissively",
+    "field": "strDesc",
+    "en": "[us] [agrees] with [them] dismissively.",
+    "zh": "[us]敷衍地附和了[them]几句。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDarkJoke",
+    "field": "strTitle",
+    "en": "Dark Joke",
+    "zh": "黑色笑话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDarkJoke",
+    "field": "strDesc",
+    "en": "[us] [tells] a dark joke to [them].",
+    "zh": "[us]给[them]讲了个黑色笑话。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCVenusStory",
+    "field": "strTitle",
+    "en": "Venus Story",
+    "zh": "金星轶事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCVenusStory",
+    "field": "strDesc",
+    "en": "[us] [tells] a detailed story about Venus to [them].",
+    "zh": "[us]给[them]细细讲了一段金星上的轶事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBurstLaughing",
+    "field": "strTitle",
+    "en": "Burst Out Laughing",
+    "zh": "放声大笑"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBurstLaughing",
+    "field": "strDesc",
+    "en": "[us] [lets] out a surprised burst of laughter.",
+    "zh": "[us]猝不及防，噗嗤一声笑了出来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCGasp",
+    "field": "strTitle",
+    "en": "Gasp",
+    "zh": "倒吸一口气"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCGasp",
+    "field": "strDesc",
+    "en": "[us] [gasps] in shock.",
+    "zh": "[us]惊得倒吸了一口气。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHug",
+    "field": "strTitle",
+    "en": "Ask for Hug",
+    "zh": "讨个拥抱"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHug",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] to hold [us-obj].",
+    "zh": "[us]请[them]抱抱[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOpenArms",
+    "field": "strTitle",
+    "en": "Open Arms",
+    "zh": "张开双臂"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCOpenArms",
+    "field": "strDesc",
+    "en": "[us] [opens] [us-pos] arms to [them].",
+    "zh": "[us]张开[us-pos]双臂，示意[them]过来抱一抱。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmackAround",
+    "field": "strTitle",
+    "en": "Smack Around",
+    "zh": "动手教训"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmackAround",
+    "field": "strDesc",
+    "en": "[us] [smacks] [them] around a bit.",
+    "zh": "[us]动手教训了[them]一顿。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmackAroundLEO",
+    "field": "strTitle",
+    "en": "Smack Around",
+    "zh": "动手教训"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmackAroundLEO",
+    "field": "strDesc",
+    "en": "[us] [smacks] [them] around a bit.",
+    "zh": "[us]动手教训了[them]一顿。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWarnSuperstition",
+    "field": "strTitle",
+    "en": "Warn Superstition",
+    "zh": "提醒对方犯了忌讳"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCWarnSuperstition",
+    "field": "strDesc",
+    "en": "[us] [cautions] [them] for not observing the rules of a spacer superstition.",
+    "zh": "[us]提醒[them]，按太空人的老规矩，刚才那一下可犯了忌讳。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDoSuperstition",
+    "field": "strTitle",
+    "en": "Do Superstition",
+    "zh": "做个辟邪手势"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDoSuperstition",
+    "field": "strDesc",
+    "en": "[us] [curses], and [makes] a gesture to avert bad luck.",
+    "zh": "[us]低声骂了一句，赶紧比了个手势，想把晦气赶走。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCScoffSuperstition",
+    "field": "strTitle",
+    "en": "Scoff",
+    "zh": "嗤之以鼻"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCScoffSuperstition",
+    "field": "strDesc",
+    "en": "[us] [scoffs] that it's all a bunch of nonsense.",
+    "zh": "[us]嗤了一声，说这全是无稽之谈。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReassure",
+    "field": "strTitle",
+    "en": "Reassure",
+    "zh": "安慰"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReassure",
+    "field": "strDesc",
+    "en": "[us] [assures] [them] that [them-subj] [is] going to be okay.",
+    "zh": "[us]安慰[them]，说别怕，[them-subj]会没事的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNodAndBreathe",
+    "field": "strTitle",
+    "en": "Nod",
+    "zh": "点头"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNodAndBreathe",
+    "field": "strDesc",
+    "en": "[us] [takes] a deep breath, and [nods].",
+    "zh": "[us]深吸一口气，点了点头。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFishCompliment",
+    "field": "strTitle",
+    "en": "Fish for Compliment",
+    "zh": "讨夸"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFishCompliment",
+    "field": "strDesc",
+    "en": "[us] [fishes] for a compliment from [them].",
+    "zh": "[us]拐弯抹角地想让[them]夸上两句。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNameDropCrim",
+    "field": "strTitle",
+    "en": "Name Drop Your Criminal Contact",
+    "zh": "搬出认识的黑道人物"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNameDropCrim",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-pos] friend [3rd] told [us-obj] that [them] [was] cool. [3rd] said that [them] [was] a straight shooter.",
+    "zh": "[us]说，[us-pos]朋友[3rd]跟[us-obj]提起过[them]，说这人不错。[3rd]还夸[them]办事爽快，值得信赖。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNameDropLEO",
+    "field": "strTitle",
+    "en": "Name Drop Your Law Enforcement Contact",
+    "zh": "搬出认识的执法人员"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNameDropLEO",
+    "field": "strDesc",
+    "en": "[us] [says] that Officer [3rd] [has] caught wind of some of [them-pos] dealings. But seeing as Officer [3rd] [is] a friend, [us] might be able to throw [3rd-pos] off the scent. Assuming [them] [is] willing to play nice.",
+    "zh": "[us]说，[3rd]警官对[them-pos]某些勾当已有耳闻。不过，既然[3rd]警官是朋友，[us]也许有办法转移[3rd-pos]注意力。前提是[them]肯配合。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNameDropManager",
+    "field": "strTitle",
+    "en": "Name Drop Your Corporate Manager Contact",
+    "zh": "搬出认识的公司高管"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCNameDropManager",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [3rd] [has] been around here lately. [3rd-subj] [is] a close personal friend.",
+    "zh": "[us]问[them]最近在这儿见没见过[3rd]，还特意提到[3rd-subj]是自己的老朋友。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsult",
+    "field": "strTitle",
+    "en": "Insult",
+    "zh": "侮辱"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsult",
+    "field": "strDesc",
+    "en": "[us] [insults] [them].",
+    "zh": "[us]骂了[them]一句。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsultLEO",
+    "field": "strTitle",
+    "en": "Chasten",
+    "zh": "斥责"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsultLEO",
+    "field": "strDesc",
+    "en": "[us] [insults] and [chastens] [them].",
+    "zh": "[us]羞辱并训斥了[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsult2",
+    "field": "strTitle",
+    "en": "Craft a Savage Insult",
+    "zh": "专挑痛处骂"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsult2",
+    "field": "strDesc",
+    "en": "[us] [insults] [them] viciously.",
+    "zh": "[us]冲着[them]破口大骂，句句都往痛处戳。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsult2LEO",
+    "field": "strTitle",
+    "en": "Craft a Savage Insult",
+    "zh": "专挑痛处骂"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsult2LEO",
+    "field": "strDesc",
+    "en": "[us] [insults] [them] viciously.",
+    "zh": "[us]冲着[them]破口大骂，句句都往痛处戳。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAdmitWorries",
+    "field": "strTitle",
+    "en": "Admit Worries",
+    "zh": "吐露心事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAdmitWorries",
+    "field": "strDesc",
+    "en": "[us] [opens] up to [them] with [us-pos] insecurities.",
+    "zh": "[us]向[them]吐露了[us-pos]种种不安。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDontWorry",
+    "field": "strTitle",
+    "en": "Don't Worry",
+    "zh": "别担心"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDontWorry",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] it's all in [them-pos] head, and not to worry.",
+    "zh": "[us]告诉[them]，那只是[them-pos]想象，用不着担心。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCStopBurdening",
+    "field": "strTitle",
+    "en": "Stop Burdening",
+    "zh": "别拖累别人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCStopBurdening",
+    "field": "strDesc",
+    "en": "[us] [asks] why [them] [has] to burden others with [them-pos] problems.",
+    "zh": "[us]质问[them]，凭什么把[them-pos]难题推给别人？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskCareer",
+    "field": "strTitle",
+    "en": "Ask About Skills",
+    "zh": "打听对方的专长"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskCareer",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [them-subj] [has] any interesting skills.",
+    "zh": "[us]问[them]，[them-subj]有什么拿手的本事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBackAwaySlow",
+    "field": "strTitle",
+    "en": "Back Away Slowly",
+    "zh": "慢慢退开"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBackAwaySlow",
+    "field": "strDesc",
+    "en": "[us] [backs] away from [them] slowly.",
+    "zh": "[us]一步步往后退，慢慢和[them]拉开距离。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBackOff",
+    "field": "strTitle",
+    "en": "Back Off!",
+    "zh": "离远点！"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBackOff",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to back off. [us-subj] [needs] some space.",
+    "zh": "[us]让[them]退开些，说[us-subj]想一个人静静。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCalmDown",
+    "field": "strTitle",
+    "en": "Calm Down",
+    "zh": "冷静下来"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCalmDown",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to calm down and take a breath.",
+    "zh": "[us]让[them]先喘口气，冷静一下。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCChangeSubject",
+    "field": "strTitle",
+    "en": "Change the Subject",
+    "zh": "转移话题"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCChangeSubject",
+    "field": "strDesc",
+    "en": "[us] [changes] the subject.",
+    "zh": "[us]换了个话题。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReturnToSubject",
+    "field": "strTitle",
+    "en": "Return to the Subject",
+    "zh": "回到正题"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReturnToSubject",
+    "field": "strDesc",
+    "en": "[us] [returns] sharply to the matter at hand.",
+    "zh": "[us]话锋一转，把话题拉回了正事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCraftDarkJoke",
+    "field": "strTitle",
+    "en": "Original Dark Joke",
+    "zh": "原创黑色笑话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCCraftDarkJoke",
+    "field": "strDesc",
+    "en": "[us] tells [them] an original dark joke.",
+    "zh": "[us]给[them]讲了个自己编的黑色笑话。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmergStepAside",
+    "field": "strTitle",
+    "en": "Step Aside",
+    "zh": "让到一旁"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmergStepAside",
+    "field": "strDesc",
+    "en": "[us] [gets] out of [them-pos] way.",
+    "zh": "[us]让到一旁，不再挡[them-pos]路。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEncourage",
+    "field": "strTitle",
+    "en": "Encourage",
+    "zh": "鼓励"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEncourage",
+    "field": "strDesc",
+    "en": "[us] [encourages] [them].",
+    "zh": "[us]给[them]打了打气。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2",
+    "field": "strTitle",
+    "en": "Subject: Hire as Crew",
+    "zh": "话题：招募船员"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2",
+    "field": "strTooltip",
+    "en": "Changes the subject to negotiate about hiring the target as a new crew member.",
+    "zh": "把话题转到工作上，和对方商谈受雇成为新船员的条件。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2",
+    "field": "strDesc",
+    "en": "[us] [changes] the subject to jobs.",
+    "zh": "[us]把话题转到了工作上。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Allow",
+    "field": "strTitle",
+    "en": "Agree to Talk Jobs",
+    "zh": "同意谈工作"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Allow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to negotiate about employment.",
+    "zh": "[us]同意谈谈雇用条件。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Basic",
+    "field": "strTitle",
+    "en": "Basic Job Offer",
+    "zh": "提出基本聘用条件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Basic",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] a job as a crew member.",
+    "zh": "[us]邀请[them]上船当船员。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2BasicAllow",
+    "field": "strTitle",
+    "en": "Agree to Job",
+    "zh": "接受聘用"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2BasicAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to sign-on with [them].",
+    "zh": "[us]同意和[them]签约上船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2BonusAdd",
+    "field": "strTitle",
+    "en": "Add $1000 Sign-on Bonus",
+    "zh": "签约奖金增加 $1000"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2BonusAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] $1000 to the sign-on bonus.",
+    "zh": "[us]把签约奖金提高了 $1000。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2BonusSub",
+    "field": "strTitle",
+    "en": "Subtract $1000 Sign-on Bonus",
+    "zh": "签约奖金减少 $1000"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2BonusSub",
+    "field": "strDesc",
+    "en": "[us] [subtracts] $1000 from the sign-on bonus.",
+    "zh": "[us]把签约奖金降低了 $1000。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DeathPayAdd",
+    "field": "strTitle",
+    "en": "Increase Death Pay",
+    "zh": "提高抚恤金"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DeathPayAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] one month salary to death pay.",
+    "zh": "[us]把抚恤金提高了一个月的薪水。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DeathPaySub",
+    "field": "strTitle",
+    "en": "Decrease Death Pay",
+    "zh": "降低抚恤金"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DeathPaySub",
+    "field": "strDesc",
+    "en": "[us] [subtracts] one month salary from death pay.",
+    "zh": "[us]把抚恤金降低了一个月的薪水。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Deny",
+    "field": "strTitle",
+    "en": "Decline to Talk Jobs",
+    "zh": "拒绝谈工作"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Deny",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [is] not looking for work.",
+    "zh": "[us]说[us-subj]没打算找工作。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyAcquaint",
+    "field": "strTitle",
+    "en": "Decline Job",
+    "zh": "拒绝聘用"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyAcquaint",
+    "field": "strDesc",
+    "en": "[us] [looks] at [them], puzzled, then [us-shakes] [us-pos] head. [us-subj] [doesn't] sign-on with complete strangers.",
+    "zh": "[us]困惑地看着[them]，随后摇了摇[us-pos]头。[us-subj]可不会跟素不相识的人签约。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyAutonomy",
+    "field": "strTitle",
+    "en": "Decline Job (Autonomy)",
+    "zh": "拒绝受雇（自主性）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyAutonomy",
+    "field": "strDesc",
+    "en": "[us] [cuts] the negotiation short and [tells] [them] that nobody's gonna tell [us-obj] what to do anymore. [us-subj] would rather be [us-pos] own boss.",
+    "zh": "[us]打断谈判，告诉[them]，再也没人能对[us-obj]指手画脚了。[us-subj]宁愿自己当老板，[us-pos]事自己说了算。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyAutonomyMinor",
+    "field": "strTitle",
+    "en": "Decline Job Minor (Autonomy)",
+    "zh": "婉拒受雇（自主性）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyAutonomyMinor",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [works] best solo.",
+    "zh": "[us]告诉[them]，[us-subj]还是单干最在行。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyEsteem",
+    "field": "strTitle",
+    "en": "Decline Job (Esteem)",
+    "zh": "拒绝受雇（受尊重感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyEsteem",
+    "field": "strDesc",
+    "en": "[us] [cuts] the negotiation short and [says] nobody respects [us-obj] in a team setting, so [us-subj] would rather not join a crew.",
+    "zh": "[us]打断谈判，说在团队里没人尊重[us-obj]，所以[us-subj]宁可不上船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyEsteemMinor",
+    "field": "strTitle",
+    "en": "Decline Job Minor (Esteem)",
+    "zh": "婉拒受雇（受尊重感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenyEsteemMinor",
+    "field": "strDesc",
+    "en": "[us] [refuses] and [says] [us-subj] [isn't] exactly what you'd call 'likable'.",
+    "zh": "[us]拒绝了，说[us-subj]实在算不上什么“讨人喜欢”的人。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySecurity",
+    "field": "strTitle",
+    "en": "Decline Job (Security)",
+    "zh": "拒绝受雇（安全感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySecurity",
+    "field": "strDesc",
+    "en": "[us] [cuts] the negotiation short and [says] the job is far too dangerous.",
+    "zh": "[us]打断谈判，说这份工作实在太危险了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySecurityMinor",
+    "field": "strTitle",
+    "en": "Decline Job Minor (Security)",
+    "zh": "婉拒受雇（安全感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySecurityMinor",
+    "field": "strDesc",
+    "en": "[us] [says] it sounds like the kind of job that could get [us-obj] killed.",
+    "zh": "[us]说这活儿听上去能要了[us-obj]的命。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySelfRespect",
+    "field": "strTitle",
+    "en": "Decline Job (Self Respect)",
+    "zh": "拒绝受雇（自尊）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySelfRespect",
+    "field": "strDesc",
+    "en": "[us] [cuts] the negotiation short and [says] [us-subj] would bring the ship down anyway. So no.",
+    "zh": "[us]打断谈判，说反正[us-subj]上船也只会拖累大伙，还是算了吧。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySelfRespectMinor",
+    "field": "strTitle",
+    "en": "Decline Job Minor (Self Respect)",
+    "zh": "婉拒受雇（自尊）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2DenySelfRespectMinor",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [isn't] good at much and [us-subj] might just get in the way.",
+    "zh": "[us]说，[us-subj]也没什么拿手的本事，就怕到头来[us-subj]反倒碍手碍脚。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2FFDiscount",
+    "field": "strTitle",
+    "en": "Ask for Friends & Family Discount",
+    "zh": "讨个亲友价"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2FFDiscount",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [us-subj] can get a friends & family discount.",
+    "zh": "[us]问[them]，[us-subj]能不能享受亲友价。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2FFDiscountAllow",
+    "field": "strTitle",
+    "en": "Agree to F&F Discount",
+    "zh": "同意给亲友价"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2FFDiscountAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to a friends & family discount with [them].",
+    "zh": "[us]同意给[them]算亲友价。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Intimidate",
+    "field": "strTitle",
+    "en": "Intimidating Job Offer",
+    "zh": "威逼对方签约"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2Intimidate",
+    "field": "strDesc",
+    "en": "[us] [tells] them to sign-on or else...",
+    "zh": "[us]告诉对方，最好乖乖签约，否则……"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2IntimidateAllow",
+    "field": "strTitle",
+    "en": "Agree to Job",
+    "zh": "接受聘用"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2IntimidateAllow",
+    "field": "strDesc",
+    "en": "[us] [cows] into signing-on with [them].",
+    "zh": "[us]迫于威胁，和[them]签了约。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2SalaryAdd",
+    "field": "strTitle",
+    "en": "Add $25 Salary",
+    "zh": "加薪 $25"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2SalaryAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] $25 to the salary.",
+    "zh": "[us]把薪水提高了 $25。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2SalarySub",
+    "field": "strTitle",
+    "en": "Subtract $25 Salary",
+    "zh": "减薪 $25"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHire2SalarySub",
+    "field": "strDesc",
+    "en": "[us] [subtracts] $25 from the salary.",
+    "zh": "[us]把薪水降低了 $25。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFireCrew",
+    "field": "strTitle",
+    "en": "Fire Crewmember",
+    "zh": "解雇船员"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFireCrew",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [them-pos] contract with the crew and this vessel is hereby terminated.",
+    "zh": "[us]正式通知[them]，[them-pos]船员合同即刻终止。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitStart",
+    "field": "strTitle",
+    "en": "Quit the Crew",
+    "zh": "辞去船员职务"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitStart",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] decided to quit.",
+    "zh": "[us]说[us-subj]已经决定辞职了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitAllowGlad",
+    "field": "strTitle",
+    "en": "Part Ways Amicably",
+    "zh": "好聚好散"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitAllowGlad",
+    "field": "strDesc",
+    "en": "[us] [wishes] [them] good luck in [them-pos] future endeavors.",
+    "zh": "[us]祝[them]在[them-pos]下一段旅程中一切顺利。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitAllowMad",
+    "field": "strTitle",
+    "en": "Tell them to Fuck Off Forever",
+    "zh": "叫对方滚远点，永远别回来"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitAllowMad",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to fuck off. Forever.",
+    "zh": "[us]叫[them]滚蛋，永远别回来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitNegotiation",
+    "field": "strTitle",
+    "en": "Convince Them to Stay",
+    "zh": "劝对方留下"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitNegotiation",
+    "field": "strDesc",
+    "en": "[us] [tries] to convince [them] to stay in the crew.",
+    "zh": "[us]试图说服[them]留下来继续当船员。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitAutonomy",
+    "field": "strTitle",
+    "en": "Quit Job (Autonomy)",
+    "zh": "辞职（自主性）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitAutonomy",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to take this job and shove it. Nobody's gonna tell [us-obj] what to do anymore.",
+    "zh": "[us]让[them]把这破工作留给自己干，再也没人能对[us-obj]指手画脚了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitEsteem",
+    "field": "strTitle",
+    "en": "Quit Job (Esteem)",
+    "zh": "辞职（受尊重感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitEsteem",
+    "field": "strDesc",
+    "en": "[us] [says] nobody respects [us-obj] on this ship.",
+    "zh": "[us]说这艘船上没人尊重[us-obj]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitSecurity",
+    "field": "strTitle",
+    "en": "Quit Job (Security)",
+    "zh": "辞职（安全感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitSecurity",
+    "field": "strDesc",
+    "en": "[us] [says] the job is too dangerous. [us-contractIs] out.",
+    "zh": "[us]说这活儿太危险，[us-subj]不干了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitSelfRespect",
+    "field": "strTitle",
+    "en": "Quit Job (SelfWorth)",
+    "zh": "辞职（自尊）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitSelfRespect",
+    "field": "strDesc",
+    "en": "[us] [says] it's just best if [us-subj] [leaves]. [us-subj] [is] just bringing the ship down anyway.",
+    "zh": "[us]说[us-subj]还是走了好，反正[us-subj]只会拖累整艘船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitGambitOffer",
+    "field": "strTitle",
+    "en": "Ask Them to Stay on the Crew",
+    "zh": "提出新条件挽留对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitGambitOffer",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] to remain a member of the crew based on new terms.",
+    "zh": "[us]请[them]考虑新的雇用条件，留下来继续当船员。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitGambitThreat",
+    "field": "strTitle",
+    "en": "Ask Them to Stay...or Else",
+    "zh": "威胁对方留下"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitGambitThreat",
+    "field": "strDesc",
+    "en": "[us] [says] [them] should stick around if [them-subj] [knows] what's good for [them-obj]. Space is a dangerous place for people without friends.",
+    "zh": "[us]劝[them]识相点。要是[them-subj]想清楚了，就知道留下对[them-obj]才有好处。在太空里，没个照应可是要命的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitGambitOfferResponsibility",
+    "field": "strTitle",
+    "en": "Give them Greater Responsibility",
+    "zh": "委以重任"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitGambitOfferResponsibility",
+    "field": "strDesc",
+    "en": "[us] [says] [them] [has] been very impressive lately and [us-offers] some new, vital jobs onboad if [them-subj] [agrees] to stay.",
+    "zh": "[us]夸[them]最近表现出色，表示只要[them-subj]愿意留下，就能接手船上几项新的要紧差事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitBonusAdd",
+    "field": "strTitle",
+    "en": "Add $1000 to a One Time Bonus",
+    "zh": "一次性奖金增加 $1000"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitBonusAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] $1000 to a one time bonus.",
+    "zh": "[us]把一次性奖金提高了 $1000。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitSalaryAdd",
+    "field": "strTitle",
+    "en": "Add $25 Salary",
+    "zh": "加薪 $25"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitSalaryAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] $25 per day to [them-pos] current salary.",
+    "zh": "[us]在[them-pos]现有日薪上加了 $25。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitDeathPayAdd",
+    "field": "strTitle",
+    "en": "Increase Death Pay",
+    "zh": "提高抚恤金"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitDeathPayAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] one month salary to [them-pos] death pay.",
+    "zh": "[us]给[them-pos]抚恤金加了一个月的薪水。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitScare",
+    "field": "strTitle",
+    "en": "Scare Them Straight",
+    "zh": "拿现实吓唬对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitScare",
+    "field": "strDesc",
+    "en": "[us] [describes] a few of the harsh economic realities in the system and [suggests] that [them] [doesn't] have the skills to find a better position than the one [them-subj] [has] now.",
+    "zh": "[us]细数在太阳系里讨生活的难处，话里话外都在暗示，凭[them]这点本事，哪儿还能找到比[them-subj]眼下这份更好的差事？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitRespectFail",
+    "field": "strTitle",
+    "en": "Quit for Good (Respect)",
+    "zh": "坚决辞职（受尊重感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitRespectFail",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] would rather work with a crew that values [us-pos] input and contributions. [us-subj] [quits], and the decision is final.",
+    "zh": "[us]说，[us-subj]宁愿跟看重[us-pos]意见和贡献的船员共事。这份工[us-subj]辞定了，没得商量。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitSecurityFail",
+    "field": "strTitle",
+    "en": "Quit for Good (Security)",
+    "zh": "坚决辞职（安全感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitSecurityFail",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [doesn't] want to spend [us-pos] last moments on this ship. [us-subj] [quits], and the decision is final.",
+    "zh": "[us]直言，[us-subj]可不想把[us-pos]命搭在这艘船上。这份工[us-subj]辞定了，没得商量。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitAutonomyFail",
+    "field": "strTitle",
+    "en": "Quit for Good (Autonomy)",
+    "zh": "坚决辞职（自主性）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitAutonomyFail",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] would rather work with a crew that values [us-pos] input and contributions. [us-subj] [quits], and the decision is final.",
+    "zh": "[us]说，[us-subj]宁愿跟看重[us-pos]意见和贡献的船员共事。这份工[us-subj]辞定了，没得商量。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitSelfWorthFail",
+    "field": "strTitle",
+    "en": "Quit for Good (Self Worth)",
+    "zh": "坚决辞职（自尊）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuitSelfWorthFail",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] would rather work with a crew that values [us-pos] input and contributions. [us-subj] [quits], and the decision is final.",
+    "zh": "[us]说，[us-subj]宁愿跟看重[us-pos]意见和贡献的船员共事。这份工[us-subj]辞定了，没得商量。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuits",
+    "field": "strTitle",
+    "en": "Quit Job",
+    "zh": "辞职"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuits",
+    "field": "strDesc",
+    "en": "[us] [quits].",
+    "zh": "[us]辞职了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsStaysResponsibility",
+    "field": "strTitle",
+    "en": "Accept New Responsibilities",
+    "zh": "接受新的职责"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsStaysResponsibility",
+    "field": "strDesc",
+    "en": "[us] says [us-subj] [appreciates] having a more integral role onboard. [us-subj] [accepts] the new terms and agree to stay.",
+    "zh": "[us]说，能在船上担起更要紧的差事，[us-subj]很高兴。新条件[us-subj]接受了，愿意留下来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsStays",
+    "field": "strTitle",
+    "en": "Remain on Crew",
+    "zh": "继续留任"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsStays",
+    "field": "strDesc",
+    "en": "After calming down a bit, [us] [decides] to stay onboard for now.",
+    "zh": "稍微冷静下来后，[us]决定暂时留在船上。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsStaysThreat",
+    "field": "strTitle",
+    "en": "Remain on Crew out of Fear",
+    "zh": "因害怕而留任"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsStaysThreat",
+    "field": "strDesc",
+    "en": "[us] [shrinks] away and [agrees] that [them] probably [knows] what is best. [them-subj] will remain a member of the crew for now.",
+    "zh": "[us]怯生生地往后一缩，承认[them]也许是对的，答应照[them-subj]说的办，暂时留在船上。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsMad",
+    "field": "strTitle",
+    "en": "Quit Job",
+    "zh": "辞职"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsMad",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] to double fuck off.",
+    "zh": "[us]叫[them]有多远就他妈滚多远。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsGlad",
+    "field": "strTitle",
+    "en": "Quit Job",
+    "zh": "辞职"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireQuitsGlad",
+    "field": "strDesc",
+    "en": "[us] [is] grateful for [us-pos] time with [them].",
+    "zh": "[us]心怀感激，庆幸能把[us-pos]这段时光和[them]一起度过。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedown",
+    "field": "strTitle",
+    "en": "Approach Officers",
+    "zh": "上前询问警员"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedown",
+    "field": "strDesc",
+    "en": "[us] [asks] the officers if there is a problem.",
+    "zh": "[us]问执法人员出了什么事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceIntroduction",
+    "field": "strTitle",
+    "en": "Question the Citizen",
+    "zh": "盘问公民"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceIntroduction",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [them-subj] [knows] why they have been boarded.",
+    "zh": "[us]问[them]，知不知道为什么要登[them-subj]的船检查。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownOpenUI",
+    "field": "strTitle",
+    "en": "Open UI",
+    "zh": "打开界面"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownOpenUI",
+    "field": "strDesc",
+    "en": "[us] [opens] the UI.",
+    "zh": "[us]打开了操作界面。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownConnectWithFriend",
+    "field": "strTitle",
+    "en": "Catch Up With Friend",
+    "zh": "和朋友叙旧"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownConnectWithFriend",
+    "field": "strDesc",
+    "en": "[us] [offers] a warm greeting and [asks] [them] how [them-subj] [has] been since they last spoke.",
+    "zh": "[us]热情地跟[them]打了个招呼，问起[them-subj]的近况。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriend",
+    "field": "strTitle",
+    "en": "Recognize Friend",
+    "zh": "认出朋友"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriend",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] can't complain and [asks] how long [them] [has] been flying around this bucket of bolts.",
+    "zh": "[us]说[us-subj]过得还凑合，又问[them]开着这堆破铜烂铁飞多久了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendAskRumor",
+    "field": "strTitle",
+    "en": "Ask About Rumors",
+    "zh": "打听传闻"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendAskRumor",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what spacers have been talking about in the criminal underworld.",
+    "zh": "[us]问[them]，道上那些太空人最近都在聊什么。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendRumorReply1",
+    "field": "strTitle",
+    "en": "Talk About the Black Market",
+    "zh": "聊聊黑市"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendRumorReply1",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] are beginning to think that the Black Market fixer who hangs out in The Mescaform is actually on the Ayotimiwa payroll.",
+    "zh": "[us]说，[us-subj]越来越怀疑，那个成天泡在梅斯卡福姆酒吧的黑市掮客其实一直领着阿尤提米瓦的工资。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendRumorReply2",
+    "field": "strTitle",
+    "en": "Talk About Illegal Racing",
+    "zh": "聊聊非法竞速"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendRumorReply2",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] heard that a bunch of roughnecks are slapping a dozen thrusters on old salvage pods and doing circuit races around an asteroid field twenty klicks out from K-Leg.",
+    "zh": "[us]说，[us-subj]听说有帮糙汉给旧回收舱装了足足十二台推进器，跑到 K-Leg 二十公里外，绕着一片小行星群飙船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendRumorReply3",
+    "field": "strTitle",
+    "en": "Talk About The Mariner",
+    "zh": "聊聊“水手”"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendRumorReply3",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] heard kids are trying to summon The Mariner on purpose.\nThey're putting on purple jumpsuits and smoking like two ounces of Damask Rose.\nNow half the abandoned shops in the Old Emporium smell like bongwater and BO.",
+    "zh": "[us]说，[us-subj]听说有帮小孩专门想把“水手”召来。\n这帮孩子穿着紫色连体服，猛抽了差不多两盎司的大马士革玫瑰。\n现在老商场一半的空铺子里都弥漫着水烟壶里的馊水味，还混着汗臭。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendManagementGossip",
+    "field": "strTitle",
+    "en": "Gossip About Management",
+    "zh": "打听管理层的八卦"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendManagementGossip",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if the suits at Ayotimiwa are up to their old tricks.",
+    "zh": "[us]问[them]，阿尤提米瓦那帮穿西装的家伙是不是又在故技重施。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendGossipReply1",
+    "field": "strTitle",
+    "en": "Gossip About Harbourmaster Adeyemi",
+    "zh": "聊聊港务长阿德耶米"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendGossipReply1",
+    "field": "strDesc",
+    "en": "[us] [says] that Harbourmaster Adeyemi just built a new wing on his place in the NoCo Villas.\nIt has a private port in the case the Big Man needs a quick exit.\nHe's growing more paranoid by the day. Thinks every slamming door is the inaugural gunshot of La Revolucion.",
+    "zh": "[us]说港务长阿德耶米刚在 NoCo 别墅区给自家宅子加盖了一栋侧楼。\n还配了个私人泊位，方便这位大人物随时开溜。\n他一天比一天疑神疑鬼，听见摔门声都以为是革命打响了第一枪。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendGossipReply2",
+    "field": "strTitle",
+    "en": "Gossip About Old Emporium",
+    "zh": "聊聊老商场"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendGossipReply2",
+    "field": "strDesc",
+    "en": "[us] [says] the more puritanical Ayo execs are squawking about shuttering the Old Emporium again.\nSomething about productivity loss.\nWhat those humps don't realize is the Mescaform is the only reason spacers on this rock don't kill eachother.\nNot too often, anyway.",
+    "zh": "[us]说阿尤提米瓦那几个道貌岸然的高管又在嚷嚷着要关掉老商场。\n说是什么影响工作效率。\n这帮蠢货哪知道，这颗小行星上的太空人没自相残杀，全亏有个梅斯卡福姆酒吧。\n好吧，至少没那么常下死手。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendGossipReply3",
+    "field": "strTitle",
+    "en": "Gossip About Scrapper Fines",
+    "zh": "聊聊拆船人的罚款"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendGossipReply3",
+    "field": "strDesc",
+    "en": "[us] [says] the fines for illegal salvage are scheduled to go up again next year.\nAyo loves the resale business, but you better believe they are going to find out exactly how much they can squeeze you without making you stop.",
+    "zh": "[us]说，明年非法回收的罚款又要涨了。\n阿尤提米瓦巴不得你们多倒腾点二手货。你等着瞧吧，他们一定会算准收多少罚款，既能把油水榨干，又不至于逼得你撂挑子。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceLocker",
+    "field": "strTitle",
+    "en": "Ask About the Evidence Locker",
+    "zh": "打听证物柜里的东西"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceLocker",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] if [them-subj] [has] confiscated anything good lately.",
+    "zh": "[us]向[them]打听，[them-subj]最近都有没有查扣什么好东西。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1",
+    "field": "strTitle",
+    "en": "Offer Murder Tool",
+    "zh": "提议把凶器送给对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1",
+    "field": "strDesc",
+    "en": "[us] [says] some headcase on the shipbreaker floor killed his boss with the first tool he could find. Guy confessed immediately so the murder weapon is of no evidentiary value. [them] can have it if they want.",
+    "zh": "[us]说，拆船车间有个疯子，随手抄起件工具就把老板打死了。那家伙当场认了罪，这件凶器也用不着留作物证了。[them]要是看得上，尽管拿去。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1Yes",
+    "field": "strTitle",
+    "en": "Take the Murder Tool.",
+    "zh": "收下凶器"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1Yes",
+    "field": "strDesc",
+    "en": "[us] [says] why not? Guy clearly doesn't need it anymore.",
+    "zh": "[us]说，干吗不要？那家伙显然用不着它了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1YesGiveItem",
+    "field": "strTitle",
+    "en": "Give Them the Murder Tool",
+    "zh": "把凶器交给对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1YesGiveItem",
+    "field": "strDesc",
+    "en": "[us] [hands] over the tool, [tells] [them-obj] not to do anything too stupid with it, and [us-heads] back to [us-pos] patrol ship.",
+    "zh": "[us]递过工具，叮嘱[them-obj]别拿它干什么太蠢的事，随后回到了[us-pos]巡逻船上。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1No",
+    "field": "strTitle",
+    "en": "Decline the Murder Tool",
+    "zh": "谢绝凶器"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply1No",
+    "field": "strDesc",
+    "en": "[us] [says] thanks but [us-subj] [doesn't] need a tool that badly.\n[them] [shrugs], then [departs] for their patrol vehicle.",
+    "zh": "[us]道了声谢，说[us-subj]还没缺工具到这份上。\n[them]耸耸肩，转身回巡逻船去了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2",
+    "field": "strTitle",
+    "en": "Offer Party Supplies",
+    "zh": "提议送出派对剩下的酒"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] pulled security detail for Ayo exec party up in NoCo and it was quite the soiree.\nThe host gave them a case of leftover booze as a parting gift.\nWant it?",
+    "zh": "[us]说，[us-subj]前阵子在 NoCo 给阿尤提米瓦高管的派对当警卫。好家伙，那排场！\n临走时，主人送了一箱没喝完的酒当谢礼。\n要不要？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2Yes",
+    "field": "strTitle",
+    "en": "Take the Booze.",
+    "zh": "收下酒"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2Yes",
+    "field": "strDesc",
+    "en": "[us] [says] hell yeah. Love drinking on the boss's dime.",
+    "zh": "[us]说，那还用问！最喜欢花老板的钱喝酒了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2YesGiveItem",
+    "field": "strTitle",
+    "en": "Give Them the Booze",
+    "zh": "把酒交给对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2YesGiveItem",
+    "field": "strDesc",
+    "en": "[us] [hands] over the booze and [tells] [them] to take it easy.",
+    "zh": "[us]把酒递过去，叫[them]悠着点喝。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2No",
+    "field": "strTitle",
+    "en": "Decline the Booze",
+    "zh": "谢绝这箱酒"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeFriendEvidenceReply2No",
+    "field": "strDesc",
+    "en": "[us] [says] thanks but [us-subj] [doesn't] need that much booze on a ship.\n[them] [wishes] [us-obj] good luck and [heads] back to [them-pos] patrol ship.",
+    "zh": "[us]道了声谢，说[us-subj]在船上用不着这么多酒。\n[them]祝[us-obj]好运，随后回到了[them-pos]巡逻船上。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeEnemy",
+    "field": "strTitle",
+    "en": "Recognize Enemy",
+    "zh": "认出仇人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizeEnemy",
+    "field": "strDesc",
+    "en": "[us] [flashes] a maniacal grin and [tells] [them] this one won't go down easy.",
+    "zh": "[us]咧嘴一笑，笑得有点瘆人，告诉[them]这回可没那么容易过关。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentials",
+    "field": "strTitle",
+    "en": "Ask for Their Badge and Credentials",
+    "zh": "要求查看警徽和证件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentials",
+    "field": "strDesc",
+    "en": "[us] [asks] to see [them-pos] badge and security license.",
+    "zh": "[us]要求查看[them-pos]警徽和安保执照。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSoftenTheirMood",
+    "field": "strTitle",
+    "en": "Soften Their Mood",
+    "zh": "缓和对方的情绪"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSoftenTheirMood",
+    "field": "strDesc",
+    "en": "[us] [attempts] to change the mood of [them] via another angle.",
+    "zh": "[us]试着换个角度，让[them]消消气。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSoftenMoodList",
+    "field": "strTitle",
+    "en": "Soften Their Mood List",
+    "zh": "缓和情绪的方式"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSoftenMoodList",
+    "field": "strDesc",
+    "en": "[us] [attempts] to change the mood of [them] via another angle.",
+    "zh": "[us]试着换个角度，让[them]消消气。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsDenyAutonomy",
+    "field": "strTitle",
+    "en": "Decline to Show Credentials",
+    "zh": "拒绝出示证件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsDenyAutonomy",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-pos] uniform is [us-pos] credential.",
+    "zh": "[us]告诉[them]，[us-pos]制服就是[us-pos]证件。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsDenySecurity",
+    "field": "strTitle",
+    "en": "Declines to show Credentials",
+    "zh": "拒绝出示证件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsDenySecurity",
+    "field": "strDesc",
+    "en": "[us] [says] to take a step back.",
+    "zh": "[us]叫对方往后退一步。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsAllow",
+    "field": "strTitle",
+    "en": "Show Credentials",
+    "zh": "出示证件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsAllow",
+    "field": "strDesc",
+    "en": "[us] [flashes] [them] a legitimate seeming badge.",
+    "zh": "[us]把警徽在[them]眼前一晃。乍一看，还真像那么回事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsAllowLegit",
+    "field": "strTitle",
+    "en": "Show Credentials",
+    "zh": "出示证件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsAllowLegit",
+    "field": "strDesc",
+    "en": "[us] [promises] [us-subj] will write an incident report of the docking upon return to [us-pos] cruiser.",
+    "zh": "[us]保证，等[us-subj]回到[us-pos]巡逻舰上，就把这次对接的经过写成报告。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsAllowFake",
+    "field": "strTitle",
+    "en": "Show Credentials",
+    "zh": "出示证件"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownCredentialsAllowFake",
+    "field": "strDesc",
+    "en": "[us] quickly [returns] the badge to [us-pos] inner pocket.",
+    "zh": "[us]迅速把警徽塞回[us-pos]内袋里。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuckUp",
+    "field": "strTitle",
+    "en": "Suck Up to Them",
+    "zh": "拍马屁"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuckUp",
+    "field": "strDesc",
+    "en": "[us] [thanks] the officer for being so diligent and [suggests] that AyoSec is the only thing keeping the OKLG system from falling into chaos.",
+    "zh": "[us]感谢警官尽职尽责，还说要是没了阿尤提米瓦安保，整个 OKLG 早就乱套了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuckUpSuccess",
+    "field": "strTitle",
+    "en": "Succumb to Suck Up",
+    "zh": "奉承奏效"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuckUpSuccess",
+    "field": "strDesc",
+    "en": "[us] [agrees] wholeheartedly and [says] [us-subj] [appreciates] meeting someone who understands the role of the badge. [us-subj] [lets] [them] off with a warning and [wishes] them a pleasant day.",
+    "zh": "[us]深表赞同，说[us-subj]很高兴能碰上懂得这枚警徽分量的人。[us-subj]只给了[them]一个警告就放行了，还祝对方今天愉快。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuckUpFail",
+    "field": "strTitle",
+    "en": "Resist Suck Up",
+    "zh": "不吃这套"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuckUpFail",
+    "field": "strDesc",
+    "en": "[us] [sees] through [them-pos] shameless ass-kissing, and continues with [us-pos] protocol.",
+    "zh": "[us]看穿了[them-pos]奉承，照旧按[us-pos]那套规矩盘查。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownStall",
+    "field": "strTitle",
+    "en": "Stall for Time",
+    "zh": "拖延时间"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownStall",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [needs] a minute to think.",
+    "zh": "[us]说[us-subj]得花点时间想想。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponder",
+    "field": "strTitle",
+    "en": "Admit to Having No Active Transponder",
+    "zh": "承认没开应答器"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponder",
+    "field": "strDesc",
+    "en": "[them] [says] [us] [knows] that [us-subj] [was] flying dark.",
+    "zh": "[them]说[us]明知道[us-subj]飞行时没开应答器。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmative",
+    "field": "strTitle",
+    "en": "Confirm for No Active Transponder",
+    "zh": "指出应答器未开启"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmative",
+    "field": "strDesc",
+    "en": "[us] [says] it is illegal and highly dangerous to fly without an actively broadcasting transponder.",
+    "zh": "[us]说，飞行时应答器必须持续发射信号。关着它飞，既违法又极其危险。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeExcuse",
+    "field": "strTitle",
+    "en": "Make Up a Plausible Excuse for Flying Dark",
+    "zh": "给没开应答器找个借口"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeExcuse",
+    "field": "strDesc",
+    "en": "[us] [invents] a reason for flying dark that would be reasonable if it were true.",
+    "zh": "[us]给没开应答器编了个理由。要是真的，倒也说得过去。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeExcuseSucceed",
+    "field": "strTitle",
+    "en": "Transponder Excuse Succeed",
+    "zh": "警员接受了这个解释"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeExcuseSucceed",
+    "field": "strDesc",
+    "en": "[us] [accepts] the excuse and [tells] [them] to be more careful in the future.",
+    "zh": "[us]接受了这个解释，提醒[them]以后多加小心。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeExcuseFail",
+    "field": "strTitle",
+    "en": "Transponder Excuse Fail",
+    "zh": "警员识破了借口"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeExcuseFail",
+    "field": "strDesc",
+    "en": "[us] [doesn't] buy the excuse and instead [renders] [them] a fine for flying dark.",
+    "zh": "[us]不信这套说辞，给[them]开了张罚单，理由是飞行时没开应答器。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeJoke",
+    "field": "strTitle",
+    "en": "Make a Joke about Flying Dark",
+    "zh": "拿应答器的事开个玩笑"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeJoke",
+    "field": "strDesc",
+    "en": "[us] [makes] light of the fact that [us-subj] [is] flying dark, and even [makes] a little joke about the situation.",
+    "zh": "[us]轻描淡写地提起[us-subj]飞行时没开应答器的事，甚至还开了个小玩笑。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeJokeSucceed",
+    "field": "strTitle",
+    "en": "Transponder Joke Succeed",
+    "zh": "警员被逗笑了"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeJokeSucceed",
+    "field": "strDesc",
+    "en": "[us] [laughs] and [banters] back before letting [them] off with a warning.",
+    "zh": "[us]笑了起来，还跟着打趣了几句，只给了[them]一个警告就放行了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeJokeFail",
+    "field": "strTitle",
+    "en": "Transponder Joke Fail",
+    "zh": "警员没把这当玩笑"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitTransponderAffirmativeJokeFail",
+    "field": "strDesc",
+    "en": "[us] [says] flying dark is nothing to joke about and [renders] [them] a significant fine.",
+    "zh": "[us]说飞行时不开应答器可不是闹着玩的，给[them]开了张大额罚单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownStolenShipAffirmative",
+    "field": "strTitle",
+    "en": "Confirm Arrest for Stolen Ship",
+    "zh": "因驾驶失窃飞船被捕"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownStolenShipAffirmative",
+    "field": "strDesc",
+    "en": "[us] [says] [them] [is] flying a ship that has been reported stolen. The officer brings [them] into AyoSec custody.",
+    "zh": "[us]说，有人报案称[them]驾驶的这艘船被盗了。警员随即将[them]带回阿尤提米瓦安保部门拘押。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownShowPoster",
+    "field": "strTitle",
+    "en": "Show Work Safety Poster",
+    "zh": "出示作业安全海报"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownShowPoster",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-subj] [has] [us-pos] Ogiso's work safety poster prominently displayed in a high traffic area as per local regulations.",
+    "zh": "[us]说[us-subj]已经按照当地规定，把[us-pos]奥吉索作业安全海报张贴在人流量大的显眼位置。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterAffirmative",
+    "field": "strTitle",
+    "en": "Confirm They are Doing Random Ogiso Inspection",
+    "zh": "例行抽查安全海报"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterAffirmative",
+    "field": "strDesc",
+    "en": "[us] [confirms] [us-subj] [is] doing a routine Ogiso's inspection.",
+    "zh": "[us]确认，[us-subj]这次登船就是例行抽查奥吉索的安全海报。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterCheckYes",
+    "field": "strTitle",
+    "en": "Affirmative Check for Ogiso Poster",
+    "zh": "奥吉索海报检查通过"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterCheckYes",
+    "field": "strDesc",
+    "en": "[us] [says] it seems like the crew has made a good faith effort to follow regulations and [lets] [them] off with a warning.",
+    "zh": "[us]说船员们看来确实尽力遵守了规定，只给了[them]一个警告就放行了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterCheckNo",
+    "field": "strTitle",
+    "en": "Negative Check for Ogiso Poster",
+    "zh": "奥吉索海报检查未通过"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterCheckNo",
+    "field": "strDesc",
+    "en": "[us] [says] the crew has not been following Ogiso's regulations and [issues] a minor fine of $1500 to [them].",
+    "zh": "[us]说船员没有遵守奥吉索的规定，给[them]开了一张 $1500 的小额罚单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterPayFineAngry",
+    "field": "strTitle",
+    "en": "Pay Fine and Insult",
+    "zh": "交罚款并辱骂对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterPayFineAngry",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine and [asks] [them] what the Ogiso boot tastes like.",
+    "zh": "[us]交了罚款，问[them]舔奥吉索的靴子是什么滋味。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterPayFineGlad",
+    "field": "strTitle",
+    "en": "Pay the Fine Politely",
+    "zh": "客气地交罚款"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterPayFineGlad",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine and [says] [us-subj] [is] happy that Ogiso has their back.",
+    "zh": "[us]交了罚款，说[us-subj]很高兴有奥吉索罩着。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterNegative",
+    "field": "strTitle",
+    "en": "Deny Check for Ogiso Poster",
+    "zh": "与安全海报无关"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionOgisoPosterNegative",
+    "field": "strDesc",
+    "en": "[us] [says] this is more serious than some petty regulation",
+    "zh": "[us]说，这事可比违反几条小规定严重多了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionMinor",
+    "field": "strTitle",
+    "en": "Steer Talk Towards Minor Infraction",
+    "zh": "主动提起小过失"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionMinor",
+    "field": "strDesc",
+    "en": "[us] [tries] to bait [them] into an easy win over a small infraction.",
+    "zh": "[us]想让[them]抓个小错就回去交差。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHull",
+    "field": "strTitle",
+    "en": "Admit that the Ship Is Not Yet Spaceworthy",
+    "zh": "承认飞船还不宜航行"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHull",
+    "field": "strDesc",
+    "en": "[us] [says] that the ship is a bit of a work in progress",
+    "zh": "[us]说，这艘船还得再收拾收拾才能飞。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullAffirmative",
+    "field": "strTitle",
+    "en": "Confirm That Hull is Damaged",
+    "zh": "确认船体受损"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullAffirmative",
+    "field": "strDesc",
+    "en": "[us] [confirms] that the hull does not pass basic inspection and [issues] a minor fine of $1000 to [them].",
+    "zh": "[us]确认船体未能通过基本检查，给[them]开了一张 $1000 的小额罚单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullPayFineAngry",
+    "field": "strTitle",
+    "en": "Pay Fine and Insult",
+    "zh": "交罚款并辱骂对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullPayFineAngry",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine and [insists] that while an ugly ship can be repaired the same can't be said for [them-pos] face.",
+    "zh": "[us]一边交罚款一边说，飞船难看还能修，[them-pos]脸可就没救了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullPayFineGlad",
+    "field": "strTitle",
+    "en": "Pay the Fine Politely",
+    "zh": "客气地交罚款"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullPayFineGlad",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine and [thanks] [them] for their service.",
+    "zh": "[us]交了罚款，感谢[them]尽职尽责。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullNegative",
+    "field": "strTitle",
+    "en": "Deny That Hull is Damaged",
+    "zh": "这次不查船体"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionHullNegative",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [doesn't] care how busted the ship is.",
+    "zh": "[us]说[us-subj]才不管这艘船烂成什么样。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvage",
+    "field": "strTitle",
+    "en": "Admit to Docking for Salvage",
+    "zh": "承认对接是为了拆船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvage",
+    "field": "strDesc",
+    "en": "[us] [admits] that [us-subj] docked in order to salvage the derelict.",
+    "zh": "[us]承认[us-subj]对接是为了拆解回收这艘废弃飞船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageAffirmative",
+    "field": "strTitle",
+    "en": "Confirm That Salvage Operation is Illegal",
+    "zh": "认定回收作业违法"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageAffirmative",
+    "field": "strDesc",
+    "en": "[us] [confirms] that [them] [is] performing illegal salvage. [us] [fines] [them] in the amount of $15000.",
+    "zh": "[us]认定[them]在非法回收废船。[us]给[them]开了一张 $15000 的罚单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageShowLicense",
+    "field": "strTitle",
+    "en": "Show Salvage License",
+    "zh": "出示回收许可证"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageShowLicense",
+    "field": "strDesc",
+    "en": "[us] [fishes] out [us-pos] salvage license and [presents] it to [them].",
+    "zh": "[us]翻出[us-pos]回收许可证，递给[them]看。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageShowLicenseAllow",
+    "field": "strTitle",
+    "en": "Accept License",
+    "zh": "认可许可证"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageShowLicenseAllow",
+    "field": "strDesc",
+    "en": "[us] [takes] the license from [them], [us-examines] it a minute, then [us-hands] it back.\nMaking a note of the exchange, [us] [thanks] [them] for [them-pos] time, and [us-turns] to leave.",
+    "zh": "[us]从[them]手中接过许可证，仔细看了一会儿，又递了回去。\n记下查验情况后，[us]向[them]道谢，说耽误了[them-pos]时间，随后转身离开。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvagePayFineAngry",
+    "field": "strTitle",
+    "en": "Pay the Fine and Insult",
+    "zh": "交罚款并辱骂对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvagePayFineAngry",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine while telling the officers exactly what animals they resemble.",
+    "zh": "[us]一边交罚款，一边把警员们挨个骂了个遍，谁像哪种畜生，个个都点了名。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvagePayFineGlad",
+    "field": "strTitle",
+    "en": "Pay the Fine Politely",
+    "zh": "客气地交罚款"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvagePayFineGlad",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine, and [tells] the officers to fly safe.",
+    "zh": "[us]交了罚款，祝警员们一路平安。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageNegative",
+    "field": "strTitle",
+    "en": "Not About Illegal Salvage",
+    "zh": "与非法回收无关"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAdmitInfractionIllegalSalvageNegative",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [doesn't] care what scrappers do with junk in the boneyard.",
+    "zh": "[us]说[us-subj]才不管拆船人怎么折腾废船场里的那堆破烂。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownStonewall",
+    "field": "strTitle",
+    "en": "Say You Don't Know",
+    "zh": "说自己不知道"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownStonewall",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] no idea why [us-contractHas] been boarded.",
+    "zh": "[us]说[us-subj]压根不明白，怎么就登上[us-subj]的船查起来了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizePerp",
+    "field": "strTitle",
+    "en": "OKLG LEO Recognizes Perp",
+    "zh": "OKLG 执法人员认出嫌疑人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownRecognizePerp",
+    "field": "strDesc",
+    "en": "\"Wait a minute,\" [us] [says], looking at [them].",
+    "zh": "“等一下。”[us]一边说，一边打量着[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownEmptyBeat",
+    "field": "strTitle",
+    "en": "Mmm-hmm",
+    "zh": "嗯哼"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownEmptyBeat",
+    "field": "strDesc",
+    "en": "\"Mmm-hmm,\" [us] [exhales], unimpressed.",
+    "zh": "“嗯哼。”[us]鼻子里哼了一声，显然并不买账。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownEmptyUnArrest",
+    "field": "strTitle",
+    "en": "Un Arrest",
+    "zh": "撤销逮捕"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownEmptyUnArrest",
+    "field": "strDesc",
+    "en": "[us] [looks] pensive, like [us-subj] [is] considering something.",
+    "zh": "[us]沉思了片刻，似乎有什么事让[us-subj]拿不定主意。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownEmptyExit",
+    "field": "strTitle",
+    "en": "Go about your business",
+    "zh": "没事了，忙你的去吧"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownEmptyExit",
+    "field": "strDesc",
+    "en": "[us] [says] [them] was randomly selected for boarding investigation, but all appears to be in order here.\nMaking a note of the incident, [us] [thanks] [them] for [them-pos] time, and [us-turns] to leave.",
+    "zh": "[us]说，这次只是随机抽查，正好抽中了[them]。船上看起来一切正常。\n记下检查情况后，[us]向[them]道了谢，说耽误了[them-pos]时间，随后转身离开。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownApproachBribe",
+    "field": "strTitle",
+    "en": "Hint at a Bribe",
+    "zh": "暗示可以塞钱"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownApproachBribe",
+    "field": "strDesc",
+    "en": "[us] [suggests] [us-subj] may have some previously unpaid fines [us-subj] [has] been meaning to settle...",
+    "zh": "[us]暗示，[us-subj]可能还有几笔旧罚款没交。正巧，[us-subj]一直想找个机会结清……"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBribeAdd",
+    "field": "strTitle",
+    "en": "Add $500 to a potential bribe",
+    "zh": "贿款增加 $500"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBribeAdd",
+    "field": "strDesc",
+    "en": "[us] [adds] $500 to a potential bribe.",
+    "zh": "[us]把贿款加了 $500。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBribeSub",
+    "field": "strTitle",
+    "en": "Subtract $500 from a potential bribe",
+    "zh": "贿款减少 $500"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBribeSub",
+    "field": "strDesc",
+    "en": "[us] [subtracts] $500 from a potential bribe.",
+    "zh": "[us]把贿款减了 $500。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribe",
+    "field": "strTitle",
+    "en": "Offer Bribe Amount",
+    "zh": "开价行贿"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribe",
+    "field": "strDesc",
+    "en": "[us] [offers] [them] a bribe to make this all go away.",
+    "zh": "[us]打算塞给[them]一笔钱，把这件事私了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeDenyCritFail",
+    "field": "strTitle",
+    "en": "Deny Bribe Crit Fail",
+    "zh": "行贿惨败"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeDenyCritFail",
+    "field": "strDesc",
+    "en": "[us] [scoffs] at [them-pos] offer and [us-demands] [them-subj] hand over what [them-subj] [is] carrying.",
+    "zh": "[us]对[them-pos]出价嗤之以鼻，逼[them-subj]交出随身财物，一样也不给[them-subj]留。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeAccept",
+    "field": "strTitle",
+    "en": "Accept Bribe",
+    "zh": "收下贿款"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeAccept",
+    "field": "strDesc",
+    "en": "[us] [adds] the bribe to [us-pos] ledger and [wishes] [them] a pleasant day.",
+    "zh": "[us]把贿款记进[us-pos]账本，祝[them]今天愉快。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeAcceptCritSuccess",
+    "field": "strTitle",
+    "en": "Accept Bribe Crit Success",
+    "zh": "行贿大获成功"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeAcceptCritSuccess",
+    "field": "strDesc",
+    "en": "[us] [grins], [adds] the bribe to [us-pos] ledger, and [gives] [them] [us-pos] contact info in case [them-subj] ever [needs] a 'friend' in the near future.",
+    "zh": "[us]咧嘴一笑，把贿款记进[us-pos]账本，又给[them]留下了[us-pos]联系方式。说不定过两天，[them-subj]就用得着这么个“朋友”呢。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeDenyAutonomy",
+    "field": "strTitle",
+    "en": "Decline Bribe (Autonomy)",
+    "zh": "拒收贿款（自主性）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeDenyAutonomy",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [us-subj] [is] worth more than that.",
+    "zh": "[us]告诉[them]，[us-subj]可不只值这点钱。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeDenyEsteem",
+    "field": "strTitle",
+    "en": "Decline Bribe (Esteem)",
+    "zh": "拒收贿款（受尊重感）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeDenyEsteem",
+    "field": "strDesc",
+    "en": "[us] [declines] the bribe and [demands] that [them] [shows] more respect for the badge.",
+    "zh": "[us]拒收贿款，要求[them]对这枚警徽放尊重点。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeHonest",
+    "field": "strTitle",
+    "en": "Decline Bribe (Honest)",
+    "zh": "拒收贿款（正直）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBasicBribeHonest",
+    "field": "strDesc",
+    "en": "[us] [declines] the bribe and [insists] that while it may not feel like it all the time around here, some people take their job seriously.",
+    "zh": "[us]拒收贿款，正色道，在这地方也许看不大出来，可总有人把这份差事当回事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownScowl",
+    "field": "strTitle",
+    "en": "Scowl Silently",
+    "zh": "沉默怒视"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownScowl",
+    "field": "strDesc",
+    "en": "[us] [appears] annoyed that the situation is out of [us-pos] control. [us-subj] [scowls] at [them], fuming in silence.",
+    "zh": "[us]见局势脱离了[us-pos]掌控，显得很恼火。[us-subj]怒视着[them]，一声不吭。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuddenMoves",
+    "field": "strTitle",
+    "en": "Calm Them Down",
+    "zh": "让对方冷静"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSuddenMoves",
+    "field": "strDesc",
+    "en": "[us] [appears] on-edge, and [demands] that [them] not make any sudden moves.",
+    "zh": "[us]看起来神经紧绷，命令[them]别轻举妄动。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSecurityFail",
+    "field": "strTitle",
+    "en": "Lose it",
+    "zh": "大发雷霆"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownSecurityFail",
+    "field": "strDesc",
+    "en": "[us] [reaches] [us-pos] boiling point and [lashes] out at [them] with a brutal reprimand. ",
+    "zh": "[us]终于忍无可忍，把[us-pos]一肚子火全撒到了[them]身上，劈头盖脸就是一顿痛骂。 "
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBullshitFine",
+    "field": "strTitle",
+    "en": "Hit them with Bullshit Fine",
+    "zh": "随便找个理由开罚单"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBullshitFine",
+    "field": "strDesc",
+    "en": "[us] [has] completely lost [us-pos] patience and [says] [us-subj] [isn't] even going to waste any more time finding a legitimate infraction. [us] [assigns] [them] a hefty, bullshit fine.",
+    "zh": "[us]说，[us-pos]耐心已经耗光了，[us-subj]懒得再费工夫查什么正经的违规行为。[us]随口扯了个由头，给[them]开了张大额罚单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBullshitFinePayFineAngry",
+    "field": "strTitle",
+    "en": "Pay the Fine and Insult",
+    "zh": "交罚款并辱骂对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBullshitFinePayFineAngry",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine while telling the officers exactly what animals they resemble.",
+    "zh": "[us]一边交罚款，一边把警员们挨个骂了个遍，谁像哪种畜生，个个都点了名。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBullshitFinePayFineGlad",
+    "field": "strTitle",
+    "en": "Pay the Fine Politely",
+    "zh": "客气地交罚款"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownBullshitFinePayFineGlad",
+    "field": "strDesc",
+    "en": "[us] [pays] the fine and [tells] the officers to fly safe.",
+    "zh": "[us]交了罚款，祝警员们一路平安。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAutonomyFailAchievement",
+    "field": "strTitle",
+    "en": "Mug Them",
+    "zh": "强抢财物"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliceShakedownAutonomyFailAchievement",
+    "field": "strDesc",
+    "en": "[us] [says] that [them] should take AyoSec officers more seriously and [demands] that [them-subj] [hands] over what [them-subj] [is] carrying.",
+    "zh": "[us]说[them]最好把阿尤提米瓦安保的警员当回事，命令[them-subj]交出[them-subj]随身带的东西。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHome",
+    "field": "strTitle",
+    "en": "Ask About Home",
+    "zh": "问起家乡"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHome",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] to tell [us-obj] about [them-pos] home.",
+    "zh": "[us]请[them]给[us-obj]讲讲[them-pos]家乡。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDeny",
+    "field": "strTitle",
+    "en": "Refuse to Talk About It.",
+    "zh": "不愿谈起"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDeny",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [us-subj] would rather not talk about home.",
+    "zh": "[us]告诉[them]，[us-subj]不想聊家乡的事。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptEarth",
+    "field": "strTitle",
+    "en": "Say You Are From Earth",
+    "zh": "说自己来自地球"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptEarth",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [is] from Earth.",
+    "zh": "[us]告诉[them]，[us-subj]来自地球。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarth",
+    "field": "strTitle",
+    "en": "Ask What Life is Like on Earth",
+    "zh": "问问地球上的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarth",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what life is like on Earth.",
+    "zh": "[us]问[them]在地球上生活是什么样的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarthAccept1",
+    "field": "strTitle",
+    "en": "Describe the Best Parts of Earth",
+    "zh": "讲讲地球最美好的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarthAccept1",
+    "field": "strDesc",
+    "en": "[us] [says] that it was as beautiful as everyone says. You could walk for fifty miles in a forest and still find more trees.",
+    "zh": "[us]说地球真和大家说的一样美。在森林里走上五十英里，前面还是望不到头的树。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarthAccept2",
+    "field": "strTitle",
+    "en": "Describe the Worst Parts of Earth",
+    "zh": "讲讲地球最糟糕的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarthAccept2",
+    "field": "strDesc",
+    "en": "[us] [says] that it was a rotten planet even before the ablation cascade cut it off from the rest of the system.",
+    "zh": "[us]说早在轨道碎片连环相撞、切断地球与太阳系其他地方的往来之前，那颗星球就已经烂透了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarthAccept3",
+    "field": "strTitle",
+    "en": "Share a Childhood Memory from Earth",
+    "zh": "分享在地球上的童年回忆"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailEarthAccept3",
+    "field": "strDesc",
+    "en": "[us] [remembers] a lake that would freeze in the winter and melt in the summer. There was a rope swing on the lake and a big rock you could climb and then leap from.",
+    "zh": "[us]还记得一座湖，冬天结冰，夏天解冻。湖面上方荡着绳秋千，旁边还有块大石头，可以爬上去往水里跳。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptMars",
+    "field": "strTitle",
+    "en": "Say You are From Mars",
+    "zh": "说自己来自火星"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptMars",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [is] from Mars.",
+    "zh": "[us]告诉[them]，[us-subj]来自火星。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMars",
+    "field": "strTitle",
+    "en": "Ask What Life is Like on Mars",
+    "zh": "问问火星上的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMars",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what life is like on Mars.",
+    "zh": "[us]问[them]在火星上生活是什么样的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMarsAccept1",
+    "field": "strTitle",
+    "en": "Describe Growing Up on Mars",
+    "zh": "讲讲在火星长大的经历"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMarsAccept1",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-subj] grew up on Hangzhou Orbital, which is a paradise for those who can afford it. [us-subj] [hopes] to one day have enough money to return there and buy a residential visa.",
+    "zh": "[us]说[us-subj]在杭州宫长大。对付得起钱的人来说，那里就是天堂。[us-subj]希望有朝一日能攒够钱，回去买张居留签证。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMarsAccept2",
+    "field": "strTitle",
+    "en": "Describe the Worst Parts of Mars",
+    "zh": "讲讲火星最糟糕的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMarsAccept2",
+    "field": "strDesc",
+    "en": "[us] [says] that Tharsis Landing is riven by factional violence. Residents of The Labyrinth are constantly clashing with Martian Security, or else taking their bribes.",
+    "zh": "[us]说塔寺津各派势力打得不可开交。迷宫区的居民成天不是跟火星安保起冲突，就是收他们的贿款。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMarsAccept3",
+    "field": "strTitle",
+    "en": "Describe a Memory from Mars",
+    "zh": "讲段火星往事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailMarsAccept3",
+    "field": "strDesc",
+    "en": "[us] [recalls] thousands of low single story homes surrounded green siheyuan courtyards. [us] would ride pedicabs down through the hutong because [us-pos] parents wouldn't let [us-obj] ride the metro.",
+    "zh": "[us]还记得，成千上万间低矮的平房围成一座座绿意盎然的四合院。[us]常坐着三轮车穿过胡同，因为[us-pos]父母不许[us-obj]坐地铁。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptVenus",
+    "field": "strTitle",
+    "en": "Say you are from Venus",
+    "zh": "说自己来自金星"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptVenus",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [is] from Venus.",
+    "zh": "[us]告诉[them]，[us-subj]来自金星。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenus",
+    "field": "strTitle",
+    "en": "Ask What Life is Like on Venus",
+    "zh": "问问金星上的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenus",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what life is like on Venus.",
+    "zh": "[us]问[them]在金星上生活是什么样的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenusAccept1",
+    "field": "strTitle",
+    "en": "Describe Growing Up on Venus",
+    "zh": "讲讲在金星长大的经历"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenusAccept1",
+    "field": "strDesc",
+    "en": "[us] [says] that life on a Venusian aerostat isn't so different than life on a big station. But Newcal is getting very crowded and [us] [is] excited for the upcoming launch of the aerostat Los Angeles.",
+    "zh": "[us]说住在金星的浮空城里，跟住在大型空间站上差不了多少。只是新加州越来越挤，[us]正盼着洛杉矶浮空城早日升空。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenusAccept2",
+    "field": "strTitle",
+    "en": "Describe the Worst Parts of Venus",
+    "zh": "讲讲金星最糟糕的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenusAccept2",
+    "field": "strDesc",
+    "en": "[us] [says] that the piracy around the Newcal aerostat colony is getting worse every day. If the crew refuses to cooperate, the pirates will force the entire ship down to the crushing atmosphere at Venus's surface.",
+    "zh": "[us]说新加州浮空城附近的海盗一天比一天猖獗。船员要是不肯配合，海盗就把整艘船逼到金星地表，让那里的大气压把它碾碎。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenusAccept3",
+    "field": "strTitle",
+    "en": "Describe a Memory from Venus",
+    "zh": "讲段金星往事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailVenusAccept3",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] grew up watching the RCS drag races outside the Brazilian aerostat colony 'Cloudbreak.' The little coffins cut through the dense yellow sulfuric fog of the Venusian atmosphere like it wasn't even there.",
+    "zh": "[us]说[us-subj]从小就爱看巴西浮空城“破云城”外的 RCS 直线加速赛。那些小棺材似的赛艇在金星大气里穿过浓黄的硫雾，仿佛全无阻力。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptJupiter",
+    "field": "strTitle",
+    "en": "Say You Are from Jupiter System",
+    "zh": "说自己来自木星系"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeAcceptJupiter",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] grew up near Jupiter.",
+    "zh": "[us]告诉[them]，[us-subj]在木星附近长大。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiter",
+    "field": "strTitle",
+    "en": "Ask What Region They are From",
+    "zh": "询问对方来自哪个地区"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiter",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what part of the Jovian system [them-subj] [is] from.",
+    "zh": "[us]问[them]，[them-subj]来自木星系的哪个地方。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptEuropa1",
+    "field": "strTitle",
+    "en": "Talk About the Best Parts of Europa",
+    "zh": "讲讲木卫二最美好的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptEuropa1",
+    "field": "strDesc",
+    "en": "[us] [says] that they grew up in Atlantis, a submarine colony beneath the frozen oceans of Europa. [us] [misses] Europa, whose population mostly ignores the messy political and corporate drama of the inner planets.",
+    "zh": "[us]说自己在亚特兰蒂斯长大，那是木卫二冰封海洋下的一座海底殖民地。[us]很怀念木卫二，那里的人大多懒得理会内行星上政客和企业之间那些乱七八糟的纷争。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptEuropa2",
+    "field": "strTitle",
+    "en": "Talk About the Worst parts of Europa",
+    "zh": "讲讲木卫二最糟糕的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptEuropa2",
+    "field": "strDesc",
+    "en": "[us] [says] that they grew up in Atlantis, a submarine colony beneath the frozen oceans of Europa. [us] [insists] the cliffside colony was damp and miserable and full of researchers who were intentionally obtuse.",
+    "zh": "[us]说自己在亚特兰蒂斯长大，那是木卫二冰封海洋下的一座海底殖民地。[us]坚称那座建在崖壁上的殖民地又潮湿又难熬，到处都是故意装傻的研究员。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptEuropa3",
+    "field": "strTitle",
+    "en": "Describe a Memory From Europa",
+    "zh": "讲段木卫二往事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptEuropa3",
+    "field": "strDesc",
+    "en": "[us] [says] that they grew up in Atlantis, a submarine colony beneath the frozen oceans of Europa. [us] [recalls] a childhood trip to Point Mosman and the tendrilled iridescent Lusca drifting in and out of the thermal vents.",
+    "zh": "[us]说自己在亚特兰蒂斯长大，那是木卫二冰封海洋下的一座海底殖民地。[us]还记得小时候去莫斯曼角玩，看见长着触须、泛着虹彩的卢斯卡在热液喷口间飘进飘出。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptGanymede1",
+    "field": "strTitle",
+    "en": "Describe the Best Parts of Ganymede",
+    "zh": "讲讲木卫三最美好的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptGanymede1",
+    "field": "strDesc",
+    "en": "[us] [says] that they grew up on Ganymede, the only truly free colony left in the system. [us] [misses] the solidarity of building a liberated society among laboring Confederates. ",
+    "zh": "[us]说自己在木卫三长大，那里是太阳系仅存的真正自由的殖民地。[us]怀念和邦联的劳动者们团结一心、携手建设自由社会的日子。 "
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptGanymede2",
+    "field": "strTitle",
+    "en": "Describe the Worst Parts of Ganymede",
+    "zh": "讲讲木卫三最糟糕的地方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptGanymede2",
+    "field": "strDesc",
+    "en": "[us] [says] that they grew up on Ganymede, the only truly 'free' colony left in the system. [us] [complains] that it is impossible to get ahead there because the Confederacy won't let anyone start a private mining claim.",
+    "zh": "[us]说自己在木卫三长大，那里是太阳系仅存的真正“自由”的殖民地。[us]抱怨说，邦联根本不许个人申请采矿权，留在那儿永远别想出头。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptGanymede3",
+    "field": "strTitle",
+    "en": "Describe a Memory from Ganymede",
+    "zh": "讲段木卫三往事"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskHomeDetailJupiterAcceptGanymede3",
+    "field": "strDesc",
+    "en": "[us] [says] that they grew up on Ganymede, the only truly free colony left in the system. [us] [recalls] staring into the sky during the Coup and watching the Guns of Ganymede flash teal and pink as they obliterated a fleet of decelerating corporate mercenary frigates.",
+    "zh": "[us]说自己在木卫三长大，那里是太阳系仅存的真正自由的殖民地。[us]还记得政变那天抬头望向天空，“木卫三之炮”闪着蓝绿和粉红的光，把一整支正在减速的企业雇佣兵护卫舰队轰得灰飞烟灭。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamily",
+    "field": "strTitle",
+    "en": "Ask About Family",
+    "zh": "问起家人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamily",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] about [them-pos] family.",
+    "zh": "[us]向[them]打听[them-pos]家人近况。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyDeny",
+    "field": "strTitle",
+    "en": "Refuse to talk about it.",
+    "zh": "不愿谈起"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyDeny",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] would rather not talk about [us-pos] family.",
+    "zh": "[us]说[us-subj]不太想谈[us-pos]家人。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents1",
+    "field": "strTitle",
+    "en": "Talk about parents.",
+    "zh": "聊聊父母"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents1",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-subj] [misses] [us-pos] parents who live back home.",
+    "zh": "[us]说[us-subj]很想念住在老家的[us-pos]父母。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents2",
+    "field": "strTitle",
+    "en": "Talk about father.",
+    "zh": "聊聊父亲"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents2",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-pos] mother passed away, but [us-subj] [remains] close with [us-pos] father.",
+    "zh": "[us]说[us-pos]母亲已经去世，不过[us-subj]和[us-pos]父亲依然很亲近。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents3",
+    "field": "strTitle",
+    "en": "Talk about mother.",
+    "zh": "聊聊母亲"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents3",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-pos] father passed away, but [us-subj] [remains] close with [us-pos] mother.",
+    "zh": "[us]说[us-pos]父亲已经去世，不过[us-subj]和[us-pos]母亲依然很亲近。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents4",
+    "field": "strTitle",
+    "en": "Talk about being alone.",
+    "zh": "聊聊孤身一人的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents4",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-pos] parents are long gone. [us-subj] [considers] [us-reflexive] a kind of orphan.",
+    "zh": "[us]告诉[them]，[us-pos]父母早就不在了。[us-subj]觉得[us-reflexive]也算是个孤儿。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents5",
+    "field": "strTitle",
+    "en": "Talk about being alone.",
+    "zh": "聊聊孤身一人的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents5",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] never knew [us-pos] parents.",
+    "zh": "[us]说[us-subj]从没见过[us-pos]父母。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents6",
+    "field": "strTitle",
+    "en": "Talk about being alone.",
+    "zh": "聊聊孤身一人的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents6",
+    "field": "strDesc",
+    "en": "[us] [says] [us-pos] Dad works on this station and is kind of a pain in the ass.",
+    "zh": "[us]说[us-pos]老爸就在这座空间站工作，挺烦人的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents7",
+    "field": "strTitle",
+    "en": "Talk about being alone.",
+    "zh": "聊聊孤身一人的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents7",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [takes] after [us-pos] mother: easy to like, hard to love.",
+    "zh": "[us]说[us-subj]很像[us-pos]母亲，讨人喜欢容易，让人爱上却很难。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents8",
+    "field": "strTitle",
+    "en": "Talk about being alone.",
+    "zh": "聊聊孤身一人的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptParents8",
+    "field": "strDesc",
+    "en": "[us] [says] [us-pos] father floats in and out of [us-pos] life at his own leisure.",
+    "zh": "[us]说[us-pos]父亲在[us-pos]生活里想来就来，想走就走。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings1",
+    "field": "strTitle",
+    "en": "Talk about having no siblings.",
+    "zh": "聊聊没有兄弟姐妹的生活"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings1",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [is] an only child.",
+    "zh": "[us]告诉[them]，[us-subj]是家里唯一的孩子。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings2",
+    "field": "strTitle",
+    "en": "Talk about having many siblings.",
+    "zh": "聊聊家里的众多兄弟姐妹"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings2",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [has] many brothers and sisters.",
+    "zh": "[us]告诉[them]，[us-subj]有很多兄弟姐妹。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings3",
+    "field": "strTitle",
+    "en": "Talk about being close with siblings.",
+    "zh": "聊聊手足之情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings3",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that [us-subj] [is] very close with one of [us-pos] siblings.",
+    "zh": "[us]告诉[them]，[us-subj]和[us-pos]兄弟姐妹中的一位格外亲近。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings4",
+    "field": "strTitle",
+    "en": "Talk about being close with siblings.",
+    "zh": "聊聊手足之情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings4",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] had a sibling who passed away under tragic circumstances.",
+    "zh": "[us]说[us-subj]曾有一位手足，不幸遭遇惨剧去世了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings5",
+    "field": "strTitle",
+    "en": "Talk about being close with siblings.",
+    "zh": "聊聊手足之情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptSiblings5",
+    "field": "strDesc",
+    "en": "[us] [says] [us-pos] older brother is always trying to steal the limelight.",
+    "zh": "[us]说[us-pos]哥哥总爱抢风头。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren1",
+    "field": "strTitle",
+    "en": "Talk About Having Children.",
+    "zh": "聊聊生孩子的打算"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren1",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-subj] [hopes] to have kids one day.",
+    "zh": "[us]说[us-subj]希望将来能有孩子。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren2",
+    "field": "strTitle",
+    "en": "Talk About Your Child.",
+    "zh": "聊聊自己的孩子"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren2",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] a kid who [us-subj] [worries] about all the time.",
+    "zh": "[us]说[us-subj]有个孩子，[us-subj]整天都在为这孩子操心。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren3",
+    "field": "strTitle",
+    "en": "Talk About Your Child.",
+    "zh": "聊聊自己的孩子"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren3",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] two kids and they fight constantly.",
+    "zh": "[us]说[us-subj]有两个孩子，成天打个不停。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren4",
+    "field": "strTitle",
+    "en": "Talk About Your Child.",
+    "zh": "聊聊自己的孩子"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCAskFamilyAcceptChildren4",
+    "field": "strDesc",
+    "en": "[us] [says] [us-pos] child has some special needs that cost a small fortune to accommodate. [us-subj] [insists] the effort gives [us-pos] own life greater purpose.",
+    "zh": "[us]说[us-pos]孩子需要特殊照顾，开销相当大。但[us-subj]坚信，这份付出让[us-pos]人生更有意义。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemy",
+    "field": "strTitle",
+    "en": "Badmouth Your Enemies",
+    "zh": "说仇人的坏话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemy",
+    "field": "strDesc",
+    "en": "[us] [pulls] [them] aside and [starts] to disparage [3rd-pos] character in great detail.",
+    "zh": "[us]把[them]拉到一旁，一桩桩细数[3rd-pos]人品有多差。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAgree",
+    "field": "strTitle",
+    "en": "Agree with Badmouth",
+    "zh": "附和对方说坏话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAgree",
+    "field": "strDesc",
+    "en": "[us] [agrees] and [says] [us-subj] [has] always hated [3rd], especially [3rd-pos] awful smug face.",
+    "zh": "[us]连声附和，说[us-subj]一直都很讨厌[3rd]，尤其是[3rd-pos]那副得意洋洋的嘴脸。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyDisagree",
+    "field": "strTitle",
+    "en": "Disagree with Badmouth",
+    "zh": "不认同对方的坏话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyDisagree",
+    "field": "strDesc",
+    "en": "[us] [glances] away and [says] [3rd] isn't all that bad once you get used to them.",
+    "zh": "[us]移开目光，说相处久了就会发现，[3rd]这人也没那么坏。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAbout",
+    "field": "strTitle",
+    "en": "Ask About Who They are Badmouthing",
+    "zh": "问对方在说谁的坏话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAbout",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] to remind [us-obj] who [3rd] is.",
+    "zh": "[us]请[them]提醒[us-obj]一下，[3rd]是谁来着？"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAboutAnswerPredator",
+    "field": "strTitle",
+    "en": "Label Your Enemy as a Predator",
+    "zh": "骂仇人欺软怕硬"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAboutAnswerPredator",
+    "field": "strDesc",
+    "en": "[us] [says] that [3rd] [is] a roving thug who, in the way of all cowards, only picks fights with people who don't have power.",
+    "zh": "[us]说[3rd]是个四处惹事的恶棍，和所有胆小鬼一样，只敢挑没权没势的人下手。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAboutAnswerLiar",
+    "field": "strTitle",
+    "en": "Label Your Enemy as a Liar",
+    "zh": "骂仇人是骗子"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAboutAnswerLiar",
+    "field": "strDesc",
+    "en": "[us] [says] [3rd] [is] a snake in the grass who will say one thing to your face and something completely different the moment you leave the room.",
+    "zh": "[us]说[3rd]是条藏在草丛里的毒蛇，当着你的面说一套，你前脚刚走就换了套说辞。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAboutAnswerScold",
+    "field": "strTitle",
+    "en": "Label Your Enemy as a Scold",
+    "zh": "骂仇人爱训人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBadmouthEnemyAskAboutAnswerScold",
+    "field": "strDesc",
+    "en": "[us] [says] [3rd] is an arrogant, holier-than-thou nitpick who would make a better school marm than a spacer.",
+    "zh": "[us]说[3rd]傲慢自大，成天站在道德高地上挑人毛病。比起当太空人，倒更适合去学校里训小孩。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsultEnemy",
+    "field": "strTitle",
+    "en": "Demonstrate Contempt",
+    "zh": "表示鄙视"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCInsultEnemy",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] what hole [them-subj] crawled out of.",
+    "zh": "[us]问[them]，[them-subj]是从哪个耗子洞里钻出来的。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy1",
+    "field": "strTitle",
+    "en": "Brag About New Home",
+    "zh": "炫耀新家"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy1",
+    "field": "strDesc",
+    "en": "[us] [says] that [us-subj] made enough on [us-pos] last job to buy a place on Tharsis Landing. Not that a backwater scrapper like [them] would know where that is.",
+    "zh": "[us]说[us-subj]光靠[us-pos]上一单赚的钱，就够在塔寺津买套房了。不过像[them]这种穷乡僻壤来的拆船人，哪知道那地方在哪儿。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy2",
+    "field": "strTitle",
+    "en": "Brag About New Job",
+    "zh": "炫耀新工作"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy2",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] been too busy with [us-pos] new cushy contract to spend [us-pos] time kicking around in a dump like this.",
+    "zh": "[us]说[us-subj]最近忙着干[us-pos]那份又轻松又赚钱的新差事，哪舍得把[us-pos]时间浪费在这种破地方。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy3",
+    "field": "strTitle",
+    "en": "Brag About New Relationship",
+    "zh": "炫耀新恋情"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy3",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] been shacked up with a new flame, and that [them] [looks] a little lonely by contrast.",
+    "zh": "[us]说[us-subj]最近跟新欢住在一起，相比之下，[them]看起来倒有点孤单。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy4",
+    "field": "strTitle",
+    "en": "Brag About New Ship",
+    "zh": "炫耀新船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCBragToEnemy4",
+    "field": "strDesc",
+    "en": "[us] says [us-contractHas] been working on [us-pos] new ship, class A rated, and asks what kind of deathtrap [them] [has] been drifting around in.",
+    "zh": "[us]说[us-subj]最近一直在捣鼓[us-pos]新船，那可是 A 级的。又问[them]最近坐着什么样的活棺材到处漂。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSnubEnemy1",
+    "field": "strTitle",
+    "en": "Blow Them Off",
+    "zh": "打发走"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSnubEnemy1",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] [has] more important things to do than banter with spacer trash.",
+    "zh": "[us]说[us-subj]还有正事要办，没空跟太空垃圾斗嘴。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommand",
+    "field": "strTitle",
+    "en": "Order Off-Ship",
+    "zh": "命令离船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommand",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to disembark.",
+    "zh": "[us]命令[them]离船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandAllow",
+    "field": "strTitle",
+    "en": "Agree to Disembark",
+    "zh": "同意离船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to disembark.",
+    "zh": "[us]同意离船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandFail",
+    "field": "strTitle",
+    "en": "Refuse to Disembark",
+    "zh": "拒绝离船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandFail",
+    "field": "strDesc",
+    "en": "[us] [says] this is [us-pos] ship! No way.",
+    "zh": "[us]说这可是[us-pos]船！想都别想。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandNPCFail",
+    "field": "strTitle",
+    "en": "Order Off-Ship",
+    "zh": "命令离船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandNPCFail",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to disembark.",
+    "zh": "[us]命令[them]离船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandStop",
+    "field": "strTitle",
+    "en": "Cancel Order Off-Ship",
+    "zh": "取消离船命令"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandStop",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to stop disembarking.",
+    "zh": "[us]命令[them]停止离船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandStopAllow",
+    "field": "strTitle",
+    "en": "Agree to stop disembarking",
+    "zh": "同意取消离船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDisembarkCommandStopAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to stop disembarking.",
+    "zh": "[us]同意不再离船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommand",
+    "field": "strTitle",
+    "en": "Order Return to Ship",
+    "zh": "命令回船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommand",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to embark.",
+    "zh": "[us]命令[them]登船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommandAllow",
+    "field": "strTitle",
+    "en": "Agree to Embark",
+    "zh": "同意登船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommandAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to embark.",
+    "zh": "[us]同意登船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommandStop",
+    "field": "strTitle",
+    "en": "Cancel Order Return Ship",
+    "zh": "取消回船命令"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommandStop",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to stop returning to ship.",
+    "zh": "[us]命令[them]取消回船行动。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommandStopAllow",
+    "field": "strTitle",
+    "en": "Agree to stop embarking",
+    "zh": "同意取消登船"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCEmbarkCommandStopAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to stop embarking.",
+    "zh": "[us]同意不再登船。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommand",
+    "field": "strTitle",
+    "en": "Follow Me",
+    "zh": "跟我来"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommand",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to follow.",
+    "zh": "[us]命令[them]跟上。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandAllow",
+    "field": "strTitle",
+    "en": "Agree to follow",
+    "zh": "同意跟随"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to follow [them].",
+    "zh": "[us]同意跟着[them]走。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStop",
+    "field": "strTitle",
+    "en": "Stop Following Me",
+    "zh": "别再跟着我"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStop",
+    "field": "strDesc",
+    "en": "[us] [orders] [them] to stop following.",
+    "zh": "[us]命令[them]停止跟随。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStopSelf",
+    "field": "strTitle",
+    "en": "Stop Following",
+    "zh": "停止跟随"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStopSelf",
+    "field": "strDesc",
+    "en": "[us] [stops] following.",
+    "zh": "[us]停止了跟随。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStopSelfAllow",
+    "field": "strTitle",
+    "en": "Agree to stop following",
+    "zh": "同意停止跟随"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStopSelfAllow",
+    "field": "strDesc",
+    "en": "[us] [stops] following.",
+    "zh": "[us]停止了跟随。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStopAllow",
+    "field": "strTitle",
+    "en": "Agree to stop following",
+    "zh": "同意停止跟随"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCFollowCommandStopAllow",
+    "field": "strDesc",
+    "en": "[us] [agrees] to stop following [them].",
+    "zh": "[us]同意不再跟着[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireFire",
+    "field": "strTitle",
+    "en": "Fire Them",
+    "zh": "解雇对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCHireFire",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [them-contractIs] fired.",
+    "zh": "[us]告诉[them]，[them-subj]被解雇了。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SocialCombatExit",
+    "field": "strTitle",
+    "en": "Leave",
+    "zh": "离开"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SocialCombatExit",
+    "field": "strDesc",
+    "en": "[us] [says] \"Later.\"",
+    "zh": "[us]说：“回头见。”"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SocialCombatExitSilent",
+    "field": "strTitle",
+    "en": "Leave (Only Used Programmatically)",
+    "zh": "离开（仅供程序调用）"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SocialCombatExitSilent",
+    "field": "strDesc",
+    "en": "[us] silently [exits] social combat.",
+    "zh": "[us]一声不响地退出了谈话。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLaughCallous",
+    "field": "strTitle",
+    "en": "Callous Laughter",
+    "zh": "没心没肺地大笑"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLaughCallous",
+    "field": "strDesc",
+    "en": "[us] [bursts] into callous laughter.",
+    "zh": "[us]突然大笑起来，笑得没心没肺。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLostInThought",
+    "field": "strTitle",
+    "en": "Lost In Thought",
+    "zh": "陷入沉思"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCLostInThought",
+    "field": "strDesc",
+    "en": "[us] [appears] to be lost in thought.",
+    "zh": "[us]似乎陷入了沉思。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDaydreamExLover",
+    "field": "strTitle",
+    "en": "Daydream About Ex-Lover",
+    "zh": "出神地想起旧情人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDaydreamExLover",
+    "field": "strDesc",
+    "en": "[us] [daydreams] about [3rd].",
+    "zh": "[us]出神地想着[3rd]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDaydreamExLoverNPC",
+    "field": "strTitle",
+    "en": "Daydream About Ex-Lover",
+    "zh": "出神地想起旧情人"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCDaydreamExLoverNPC",
+    "field": "strDesc",
+    "en": "[us] [is] daydreaming about someone.",
+    "zh": "[us]正出神地想着某个人。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPlayfulThreat",
+    "field": "strTitle",
+    "en": "Playful Threat",
+    "zh": "笑着放狠话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPlayfulThreat",
+    "field": "strDesc",
+    "en": "[us] playfully [threatens] to punish [them].",
+    "zh": "[us]笑着威胁要好好罚一罚[them]。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPleeease",
+    "field": "strTitle",
+    "en": "Pleeeeeease!",
+    "zh": "求求你啦——！"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPleeease",
+    "field": "strDesc",
+    "en": "[us] [says] \"Pleeeeeeeease!\"",
+    "zh": "[us]说：“求求你啦——！”"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliteChuckle",
+    "field": "strTitle",
+    "en": "Chuckle Politely",
+    "zh": "客气地笑笑"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCPoliteChuckle",
+    "field": "strDesc",
+    "en": "[us] [chuckles] politely.",
+    "zh": "[us]礼貌地轻笑了几声。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuiver",
+    "field": "strTitle",
+    "en": "Quiver Uncontrollably",
+    "zh": "止不住地发抖"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCQuiver",
+    "field": "strDesc",
+    "en": "[us] [quivers] uncontrollably.",
+    "zh": "[us]浑身发抖，怎么也停不下来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReassureLogical",
+    "field": "strTitle",
+    "en": "Reassure with Logic",
+    "zh": "讲道理宽慰对方"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReassureLogical",
+    "field": "strDesc",
+    "en": "[us] [reassures] [them] with logic.",
+    "zh": "[us]把道理掰开了讲给[them]听，劝对方放宽心。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReiterateUrgency",
+    "field": "strTitle",
+    "en": "Reiterate Urgency",
+    "zh": "再催一遍"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCReiterateUrgency",
+    "field": "strDesc",
+    "en": "[us] [reiterates] the urgency of the situation to [them].",
+    "zh": "[us]又催了[them]一遍，说这事耽误不得。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCRepeatSexuallyAllow",
+    "field": "strTitle",
+    "en": "Repeat, Sexually",
+    "zh": "挑逗地重复原话"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCRepeatSexuallyAllow",
+    "field": "strDesc",
+    "en": "[us] [repeats] what [them] just said, but sexually.",
+    "zh": "[us]学着[them]的口吻把刚才那句话又说了一遍，语气里多了几分挑逗。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmileDemurely",
+    "field": "strTitle",
+    "en": "Smile Demurely",
+    "zh": "羞涩地微笑"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCSmileDemurely",
+    "field": "strDesc",
+    "en": "[us] [smiles] demurely.",
+    "zh": "[us]羞涩地笑了笑。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTableTalkCont",
+    "field": "strTitle",
+    "en": "Join Table",
+    "zh": "加入这桌"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTableTalkCont",
+    "field": "strDesc",
+    "en": "[us] [joins] the group hanging out near [them].",
+    "zh": "[us]凑到[them]身边那群人中间，跟着聊了起来。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTableTalkStart",
+    "field": "strTitle",
+    "en": "Hang Out",
+    "zh": "一起消磨时间"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTableTalkStart",
+    "field": "strDesc",
+    "en": "[us] [starts] hanging out near [them].",
+    "zh": "[us]在[them]身旁待了下来，打发时间。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTellSkill_TEMP",
+    "field": "strTitle",
+    "en": "Talk About Skill TEMP",
+    "zh": "聊聊技能 TEMP"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCTellSkill_TEMP",
+    "field": "strDesc",
+    "en": "[us] [mentions] [us-subj] [is] skilled in TEMP.",
+    "zh": "[us]提到[us-subj]擅长 TEMP。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCThreatStepAside",
+    "field": "strTitle",
+    "en": "Step Aside",
+    "zh": "让到一旁"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCThreatStepAside",
+    "field": "strDesc",
+    "en": "[us] [steps] out of [them-pos] way.",
+    "zh": "[us]让到一旁，不再挡[them-pos]路。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCYawnInFace",
+    "field": "strTitle",
+    "en": "Yawn In Face",
+    "zh": "当面打哈欠"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCYawnInFace",
+    "field": "strDesc",
+    "en": "[us] [yawns] in [them-pos] face.",
+    "zh": "[us]对着[them-pos]脸打了个大大的哈欠。"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCYesSir",
+    "field": "strTitle",
+    "en": "Yes Sir",
+    "zh": "是，长官"
+  },
+  {
+    "file": "interactions/interactions2.json",
+    "id": "SOCYesSir",
+    "field": "strDesc",
+    "en": "[us] [says] \"yes, sir!\"",
+    "zh": "[us]说：“是，长官！”"
+  }
+]

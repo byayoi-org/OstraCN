@@ -1,0 +1,422 @@
+[
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Inventory",
+    "zh": "教程：物品栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory1",
+    "field": "strArticleTitle",
+    "en": "Opening Your Inventory",
+    "zh": "打开物品栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory1",
+    "field": "strArticleBody",
+    "en": "This is why we're all here, isn't it? The loot.\n\nPresssing ␞Player Inventory␞ opens your inventory. ␞Player Inventory␞ closes it again. \n\n␞Click␞ on your character's portrait will open your inventory, and also center the camera on your character.",
+    "zh": "咱们来这儿图什么？当然是战利品！\n\n按 ␞Player Inventory␞ 打开物品栏，再按一次 ␞Player Inventory␞ 就能关上。\n\n用 ␞Click␞ 点击角色头像，也能打开物品栏，还会把镜头移到角色身上。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory1.5",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Inventory",
+    "zh": "教程：物品栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory1.5",
+    "field": "strArticleTitle",
+    "en": "Opening Your Inventory",
+    "zh": "打开物品栏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory1.5",
+    "field": "strArticleBody",
+    "en": "␞Click␞ on an item in your inventory will attach it to the mouse cursor, readying it to be moved to another slot. \n\nWhen the item is attached to the cursor, if you position it over an empty slot or container grid space, then ␞Click␞, you'll put it in that slot. \n\nIf the slot already has an item in it, it will stack like items or swap with unlike items.",
+    "zh": "用 ␞Click␞ 点击物品栏中的物品，它就会跟着鼠标指针移动，方便你把它换到别的格子里。\n\n拿起物品后，把指针移到空的装备槽或容器里的空格上，再用 ␞Click␞ 点击一下，就能放下物品。\n\n如果格子里已经有东西，同类物品会叠在一起，不同的物品则会互换位置。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Inventory Interactions",
+    "zh": "教程：物品栏操作"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory2",
+    "field": "strArticleTitle",
+    "en": "The Ground Grid",
+    "zh": "地面格子"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory2",
+    "field": "strArticleBody",
+    "en": "Items can also be picked-up and droped on the ground tiles surrounding your captain.\n\nThe cursor will indicate if the item is close enough to grab with a hand, and will show feet instead if it requires walking to reach.\n\n␞Quick Move Item␞ on an item on the ground will auto-equip it to your character. ␞Quick Move Item␞ any carried item will throw it to the ground.",
+    "zh": "船长身边的地面格子也能用来取放物品。\n\n指针变成手，表示伸手就能拿到。要是变成了脚，那就得走几步才够得着。\n\n对地上的物品使用 ␞Quick Move Item␞，角色就会自动装备它。对随身物品使用 ␞Quick Move Item␞，则会把它扔到地上。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory2.1",
+    "field": "strNodeLabel",
+    "en": "Getting Dressed",
+    "zh": "穿衣穿鞋"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory2.1",
+    "field": "strArticleTitle",
+    "en": "Getting Dressed",
+    "zh": "穿衣穿鞋"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory2.1",
+    "field": "strArticleBody",
+    "en": "Your overalls are strewn on the ground next to you, along with your shoes. You may have to hunt around for the second shoe.\n\nGoing barefoot, or wearing a shoe on the wrong foot, will give you a footwear debuff.",
+    "zh": "连体工作服和鞋子都在附近的地上。要是只找到一只鞋，就在四周再找找。\n\n记得分清左右脚。光脚或把鞋穿反，都会让你行动不便。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory3",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Pressure Suit",
+    "zh": "教程：压力服"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory3",
+    "field": "strArticleTitle",
+    "en": "Get Your Pressure Suit",
+    "zh": "拿上压力服"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory3",
+    "field": "strArticleBody",
+    "en": "In the storage bin nearby are your pressure suit, helmet, and carry bag.\n\nAll three items are of vital but not equal importance for surviving hard vacuum.",
+    "zh": "附近的储物箱里放着你的压力服、头盔和背包。\n\n要在真空中活下来，这三样东西都很重要。当然，也有轻重之分。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory3.5",
+    "field": "strNodeLabel",
+    "en": "Equipping Your Bag",
+    "zh": "装备背包"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory3.5",
+    "field": "strArticleTitle",
+    "en": "And Go Get Your Bag",
+    "zh": "别忘了拿背包"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory3.5",
+    "field": "strArticleBody",
+    "en": "Once you've located the items, you needn't equip them right away. After all, you're already dressed - the suits are skintight, unflattering, and sweaty. But don't leave them behind! \n\nThe bag can be worn on a custom slot in your inventory, in the top right of the paper doll window.\n\nWith the expanded carrying capacity afforded by your bag, you've got space to store your vacuum survival gear, and more besides.",
+    "zh": "找到装备后，不必急着穿上。毕竟你已经穿好衣服了，压力服又紧又闷，穿上也不好看。可千万别把它们落下！\n\n物品栏里，角色全身像窗口的右上角有个专门用来装备背包的槽位。\n\n有了背包，装下整套真空求生装备后，你还能腾出地方带点别的。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory4",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Pressure Suit",
+    "zh": "教程：压力服"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory4",
+    "field": "strArticleTitle",
+    "en": "Because It Suits You",
+    "zh": "压力服，贴心得很"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialInventory4",
+    "field": "strArticleBody",
+    "en": "A word about pressure suits: we mentioned that they're skintight, and you'll have to take your clothes off to equip them, including shoes off of both feet.\n\nThe helmet is not just skintight but airtight, and it's filled with air taken from the environment when you put it on. If you put it on right now and forget about it, you'll start to get all hot and CO2 poison-y.\n\nIf that happens, don't panic! Just make sure that when you take it off to refresh, you're in a safe place surrounded by lots of lovely breathable air.",
+    "zh": "说到压力服，刚才提过它有多贴身。要穿上它，得先脱掉身上的衣服，连两只脚上的鞋也得脱。\n\n头盔既贴身又密封，戴上时会把周围的空气一起封在里面。要是现在就戴上，转头又把这事忘了，你很快就会热得够呛，顺带来点二氧化碳中毒的症状。\n\n遇到这种事别慌！摘下头盔换气之前，先确认自己身处安全的地方，周围有充足的空气，能让你痛快地吸上几口。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialContainers1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Containers",
+    "zh": "教程：容器"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialContainers1",
+    "field": "strArticleTitle",
+    "en": "Containers & Slots & What Goes In Them",
+    "zh": "容器和槽位里能放什么"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialContainers1",
+    "field": "strArticleBody",
+    "en": "Some containers and slots have rules about what items they will accept. For example, shirts don't go on feet slots, but shoes do. Pants can have containers, colloquially called 'pockets'. These will fit screwdrivers, but not toolboxes. Power tools take batteries.\n\nBut you can't put a nuclear reactor in a backpack. Unless you had a very large backpack.",
+    "zh": "有些容器和槽位会挑东西。比如脚上的槽位能穿鞋，不能穿衬衫。裤子上也有容器，俗称“口袋”。口袋里装得下螺丝刀，装不下工具箱。电动工具里能装电池。\n\n可你没法把核反应堆塞进背包。除非你的背包特别大。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip1",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Leaving K-LEG",
+    "zh": "教程：离开 K-LEG"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip1",
+    "field": "strArticleTitle",
+    "en": "Leaving your room",
+    "zh": "走出房间"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip1",
+    "field": "strArticleBody",
+    "en": "Your new ship, obtained through means legal or pragmatic, is waiting for you in OKLG's dock.\n\n␞Click␞ on a walkable tile outside your room, and your captain will move there, opening any doors along the way. \n\nTo find your ship, you can ␞Click␞ on the objective notification to zoom to its position.\n\nLeaving your room will trigger an Encounter screen: you're walking K-LEG's hallways as a space captain for the very first time.",
+    "zh": "不管你弄到新飞船靠的是合法手续，还是灵活变通，它都在 OKLG 的停靠区等着你。\n\n用 ␞Click␞ 点击房间外能走到的格子，船长就会走过去，并打开沿途的门。\n\n要找自己的飞船，可以用 ␞Click␞ 点击目标弹窗，把镜头拉近到飞船所在的位置。\n\n走出房间就会触发遭遇事件。这可是你头一回以飞船船长的身份走在 K-LEG 的过道里。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip2",
+    "field": "strNodeLabel",
+    "en": "The Dock",
+    "zh": "停靠区"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip2",
+    "field": "strArticleTitle",
+    "en": "No really, where is my ship?",
+    "zh": "说真的，我的船到底在哪儿？"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip2",
+    "field": "strArticleBody",
+    "en": "There's a lot to take in, so no stress if you're having trouble locating your ship. There are airlock signs on the floor pointing the way. If you follow those, you'll find the dock.\n\nHere's a picture of the dock, just to the south and west of your dorm on K-LEG.",
+    "zh": "一下子要记的东西太多了，找不到飞船也别着急。留意地面上指向气闸舱的标志，跟着走就能找到停靠区。\n\n图中就是停靠区，位置在你那间 K-LEG 宿舍的西南方。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip2.5",
+    "field": "strNodeLabel",
+    "en": "South? West??!",
+    "zh": "南？西？！"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip2.5",
+    "field": "strArticleTitle",
+    "en": "No really, where is my ship?",
+    "zh": "说真的，我的船到底在哪儿？"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialVisitShip2.5",
+    "field": "strArticleBody",
+    "en": "You might be saying, \"But Blue Bottle Games, there's no south OR west in space!\" \n\nHowever, in the lore, the Tharsis government legislated that there <i>is</i> a south or west in space, shortly after they discovered the Solar System was projected orthographically.",
+    "zh": "你可能要问了：“等等，Blue Bottle Games，太空里哪来的南和西？”\n\n可按游戏设定，塔尔西斯政府发现整个太阳系都采用正投影显示后不久，就立法规定太空里<i>确实有</i>南和西。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Compartments & Atmosphere",
+    "zh": "教程：舱室与空气"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere",
+    "field": "strArticleTitle",
+    "en": "Compartments & Atmosphere",
+    "zh": "舱室与空气"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere",
+    "field": "strArticleBody",
+    "en": "We can't hide the truth from you any longer: Ostranauts is set in space. There's no air in space. You can't breathe without air. And sometimes, by extension, you can't breathe in Ostranauts.\n\nIt's important to check the hull integrity of a room if you're not absolutely sure it's safe. It could be open to the horrible void of space, leading to a swift death for an unprepared player.\n\nWe'll tell you how to escape this fate ... in the next article, to boost our engagement metrics.",
+    "zh": "有件事再也瞒不住你了。《Ostranauts》的故事发生在太空里。太空里没有空气，没空气就没法呼吸。由此可知，玩《Ostranauts》时，你有时也会没法呼吸。\n\n要是拿不准一个舱室安不安全，一定要检查那里的船体是否完好。舱室说不定正敞开着，直通外面的茫茫真空。毫无准备就进去，小命很快就没了。\n\n怎么才能逃过一劫？为了多赚点点击量，我们决定……下篇再说。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere2",
+    "field": "strNodeLabel",
+    "en": "The Mega Tooltip",
+    "zh": "详情面板"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere2",
+    "field": "strArticleTitle",
+    "en": "The Mega Tooltip",
+    "zh": "详情面板"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere2",
+    "field": "strArticleBody",
+    "en": "That big bastard in the top-right corner is the Mega Tooltip (MTT).\n\nIt's a window, a very large and detailed window, into any entity in the game. If you want to know about something, ␞RightClick␞ it and check the MTT.",
+    "zh": "右上角那个占地方的大家伙，就是详情面板（MTT）。\n\n透过这扇硕大无比的窗口，游戏里的东西都能看个仔细。想了解什么，就用 ␞RightClick␞ 点击它，再去看详情面板。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere3",
+    "field": "strNodeLabel",
+    "en": "Overlapping Objects & Compartments",
+    "zh": "重叠的物体与舱室"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere3",
+    "field": "strArticleTitle",
+    "en": "Overlapping Objects & Compartments",
+    "zh": "重叠的物体与舱室"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere3",
+    "field": "strArticleBody",
+    "en": "In the case of overlapping objects, ␞RightClick␞ the same tile to drill down a layer at a time. The base layer of a ship tile is called the 'Compartment'.\n\nCompartments tell you the gas contents of the room. In the case of the starting ship, it should be full of a nitrogen/oxygen mix commonly known as 'air', but it's always good to check.\n\nIf there is a dangerous gas mixture in a compartment, exact details will display near your cursor.",
+    "zh": "如果几个物体叠在一起，用 ␞RightClick␞ 反复点击同一个格子，每点一次就能查看下一层。飞船上每个格子的最底层叫作“舱室”。\n\n选中舱室，能看到里面有哪些气体。你的初始飞船里应该充满了氮气和氧气的混合物，俗称“空气”。不过，还是确认一下为好。\n\n如果舱室里的混合气体有危险，指针旁就会显示具体情况。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere4",
+    "field": "strNodeLabel",
+    "en": "Conditions",
+    "zh": "状态"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere4",
+    "field": "strArticleTitle",
+    "en": "Conditions",
+    "zh": "状态"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere4",
+    "field": "strArticleBody",
+    "en": "The MTT displays all publicly available information about an object in the game world, including all its Conditions. But what is a Condition, and should you be nervous it was capitalized just now? \n\nConditions are adjectives that describe an object. For example, the Condition 'Damaged' is applied to the floor when perforated by a micrometeoroid.\n\n Similarly, the Condition 'Bleeding' may be applied to your character when perforated by a micrometeoroid.\n\nWatch out for micrometeoroids.",
+    "zh": "详情面板会列出游戏中物体的所有公开信息，包括它的各项“状态”。状态到底是什么？特意给它加上引号，你是不是该紧张了？\n\n状态就是描述物体的形容词。例如，地板被微流星体打穿，就会多出一个“受损”状态。\n\n同理，角色被微流星体打穿，也可能多出一个“流血”状态。\n\n小心微流星体。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere6",
+    "field": "strNodeLabel",
+    "en": "Show More",
+    "zh": "显示更多"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere6",
+    "field": "strArticleTitle",
+    "en": "Show More",
+    "zh": "显示更多"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere6",
+    "field": "strArticleBody",
+    "en": "When you ␞Click␞ 'show more' on the MTT, you'll see a list of all the visible Conditions on that object. \n\nSome Conditions are intended to be invisible to the player, and only tracked internally by the game.\n\nVisible Conditions are mostly things your character would know or could reasonably infer about an object.",
+    "zh": "用 ␞Click␞ 点击详情面板上的“显示更多”（Show More），就能看到该物体的所有可见状态。\n\n有些状态特意对玩家隐藏，只由游戏在后台记录。\n\n能看到的状态，大多是角色已经知道或能合理推断出来的情况。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere7",
+    "field": "strNodeLabel",
+    "en": "So Much Information",
+    "zh": "信息量真大"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere7",
+    "field": "strArticleTitle",
+    "en": "So Much Information",
+    "zh": "信息量真大"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialRoomAtmosphere7",
+    "field": "strArticleBody",
+    "en": "</i>... 'reasonably infer' ...</i> Yes, your character senses the ambient temperature to the nearest microdegree. It's something all spacefarers can do.",
+    "zh": "<i>……“合理推断”……</i>没错，你的角色凭感觉就能测出环境温度，精确到百万分之一度。太空旅行者都会这手。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialWearAndTear",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Vizor & Wear",
+    "zh": "教程：叠加视图与磨损"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialWearAndTear",
+    "field": "strArticleTitle",
+    "en": "PDA Vizor App",
+    "zh": "PDA 的叠加视图应用"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialWearAndTear",
+    "field": "strArticleBody",
+    "en": "Pressing ␞Toggle PDA Vizor␞ will bring up the PDA's Vizor app, which allows you to see the world through various informational overlays.\n\nThe available Vizor modes are controlled by Cartridges stored inside your PDA, which you can both purchase and find in the world.\n\nNote that the PDA must be in the forearm slot for Vizor mode to work.",
+    "zh": "按 ␞Toggle PDA Vizor␞ 就能打开 PDA 的 Vizor 应用，借助各种叠加视图查看周围的情况。\n\n能用哪些视图，取决于 PDA 里装了哪些卡带。卡带既能买到，也能在探索时找到。\n\n注意，只有把 PDA 装在前臂槽位上，才能使用 Vizor 模式。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialWearAndTear2",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Wear & Tear",
+    "zh": "教程：磨损与损坏"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialWearAndTear2",
+    "field": "strArticleTitle",
+    "en": "Damage Overlay",
+    "zh": "损坏视图"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialWearAndTear2",
+    "field": "strArticleBody",
+    "en": "Choosing DAMAGE in the Vizor App shows an overlay of damaged objects nearby. White is pristine, red is damaged. Pink is a bit dinged up.\n\nPressing DEFAULT toggles the overlay view off again.",
+    "zh": "在 Vizor 应用里选择“损坏”（DAMAGE），就能用叠加视图查看附近物体的受损程度。白色表示完好如初，红色表示已损坏，粉色则表示有点磕碰。\n\n按“默认”（DEFAULT）即可关闭叠加视图。"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialChangeRosterPermission",
+    "field": "strNodeLabel",
+    "en": "Tutorial: Change Roster Permission",
+    "zh": "教程：更改船员权限"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialChangeRosterPermission",
+    "field": "strArticleTitle",
+    "en": "Tutorial: The Roster Menu",
+    "zh": "教程：船员名册菜单"
+  },
+  {
+    "file": "info/infoNodes.json",
+    "id": "TutorialChangeRosterPermission",
+    "field": "strArticleBody",
+    "en": "The Roster menu allows you to set rules for how your characters behave, including work schedules and other permissions.\n\nBy default, your crew will not open any doors with a pressure difference, as that risks venting the entire room's atmosphere.\n\nDisembark allows the crew member to leave the ship.\n\nRestore Parts allows the crew member to automatically repair ship components during their work schedule.",
+    "zh": "你可以在船员名册菜单中规定角色的行为，包括安排工作班次和设置各项权限。\n\n默认情况下，船员不会打开两侧有气压差的门，因为这可能让整个舱室的空气漏光。\n\n“离船”（Disembark）允许该船员离开飞船。\n\n“翻新部件”（Restore Parts）允许该船员在工作班次内自动维修飞船部件。"
+  }
+]

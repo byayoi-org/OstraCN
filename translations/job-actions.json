@@ -1,0 +1,968 @@
+[
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBounty",
+    "field": "strTitle",
+    "en": "Claim Bounty",
+    "zh": "领取赏金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBounty",
+    "field": "strTooltip",
+    "en": "Attempts to claim a bounty",
+    "zh": "尝试领取赏金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBounty",
+    "field": "strDesc",
+    "en": "[us] [attempts] to claim the bounty on [them].",
+    "zh": "[us]试图领取针对[them]的悬赏金。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBountyAllow",
+    "field": "strTitle",
+    "en": "Claiming Bounty",
+    "zh": "正在领取赏金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBountyAllow",
+    "field": "strTooltip",
+    "en": "Claims bounty.",
+    "zh": "领取赏金。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBountyAllow",
+    "field": "strDesc",
+    "en": "[us] [claims] bounty on [them].",
+    "zh": "[us]领取了针对[them]的悬赏金。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBountyDeny",
+    "field": "strTitle",
+    "en": "Bounty Fail",
+    "zh": "领取赏金失败"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBountyDeny",
+    "field": "strTooltip",
+    "en": "Fails to claim the bounty.",
+    "zh": "未能领取赏金。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "ClaimBountyDeny",
+    "field": "strDesc",
+    "en": "[us] cannot claim the bounty on [them].",
+    "zh": "[us]无法领取针对[them]的悬赏金。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBKioskDropoff",
+    "field": "strTitle",
+    "en": "Courier - Drop-off to Kiosk",
+    "zh": "快递：送至终端"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBKioskDropoff",
+    "field": "strDesc",
+    "en": "Handle delivering items to a Gig Nexus kiosk",
+    "zh": "将物品送到零工中心终端"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBKioskPickup",
+    "field": "strTitle",
+    "en": "Access Locker",
+    "zh": "打开储物柜"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBKioskPickup",
+    "field": "strTooltip",
+    "en": "Picks up or delivers job items.",
+    "zh": "取出或存放任务物品。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBKioskPickup",
+    "field": "strDesc",
+    "en": "[us] [reaches] into the locker.",
+    "zh": "[us]把手伸进了储物柜。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestAbandonClient",
+    "field": "strTitle",
+    "en": "Courier - Client Abandon",
+    "zh": "快递：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestAbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemAbandonClient",
+    "field": "strTitle",
+    "en": "Power Item Delivery - Client Abandon",
+    "zh": "带电设备递送：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemAbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemAbandonPlayer",
+    "field": "strTitle",
+    "en": "Power Item Delivery - Player Abandon",
+    "zh": "带电设备递送：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestAbandonPlayer",
+    "field": "strTitle",
+    "en": "Courier - Player Abandon",
+    "zh": "快递：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestDo",
+    "field": "strTitle",
+    "en": "Deliver Items",
+    "zh": "交付物品"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestDo",
+    "field": "strTooltip",
+    "en": "Delivers job item to target.",
+    "zh": "将任务物品交给目标。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestDo",
+    "field": "strDesc",
+    "en": "[us] [hands] delivery over to [them].",
+    "zh": "[us]把货物交给了[them]。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestFinishClient",
+    "field": "strTitle",
+    "en": "Completed Courier Gig",
+    "zh": "已完成快递零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestFinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemFinishClient",
+    "field": "strTitle",
+    "en": "Completed Power Item Delivery Gig",
+    "zh": "已完成带电设备递送零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemFinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemFinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Power Item Delivery Gig",
+    "zh": "已完成带电设备递送零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemFinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestFinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Courier Gig",
+    "zh": "已完成快递零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestFinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestSetupClient00",
+    "field": "strTitle",
+    "en": "COURIER",
+    "zh": "快递"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestSetupClient00",
+    "field": "strDesc",
+    "en": "[us] is seeking secure and prompt delivery of [itm] to [them], who is currently located on [them-shipfriendly]. [them] needs the item in question [txt1].",
+    "zh": "[us]希望有人尽快把[itm]安全送到[them]手中。收件人目前在[them-shipfriendly]上。[them]需要这件物品，[txt1]。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestSetupClientLocker",
+    "field": "strTitle",
+    "en": "COURIER",
+    "zh": "快递"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestSetupClientLocker",
+    "field": "strDesc",
+    "en": "[us] is seeking secure and prompt delivery of [itm] to [them], who needs the item in question [txt1].",
+    "zh": "[us]希望有人尽快把[itm]安全送到收件人手中。[them]需要这件物品，[txt1]。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemSetupClientLocker",
+    "field": "strTitle",
+    "en": "SENSITIVE ITEM DELIVERY (POWER, TEMP)",
+    "zh": "敏感物品递送（供电、温度）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPPowerItemSetupClientLocker",
+    "field": "strDesc",
+    "en": "[us] is seeking secure and prompt delivery of an advanced AI supercomputer with significant power requirements and thermal output. The computer houses [txt1]\n\nRemove the computer from the Pick-Up Locker and install it into a ship with a live power source before the internal battery runs out. After reaching the location of the Drop-off Locker, uninstall the computer and deliver it before it loses remaining power.\n\nWARNING: the device above has power needs that can only be met by an enormous battery bank or a live Inertial Confinement Fusion Reactor. Failure to adequately power the device results in the forfeiture of the gig cost. Client and Gig Nexus accept no responsibility for damage or injury as a result of the device's heat output.",
+    "zh": "[us]希望有人尽快安全送达一台先进的 AI 超级计算机。它耗电量大，发热量也极高。这台计算机上运行着[txt1]\n\n从取货柜取出计算机，务必在内置电池耗尽之前，把它装到一艘能持续供电的飞船上。抵达交货柜所在地点后，拆下计算机，趁电池还有电时完成交付。\n\n警告：只有超大容量电池组或正在运行的惯性约束聚变反应堆才能满足这台设备的供电需求。供电不足将导致零工保证金被没收。设备发热造成的任何损失或人身伤害，委托人和零工中心概不负责。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierPowerItemSetupPlayer",
+    "field": "strTitle",
+    "en": "Collateral for Power Item Delivery Gig",
+    "zh": "带电设备递送零工保证金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPCourierTestSetupPlayer",
+    "field": "strTitle",
+    "en": "Collateral for Security Recon Gig",
+    "zh": "快递零工保证金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestAbandonClient",
+    "field": "strTitle",
+    "en": "Security Recon - Client Abandon",
+    "zh": "安保侦察：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestAbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01AbandonClient",
+    "field": "strTitle",
+    "en": "Security Recon - Client Abandon",
+    "zh": "安保侦察：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01AbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1AbandonClient",
+    "field": "strTitle",
+    "en": "Heavy Hitting 1 - Client Abandon",
+    "zh": "武力警告 1：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1AbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotAbandonClient",
+    "field": "strTitle",
+    "en": "Honeypot - Client Abandon",
+    "zh": "桃色陷阱：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotAbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotAbandonPlayer",
+    "field": "strTitle",
+    "en": "Honeypot - Player Abandon",
+    "zh": "桃色陷阱：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1AbandonClient",
+    "field": "strTitle",
+    "en": "Dead Body 1 - Client Abandon",
+    "zh": "调查死因 1：玩家放弃零工（委托人）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1AbandonClient",
+    "field": "strDesc",
+    "en": "Handle changes to client for player abandoning gig",
+    "zh": "处理玩家放弃零工对委托人造成的影响"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1AbandonPlayer",
+    "field": "strTitle",
+    "en": "Dead Body 1 - Player Abandon",
+    "zh": "调查死因 1：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestAbandonPlayer",
+    "field": "strTitle",
+    "en": "Security Recon - Player Abandon",
+    "zh": "安保侦察：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01AbandonPlayer",
+    "field": "strTitle",
+    "en": "Security Recon - Player Abandon",
+    "zh": "安保侦察：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1AbandonPlayer",
+    "field": "strTitle",
+    "en": "Heavy Hitting 1 - Player Abandon",
+    "zh": "武力警告 1：放弃零工（玩家）"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDo",
+    "field": "strTitle",
+    "en": "Snap Photo",
+    "zh": "拍照"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDo",
+    "field": "strTooltip",
+    "en": "Takes a photo of target for a gig.",
+    "zh": "为完成零工给目标拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDo",
+    "field": "strDesc",
+    "en": "[us] [attempts] to snap a photo of [them].",
+    "zh": "[us]试图给[them]拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDoAllow",
+    "field": "strTitle",
+    "en": "Snapping Photo",
+    "zh": "正在拍照"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDoAllow",
+    "field": "strTooltip",
+    "en": "Takes a photo of target for a gig.",
+    "zh": "为完成零工给目标拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDoAllow",
+    "field": "strDesc",
+    "en": "[us] [snaps] a photo of [them].",
+    "zh": "[us]给[them]拍了张照片。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01Do",
+    "field": "strTitle",
+    "en": "Snap Photo",
+    "zh": "拍照"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01Do",
+    "field": "strTooltip",
+    "en": "Takes a photo of target for a gig.",
+    "zh": "为完成零工给目标拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01Do",
+    "field": "strDesc",
+    "en": "[us] [attempts] to snap a photo of [them].",
+    "zh": "[us]试图给[them]拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01DoAllow",
+    "field": "strTitle",
+    "en": "Snapping Photo",
+    "zh": "正在拍照"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01DoAllow",
+    "field": "strTooltip",
+    "en": "Takes a photo of target for a gig.",
+    "zh": "为完成零工给目标拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01DoAllow",
+    "field": "strDesc",
+    "en": "[us] [snaps] a photo of [them].",
+    "zh": "[us]给[them]拍了张照片。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1DoInvis",
+    "field": "strTitle",
+    "en": "Send Regards",
+    "zh": "代人问候"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1DoInvis",
+    "field": "strTooltip",
+    "en": "Attempt to finish the gig by telling the target who put the hit on them. Requires target to be in significant pain or afraid, but not dead.",
+    "zh": "告诉目标是谁雇你来的，借此完成零工。目标必须感到剧烈疼痛或恐惧，而且得活着。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1DoInvis",
+    "field": "strDesc",
+    "en": "[us] [sends] a clear message to [them].",
+    "zh": "[us]让[them]领会了这番警告。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1TellThemWhoSentYouSuccess",
+    "field": "strTitle",
+    "en": "Send Regards",
+    "zh": "代人问候"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1TellThemWhoSentYouSuccess",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] who sent them and sends their regards.",
+    "zh": "[us]告诉[them]是谁派自己来的，并代雇主送上了“问候”。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1TellThemWhoSentYouFail",
+    "field": "strTitle",
+    "en": "Send a Clear Message",
+    "zh": "给个明确的警告"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1TellThemWhoSentYouFail",
+    "field": "strDesc",
+    "en": "[them] [is] not experiencing enough pain or fear for [us] to send a clear message.",
+    "zh": "[them]还不够痛，也不够怕，[us]这番警告还起不了作用。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1TellThemWhoSentYouFaildead",
+    "field": "strTitle",
+    "en": "Send a Clear Message",
+    "zh": "给个明确的警告"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1TellThemWhoSentYouFaildead",
+    "field": "strDesc",
+    "en": "[them] [is] too dead for [us] to send a clear message. A little less brutal next time, maybe?",
+    "zh": "[them]已经死透了，[us]再怎么警告也没用。下回要不要下手轻点？"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1Do",
+    "field": "strTitle",
+    "en": "Examine Medical Condition",
+    "zh": "检查身体状况"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1Do",
+    "field": "strTooltip",
+    "en": "Examines medical condition of the target for a gig.",
+    "zh": "为完成零工检查目标的身体状况。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1Do",
+    "field": "strDesc",
+    "en": "[us] closely [examines] [them] to ascertain their medical condition.",
+    "zh": "[us]仔细检查了[them]，以确定其身体状况。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoAliveAllow",
+    "field": "strTitle",
+    "en": "Examine Medical Condition",
+    "zh": "检查身体状况"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoAliveAllow",
+    "field": "strTooltip",
+    "en": "Examines medical condition.",
+    "zh": "检查身体状况。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoAliveAllow",
+    "field": "strDesc",
+    "en": "[us] doesn't have to get very close to recognize that [them] [is] remarkably robust for a supposed corpse. Well, this is awkward.",
+    "zh": "[us]不用走近就能看出来，对于一具所谓的“尸体”来说，[them]可真够生龙活虎的。这下尴尬了。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoAliveFinish",
+    "field": "strDesc",
+    "en": "[us] [takes] note of the apparent health of [them]. All's well that ends well, right? Let's hope the client isn't disappointed with this report.",
+    "zh": "[us]记下了[them]目前的健康状况。结局好就万事大吉，对吧？希望委托人看了报告别失望。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeadAllow",
+    "field": "strTitle",
+    "en": "Determine Cause of Death",
+    "zh": "查明死因"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeadAllow",
+    "field": "strTooltip",
+    "en": "Attempts to determine a cause of death through close examination.",
+    "zh": "尝试通过仔细检查来确定死因。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeadAllow",
+    "field": "strDesc",
+    "en": "[us] closely [examines] the body of [them] to ascertain a cause of death. Washing up after such grisly work is highly recommended.",
+    "zh": "[us]仔细检查[them]的遗体，试图查明死因。干完这么血腥的活儿，强烈建议好好洗洗。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeadFinish",
+    "field": "strDesc",
+    "en": "[us] [takes] note of the most likely cause of death for [them]. Time to report back. It may not be accurate, but if [us-pos] client wanted that they could get their own hands dirty.",
+    "zh": "[us]记下了[them]最可能的死因。该回去交差了。结论不一定准，不过[us-pos]委托人要是真想弄个水落石出，大可以亲自动手。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeny",
+    "field": "strTitle",
+    "en": "Examine Medical Condition Fail",
+    "zh": "检查身体状况失败"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeny",
+    "field": "strTooltip",
+    "en": "Fails to examine medical condition of target for a gig.",
+    "zh": "未能按零工要求检查目标的身体状况。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1DoDeny",
+    "field": "strDesc",
+    "en": "[us] cannot get a good view of [them] from here.",
+    "zh": "[us]从这里看不清[them]。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDoDeny",
+    "field": "strTitle",
+    "en": "Snap Photo Fail",
+    "zh": "拍照失败"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDoDeny",
+    "field": "strTooltip",
+    "en": "Fails to take a photo of target for a gig.",
+    "zh": "未能按零工要求给目标拍照。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestDoDeny",
+    "field": "strDesc",
+    "en": "[us] cannot get a good photo of [them] from here.",
+    "zh": "[us]从这里拍不清[them]。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDo",
+    "field": "strTitle",
+    "en": "Attempt to Extract Sensitive Info",
+    "zh": "尝试套取敏感情报"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDo",
+    "field": "strTooltip",
+    "en": "Attempt to leverage romantic chemistry with the target to extract valuable intel.\n\nTarget must consider the agent to be a Crush for this to work.",
+    "zh": "试着利用与目标之间的暧昧关系，套取有价值的情报。\n\n你必须是目标的暗恋对象，这招才管用。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDo",
+    "field": "strDesc",
+    "en": "[us] [attempts] to leverage [us-pos] chemistry with [them] to extract valuable intel.",
+    "zh": "[us]试图凭借[us-pos]魅力，利用与[them]的暧昧关系套取有价值的情报。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoSuccess",
+    "field": "strTitle",
+    "en": "Succeed in Extracting Sensitive Info",
+    "zh": "成功套取敏感情报"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoSuccess",
+    "field": "strDesc",
+    "en": "[us] [shares] valuable information with [them].",
+    "zh": "[us]向[them]透露了有价值的情报。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoSuccessWords",
+    "field": "strTitle",
+    "en": "Share Sensitive Info",
+    "zh": "透露敏感情报"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoSuccessWords",
+    "field": "strDesc",
+    "en": "[us] [shares] valuable information with [them] under the assumption that a lover would never betray them.",
+    "zh": "[us]认定恋人绝不会背叛自己，便向[them]透露了有价值的情报。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoFail",
+    "field": "strTitle",
+    "en": "Fail in Extracting Sensitive Info",
+    "zh": "套取敏感情报失败"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoFail",
+    "field": "strDesc",
+    "en": "[us] [says] no to [them].",
+    "zh": "[us]拒绝了[them]。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoFailWords",
+    "field": "strTitle",
+    "en": "Resist Sharing Sensitive Info",
+    "zh": "拒绝透露敏感情报"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotDoFailWords",
+    "field": "strDesc",
+    "en": "[us] [says] [us-subj] would never talk about something so personal with [them].",
+    "zh": "[us]说，[us-subj]绝不会和[them]谈这么私密的事。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotFinishClient",
+    "field": "strTitle",
+    "en": "Completed Honeypot Gig",
+    "zh": "已完成桃色陷阱零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotFinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotFinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Honeypot Gig",
+    "zh": "已完成桃色陷阱零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotFinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1FinishClient",
+    "field": "strTitle",
+    "en": "Completed Dead Body 1 Gig",
+    "zh": "已完成调查死因零工 1"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1FinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestFinishClient",
+    "field": "strTitle",
+    "en": "Completed Security Recon Gig",
+    "zh": "已完成安保侦察零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestFinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01FinishClient",
+    "field": "strTitle",
+    "en": "Completed Security Recon Gig",
+    "zh": "已完成安保侦察零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01FinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1FinishClient",
+    "field": "strTitle",
+    "en": "Completed Heavy Hitter 1 Gig",
+    "zh": "已完成武力警告零工 1"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1FinishClient",
+    "field": "strDesc",
+    "en": "[us] is client, [them] is target. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是委托人，[them]是目标。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1FinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Heavy Hitter 1 Gig",
+    "zh": "已完成武力警告零工 1"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBHeavy1FinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestFinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Security Recon Gig",
+    "zh": "已完成安保侦察零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestFinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01FinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Security Recon Gig",
+    "zh": "已完成安保侦察零工"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01FinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1FinishPlayer",
+    "field": "strTitle",
+    "en": "Completed Dead Body 1 Gig",
+    "zh": "已完成调查死因零工 1"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1FinishPlayer",
+    "field": "strDesc",
+    "en": "[us] is gig taker, [them] is client. Is job done? Plus apply rel/social effects",
+    "zh": "[us]是接活人，[them]是委托人。检查零工是否完成，并结算对人际关系和社交的影响。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestSetupClient00",
+    "field": "strTitle",
+    "en": "SECURITY RECON",
+    "zh": "安保侦察"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestSetupClient00",
+    "field": "strDesc",
+    "en": "[us] wants to frame [them] on [them-shipfriendly], but first [us] needs someone to scope it out and see if [them-contractIs] there.\n\n - Board [them-shipfriendly]\n - Use a PDA to take recon photo of [them]\n - Return to Job Kiosk and Turn-In gig.",
+    "zh": "[us]想栽赃给[them]，打算在[them-shipfriendly]上动手。不过[us]得先找人去探探路，确认[them-subj]是否在场。\n\n - 登上[them-shipfriendly]\n - 用 PDA 给[them]拍一张侦察照\n - 回到零工中心终端交差。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestSetupClient01",
+    "field": "strTitle",
+    "en": "SECURITY RECON",
+    "zh": "安保侦察"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestSetupClient01",
+    "field": "strDesc",
+    "en": "[us] is seeking information on the whereabouts of [them], who [txt1]\n\nYou are to locate [them] on [them-shipfriendly] and use the PDA to take a photograph proving latest location.",
+    "zh": "[us]想打听一个人的下落。[them][txt1]\n\n请找出[them]在[them-shipfriendly]上的具体位置，用 PDA 拍照，作为目标最新行踪的证据。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBViolentHeavy1SetupClient",
+    "field": "strTitle",
+    "en": "HEAVY HITTING",
+    "zh": "武力警告"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBViolentHeavy1SetupClient",
+    "field": "strDesc",
+    "en": "[us] wants to show [them] how serious [us-subj] [is] after [them] [txt1]\n\n\n - Board [them-shipfriendly]\n - Find and hurt [them] badly, without killing [them-obj]\n - Tell [them] [us] sends [us-pos] regards \n - Return to Job Kiosk and Turn-In gig",
+    "zh": "[us]想让[them]知道[us-subj]这回是认真的。事情的起因是[them][txt1]\n\n\n - 登上[them-shipfriendly]\n - 找到[them]，狠狠教训一顿，但别打死[them-obj]\n - 告诉[them]，是[us]让你来转达[us-pos]“问候”的 \n - 回到零工中心终端交差"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotSetupClient01",
+    "field": "strTitle",
+    "en": "HONEYPOT",
+    "zh": "桃色陷阱"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotSetupClient01",
+    "field": "strDesc",
+    "en": "[us] is seeking a skilled operator in romantic entrapment who can compromise [them] as part of a plan to [txt1]\n\nLocate [them] on [them-shipfriendly] and develop a romantic relationship with [them-obj]. Once trust is established, extract the relevant information from [them-obj] and return to the kiosk.",
+    "zh": "[us]想找个情场高手，给[them]设下桃色陷阱，目的是[txt1]\n\n找到[them]。目标就在[them-shipfriendly]上。和[them-obj]发展恋爱关系，等取得信任后，从[them-obj]那里套取相关情报，再回到终端交差。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1SetupClient01",
+    "field": "strTitle",
+    "en": "INVESTIGATE DEATH",
+    "zh": "调查死因"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1SetupClient01",
+    "field": "strDesc",
+    "en": "[us] is seeking the services of a private investigator who can investigate the reported death of [them]. The subject was [txt1]\n\nLocate [them-pos] body on [them-shipfriendly], inspect [them-pos] body to verify the cause of death, then return that information to the Gig Nexus kiosk.",
+    "zh": "[us]想雇一名私家侦探，调查[them]的死讯。此人[txt1]\n\n请找到[them-pos]遗体，地点是[them-shipfriendly]。检查[them-pos]遗体，确认死因，再回到零工中心终端提交调查结果。"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBDeadBody1SetupPlayer",
+    "field": "strTitle",
+    "en": "Collateral for Investigate Death Gig",
+    "zh": "调查死因零工保证金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPHoneypotSetupPlayer",
+    "field": "strTitle",
+    "en": "Collateral for Honeypot Gig",
+    "zh": "桃色陷阱零工保证金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTestSetupPlayer",
+    "field": "strTitle",
+    "en": "Collateral for Security Recon Gig",
+    "zh": "安保侦察零工保证金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBMVPTest01SetupPlayer",
+    "field": "strTitle",
+    "en": "Collateral for Security Recon Gig",
+    "zh": "安保侦察零工保证金"
+  },
+  {
+    "file": "interactions/interactions_jobs.json",
+    "id": "JOBViolentHeavy1SetupPlayer",
+    "field": "strTitle",
+    "en": "Contract for Heavy Gig",
+    "zh": "武力警告零工合同"
+  }
+]

@@ -1,0 +1,1612 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Visas for Galilean Confederacy",
+    "zh": "咨询伽利略邦联签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Galilean Confederacy (Port Mojave).",
+    "zh": "浏览并购买伽利略邦联（莫哈韦港）的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Visas for Galilean Confederacy",
+    "zh": "咨询伽利略邦联签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Galilean Confederacy (Port Mojave).",
+    "zh": "浏览并购买伽利略邦联（莫哈韦港）的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCER",
+    "field": "strTitle",
+    "en": "Select Desired Services (GalCon: Ceres and Ganymede)",
+    "zh": "选择所需服务（伽利略邦联 GalCon，谷神星和木卫三）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCER",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nGalilean Confederacy's Platinum Candidate (PC) targets immigrant entrepreneurs with the skills and potential to build businesses in Port Mojave that are innovative, can create jobs within the Galilean Confederacy, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Galilean Confederacy, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\n伽利略邦联的白金候选人计划（PC）面向有意移民的创业者。申请人应有能力在莫哈韦港创办有发展潜力的创新企业，在伽利略邦联境内创造就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动伽利略邦联的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor GalCon visa",
+    "zh": "支付伽利略邦联投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Galilean Confederacy Immigration & Naturalization Authority (INA) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status in the Galilean Confederacy!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。伽利略邦联移民与归化局（INA）在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为伽利略邦联的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaSkilledLabor",
+    "field": "strTitle",
+    "en": "Info: Skilled Labor Visa: $750,000",
+    "zh": "技术劳工签证说明（$750,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaSkilledLabor",
+    "field": "strDesc",
+    "en": "Cost: $750,000\n\nThe Skilled Laborer (SL) program is one of Galilean Confederacy's Platinum Development Board (PDB) systems for processing immigration applications. The SL program allows candidates with foreign work experience and no connections to Galilean Confederacy to apply for permanent residency.\n\nIn order to qualify for SL, a candidate must have work experience in one of the following in-demand skills:\n\n-Excavation\n-Civil Engineering\n-Electrical Engineering\n\nThose meeting the skill requirements with sufficient funds have an option to purchase this status.",
+    "zh": "费用 $750,000\n\n技术劳工计划（SL）是伽利略邦联白金发展委员会（PDB）处理移民申请的途径之一。即使在伽利略邦联没有人脉，只要有境外工作经验，也能通过 SL 申请永久居留权。\n\n申请 SL 的人须具备以下至少一项紧缺技能的相关工作经验。\n\n-太空采矿\n-土木工程\n-电气工程\n\n符合技能要求且资金充足的人可以付费取得这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaSkilledLaborAccept",
+    "field": "strTitle",
+    "en": "Pay for Skilled Labor GalCon visa",
+    "zh": "支付伽利略邦联技术劳工签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaSkilledLaborAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Galilean Confederacy Immigration & Naturalization Authority (INA) assesses your proficiency in the desired skillsets with a battery of tests.\n\nCongratulations! You are now the proud holder of Permanent Resident status in the Galilean Confederacy!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你接受了初步背景审查。伽利略邦联移民与归化局（INA）还通过一系列测试评估了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为伽利略邦联的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaFaction",
+    "field": "strTitle",
+    "en": "Info: National Service Visa: $250,000",
+    "zh": "国民服役签证说明（$250,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaFaction",
+    "field": "strDesc",
+    "en": "Cost: $250,000\n\nImmigrants can also fast-track their application through the Draft Service (DS) track. By materially contributing to the war effort, whether that be through mining, beacon-laying, or destruction of enemy materials, applicants can raise their clearance levels to become eligible as a Serviceman.\n\nThose meeting the clearance requirements with sufficient funds have an option to apply for this status.",
+    "zh": "费用 $250,000\n\n移民也可通过征召服役通道（DS）加快申请进度。无论是采矿、布设信标，还是摧毁敌方物资，只要为战事作出实际贡献，就能提高权限等级，取得服役人员的资格。\n\n权限等级达标且资金充足的人可以申请这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaFactionAccept",
+    "field": "strTitle",
+    "en": "Pay for Authority-Sponsored GalCon visa",
+    "zh": "支付伽利略邦联官方担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaFactionAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, a background check, and the a review of your material contributions, you are deemed an acceptable profile for admittance to DS.\n\nCongratulations! You are now the proud holder of Permanent Resident status in the Galilean Confederacy!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你通过了背景审查。有关部门审核了你为战事作出的实际贡献，认定你符合 DS 的录取条件。\n\n恭喜！你现在正式成为伽利略邦联的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaLocalSponsored",
+    "field": "strTitle",
+    "en": "Info: Local Sponsored Visa: $500,000",
+    "zh": "当地居民担保签证说明（$500,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaLocalSponsored",
+    "field": "strDesc",
+    "en": "Cost: $500,000\n\nThe Heritage Sponsorship Program (HSP) in Galilean Confederacy is a component of Galilean Confederacy's immigration system, enabling Galilean Confederacy citizens and permanent residents to sponsor their spouses, family, or trusted friends for permanent residency in the Galilean Confederacy. The program aims to facilitate family reunification by allowing Galilean Confederacy citizens or permanent residents to bring their loved ones to live with them.\n\n(Requires a Galilean Confederacy resident to agree to sponsor applicant first.)",
+    "zh": "费用 $500,000\n\n传承担保计划（HSP）是伽利略邦联移民制度的一部分。伽利略邦联公民和永久居民可以为配偶、家人或信得过的朋友提供担保，帮助他们取得伽利略邦联的永久居留权。这项计划旨在让亲人团聚，让当地公民和永久居民能接亲友来此同住。\n\n（须先征得一名伽利略邦联居民的同意，由其为申请人担保。）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaLocalSponsoredAccept",
+    "field": "strTitle",
+    "en": "Pay for Local-Sponsored GalCon visa",
+    "zh": "支付伽利略邦联当地居民担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaLocalSponsoredAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, a background check, and the requisite interview of your sponsor, you are deemed an acceptable profile for admittance to HSP.\n\nCongratulations! You are now the proud holder of Permanent Resident status in the Galilean Confederacy!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你通过了背景审查，担保人也按规定接受了面谈。经审核，你符合 HSP 的录取条件。\n\n恭喜！你现在正式成为伽利略邦联的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in the Galilean Confederacy.\n\nAs a citizen of the Galilean Confederacy, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在伽利略邦联取得合法身份的人。\n\n你已是伽利略邦联公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCERVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in the Galilean Confederacy.\n\nAs a permanent resident of the Galilean Confederacy, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在伽利略邦联取得合法身份的人。\n\n你已是伽利略邦联的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Visas for CCRE",
+    "zh": "咨询 CCRE 签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for CCRE (Ring Station).",
+    "zh": "浏览并购买 CCRE（环形空间站）的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Visas for CCRE",
+    "zh": "咨询 CCRE 签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for CCRE (Ring Station).",
+    "zh": "浏览并购买 CCRE（环形空间站）的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRS",
+    "field": "strTitle",
+    "en": "Select Desired Services (CCRE/Ring Station, Ceres)",
+    "zh": "选择所需服务（谷神星，CCRE／环形空间站）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRS",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nCCRE's Investor Program (IP) targets immigrant entrepreneurs with the skills and potential to build businesses in Ring Station that are innovative, can create jobs within the CCRE, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of CCRE, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\nCCRE 投资者计划（IP）面向有意移民的创业者。申请人应有能力在环形空间站创办有发展潜力的创新企业，在 CCRE 境内创造就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动 CCRE 的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor BCRS visa",
+    "zh": "支付 BCRS 投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. CCRE Immigration & Checkpoints Authority (ICA) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Ring Station!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。CCRE 移民与关卡管理局（ICA）在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为环形空间站的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaSkilledLabor",
+    "field": "strTitle",
+    "en": "Info: Skilled Labor Visa: $750,000",
+    "zh": "技术劳工签证说明（$750,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaSkilledLabor",
+    "field": "strDesc",
+    "en": "Cost: $750,000\n\nThe Skilled Laborer (SL) program is one of CCRE's Economic Development Board (EDB) systems for processing immigration applications. The SL program allows candidates with foreign work experience and no connections to CCRE to apply for permanent residency.\n\nIn order to qualify for SL, a candidate must have work experience in one of the following in-demand skills:\n\n-Excavation\n-Civil Engineering\n-Electrical Engineering\n\nThose meeting the skill requirements with sufficient funds have an option to purchase this status.",
+    "zh": "费用 $750,000\n\n技术劳工计划（SL）是 CCRE 经济发展委员会（EDB）处理移民申请的途径之一。即使在 CCRE 没有人脉，只要有境外工作经验，也能通过 SL 申请永久居留权。\n\n申请 SL 的人须具备以下至少一项紧缺技能的相关工作经验。\n\n-太空采矿\n-土木工程\n-电气工程\n\n符合技能要求且资金充足的人可以付费取得这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaSkilledLaborAccept",
+    "field": "strTitle",
+    "en": "Pay for Skilled Labor BCRS visa",
+    "zh": "支付 BCRS 技术劳工签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaSkilledLaborAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. CCRE Immigration & Checkpoints Authority (ICA) assesses your proficiency in the desired skillsets with a battery of tests.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Ring Station!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你接受了初步背景审查。CCRE 移民与关卡管理局（ICA）还通过一系列测试评估了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为环形空间站的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaFaction",
+    "field": "strTitle",
+    "en": "Info: National Service Visa: $250,000",
+    "zh": "国民服役签证说明（$250,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaFaction",
+    "field": "strDesc",
+    "en": "Cost: $250,000\n\nImmigrants can also fast-track their application through the Operational Service (OS) track. By materially contributing to the war effort, whether that be through mining, beacon-laying, or destruction of enemy materials, applicants can raise their clearance levels to become eligible as an Operational Serviceman (OSman).\n\nThose meeting the clearance requirements with sufficient funds have an option to apply for this status.",
+    "zh": "费用 $250,000\n\n移民也可通过作战服役通道（OS）加快申请进度。无论是采矿、布设信标，还是摧毁敌方物资，只要为战事作出实际贡献，就能提高权限等级，取得作战服役人员（OSman）的资格。\n\n权限等级达标且资金充足的人可以申请这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaFactionAccept",
+    "field": "strTitle",
+    "en": "Pay for Authority-Sponsored BCRS visa",
+    "zh": "支付 BCRS 官方担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaFactionAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, a background check, and the a review of your material contributions, you are deemed an acceptable profile for admittance to OS.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Ring Station!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你通过了背景审查。有关部门审核了你为战事作出的实际贡献，认定你符合 OS 的录取条件。\n\n恭喜！你现在正式成为环形空间站的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaLocalSponsored",
+    "field": "strTitle",
+    "en": "Info: Local Sponsored Visa: $500,000",
+    "zh": "当地居民担保签证说明（$500,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaLocalSponsored",
+    "field": "strDesc",
+    "en": "Cost: $500,000\n\nThe Family Sponsorship Program (FSP) in CCRE is a component of CCRE's immigration system, enabling CCRE citizens and permanent residents to sponsor their spouses, family, or trusted friends for permanent residency in Ring Station. The program aims to facilitate family reunification by allowing CCRE citizens or permanent residents to bring their loved ones to live with them in Ring Station.\n\n(Requires an Ring Station resident to agree to sponsor applicant first.)",
+    "zh": "费用 $500,000\n\n家庭担保计划（FSP）是 CCRE 移民制度的一部分。CCRE 公民和永久居民可以为配偶、家人或信得过的朋友提供担保，帮助他们取得环形空间站的永久居留权。这项计划旨在让亲人团聚，让当地公民和永久居民能接亲友来此同住。\n\n（须先征得一名环形空间站居民的同意，由其为申请人担保。）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaLocalSponsoredAccept",
+    "field": "strTitle",
+    "en": "Pay for Local-Sponsored BCRS visa",
+    "zh": "支付 BCRS 当地居民担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaLocalSponsoredAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, a background check, and the requisite interview of your sponsor, you are deemed an acceptable profile for admittance to FSP.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Ring Station!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你通过了背景审查，担保人也按规定接受了面谈。经审核，你符合 FSP 的录取条件。\n\n恭喜！你现在正式成为环形空间站的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Ring Station.\n\nAs a citizen of CCRE, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在环形空间站取得合法身份的人。\n\n你已是 CCRE 公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesBCRSVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Ring Station.\n\nAs a permanent resident of CCRE, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在环形空间站取得合法身份的人。\n\n你已是 CCRE 的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Xinhua Visas",
+    "zh": "咨询新华签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Tharsis Landing, Mars.",
+    "zh": "浏览并购买火星塔寺津的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Xinhua Visas",
+    "zh": "咨询新华签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Tharsis Landing, Mars.",
+    "zh": "浏览并购买火星塔寺津的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRS",
+    "field": "strTitle",
+    "en": "Select Desired Services (Tharsis Landing, Mars)",
+    "zh": "选择所需服务（火星塔寺津）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRS",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $10,000,000",
+    "zh": "投资者签证说明（$10,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $10,000,000\n\nXinhua's Favored Candidate Program (FCP) targets immigrant entrepreneurs with the skills and potential to build businesses in Xinhuan society that are innovative, can create jobs within the Xinhuan economy, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your virtue and ability to contribute to the advancement of Xinhuan civilization, you may be able to immigrate with this visa class.",
+    "zh": "费用 $10,000,000\n\n新华优选候选人计划（FCP）面向有意移民的创业者。申请人应有能力在新华社会创办有发展潜力的创新企业，为新华经济创造就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你品德优良且有能力推动新华文明的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor Xinhua visa",
+    "zh": "支付新华投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through an initial cursory background check. Xinhua Ministry of Immigration & Naturalization (XMIN) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status in Tharsis Landing, Mars!\n\nGrow in virtue, contribute to harmony, and enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。新华移民与归化部（XMIN）在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为火星塔寺津的永久居民！\n\n愿你砥砺品德，共促和谐，尽享交易折扣和私人住房机会。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Xinhua society.\n\nAs a citizen of Xinhua, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在新华社会取得合法身份的人。\n\n你已是新华公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMTRSVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Xinhua society.\n\nAs a permanent resident of Xinhua, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在新华社会取得合法身份的人。\n\n你已是新华的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Suzhou Visas",
+    "zh": "咨询苏州签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Suzhou Orbital.",
+    "zh": "浏览并购买苏州宫的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Suzhou Visas",
+    "zh": "咨询苏州签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Suzhou Orbital.",
+    "zh": "浏览并购买苏州宫的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZ",
+    "field": "strTitle",
+    "en": "Select Desired Services (Suzhou Orbital)",
+    "zh": "选择所需服务（苏州宫）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZ",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nSuzhou's Seed Capital Procurement Campaign (SCPC) targets immigrant entrepreneurs with the skills and potential to build businesses in Suzhou Orbital that are innovative, can create jobs, can build out unfinished parts of the Orbital, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Suzhou Orbital, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\n苏州种子资金募集计划（SCPC）面向有意移民的创业者。申请人应有能力在苏州宫创办有发展潜力的创新企业，创造就业机会、续建轨道城尚未完工的区域，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动苏州宫的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor Suzhou visa",
+    "zh": "支付苏州投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through an initial cursory background check. Suzhou's Bureau of Immigration & Naturalization Administration (BINA) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of E2B Temporary Resident status in Suzhou Orbital!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。苏州移民与归化管理局（BINA）在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在已取得苏州宫 E2B 临时居民身份！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Suzhou Orbital.\n\nAs a citizen of Suzhou Orbital, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在苏州宫取得合法身份的人。\n\n你已是苏州宫公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMSUZVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Suzhou Orbital.\n\nAs an existing E2B temporary resident of Suzhou Orbital, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在苏州宫取得合法身份的人。\n\n你已是苏州宫 E2B 临时居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Voltaire Visas",
+    "zh": "咨询伏尔泰签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Voltaire, Deimos.",
+    "zh": "浏览并购买火卫二伏尔泰的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Voltaire Visas",
+    "zh": "咨询伏尔泰签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Voltaire, Deimos.",
+    "zh": "浏览并购买火卫二伏尔泰的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOL",
+    "field": "strTitle",
+    "en": "Select Desired Services (Voltaire, Deimos)",
+    "zh": "选择所需服务（火卫二伏尔泰）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOL",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nVoltaire's Promising Technocrat Candidate (PTC) targets immigrant entrepreneurs with the skills and potential to build businesses or conduct research in Voltaire that spurs innovation, creates jobs, and competes on a System-wide scale.\n\nDo you have an innovative research or business idea, and the means to foster your ambitions? If you can prove your ability to contribute to the advancement of Voltaire and it's University, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\n伏尔泰的杰出技术人才候选人计划（PTC）面向有意移民的创业者。申请人应有能力和潜力在伏尔泰创办企业或开展研究，推动创新、创造就业机会，并在整个太阳系参与竞争。\n\n你有新颖的科研或创业点子，也有实现抱负的本钱吗？如果能证明你有能力推动伏尔泰及其大学的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor Voltaire visa",
+    "zh": "支付伏尔泰投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through an initial cursory background check. Voltaire's Institutional Committee of Admission, Grants, & Matriculation (ICAGM) could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of admittance and Permanent Resident status in the most advanced research university in the Solar System!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。伏尔泰招生、资助与学籍委员会（ICAGM）在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在已获太阳系最先进的研究型大学录取，同时取得了永久居留权！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Voltaire.\n\nAs a fully tenured citizen of Voltaire Orbital, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在伏尔泰取得合法身份的人。\n\n你已是伏尔泰轨道站享有终身教职的正式公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesMVOLVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Voltaire.\n\nAs an admitted permanent resident of Voltaire, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在伏尔泰取得合法身份的人。\n\n你已是获准入学的伏尔泰永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Titan Visas",
+    "zh": "咨询土卫六签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Titan.",
+    "zh": "浏览并购买土卫六的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Titan Visas",
+    "zh": "咨询土卫六签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Titan.",
+    "zh": "浏览并购买土卫六的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIR",
+    "field": "strTitle",
+    "en": "Select Desired Services (Titan, Saturn)",
+    "zh": "选择所需服务（土星，土卫六）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIR",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $7,999,999",
+    "zh": "投资者签证说明（$7,999,999）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $7,999,999\n\nTitan's 'True Patriot' Candidate (TPC) track targets immigrant entrepreneurs with the skills and potential to build businesses in Titan (and broader Trans-Neptune space) that are innovative, create jobs, and can compete on a System-wide scale.\n\nDo you have an innovative business idea and the means to grow your business? If you can prove your ability to contribute to the advancement of Titan exceptionalism, you may be able to immigrate with this visa class.",
+    "zh": "费用 $7,999,999\n\n土卫六“真正的爱国者”候选人通道（TPC）面向有意移民的创业者。申请人应有能力在土卫六及更广阔的海王星外空间创办有发展潜力的创新企业，创造就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你能将“土卫六例外论”发扬光大，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor Titan visa",
+    "zh": "支付土卫六投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through an initial cursory background check. Titan's famously draconic Immigration & Customs Enforcement (ICE)—under the eagle-eyed scrutiny of both the Department of Patriotic Education and Titan Deep Space Command—could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status in Titan colonies!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。以严苛著称的土卫六移民与海关执法局（ICE）受到爱国教育部和土卫六深空司令部的严密监督。该局在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为土卫六殖民地的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Titan.\n\nAs a proud and patriotic American citizen of Titan, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在土卫六取得合法身份的人。\n\n身为土卫六一名心怀自豪、热爱祖国的美国公民，你无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesSVIRVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status in Titan.\n\nAs an existing permanent resident of Titan society, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在土卫六取得合法身份的人。\n\n你已是土卫六的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Visas for K-Leg, 1036-Ganymed",
+    "zh": "咨询 1036 号小行星伽倪墨得 K-Leg 签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGKioskTut",
+    "field": "strDesc",
+    "en": "[us] [inquires] about visas for K-Leg, 1036-Ganymed",
+    "zh": "[us]询问如何办理 1036 号小行星伽倪墨得的 K-Leg 签证。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Nnamdi Azikiwe Station/K-Leg, 1036-Ganymed.",
+    "zh": "浏览并购买 1036 号小行星伽倪墨得上恩纳姆迪·阿齐基韦空间站（K-Leg）的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Visas for K-Leg, 1036-Ganymed",
+    "zh": "咨询 1036 号小行星伽倪墨得 K-Leg 签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGKiosk",
+    "field": "strDesc",
+    "en": "[us] [inquires] about visas for K-Leg, 1036-Ganymed",
+    "zh": "[us]询问如何办理 1036 号小行星伽倪墨得的 K-Leg 签证。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Nnamdi Azikiwe Station/K-Leg, 1036-Ganymed.",
+    "zh": "浏览并购买 1036 号小行星伽倪墨得上恩纳姆迪·阿齐基韦空间站（K-Leg）的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOnOKLG",
+    "field": "strTitle",
+    "en": "Select Desired Services (K-Leg, 1036-Ganymed)",
+    "zh": "选择所需服务（1036 号小行星伽倪墨得，K-Leg）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOnOKLG",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.\n\nNnamdi Azikiwe Station/K-Leg offers no legal citizenship, only corporate-sponsored Permanent Residence. Unlike many sovereignties, K-Leg immigration pathways conspicuously lack sponsorship programs (except perhaps to those favored by Harbourmaster Adeyemi personally).",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、获得交易许可，甚至享有法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。\n\n恩纳姆迪·阿齐基韦空间站（K-Leg）不授予法定公民身份，只提供由公司担保的永久居留权。在许多主权政体很常见的担保移民计划，在 K-Leg 却不见踪影（除非你恰好得到港务长阿德耶米本人的青睐）。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaOverwhelmed",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaOverwhelmed",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nK-Leg's Gold-tier Investor Class Visa Program targets immigrant entrepreneurs with the skills and potential to build businesses in K-Leg that are innovative, can create profits for the corporation, jobs for K-Leg laborers, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Nnamdi Azikiwe Station/K-Leg, you may be able to immigrate with this visa class.\n\nPOSTED: UNFORTUNATELY, THE NNAMDI AZIKIWE IMMIGRATION BUREAU IS OVERRUN WITH LOCAL APPLICANTS AT THIS TIME, WITH AN AVERAGE 2 YEAR WAITING PERIOD. THIS KIOSK IS NO LONGER ACCEPTING NEW PERMANENT RESIDENCE APPLICATIONS.\n\nThose seeking K-Leg Residency should go to Venus. Venus's OKLG embassy is still accepting applicants.",
+    "zh": "费用 $5,000,000\n\nK-Leg 金级投资者签证计划面向有意移民的创业者。申请人应有能力在 K-Leg 创办有发展潜力的创新企业，为公司创造利润，为 K-Leg 的工人提供就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动恩纳姆迪·阿齐基韦空间站（K-Leg）的发展，就有机会通过这类签证移民。\n\n【公告】很遗憾，恩纳姆迪·阿齐基韦移民局目前收到的本地申请太多，平均须等候 2 年。本终端已停止受理新的永久居留申请。\n\n想取得 K-Leg 居留权的人请前往金星。驻金星的 OKLG 大使馆仍在受理申请。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaOverwhelmedAccept",
+    "field": "strTitle",
+    "en": "Not Accepting Local Applicants (Try Venus Embassies)",
+    "zh": "暂不受理本地申请（请尝试驻金星大使馆）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaOverwhelmedAccept",
+    "field": "strDesc",
+    "en": "POSTED: UNFORTUNATELY, THE NNAMDI AZIKIWE IMMIGRATION BUREAU IS OVERRUN WITH LOCAL APPLICANTS AT THIS TIME, WITH AN AVERAGE 2 YEAR WAITING PERIOD. THIS KIOSK IS NO LONGER ACCEPTING NEW PERMANENT RESIDENCE APPLICATIONS.\n\nThose seeking K-Leg Residency should go to Venus. Venus's OKLG embassy is still accepting applicants.",
+    "zh": "【公告】很遗憾，恩纳姆迪·阿齐基韦移民局目前收到的本地申请太多，平均须等候 2 年。本终端已停止受理新的永久居留申请。\n\n想取得 K-Leg 居留权的人请前往金星。驻金星的 OKLG 大使馆仍在受理申请。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaOverwhelmed2",
+    "field": "strTitle",
+    "en": "Info: Skilled Labor Visa: $750,000",
+    "zh": "技术劳工签证说明（$750,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaOverwhelmed2",
+    "field": "strDesc",
+    "en": "Cost: $750,000\n\nThe Skilled Laborer (SL) program is one of Nnamdi Azikiwe Station/K-Leg's Premier Shipyard Revitalization (PSR) initiatives for attracting and processing suitable immigration applications. The SL program allows candidates with foreign work experience and no connections to K-Leg to apply for permanent residency.\n\nIn order to qualify for SL, a candidate must have work experience in one of the following in-demand skills:\n\n-Spaceship Engineering\n-Construction\n-Civil Engineering\n-Administration\n\nThose meeting the skill requirements with sufficient funds have an option to purchase this status.\n\nPOSTED: UNFORTUNATELY, THE NNAMDI AZIKIWE IMMIGRATION BUREAU IS OVERRUN WITH LOCAL APPLICANTS AT THIS TIME, WITH AN AVERAGE 2 YEAR WAITING PERIOD. THIS KIOSK IS NO LONGER ACCEPTING NEW PERMANENT RESIDENCE APPLICATIONS.\n\nThose seeking K-Leg Residency should go to Venus. Venus's OKLG embassy is still accepting applicants.",
+    "zh": "费用 $750,000\n\n技术劳工计划（SL）是恩纳姆迪·阿齐基韦空间站（K-Leg）为振兴一流造船厂（PSR）而推出的举措之一，旨在吸引合适的移民并受理其申请。即使在 K-Leg 没有人脉，只要有境外工作经验，也能通过 SL 申请永久居留权。\n\n申请 SL 的人须具备以下至少一项紧缺技能的相关工作经验。\n\n-飞船工程\n-建筑施工\n-土木工程\n-工商管理\n\n符合技能要求且资金充足的人可以付费取得这一身份。\n\n【公告】很遗憾，恩纳姆迪·阿齐基韦移民局目前收到的本地申请太多，平均须等候 2 年。本终端已停止受理新的永久居留申请。\n\n想取得 K-Leg 居留权的人请前往金星。驻金星的 OKLG 大使馆仍在受理申请。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLG",
+    "field": "strTitle",
+    "en": "Select Desired Services (K-Leg, 1036-Ganymed)",
+    "zh": "选择所需服务（1036 号小行星伽倪墨得，K-Leg）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLG",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.\n\nNnamdi Azikiwe Station/K-Leg offers no legal citizenship, only corporate-sponsored Permanent Residence. Unlike many sovereignties, K-Leg immigration pathways conspicuously lack sponsorship programs (except perhaps to those favored by Harbourmaster Adeyemi personally).",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、获得交易许可，甚至享有法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。\n\n恩纳姆迪·阿齐基韦空间站（K-Leg）不授予法定公民身份，只提供由公司担保的永久居留权。在许多主权政体很常见的担保移民计划，在 K-Leg 却不见踪影（除非你恰好得到港务长阿德耶米本人的青睐）。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nK-Leg's Gold-tier Investor Class Visa Program targets immigrant entrepreneurs with the skills and potential to build businesses in Nnamdi Azikiwe Station/K-Leg that are innovative, can create profits for the corporation, jobs for K-Leg laborers, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Nnamdi Azikiwe Station/K-Leg, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\nK-Leg 金级投资者签证计划面向有意移民的创业者。申请人应有能力在恩纳姆迪·阿齐基韦空间站（K-Leg）创办有发展潜力的创新企业，为公司创造利润，为 K-Leg 的工人提供就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动恩纳姆迪·阿齐基韦空间站（K-Leg）的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor OKLG visa",
+    "zh": "支付 OKLG 投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Nnamdi Azikiwe Immigration Bureau could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Nnamdi Azikiwe Station/K-Leg!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。恩纳姆迪·阿齐基韦移民局在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为恩纳姆迪·阿齐基韦空间站（K-Leg）的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaSkilledLabor",
+    "field": "strTitle",
+    "en": "Info: Skilled Labor Visa: $750,000",
+    "zh": "技术劳工签证说明（$750,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaSkilledLabor",
+    "field": "strDesc",
+    "en": "Cost: $750,000\n\nThe Skilled Laborer (SL) program is one of Nnamdi Azikiwe Station/K-Leg's Premier Shipyard Revitalization (PSR) initiatives for attracting and processing suitable immigration applications. The SL program allows candidates with foreign work experience and no connections to K-Leg to apply for permanent residency.\n\nIn order to qualify for SL, a candidate must have work experience in one of the following in-demand skills:\n\n-Spaceship Engineering\n-Construction\n-Civil Engineering\n-Administration\n\nThose meeting the skill requirements with sufficient funds have an option to purchase this status.",
+    "zh": "费用 $750,000\n\n技术劳工计划（SL）是恩纳姆迪·阿齐基韦空间站（K-Leg）为振兴一流造船厂（PSR）而推出的举措之一，旨在吸引合适的移民并受理其申请。即使在 K-Leg 没有人脉，只要有境外工作经验，也能通过 SL 申请永久居留权。\n\n申请 SL 的人须具备以下至少一项紧缺技能的相关工作经验。\n\n-飞船工程\n-建筑施工\n-土木工程\n-工商管理\n\n符合技能要求且资金充足的人可以付费取得这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaSkilledLaborAccept",
+    "field": "strTitle",
+    "en": "Pay for Skilled Labor OKLG visa",
+    "zh": "支付 OKLG 技术劳工签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaSkilledLaborAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Nnamdi Azikiwe Immigration Bureau assesses your proficiency in the desired skillsets with a battery of tests.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Nnamdi Azikiwe Station/K-Leg!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你接受了初步背景审查。恩纳姆迪·阿齐基韦移民局还通过一系列测试评估了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为恩纳姆迪·阿齐基韦空间站（K-Leg）的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Nnamdi Azikiwe Station/K-Leg.\n\nAs a permanent resident of K-Leg, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在恩纳姆迪·阿齐基韦空间站（K-Leg）取得合法身份的人。\n\n你已是 K-Leg 的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Visas for Encantado, Venus",
+    "zh": "咨询金星恩坎塔多签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Encantado Aerostat, Venus.",
+    "zh": "浏览并购买金星恩坎塔多浮空城的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Visas for Encantado, Venus",
+    "zh": "咨询金星恩坎塔多签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Encantado Aerostat, Venus.",
+    "zh": "浏览并购买金星恩坎塔多浮空城的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENC",
+    "field": "strTitle",
+    "en": "Select Desired Services (Encantado Aerostat, Venus)",
+    "zh": "选择所需服务（金星恩坎塔多浮空城）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENC",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nEncantado's Investor Class Visa Program targets immigrant entrepreneurs with the skills and potential to build businesses in Encantado that are innovative, can create jobs for Encantense, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Encantado, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\n恩坎塔多投资者签证计划面向有意移民的创业者。申请人应有能力在恩坎塔多创办有发展潜力的创新企业，为当地居民创造就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动恩坎塔多的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor VENC visa",
+    "zh": "支付 VENC 投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Encantado Immigration Public Services could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Encantado!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。恩坎塔多移民公共服务局在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为恩坎塔多的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLabor",
+    "field": "strTitle",
+    "en": "Info: Skilled Labor Visa: $750,000",
+    "zh": "技术劳工签证说明（$750,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLabor",
+    "field": "strDesc",
+    "en": "Cost: $750,000\n\nThe Skilled Laborer (SL) program is one of Encantado's Express Entry (3E) systems for processing immigration applications. The SL program allows candidates with foreign work experience and no connections to Encantado to apply for permanent residency.\n\nIn order to qualify for SL, a candidate must have work experience in one of the following in-demand skills:\n\n-Construction\n-Civil Engineering\n-Electrical Engineering\n\nThose meeting the skill requirements with sufficient funds have an option to purchase this status.",
+    "zh": "费用 $750,000\n\n技术劳工计划（SL）是恩坎塔多快速入境计划（3E）处理移民申请的途径之一。即使在恩坎塔多没有人脉，只要有境外工作经验，也能通过 SL 申请永久居留权。\n\n申请 SL 的人须具备以下至少一项紧缺技能的相关工作经验。\n\n-建筑施工\n-土木工程\n-电气工程\n\n符合技能要求且资金充足的人可以付费取得这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLaborAccept",
+    "field": "strTitle",
+    "en": "Pay for Skilled Labor VENC visa",
+    "zh": "支付 VENC 技术劳工签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLaborAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Encantado Immigration Public Services assesses your proficiency in the desired skillsets with a battery of tests.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Encantado!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你接受了初步背景审查。恩坎塔多移民公共服务局还通过一系列测试评估了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为恩坎塔多的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaAuthoritySponsored",
+    "field": "strTitle",
+    "en": "Info: Authority Sponsored Visa: $1,000,000",
+    "zh": "官方担保签证说明（$1,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaAuthoritySponsored",
+    "field": "strDesc",
+    "en": "Cost: $1,000,000\n\nLocal authorities can also lend a hand at sponsoring immigrants via the Joint Local Authorities Program (JLAP), where local authority organizations partner with the Government of Encantado to sponsor immigrants that fit an acceptable citizenry profile.\n\n(Requires a local authority officer to agree to sponsor applicant first.)",
+    "zh": "费用 $1,000,000\n\n当地执法部门也可以通过地方执法部门联合计划（JLAP）为移民担保。在这项计划中，各地执法机构与恩坎塔多政府合作，为符合公民资格标准的移民提供担保。\n\n（须先征得一名当地执法人员的同意，由其为申请人担保。）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaAuthoritySponsoredAccept",
+    "field": "strTitle",
+    "en": "Pay for Authority-Sponsored VENC visa",
+    "zh": "支付 VENC 官方担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaAuthoritySponsoredAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, and the requisite interview of your local authority sponsor, you are deemed an acceptable profile for admittance to JLAP.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Encantado!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你在当地执法部门的担保人按规定接受了面谈。经审核，你符合 JLAP 的录取条件。\n\n恭喜！你现在正式成为恩坎塔多的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaLocalSponsored",
+    "field": "strTitle",
+    "en": "Info: Local Sponsored Visa: $500,000",
+    "zh": "当地居民担保签证说明（$500,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaLocalSponsored",
+    "field": "strDesc",
+    "en": "Cost: $500,000\n\nThe Family Sponsorship Program (FSP) in Encantado is a component of Encantado's immigration system, enabling Entantense citizens and permanent residents to sponsor their spouses, family, or trusted friends for permanent residency in Encantado. The program aims to facilitate family reunification by allowing Entantense citizens or permanent residents to bring their loved ones to live with them in Encantado.\n\n(Requires an Encantado resident to agree to sponsor applicant first.)",
+    "zh": "费用 $500,000\n\n家庭担保计划（FSP）是恩坎塔多移民制度的一部分。恩坎塔多公民和永久居民可以为配偶、家人或信得过的朋友提供担保，帮助他们取得恩坎塔多的永久居留权。这项计划旨在让亲人团聚，让当地公民和永久居民能接亲友来此同住。\n\n（须先征得一名恩坎塔多居民的同意，由其为申请人担保。）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaLocalSponsoredAccept",
+    "field": "strTitle",
+    "en": "Pay for Local-Sponsored VENC visa",
+    "zh": "支付 VENC 当地居民担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaLocalSponsoredAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, a background check, and the requisite interview of your sponsor, you are deemed an acceptable profile for admittance to FSP.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Encantado!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你通过了背景审查，担保人也按规定接受了面谈。经审核，你符合 FSP 的录取条件。\n\n恭喜！你现在正式成为恩坎塔多的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Encantado.\n\nAs a citizen of Encantado, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在恩坎塔多取得合法身份的人。\n\n你已是恩坎塔多公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Encantado.\n\nAs a permanent resident of Encantado, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在恩坎塔多取得合法身份的人。\n\n你已是恩坎塔多的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesLeave",
+    "field": "strTitle",
+    "en": "Leave Embassy Kiosk",
+    "zh": "离开大使馆终端"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesLeave",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你回到了游戏中。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAKioskTut",
+    "field": "strTitle",
+    "en": "Inquire about Visas for Newcal, Venus",
+    "zh": "咨询金星新加州签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAKioskTut",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Newcal Aerostat, Venus.",
+    "zh": "浏览并购买金星新加州浮空城的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAKiosk",
+    "field": "strTitle",
+    "en": "Inquire about Visas for Newcal, Venus",
+    "zh": "咨询金星新加州签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAKiosk",
+    "field": "strTooltip",
+    "en": "Browse and purchase visa application materials for Newcal Aerostat, Venus.",
+    "zh": "浏览并购买金星新加州浮空城的签证申请材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCA",
+    "field": "strTitle",
+    "en": "Select Desired Services (Newcal Aerostat, Venus)",
+    "zh": "选择所需服务（金星新加州浮空城）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCA",
+    "field": "strDesc",
+    "en": "Most sovereignties in the System observe a tiered immigration status, or \"strata.\" Usually ranging from undocumented (illegal) immigrant, up to full citizenship, a person's strata dictates which rights they enjoy with the sovereignty.\n\nRights can include access to certain areas or services, eligibility for private housing or ship docking, enhanced prices on trade authorization, or even legal protections or permissions.\n\nSuch rights are usually conferred by parents through birth (jus sanguinis), and in some cases, by being born in the territory (jus soli).\n\nObtaining legal status after birth usually involves applying for a visa, and may include getting a sponsor and/or paying a significant fee.",
+    "zh": "太阳系大多数主权政体都实行分级的移民身份制度。这种身份等级通常从无证（非法）移民一直到享有完整公民权的公民，决定了一个人在当地能享有哪些权利。\n\n这些权利可能包括进入特定区域、使用特定服务、取得私人住房或飞船对接资格、凭交易许可享受优惠价格，甚至获得法律保护或特许。\n\n通常，子女一出生便从父母那里继承这些权利（血统原则）。有些地方也会把相应权利授予在其境内出生的人（出生地原则）。\n\n出生后若想取得合法身份，通常得申请签证，还可能需要找人担保、缴纳一大笔费用，或是两者都要。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaInvestor",
+    "field": "strTitle",
+    "en": "Info: Investor Visa: $5,000,000",
+    "zh": "投资者签证说明（$5,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaInvestor",
+    "field": "strDesc",
+    "en": "Cost: $5,000,000\n\nNewcal's Investor Class Visa Program targets immigrant entrepreneurs with the skills and potential to build businesses in Newcal that are innovative, can create jobs for Encantense, and can compete on a System-wide scale.\n\nDo you have an innovative business idea, and the means to grow your business? If you can prove your ability to contribute to the advancement of Newcal, you may be able to immigrate with this visa class.",
+    "zh": "费用 $5,000,000\n\n新加州投资者签证计划面向有意移民的创业者。申请人应有能力在新加州创办有发展潜力的创新企业，为当地居民创造就业机会，并在整个太阳系的市场上参与竞争。\n\n你有新颖的创业点子，也有把企业做大的本钱吗？如果能证明你有能力推动新加州的发展，就有机会通过这类签证移民。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaInvestorAccept",
+    "field": "strTitle",
+    "en": "Pay for Investor VNCA visa",
+    "zh": "支付 VNCA 投资者签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaInvestorAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Newcal Immigration Public Services could still discover a problem with your application during its full investigation, but at least the preliminary check passes.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Newcal!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你的资料通过了初步背景审查。新加州移民公共服务局在全面调查时仍有可能发现申请存在问题，不过至少初审这一关你过了。\n\n恭喜！你现在正式成为新加州的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLabor",
+    "field": "strTitle",
+    "en": "Info: Skilled Labor Visa: $750,000",
+    "zh": "技术劳工签证说明（$750,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLabor",
+    "field": "strDesc",
+    "en": "Cost: $750,000\n\nThe Open Arms (OA) program is one of Newcal's Beacon of Progress Initiatives for attracting candidates with foreign work experience and no connections. Newcal offers a chance to thrive through streamlined access to permanent residency.\n\nIn order to qualify for OA, a candidate must have work experience in one of the following in-demand skills:\n\n-Construction\n-Civil Engineering\n-Electrical Engineering\n\nThose meeting the skill requirements with sufficient funds have an option to purchase this status.",
+    "zh": "费用 $750,000\n\n“敞开怀抱”计划（OA）是新加州“进步灯塔”倡议的一部分，旨在吸引拥有境外工作经验却没有当地人脉的申请人。新加州简化了永久居留手续，为他们提供施展才华的机会。\n\n申请 OA 的人须具备以下至少一项紧缺技能的相关工作经验。\n\n-建筑施工\n-土木工程\n-电气工程\n\n符合技能要求且资金充足的人可以付费取得这一身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLaborAccept",
+    "field": "strTitle",
+    "en": "Pay for Skilled Labor VNCA visa",
+    "zh": "支付 VNCA 技术劳工签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLaborAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your information is vetted through a cursory background check. Newcal Immigration Public Services assesses your proficiency in the desired skillsets with a battery of tests.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Newcal!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你接受了初步背景审查。新加州移民公共服务局还通过一系列测试评估了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为新加州的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaAuthoritySponsored",
+    "field": "strTitle",
+    "en": "Info: Authority Sponsored Visa: $1,000,000",
+    "zh": "官方担保签证说明（$1,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaAuthoritySponsored",
+    "field": "strDesc",
+    "en": "Cost: $1,000,000\n\nLocal authorities can also lend a hand at sponsoring immigrants via the Joint Local Authorities Program (JLAP), where local authority organizations partner with the Government of Newcal to sponsor immigrants that fit an acceptable citizenry profile.\n\n(Requires a local authority officer to agree to sponsor applicant first.)",
+    "zh": "费用 $1,000,000\n\n当地执法部门也可以通过地方执法部门联合计划（JLAP）为移民担保。在这项计划中，各地执法机构与新加州政府合作，为符合公民资格标准的移民提供担保。\n\n（须先征得一名当地执法人员的同意，由其为申请人担保。）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaAuthoritySponsoredAccept",
+    "field": "strTitle",
+    "en": "Pay for Authority-Sponsored VNCA visa",
+    "zh": "支付 VNCA 官方担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaAuthoritySponsoredAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, and the requisite interview of your local authority sponsor, you are deemed an acceptable profile for admittance to JLAP.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Newcal!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你在当地执法部门的担保人按规定接受了面谈。经审核，你符合 JLAP 的录取条件。\n\n恭喜！你现在正式成为新加州的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaLocalSponsored",
+    "field": "strTitle",
+    "en": "Info: Local Sponsored Visa: $500,000",
+    "zh": "当地居民担保签证说明（$500,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaLocalSponsored",
+    "field": "strDesc",
+    "en": "Cost: $500,000\n\nThe Family Sponsorship Program (FSP) in Newcal is a component of Newcal's immigration system, enabling Newcal's citizens and permanent residents to sponsor their spouses, family, or trusted friends for permanent residency in Newcal. The program aims to facilitate family reunification by allowing Newcal's citizens or permanent residents to bring their loved ones to live with them in Newcal.\n\n(Requires a Newcal resident to agree to sponsor applicant first.)",
+    "zh": "费用 $500,000\n\n家庭担保计划（FSP）是新加州移民制度的一部分。新加州公民和永久居民可以为配偶、家人或信得过的朋友提供担保，帮助他们取得新加州的永久居留权。这项计划旨在让亲人团聚，让当地公民和永久居民能接亲友来此同住。\n\n（须先征得一名新加州居民的同意，由其为申请人担保。）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaLocalSponsoredAccept",
+    "field": "strTitle",
+    "en": "Pay for Local-Sponsored VNCA visa",
+    "zh": "支付 VNCA 当地居民担保签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaLocalSponsoredAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, a background check, and the requisite interview of your sponsor, you are deemed an acceptable profile for admittance to FSP.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Newcal!\n\nGo enjoy the trade discounts and private housing opportunities.",
+    "zh": "缴纳申请费后，你通过了背景审查，担保人也按规定接受了面谈。经审核，你符合 FSP 的录取条件。\n\n恭喜！你现在正式成为新加州的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaCitAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaCitAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Newcal.\n\nAs a citizen of Newcal, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在新加州取得合法身份的人。\n\n你已是新加州公民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaPRAlready",
+    "field": "strTitle",
+    "en": "Info: Visas",
+    "zh": "签证说明"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaPRAlready",
+    "field": "strDesc",
+    "en": "Visa application services are only relevant to those who do not already have legal status at Newcal.\n\nAs a permanent resident of Newcal, you do not need this service.",
+    "zh": "签证申请服务仅面向尚未在新加州取得合法身份的人。\n\n你已是新加州的永久居民，无需办理这项业务。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGFixer",
+    "field": "strTitle",
+    "en": "Ask about forged offworld visas",
+    "zh": "打听伪造的外星签证"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGFixer",
+    "field": "strDesc",
+    "en": "[us] inquires about illicit visa opportunities granting Permanent Resident status at offworld locations.",
+    "zh": "[us]在打听有没有门路能弄到假签证，取得其他星球的永久居留权。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGFixer",
+    "field": "strTooltip",
+    "en": "Discuss illicitly procured visa opportunities granting Permanent Resident status to off-world locations.",
+    "zh": "聊聊通过非法渠道取得签证、获得其他星球永久居留权的门路。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGFixerReply",
+    "field": "strTitle",
+    "en": "Explains offworld visa options",
+    "zh": "介绍外星签证的选择"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGFixerReply",
+    "field": "strDesc",
+    "en": "[us] asks on which offworld location [them] is looking to legally exist.",
+    "zh": "[us]问[them]想在哪个星球弄个合法身份。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOKLGFixer",
+    "field": "strTitle",
+    "en": "Seek visa: K-Leg, 1036-Ganymed",
+    "zh": "求购签证（1036 号小行星伽倪墨得，K-Leg）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOKLGFixer",
+    "field": "strDesc",
+    "en": "[us] asks [them] about illicitly procured visa opportunities for Permanent Resident status at Nnamdi Azikiwe Station/K-Leg, 1036-Ganymed.",
+    "zh": "[us]向[them]打听有没有门路能弄到 1036 号小行星伽倪墨得上恩纳姆迪·阿齐基韦空间站（K-Leg）的非法永久居留签证。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOKLGFixer",
+    "field": "strTooltip",
+    "en": "Ask about illicitly procured visa opportunities for Permanent Resident status at Nnamdi Azikiwe Station/K-Leg, 1036-Ganymed.",
+    "zh": "打听通过非法渠道弄到 1036 号小行星伽倪墨得上恩纳姆迪·阿齐基韦空间站（K-Leg）永久居留签证的门路。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOverwhelmed",
+    "field": "strTitle",
+    "en": "Not Possible",
+    "zh": "没门儿"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesOKLGOverwhelmed",
+    "field": "strDesc",
+    "en": "[us] tells [them] in no uncertain terms that Ayotimiwa has any attempt at gaining legal status on K-Leg locked down tighter than Harbourmaster Adeyemi's private booze collection. This is not the rock for climbers, but you can always try K-Leg embassies on other worlds to buy your way in back here.",
+    "zh": "[us]斩钉截铁地告诉[them]，阿尤提米瓦把 K-Leg 取得合法身份的门路管得比港务长阿德耶米的私人酒窖还严。在这块石头上，想攀高枝可没戏。不过，倒是可以去其他星球上的 K-Leg 大使馆试试，花钱买张回来的门票。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCOKLGFixer",
+    "field": "strTitle",
+    "en": "Seek visa: Encantado, Venus",
+    "zh": "求购签证（金星，恩坎塔多）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCOKLGFixer",
+    "field": "strTooltip",
+    "en": "Browse illicitly procured visa materials for Permanent Resident status at Encantado Aerostat, Venus.",
+    "zh": "浏览通过非法渠道弄来的金星恩坎塔多浮空城永久居留签证材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLaborIllicit",
+    "field": "strTitle",
+    "en": "Info: \"Skilled Labor\" Visa: $1,000,000",
+    "zh": "“技术劳工”签证说明（$1,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLaborIllicit",
+    "field": "strDesc",
+    "en": "Cost: $1,000,000\n\nRumor has it that some local entities are willing, and able, to forge Encantado's Express Entry (3E) work visas for persons with certain skills that can aid them in their criminal operations.\n\nEncantado's main enterprises are racing, gambling, and larceny, so desired skills include:\n\n—Gambling\n—Street Etiquette\n—Piloting\n—Stealth\n—Intrusion\n\nThe visa will state some legitimate work skill for the Skilled Labor (SL) program, and should hold up to moderate scrutiny at any immigration checkpoint.\n\nRequirements: When you have at least one of these skills and enough cash on hand, you can pursue this option.",
+    "zh": "费用 $1,000,000\n\n听说当地有些组织既有本事也有意愿伪造恩坎塔多快速入境计划（3E）的工作签证，前提是你有能帮他们干违法勾当的本领。\n\n恩坎塔多的三大行当是竞速、赌博和偷窃，所以他们看重以下技能。\n\n—赌博\n—街头礼仪\n—驾驶\n—潜行\n—入侵\n\n签证上会写一项符合技术劳工计划（SL）要求的正经工作技能。只要移民检查站查得不太严，这份签证应该都能蒙混过关。\n\n只要掌握上述至少一项技能，手头又有足够的现金，就可以走这条路。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLaborIllicitAccept",
+    "field": "strTitle",
+    "en": "Pay for \"Skilled Labor\" VENC visa",
+    "zh": "支付 VENC “技术劳工”签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVENCVisaSkilledLaborIllicitAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your request is transmitted to interested sponsors. A local operative assesses your proficiency in the desired skillsets.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Encantado!\n\nGo enjoy the trade discounts and private housing (with free docking) opportunities.\n\n(Hopefully the forgery holds up!)",
+    "zh": "缴纳申请费后，你的请求被转交给有意担保的人。当地的一名办事员考察了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为恩坎塔多的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧（还附送免费泊位）。\n\n（但愿这份假签证经得起查！）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAOKLGFixer",
+    "field": "strTitle",
+    "en": "Seek visa: Newcal, Venus",
+    "zh": "求购签证（金星，新加州）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAOKLGFixer",
+    "field": "strTooltip",
+    "en": "Browse illicitly procured visa materials for Permanent Resident status at Newcal Aerostat, Venus.",
+    "zh": "浏览通过非法渠道弄来的金星新加州浮空城永久居留签证材料。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLaborIllicit",
+    "field": "strTitle",
+    "en": "Info: \"Skilled Labor\" Visa: $1,000,000",
+    "zh": "“技术劳工”签证说明（$1,000,000）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLaborIllicit",
+    "field": "strDesc",
+    "en": "Cost: $1,000,000\n\nRumor has it that some local entities are willing, and able, to forge Newcal's Open Arms (OA) work visas for persons with certain skills that can aid them in their criminal operations.\n\nNewCal is dirty with loafing influencers, so desired skills include:\n\n—Oligarch Etiquette\n—Persuasion\n—Acting\n—Cooking\n—Dancing\n—Hacking\n\nThe visa will state some legitimate work skill for the Open Arms (OA) program, and should hold up to moderate scrutiny at any immigration checkpoint.\n\nRequirements: When you have at least one of these skills and enough cash on hand, you can pursue this option.",
+    "zh": "费用 $1,000,000\n\n听说当地有些组织既有本事也有意愿伪造新加州“敞开怀抱”计划（OA）的工作签证，前提是你有能帮他们干违法勾当的本领。\n\n新加州到处都是游手好闲的网红，所以他们看重以下技能。\n\n—寡头礼仪\n—说服\n—表演\n—烹饪\n—舞蹈\n—黑客技术\n\n签证上会写一项符合“敞开怀抱”计划（OA）要求的正经工作技能。只要移民检查站查得不太严，这份签证应该都能蒙混过关。\n\n只要掌握上述至少一项技能，手头又有足够的现金，就可以走这条路。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLaborIllicitAccept",
+    "field": "strTitle",
+    "en": "Pay for \"Skilled Labor\" VNCA visa",
+    "zh": "支付 VNCA “技术劳工”签证费"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesVNCAVisaSkilledLaborIllicitAccept",
+    "field": "strDesc",
+    "en": "After submitting your application fee, your request is transmitted to interested sponsors. A local operative assesses your proficiency in the desired skillsets.\n\nCongratulations! You are now the proud holder of Permanent Resident status on Newcal!\n\nGo enjoy the trade discounts and private housing (with free docking) opportunities.\n\n(Hopefully the forgery holds up!)",
+    "zh": "缴纳申请费后，你的请求被转交给有意担保的人。当地的一名办事员考察了你对所需技能的掌握程度。\n\n恭喜！你现在正式成为新加州的永久居民！\n\n去享受交易折扣，看看有哪些私人住宅可供选择吧（还附送免费泊位）。\n\n（但愿这份假签证经得起查！）"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesIllicitLeave",
+    "field": "strTitle",
+    "en": "End Discussing Illicit Visas",
+    "zh": "结束有关非法签证的话题"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCEmbassyServicesIllicitLeave",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你回到了游戏中。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupStart",
+    "field": "strTitle",
+    "en": "Ferry Pick Up",
+    "zh": "渡船接客"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupStart",
+    "field": "strDesc",
+    "en": "The Pacific Airlines Space Service shuttle is arriving.\n\nNOTE: Using this shuttle will advance game time, anywhere from minutes to days into the future, depending on the destination and ETA. It is advised that users pay any outstanding ledger entries, check their gig expirations, and secure their ships to port before proceeding.\n\nYour installed Polaris NAV TIME/ZOOM module can be used to preview future positions of unmoored/undocked vessels at ferry arrival time.\n\nEstimated travel time: ",
+    "zh": "太平洋航空太空客运的接驳船即将抵达。\n\n请注意，搭乘这艘接驳船会让游戏时间快进。根据目的地和预计抵达时间的不同，短则几分钟，长则数天。建议先结清账本上的欠款，检查零工的截止时间，再把自己的飞船停稳并系牢在港口。\n\n你可以用已安装的北极星导航台“时间／缩放”（TIME/ZOOM）模块，预览渡船抵达时未系泊或未对接飞船的位置。\n\n预计用时 "
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupAllow",
+    "field": "strTitle",
+    "en": "Board the Shuttle",
+    "zh": "登上接驳船"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupAllow",
+    "field": "strDesc",
+    "en": "You step board the shuttle, and scan the room for any available seats to strap into.\n\nIt's a smallish vessel, and mostly a mix of folks not looking like they're about to step into the void to spin some wrenches. Indies tend to have their own ship, while day laborers use whatever barge their foreman provides that shift.\n\nSo what's left here are those crossing the cold void to see a distant friendly face, or attend an on-site. Or maybe they're on the first leg of a longer voyage. The kind of folk who brought some leftovers to eat en route, or a book on their PDA.\n\nYou strap-in to avoid delaying them any longer, and the rapid hissing of RCS signals your departure.",
+    "zh": "你登上接驳船，环顾舱内，想找个空座系好安全带。\n\n船不大，乘客形形色色，大多看着都不像是要钻进真空里拧扳手的人。单干的通常有自己的飞船，打零工的则是工头这班派什么驳船，就坐什么驳船。\n\n剩下的这些人，有的穿过冰冷的虚空去见远方的亲友，有的去现场办事，也有的才刚踏上一段漫长旅途的第一程。他们会带点剩饭路上吃，或是在 PDA 里存本书解闷。\n\n你不想再耽误大家的时间，赶紧系好安全带。姿控推进器传来一阵急促的嘶嘶声，你们出发了。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupAllowTeleport",
+    "field": "strTitle",
+    "en": "Arrive at Destination",
+    "zh": "抵达目的地"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupAllowTeleport",
+    "field": "strDesc",
+    "en": "The shuttle arrives at your destination.",
+    "zh": "接驳船抵达了你的目的地。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupCancel",
+    "field": "strTitle",
+    "en": "Cancel Shuttle",
+    "zh": "取消接驳船"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupCancel",
+    "field": "strDesc",
+    "en": "You turn away the PASS vessel, and remain where you are.\n\nPacific Airlines Space Service policy requires passengers to pay the full voyage fare if PASS vessel service is cancelled at point of boarding.\n\nCustomers may cancel before vessel arrival for a nominal cancellation fee.",
+    "zh": "你让 PASS 的船返航，自己留在了原地。\n\n根据太平洋航空太空客运的规定，乘客在登船时取消 PASS 服务，仍须支付全程票价。\n\n乘客若在船只到达前取消，只需缴纳少量取消费。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupDeny",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFerryPickupDeny",
+    "field": "strDesc",
+    "en": "Pacific Airlines Space Service policy prohibits passengers who are recently involved in combat from boarding PASS vessels.\n\nCustomers are advised to call again for ferry service when all conflicts have been resolved.",
+    "zh": "根据太平洋航空太空客运的规定，近期参与过战斗的乘客不得搭乘 PASS 的船只。\n\n建议乘客等所有冲突平息后再呼叫渡船。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinish",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinish",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你回到了游戏中。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinishTitleLeave",
+    "field": "strTitle",
+    "en": "Leave",
+    "zh": "离开"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinishTitleLeave",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你回到了游戏中。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinishTitleCancel",
+    "field": "strTitle",
+    "en": "Cancel",
+    "zh": "取消"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinishTitleCancel",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你回到了游戏中。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinishTitleQuit",
+    "field": "strTitle",
+    "en": "Quit",
+    "zh": "退出"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFinishTitleQuit",
+    "field": "strDesc",
+    "en": "You resume playing.",
+    "zh": "你回到了游戏中。"
+  }
+]

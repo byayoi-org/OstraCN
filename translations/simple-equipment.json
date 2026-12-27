@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "CareerBartender",
+    "name": "Bartender",
+    "desc": "[us] [is] currently working as a bartender.",
+    "zhName": "酒保",
+    "zhDesc": "[us]目前是酒保。"
+  },
+  {
+    "id": "CareerBartenderPast",
+    "name": "Bartender",
+    "desc": "[us] [has] worked as a bartender.",
+    "zhName": "酒保",
+    "zhDesc": "[us]曾当过酒保。"
+  },
+  {
+    "id": "CareerCriminal",
+    "name": "Criminal",
+    "desc": "[us] [is] currently working as a criminal.",
+    "zhName": "罪犯",
+    "zhDesc": "[us]目前以犯罪为生。"
+  },
+  {
+    "id": "CareerCriminalPast",
+    "name": "Criminal",
+    "desc": "[us] [has] worked as a criminal.",
+    "zhName": "罪犯",
+    "zhDesc": "[us]曾以犯罪为生。"
+  },
+  {
+    "id": "CareerInfluencer",
+    "name": "Influencer",
+    "desc": "[us] [is] currently working as a influencer.",
+    "zhName": "网红",
+    "zhDesc": "[us]目前是网红。"
+  },
+  {
+    "id": "CareerInfluencerPast",
+    "name": "Influencer",
+    "desc": "[us] [has] worked as a influencer.",
+    "zhName": "网红",
+    "zhDesc": "[us]曾当过网红。"
+  },
+  {
+    "id": "CareerLEOfficer",
+    "name": "LEOfficer",
+    "desc": "[us] [is] currently working as law enforcement officer.",
+    "zhName": "执法人员",
+    "zhDesc": "[us]目前是执法人员。"
+  },
+  {
+    "id": "CareerLEOfficerPast",
+    "name": "LEOfficer",
+    "desc": "[us] [has] worked as law enforcement officer.",
+    "zhName": "执法人员",
+    "zhDesc": "[us]曾当过执法人员。"
+  },
+  {
+    "id": "CareerManager",
+    "name": "Manager",
+    "desc": "[us] [is] currently working as a manager.",
+    "zhName": "经理",
+    "zhDesc": "[us]目前是经理。"
+  },
+  {
+    "id": "CareerManagerPast",
+    "name": "Manager",
+    "desc": "[us] [has] worked as a manager.",
+    "zhName": "经理",
+    "zhDesc": "[us]曾当过经理。"
+  },
+  {
+    "id": "CareerPirate",
+    "name": "Pirate",
+    "desc": "[us] [is] currently working as a pirate.",
+    "zhName": "海盗",
+    "zhDesc": "[us]目前是海盗。"
+  },
+  {
+    "id": "CareerPiratePast",
+    "name": "Pirate",
+    "desc": "[us] [has] worked as a pirate.",
+    "zhName": "海盗",
+    "zhDesc": "[us]曾当过海盗。"
+  },
+  {
+    "id": "CareerPrisoner",
+    "name": "Prisoner",
+    "desc": "[us] [is] currently in prison.",
+    "zhName": "囚犯",
+    "zhDesc": "[us]目前正在服刑。"
+  },
+  {
+    "id": "CareerPrisonerPast",
+    "name": "Prisoner",
+    "desc": "[us] [has] been in prison.",
+    "zhName": "囚犯",
+    "zhDesc": "[us]曾经坐过牢。"
+  },
+  {
+    "id": "CareerShipbreaker",
+    "name": "Shipbreaker",
+    "desc": "[us] [is] currently working as a shipbreaker.",
+    "zhName": "拆船人",
+    "zhDesc": "[us]目前是拆船人。"
+  },
+  {
+    "id": "CareerShipbreakerPast",
+    "name": "Shipbreaker",
+    "desc": "[us] [has] worked as a shipbreaker.",
+    "zhName": "拆船人",
+    "zhDesc": "[us]曾当过拆船人。"
+  },
+  {
+    "id": "CareerScientist",
+    "name": "Scientist",
+    "desc": "[us] [is] currently working as a scientist.",
+    "zhName": "科学家",
+    "zhDesc": "[us]目前是科学家。"
+  },
+  {
+    "id": "CareerScientistPast",
+    "name": "Scientist",
+    "desc": "[us] [has] worked as a scientist.",
+    "zhName": "科学家",
+    "zhDesc": "[us]曾当过科学家。"
+  },
+  {
+    "id": "CareerTechnician",
+    "name": "Technician",
+    "desc": "[us] [is] currently working as a technician.",
+    "zhName": "技术员",
+    "zhDesc": "[us]目前是技术员。"
+  },
+  {
+    "id": "CareerTechnicianPast",
+    "name": "Technician",
+    "desc": "[us] [has] worked as a technician.",
+    "zhName": "技术员",
+    "zhDesc": "[us]曾当过技术员。"
+  },
+  {
+    "id": "ContextJealousLover",
+    "name": "Jealous Lover",
+    "desc": "Jealousy about ex-lover.",
+    "zhName": "嫉妒的恋人",
+    "zhDesc": "因旧情人而吃醋。"
+  },
+  {
+    "id": "DiscountBlockade",
+    "name": "Blockade Discount",
+    "desc": "The percentage of normal prices [us] [has] due to a blockade.",
+    "zhName": "封锁期折扣",
+    "zhDesc": "受封锁影响，[us]的交易价格占正常价格的百分比。"
+  },
+  {
+    "id": "DiscountBuy",
+    "name": "Buy Discount",
+    "desc": "The percentage of full price [us] [buys] at.",
+    "zhName": "买入折扣",
+    "zhDesc": "[us]买入时实际支付的价格占原价的百分比。"
+  },
+  {
+    "id": "DiscountSell",
+    "name": "Sell Discount",
+    "desc": "The percentage of full price [us] [sells] at.",
+    "zhName": "卖出折扣",
+    "zhDesc": "[us]卖出时实际收到的价格占原价的百分比。"
+  },
+  {
+    "id": "DisallowPaperDoll",
+    "name": "Disallow Paperdoll",
+    "desc": "The object will not show up in paperdolls",
+    "zhName": "人形装备栏隐藏",
+    "zhDesc": "此物品不会显示在人形装备栏中。"
+  },
+  {
+    "id": "HideDerelicts",
+    "name": "Hide Derelicts",
+    "desc": "The kiosk will not show derelicts",
+    "zhName": "隐藏废船",
+    "zhDesc": "此终端不会显示废船。"
+  },
+  {
+    "id": "IsAbsorbent",
+    "name": "Absorbent",
+    "desc": "[us] [is] absorbent.",
+    "zhName": "可吸水",
+    "zhDesc": "[us]能吸收液体。"
+  },
+  {
+    "id": "IsActive",
+    "name": "Active",
+    "desc": "[us] [is] currently active.",
+    "zhName": "已激活",
+    "zhDesc": "[us]当前处于激活状态。"
+  },
+  {
+    "id": "IsAeroParts",
+    "name": "Aerostat Part",
+    "desc": "[us] [is] a part for an aerostat.",
+    "zhName": "浮空城零件",
+    "zhDesc": "[us]是浮空城所用的零件。"
+  },
+  {
+    "id": "IsAICargo",
+    "name": "AI Cargo",
+    "desc": "[us] [is] an AI cargo item.",
+    "zhName": "AI 货物",
+    "zhDesc": "[us]是一件 AI 货物。"
+  },
+  {
+    "id": "IsAirPump",
+    "name": "Air Pump",
+    "desc": "[us] [is] an air pump.",
+    "zhName": "气泵",
+    "zhDesc": "[us]是气泵。"
+  },
+  {
+    "id": "IsAirVent",
+    "name": "Air Vent",
+    "desc": "[us] [is] an air vent.",
+    "zhName": "通风口",
+    "zhDesc": "[us]是通风口。"
+  },
+  {
+    "id": "IsAirtight",
+    "name": "Airtight",
+    "desc": "[us] [is] airtight.",
+    "zhName": "气密",
+    "zhDesc": "[us]具有气密性。"
+  },
+  {
+    "id": "IsAlarmContaminants",
+    "name": "Alarm Contaminants",
+    "desc": "[us] [is] a contaminants alarm.",
+    "zhName": "污染物报警器",
+    "zhDesc": "[us]是污染物报警器。"
+  },
+  {
+    "id": "IsAlarmCO2",
+    "name": "Alarm CO2",
+    "desc": "[us] [is] an N2 alarm.",
+    "zhName": "CO2 报警器",
+    "zhDesc": "[us]是 CO2 报警器。"
+  },
+  {
+    "id": "IsAlarmN2",
+    "name": "Alarm N2",
+    "desc": "[us] [is] an N2 alarm.",
+    "zhName": "N2 报警器",
+    "zhDesc": "[us]是 N2 报警器。"
+  },
+  {
+    "id": "IsAlarmO2",
+    "name": "Alarm O2",
+    "desc": "[us] [is] an O2 alarm.",
+    "zhName": "O2 报警器",
+    "zhDesc": "[us]是 O2 报警器。"
+  },
+  {
+    "id": "IsAlarmSmoke",
+    "name": "Alarm Smoke",
+    "desc": "[us] [is] a smoke alarm.",
+    "zhName": "烟雾报警器",
+    "zhDesc": "[us]是烟雾报警器。"
+  },
+  {
+    "id": "IsAlarmTemp",
+    "name": "Alarm Temp",
+    "desc": "[us] [is] a temperature alarm.",
+    "zhName": "温度报警器",
+    "zhDesc": "[us]是温度报警器。"
+  },
+  {
+    "id": "IsAluminum",
+    "name": "Aluminum",
+    "desc": "[us] [is] aluminum.",
+    "zhName": "铝",
+    "zhDesc": "[us]是铝。"
+  },
+  {
+    "id": "IsAmmo",
+    "name": "Ammo",
+    "desc": "[us] [is] ammunition.",
+    "zhName": "弹药",
+    "zhDesc": "[us]是弹药。"
+  },
+  {
+    "id": "IsAmmo12Gauge",
+    "name": "12-gauge Ammo",
+    "desc": "[us] [is] 12-gauge shotgun ammunition.",
+    "zhName": "12 号霰弹",
+    "zhDesc": "[us]是 12 号霰弹。"
+  },
+  {
+    "id": "IsAmmo12Gauge00",
+    "name": "HG 12-gauge Ammo",
+    "desc": "[us] [is] 12-gauge 00 buckshot shotgun ammunition.",
+    "zhName": "12 号鹿弹",
+    "zhDesc": "[us]是 12 号 00 鹿弹。"
+  },
+  {
+    "id": "IsAmmo12GaugeHG",
+    "name": "HG 12-gauge Ammo",
+    "desc": "[us] [is] 12-gauge HG shotgun ammunition.",
+    "zhName": "12 号 HG 霰弹",
+    "zhDesc": "[us]是 12 号 HG 霰弹。"
+  },
+  {
+    "id": "IsAmmo20mm",
+    "name": "20mm Ammo",
+    "desc": "[us] [is] 20mm ammunition.",
+    "zhName": "20 毫米弹药",
+    "zhDesc": "[us]是 20 毫米弹药。"
+  },
+  {
+    "id": "IsAmmo38",
+    "name": ".38 Ammo",
+    "desc": "[us] [is] .38 ammunition.",
+    "zhName": ".38 弹药",
+    "zhDesc": "[us]是 .38 弹药。"
+  },
+  {
+    "id": "IsAmmo45",
+    "name": ".45 ACP Ammo",
+    "desc": "[us] [is] .45 ACP ammunition.",
+    "zhName": ".45 ACP 弹药",
+    "zhDesc": "[us]是 .45 ACP 弹药。"
+  },
+  {
+    "id": "IsAmmo556",
+    "name": "5.56 Ammo",
+    "desc": "[us] [is] 5.56mm ammunition.",
+    "zhName": "5.56 弹药",
+    "zhDesc": "[us]是 5.56 毫米弹药。"
+  },
+  {
+    "id": "IsAmmo55602",
+    "name": "Special 5.56 Ammo",
+    "desc": "[us] [is] special 5.56mm ammunition.",
+    "zhName": "特种 5.56 弹药",
+    "zhDesc": "[us]是特种 5.56 毫米弹药。"
+  },
+  {
+    "id": "IsAmmo556FMJ",
+    "name": "5.56 FMJ Ammo",
+    "desc": "[us] [is] 5.56mm FMJ ammunition.",
+    "zhName": "5.56 FMJ 弹药",
+    "zhDesc": "[us]是 5.56 毫米 FMJ 弹药。"
+  },
+  {
+    "id": "IsAmmo556HG",
+    "name": "HG 5.56 Ammo",
+    "desc": "[us] [is] HG 5.56mm ammunition.",
+    "zhName": "5.56 HG 弹药",
+    "zhDesc": "[us]是 5.56 毫米 HG 弹药。"
+  },
+  {
+    "id": "IsAmmo58",
+    "name": "5.8 Ammo",
+    "desc": "[us] [is] 5.8mm ammunition.",
+    "zhName": "5.8 弹药",
+    "zhDesc": "[us]是 5.8 毫米弹药。"
+  },
+  {
+    "id": "IsAmmo9mm",
+    "name": "9mm Ammo",
+    "desc": "[us] [is] 9mm ammunition.",
+    "zhName": "9 毫米弹药",
+    "zhDesc": "[us]是 9 毫米弹药。"
+  },
+  {
+    "id": "IsAmmo9mmFMJ",
+    "name": "9mm FMJ Ammo",
+    "desc": "[us] [is] 9mm Full Metal Jacket ammunition.",
+    "zhName": "9 毫米 FMJ 弹药",
+    "zhDesc": "[us]是 9 毫米全金属被甲弹。"
+  },
+  {
+    "id": "IsAmmo9mmHG",
+    "name": "9mm Hollowgel Ammo",
+    "desc": "[us] [is] 9mm HollowGel ammunition.",
+    "zhName": "9 毫米空心凝胶弹",
+    "zhDesc": "[us]是 9 毫米空心凝胶弹。"
+  },
+  {
+    "id": "IsAmmoBolt",
+    "name": "Bolt Ammo",
+    "desc": "[us] [is] bolt ammunition for a crossbow.",
+    "zhName": "弩矢",
+    "zhDesc": "[us]是弩用箭矢。"
+  },
+  {
+    "id": "IsAmmoCasings",
+    "name": "Ammo Casings",
+    "desc": "[us] [is] an ammunition casing.",
+    "zhName": "弹壳",
+    "zhDesc": "[us]是弹壳。"
+  },
+  {
+    "id": "IsAmmoPowerCell",
+    "name": "Firearm Power Cell",
+    "desc": "[us] [is] a power cell for energy firearms.",
+    "zhName": "枪用电池",
+    "zhDesc": "[us]是能量枪械用的电池。"
+  },
+  {
+    "id": "IsAmmoShip",
+    "name": "Ship Ammo",
+    "desc": "[us] [is] a projectile for ship weapons.",
+    "zhName": "舰载弹药",
+    "zhDesc": "[us]是舰载武器发射的弹体。"
+  },
+  {
+    "id": "IsAmmoDespawnTime",
+    "name": "Despawn Time",
+    "desc": "[us] [is] the despawn timestamp",
+    "zhName": "消失时间",
+    "zhDesc": "[us]是物品消失的时间戳。"
+  },
+  {
+    "id": "IsAmmo150mm",
+    "name": "150mm Projectile",
+    "desc": "[us] [is] a 150mm projectile suitable for electromagnetically-propelled ship weapons.",
+    "zhName": "150 毫米弹体",
+    "zhDesc": "[us]是适用于舰载电磁武器的 150 毫米弹体。"
+  },
+  {
+    "id": "IsAmmoMissile",
+    "name": "Missile",
+    "desc": "[us] [is] a missile for ship weapons.",
+    "zhName": "导弹",
+    "zhDesc": "[us]是舰载武器使用的导弹。"
+  },
+  {
+    "id": "IsAmmoMissile01",
+    "name": "'Rancor' Missile",
+    "desc": "[us] [is] a Smartlink 'Rancor' missile.",
+    "zhName": "“怨怒”导弹",
+    "zhDesc": "[us]是智联“怨怒”导弹。"
+  },
+  {
+    "id": "IsAmmoMissile02",
+    "name": "'Little Dragon 小龙' Missile",
+    "desc": "[us] [is] a Brave New World 'Little Dragon 小龙' missile.",
+    "zhName": "“小龙”导弹",
+    "zhDesc": "[us]是刚劲新世界“小龙”导弹。"
+  },
+  {
+    "id": "IsAmmoMissile03",
+    "name": "'Belter Bomb' Missile",
+    "desc": "[us] [is] a Soyuzneft 'Belter Bomb' missile.",
+    "zhName": "“小行星带炸弹”导弹",
+    "zhDesc": "[us]是联盟石油“小行星带炸弹”导弹。"
+  },
+  {
+    "id": "IsAmmoDecoyMissile",
+    "name": "Decoy Missile",
+    "desc": "[us] [is] a decoy missile.",
+    "zhName": "诱饵弹",
+    "zhDesc": "[us]是诱饵弹。"
+  },
+  {
+    "id": "IsAmmoDecoyMissile01",
+    "name": "Decoy Missile",
+    "desc": "[us] [is] a decoy missile.",
+    "zhName": "诱饵弹",
+    "zhDesc": "[us]是诱饵弹。"
+  },
+  {
+    "id": "IsAmmoDecoyMissile02",
+    "name": "Decoy Missile",
+    "desc": "[us] [is] a decoy missile.",
+    "zhName": "诱饵弹",
+    "zhDesc": "[us]是诱饵弹。"
+  },
+  {
+    "id": "IsAmmoDecoyMissile03",
+    "name": "Decoy Missile",
+    "desc": "[us] [is] a decoy missile.",
+    "zhName": "诱饵弹",
+    "zhDesc": "[us]是诱饵弹。"
+  },
+  {
+    "id": "IsAngry",
+    "name": "Angry",
+    "desc": "[us] [is] displeased and hostile.",
+    "zhName": "愤怒",
+    "zhDesc": "[us]心怀不满，充满敌意。"
+  },
+  {
+    "id": "IsAntibiotic",
+    "name": "Antibiotic",
+    "desc": "[us] [is] an antibiotic agent.",
+    "zhName": "抗生素",
+    "zhDesc": "[us]是一种抗生素。"
+  },
+  {
+    "id": "IsAntiGravMed",
+    "name": "Gravusine Injectable Stim",
+    "desc": "[us] [is] a short-term, high-G-force tolerance boost.",
+    "zhName": "Gravusine 兴奋剂注射液",
+    "zhDesc": "[us]可在短时间内提高对高过载的耐受力。"
+  },
+  {
+    "id": "IsAntiNausea",
+    "name": "Anti-Nausea",
+    "desc": "[us] [is] an anti nausea agent.",
+    "zhName": "止吐药",
+    "zhDesc": "[us]是一种缓解恶心的药物。"
+  },
+  {
+    "id": "IsAntiHypoVMed",
+    "name": "Micro-G Hypovolemia Medication",
+    "desc": "[us] [is] a treatment for micro-g hypovolemia.",
+    "zhName": "微重力低血容量治疗药",
+    "zhDesc": "[us]可治疗微重力引起的低血容量症。"
+  },
+  {
+    "id": "IsAntiRadMed",
+    "name": "Radiation Medication",
+    "desc": "[us] [is] a wide-spectrum anti radiation treatment.",
+    "zhName": "抗辐射药",
+    "zhDesc": "[us]是一种广谱抗辐射药物。"
+  },
+  {
+    "id": "IsAtmoScrubber",
+    "name": "Atmo Scrubber",
+    "desc": "[us] [is] an atmosphere scrubbing device.",
+    "zhName": "空气净化器",
+    "zhDesc": "[us]是一种空气净化设备。"
+  },
+  {
+    "id": "IsAtmoScrubber02",
+    "name": "Contaminant Scrubber",
+    "desc": "[us] [is] an atmosphere contaminant scrubbing device.",
+    "zhName": "污染物净化器",
+    "zhDesc": "[us]是一种清除空气中污染物的设备。"
+  },
+  {
+    "id": "IsAutomated",
+    "name": "Automatic",
+    "desc": "[us] [is] able to make automated actions.",
+    "zhName": "自动操作",
+    "zhDesc": "[us]可自动执行操作。"
+  },
+  {
+    "id": "IsAyotimiwa",
+    "name": "Ayotimiwa",
+    "desc": "[us] [is] an Ayotimiwa brand item.",
+    "zhName": "阿尤提米瓦",
+    "zhDesc": "[us]是阿尤提米瓦牌产品。"
+  },
+  {
+    "id": "IsAwkward",
+    "name": "Awkward",
+    "desc": "[us] [is] awkward or fiddly to use.",
+    "zhName": "难用",
+    "zhDesc": "[us]用起来笨拙费事。"
+  },
+  {
+    "id": "IsBackpack",
+    "name": "Backpack",
+    "desc": "[us] [is] a backpack.",
+    "zhName": "背包",
+    "zhDesc": "[us]是背包。"
+  },
+  {
+    "id": "IsBatteryDisp01",
+    "name": "BB Battery",
+    "desc": "[us] [is] a BB-sized battery.",
+    "zhName": "BB 电池",
+    "zhDesc": "[us]是 BB 规格的电池。"
+  },
+  {
+    "id": "IsBatteryDrill01",
+    "name": "Gott Battery",
+    "desc": "[us] [is] a battery for Gott tools.",
+    "zhName": "戈特电池",
+    "zhDesc": "[us]是戈特工具用电池。"
+  },
+  {
+    "id": "IsBatteryEVA",
+    "name": "EVA Battery",
+    "desc": "[us] [is] an EVA battery.",
+    "zhName": "宇航服电池",
+    "zhDesc": "[us]是宇航服电池。"
+  },
+  {
+    "id": "IsBattery04",
+    "name": "Laser Battery",
+    "desc": "[us] [is] a battery for a Laser.",
+    "zhName": "激光器电池",
+    "zhDesc": "[us]是激光器用电池。"
+  },
+  {
+    "id": "IsBatteryPortable01",
+    "name": "Portable Ship Battery",
+    "desc": "[us] [is] a portable ship battery.",
+    "zhName": "便携式船用电池",
+    "zhDesc": "[us]是便携式船用电池。"
+  },
+  {
+    "id": "IsPowerPortable",
+    "name": "Portable Power",
+    "desc": "[us] can supply power without being installed.",
+    "zhName": "便携电源",
+    "zhDesc": "[us]无需安装即可供电。"
+  },
+  {
+    "id": "IsBatteryWelder01",
+    "name": "Halvorson Battery",
+    "desc": "[us] [is] a battery for Halvorson tools.",
+    "zhName": "霍尔沃森电池",
+    "zhDesc": "[us]是霍尔沃森工具用电池。"
+  },
+  {
+    "id": "IsBed01",
+    "name": "Bunk",
+    "desc": "[us] [is] an alcove bunk for private sleeping.",
+    "zhName": "铺位",
+    "zhDesc": "[us]是供个人睡眠的壁龛式铺位。"
+  },
+  {
+    "id": "IsBed02",
+    "name": "Roll-up Bed",
+    "desc": "[us] [is] a foldable micro-g bed.",
+    "zhName": "卷式床",
+    "zhDesc": "[us]是可折叠的微重力床。"
+  },
+  {
+    "id": "IsBedMedical",
+    "name": "Medical Bed",
+    "desc": "[us] [is] a bed designed for medical treatment and convalescence.",
+    "zhName": "医疗床",
+    "zhDesc": "[us]是供治疗和康复用的床。"
+  },
+  {
+    "id": "IsBingham",
+    "name": "Bingham",
+    "desc": "[us] [is] a Bingham brand item.",
+    "zhName": "宾厄姆",
+    "zhDesc": "[us]是宾厄姆牌产品。"
+  },
+  {
+    "id": "IsBiohazard",
+    "name": "Biohazard",
+    "desc": "[us] [is] biologically hazardous.",
+    "zhName": "生物危害",
+    "zhDesc": "[us]具有生物危害性。"
+  },
+  {
+    "id": "IsBismertnaya",
+    "name": "Bismertnaya",
+    "desc": "[us] [is] Bismertnaya brand.",
+    "zhName": "不朽",
+    "zhDesc": "[us]是“不朽”牌产品。"
+  },
+  {
+    "id": "IsBlack",
+    "name": "Black",
+    "desc": "[us] [is] black.",
+    "zhName": "黑色",
+    "zhDesc": "[us]呈黑色。"
+  },
+  {
+    "id": "IsBlackBull",
+    "name": "Black Bull",
+    "desc": "[us] [is] a Black Bull brand product.",
+    "zhName": "黑牛",
+    "zhDesc": "[us]是黑牛牌产品。"
+  },
+  {
+    "id": "IsBlackWing",
+    "name": "Black Wing",
+    "desc": "[us] [is] a Black Wing branded item.",
+    "zhName": "黑翼",
+    "zhDesc": "[us]是黑翼牌产品。"
+  },
+  {
+    "id": "IsBlade",
+    "name": "Blade",
+    "desc": "[us] [is] a sharpened blade.",
+    "zhName": "刀刃",
+    "zhDesc": "[us]是开了锋的刀刃。"
+  },
+  {
+    "id": "IsBlood",
+    "name": "Blood",
+    "desc": "[us] [is] blood.",
+    "zhName": "血液",
+    "zhDesc": "[us]是血液。"
+  },
+  {
+    "id": "IsBlue",
+    "name": "Blue",
+    "desc": "[us] [is] blue.",
+    "zhName": "蓝色",
+    "zhDesc": "[us]呈蓝色。"
+  },
+  {
+    "id": "IsBNW",
+    "name": "Brave New World",
+    "desc": "[us] [is] a Brave New World brand item.",
+    "zhName": "刚劲新世界",
+    "zhDesc": "[us]是刚劲新世界牌产品。"
+  },
+  {
+    "id": "IsBodyPart",
+    "name": "Body Part",
+    "desc": "[us] [is] part of a creature's body, such as an arm or leg.",
+    "zhName": "身体部位",
+    "zhDesc": "[us]是生物身体的一部分，例如手臂或腿。"
+  },
+  {
+    "id": "IsBOFan",
+    "name": "Breakout League Fan",
+    "desc": "[us] [is] a fan of the Breakout league.",
+    "zhName": "突围联赛球迷",
+    "zhDesc": "[us]是突围联赛的球迷。"
+  },
+  {
+    "id": "IsBoneDensityMed",
+    "name": "Bone Density and Atrophy Medication",
+    "desc": "[us] [is] a prescription-strength bone and muscle fortifying agent.",
+    "zhName": "骨密度与肌肉萎缩治疗药",
+    "zhDesc": "[us]是一种增强骨骼和肌肉的处方药。"
+  },
+  {
+    "id": "IsBow",
+    "name": "Bow",
+    "desc": "[us] [is] a bow weapon.",
+    "zhName": "弓",
+    "zhDesc": "[us]是一种弓类武器。"
+  },
+  {
+    "id": "IsBrush",
+    "name": "Brush",
+    "desc": "[us] [has] fine filaments suitable for brushing.",
+    "zhName": "刷子",
+    "zhDesc": "[us]带有适合刷洗的细毛。"
+  },
+  {
+    "id": "IsBrittle",
+    "name": "Brittle",
+    "desc": "[us] [is] brittle.",
+    "zhName": "易碎",
+    "zhDesc": "[us]质地脆，容易碎裂。"
+  },
+  {
+    "id": "IsBrown",
+    "name": "Brown",
+    "desc": "[us] [is] brown.",
+    "zhName": "棕色",
+    "zhDesc": "[us]呈棕色。"
+  },
+  {
+    "id": "IsBurnable",
+    "name": "Burnable",
+    "desc": "[us] can be burned.",
+    "zhName": "可燃",
+    "zhDesc": "[us]可以燃烧。"
+  },
+  {
+    "id": "IsCargoPod",
+    "name": "Cargo Pod",
+    "desc": "[us] [is] cargo pod gear.",
+    "zhName": "货舱",
+    "zhDesc": "[us]是货舱设备。"
+  },
+  {
+    "id": "IsCargo",
+    "name": "Cargo",
+    "desc": "[us] [is] a bulk cargo item.",
+    "zhName": "货物",
+    "zhDesc": "[us]是大宗货物。"
+  },
+  {
+    "id": "IsCargoBasic",
+    "name": "Standard Cargo Space",
+    "desc": "[us] [is] designed to haul cargo with standard amenities.",
+    "zhName": "标准货舱空间",
+    "zhDesc": "[us]配有标准货运设施，用于运送货物。"
+  },
+  {
+    "id": "IsCargoClimateControlled",
+    "name": "Climate-Controlled",
+    "desc": "[us] [is] designed to maintain desired temperature, pressure, or humidity.",
+    "zhName": "环境控制",
+    "zhDesc": "[us]可将温度、气压或湿度维持在所需水平。"
+  },
+  {
+    "id": "IsCargoRad",
+    "name": "Radiation-Shielded",
+    "desc": "[us] [is] designed to protect against radiation.",
+    "zhName": "辐射防护",
+    "zhDesc": "[us]具有防辐射功能。"
+  },
+  {
+    "id": "IsCargoSpec",
+    "name": "Specialty Cargo Handling",
+    "desc": "[us] [is] designed for provide special handling including both radiation shielding and climate control.",
+    "zhName": "特种货运",
+    "zhDesc": "[us]专为运输特殊货物而设计，兼具辐射防护和环境控制功能。"
+  },
+  {
+    "id": "IsCargoWeb",
+    "name": "Cargo Web",
+    "desc": "[us] [is] cargo web.",
+    "zhName": "货网",
+    "zhDesc": "[us]是货网。"
+  },
+  {
+    "id": "IsCategoryConsumerGoods",
+    "name": "Category: Consumer Goods",
+    "desc": "[us] [is] a consumer goods item.",
+    "zhName": "类别：消费品",
+    "zhDesc": "[us]是消费品。"
+  },
+  {
+    "id": "IsCategoryControlSystems",
+    "name": "Category: Control Systems",
+    "desc": "[us] [is] a control system item.",
+    "zhName": "类别：控制系统",
+    "zhDesc": "[us]是控制系统部件。"
+  },
+  {
+    "id": "IsCategoryD2O",
+    "name": "Category: D2O",
+    "desc": "[us] [is] a D2O fuel.",
+    "zhName": "类别：D2O",
+    "zhDesc": "[us]是 D2O 燃料。"
+  },
+  {
+    "id": "IsCategoryElectronics",
+    "name": "Category: Electronics",
+    "desc": "[us] [is] an electronics item.",
+    "zhName": "类别：电子产品",
+    "zhDesc": "[us]是电子产品。"
+  },
+  {
+    "id": "IsCategoryFood",
+    "name": "Category: Food",
+    "desc": "[us] [is] a consumable food.",
+    "zhName": "类别：食品",
+    "zhDesc": "[us]是可供食用的食品。"
+  },
+  {
+    "id": "IsCategoryFurniture",
+    "name": "Category: Furniture",
+    "desc": "[us] [is] a furniture item.",
+    "zhName": "类别：家具",
+    "zhDesc": "[us]是家具。"
+  },
+  {
+    "id": "IsCategoryFusionParts",
+    "name": "Category: Fusion Parts",
+    "desc": "[us] [is] a fusion item.",
+    "zhName": "类别：聚变部件",
+    "zhDesc": "[us]是聚变设备部件。"
+  },
+  {
+    "id": "IsCategoryHe3",
+    "name": "Category: He-3",
+    "desc": "[us] [is] a Helium-3 fuel.",
+    "zhName": "类别：氦-3",
+    "zhDesc": "[us]是氦-3 燃料。"
+  },
+  {
+    "id": "IsCategoryHull",
+    "name": "Category: Hull",
+    "desc": "[us] [is] a hull item.",
+    "zhName": "类别：船体",
+    "zhDesc": "[us]是船体部件。"
+  },
+  {
+    "id": "IsCategoryHVAC",
+    "name": "Category: HVAC",
+    "desc": "[us] [is] equipment for HVAC systems.",
+    "zhName": "类别：暖通空调",
+    "zhDesc": "[us]是供暖、通风和空调系统所用的设备。"
+  },
+  {
+    "id": "IsCategoryIndustrialProducts",
+    "name": "Category: Industrial Products",
+    "desc": "[us] [is] an industrial product or machinery item.",
+    "zhName": "类别：工业产品",
+    "zhDesc": "[us]是工业产品或机械设备。"
+  },
+  {
+    "id": "IsCategoryIntoxicants",
+    "name": "Category: Intoxicants",
+    "desc": "[us] [is] a consumable intoxicant.",
+    "zhName": "类别：致醉品",
+    "zhDesc": "[us]是可供摄入的致醉品。"
+  },
+  {
+    "id": "IsCategoryLifeSupport",
+    "name": "Category: Life Support",
+    "desc": "[us] [is] an item used in Life Support systems.",
+    "zhName": "类别：生命保障",
+    "zhDesc": "[us]是供生命保障系统使用的物品。"
+  },
+  {
+    "id": "IsCategoryLuxuryGoods",
+    "name": "Category: Luxury Goods",
+    "desc": "[us] [is] a luxury good.",
+    "zhName": "类别：奢侈品",
+    "zhDesc": "[us]是奢侈品。"
+  },
+  {
+    "id": "IsCategoryMedia",
+    "name": "Category: Media",
+    "desc": "[us] [is] a media, culture, or entertainment item.",
+    "zhName": "类别：文化传媒",
+    "zhDesc": "[us]是媒体、文化或娱乐用品。"
+  },
+  {
+    "id": "IsCategoryMedical",
+    "name": "Category: Medical",
+    "desc": "[us] [is] a medical item.",
+    "zhName": "类别：医疗",
+    "zhDesc": "[us]是医疗用品。"
+  },
+  {
+    "id": "IsCategoryMetals",
+    "name": "Category: Metals",
+    "desc": "[us] [is] a metal.",
+    "zhName": "类别：金属",
+    "zhDesc": "[us]是一种金属。"
+  },
+  {
+    "id": "IsCategoryMisc",
+    "name": "Category: Miscellaneous",
+    "desc": "[us] [is] a miscellaneous item.",
+    "zhName": "类别：杂物",
+    "zhDesc": "[us]是一件杂物。"
+  },
+  {
+    "id": "IsCategoryStorage",
+    "name": "Category: Storage",
+    "desc": "[us] [is] a storage item.",
+    "zhName": "类别：储物",
+    "zhDesc": "[us]是储物用品。"
+  },
+  {
+    "id": "IsCategoryOre",
+    "name": "Category: Ore",
+    "desc": "[us] [is] an ore.",
+    "zhName": "类别：矿石",
+    "zhDesc": "[us]是一种矿石。"
+  },
+  {
+    "id": "IsCategoryPlastics",
+    "name": "Category: Plastics",
+    "desc": "[us] [is] a plastic item.",
+    "zhName": "类别：塑料",
+    "zhDesc": "[us]是塑料制品。"
+  },
+  {
+    "id": "IsCategorySensors",
+    "name": "Category: Sensors",
+    "desc": "[us] [is] a sensor item.",
+    "zhName": "类别：传感器",
+    "zhDesc": "[us]是传感器类物品。"
+  },
+  {
+    "id": "IsCategoryScience",
+    "name": "Category: Science",
+    "desc": "[us] [is] science data, specimens, or equipment.",
+    "zhName": "类别：科研",
+    "zhDesc": "[us]是科研数据、样本或设备。"
+  },
+  {
+    "id": "IsCategorySpaceSuits",
+    "name": "Category: Space Suits",
+    "desc": "[us] [is] a space suit item.",
+    "zhName": "类别：宇航服",
+    "zhDesc": "[us]是宇航服类物品。"
+  },
+  {
+    "id": "IsCategorySpareParts",
+    "name": "Category: Spare Parts",
+    "desc": "[us] [is] a spare part.",
+    "zhName": "类别：备件",
+    "zhDesc": "[us]是备件。"
+  },
+  {
+    "id": "IsCategoryTextiles",
+    "name": "Category: Textiles",
+    "desc": "[us] [is] a textile or clothing item.",
+    "zhName": "类别：纺织品",
+    "zhDesc": "[us]是纺织品或服装。"
+  },
+  {
+    "id": "IsCategoryTools",
+    "name": "Category: Tools",
+    "desc": "[us] [is] a tool.",
+    "zhName": "类别：工具",
+    "zhDesc": "[us]是一件工具。"
+  },
+  {
+    "id": "IsCategoryTrash",
+    "name": "Category: Trash",
+    "desc": "[us] [is] trash.",
+    "zhName": "类别：垃圾",
+    "zhDesc": "[us]是垃圾。"
+  },
+  {
+    "id": "IsCategoryVolatiles",
+    "name": "Category: Volatiles",
+    "desc": "[us] [is] made of volatiles.",
+    "zhName": "类别：挥发物",
+    "zhDesc": "[us]由挥发物构成。"
+  },
+  {
+    "id": "IsCategoryWater",
+    "name": "Category: Water",
+    "desc": "[us] [is] consumable water.",
+    "zhName": "类别：水",
+    "zhDesc": "[us]是饮用水。"
+  },
+  {
+    "id": "IsCategoryWeapons",
+    "name": "Category: Weapons",
+    "desc": "[us] [is] a weapon.",
+    "zhName": "类别：武器",
+    "zhDesc": "[us]是一件武器。"
+  },
+  {
+    "id": "IsCaffeine",
+    "name": "Caffeine",
+    "desc": "[us] [is] caffeinated.",
+    "zhName": "咖啡因",
+    "zhDesc": "[us]含有咖啡因。"
+  },
+  {
+    "id": "IsCarbonFiber",
+    "name": "Carbon Fiber",
+    "desc": "[us] [is] carbon fiber.",
+    "zhName": "碳纤维",
+    "zhDesc": "[us]是碳纤维。"
+  },
+  {
+    "id": "IsCareerKiosk",
+    "name": "Career Kiosk",
+    "desc": "[us] [is] a career kiosk.",
+    "zhName": "职业终端",
+    "zhDesc": "[us]是职业终端。"
+  },
+  {
+    "id": "IsCarried",
+    "name": "Carried",
+    "desc": "[us] [is] being carried.",
+    "zhName": "随身携带",
+    "zhDesc": "[us]正被人携带。"
+  },
+  {
+    "id": "IsCathcartNorth",
+    "name": "Cathcart North",
+    "desc": "[us] [is] a Cathcart North brand product.",
+    "zhName": "卡斯卡特北方",
+    "zhDesc": "[us]是卡斯卡特北方牌产品。"
+  },
+  {
+    "id": "IsCAYL",
+    "name": "Caylon",
+    "desc": "[us] [is] a Caylon brand item.",
+    "zhName": "凯隆",
+    "zhDesc": "[us]是凯隆牌产品。"
+  },
+  {
+    "id": "IsCCTV",
+    "name": "CCTV",
+    "desc": "[us] [is] a TV with closed captioning effect.",
+    "zhName": "字幕电视",
+    "zhDesc": "[us]是带隐藏式字幕的电视机。"
+  },
+  {
+    "id": "IsCCTVDrama",
+    "name": "CCTV Drama",
+    "desc": "[us] [is] a TV with closed captioning effect playing a dramatic program.",
+    "zhName": "字幕电视（剧集）",
+    "zhDesc": "[us]正播放带隐藏式字幕的电视剧。"
+  },
+  {
+    "id": "IsCDA",
+    "name": "Céu Dourado Ateliê",
+    "desc": "[us] [is] a Céu Dourado Ateliê brand item.",
+    "zhName": "金穹工坊",
+    "zhDesc": "[us]是金穹工坊牌产品。"
+  },
+  {
+    "id": "IsCeiling",
+    "name": "Ceiling",
+    "desc": "[us] [is] a ceiling object.",
+    "zhName": "天花板",
+    "zhDesc": "[us]是天花板部件。"
+  },
+  {
+    "id": "IsCeramic",
+    "name": "Ceramic",
+    "desc": "[us] [is] a ceramic item made of silicates.",
+    "zhName": "陶瓷",
+    "zhDesc": "[us]是硅酸盐烧制的陶瓷制品。"
+  },
+  {
+    "id": "IsChair",
+    "name": "Seat",
+    "desc": "[us] [is] a seat which can be sat on.",
+    "zhName": "座椅",
+    "zhDesc": "[us]是可供就座的椅子。"
+  },
+  {
+    "id": "IsChambered45",
+    "name": "Chambered for .45 ACP ammo",
+    "desc": "[us] [is] chambered for .45 ACP ammo.",
+    "zhName": "适用 .45 ACP 弹药",
+    "zhDesc": "[us]的弹膛适用 .45 ACP 弹药。"
+  },
+  {
+    "id": "IsChambered38",
+    "name": "Chambered for .38 Special ammo",
+    "desc": "[us] [is] chambered for .38 Special ammo.",
+    "zhName": "适用 .38 Special 弹药",
+    "zhDesc": "[us]的弹膛适用 .38 Special 弹药。"
+  },
+  {
+    "id": "IsChambered556",
+    "name": "Chambered for 5.56mm ammo",
+    "desc": "[us] [is] chambered for 5.56mm ammo.",
+    "zhName": "适用 5.56 毫米弹药",
+    "zhDesc": "[us]的弹膛适用 5.56 毫米弹药。"
+  },
+  {
+    "id": "IsChambered556HG",
+    "name": "Chambered for 5.56mm HG ammo",
+    "desc": "[us] [is] chambered for 5.56mm HG ammo.",
+    "zhName": "适用 5.56 毫米 HG 弹药",
+    "zhDesc": "[us]的弹膛适用 5.56 毫米 HG 弹药。"
+  },
+  {
+    "id": "IsChambered58",
+    "name": "Chambered for 5.8mm ammo",
+    "desc": "[us] [is] chambered for 5.8mm ammo.",
+    "zhName": "适用 5.8 毫米弹药",
+    "zhDesc": "[us]的弹膛适用 5.8 毫米弹药。"
+  },
+  {
+    "id": "IsChambered9mm",
+    "name": "Chambered for 9mm ammo",
+    "desc": "[us] [is] chambered for 9mm ammo.",
+    "zhName": "适用 9 毫米弹药",
+    "zhDesc": "[us]的弹膛适用 9 毫米弹药。"
+  },
+  {
+    "id": "IsChambered12Gauge",
+    "name": "Chambered for 12-gauge ammo",
+    "desc": "[us] [is] chambered for 12-gauge ammo.",
+    "zhName": "适用 12 号霰弹",
+    "zhDesc": "[us]的弹膛适用 12 号霰弹。"
+  },
+  {
+    "id": "IsChambered12GaugeHG",
+    "name": "Chambered for 12-gauge HG ammo",
+    "desc": "[us] [is] chambered for 12-gauge HG ammo.",
+    "zhName": "适用 12 号 HG 霰弹",
+    "zhDesc": "[us]的弹膛适用 12 号 HG 霰弹。"
+  },
+  {
+    "id": "IsChamberedRiP",
+    "name": "Chambered for RiP ammo",
+    "desc": "[us] [is] chambered for RiP ammo.",
+    "zhName": "适用 RiP 弹药",
+    "zhDesc": "[us]的弹膛适用 RiP 弹药。"
+  },
+  {
+    "id": "IsChargerDrill01",
+    "name": "Gott Battery Charger",
+    "desc": "[us] [is] a Gott Power Drill battery charger.",
+    "zhName": "戈特电池充电器",
+    "zhDesc": "[us]是戈特电钻的电池充电器。"
+  },
+  {
+    "id": "IsChargerEVA",
+    "name": "EVA Battery Charger",
+    "desc": "[us] [is] a Bingham-12 EVA battery charger.",
+    "zhName": "宇航服电池充电器",
+    "zhDesc": "[us]是宾厄姆-12 舱外宇航服的电池充电器。"
+  },
+  {
+    "id": "IsCharger04",
+    "name": "Laser Battery Charger",
+    "desc": "[us] [is] a Weber Laser Torch battery charger.",
+    "zhName": "激光器电池充电器",
+    "zhDesc": "[us]是韦伯激光割炬的电池充电器。"
+  },
+  {
+    "id": "IsChargerWelder01",
+    "name": "Halvorson Battery Charger",
+    "desc": "[us] [is] a Halvorson Friction Stir Welder battery charger.",
+    "zhName": "霍尔沃森电池充电器",
+    "zhDesc": "[us]是霍尔沃森搅拌摩擦焊机的电池充电器。"
+  },
+  {
+    "id": "IsCigarette",
+    "name": "Cigarette",
+    "desc": "[us] [is] a cigarette.",
+    "zhName": "香烟",
+    "zhDesc": "[us]是香烟。"
+  },
+  {
+    "id": "IsClear",
+    "name": "Clear",
+    "desc": "[us] [is] colorless and transparent.",
+    "zhName": "透明",
+    "zhDesc": "[us]无色透明。"
+  },
+  {
+    "id": "IsClippable",
+    "name": "Clippable",
+    "desc": "[us] [is] usable with a clip or snaplink.",
+    "zhName": "可挂扣",
+    "zhDesc": "[us]可配合夹子或弹簧钩使用。"
+  },
+  {
+    "id": "IsCoffeeMachine",
+    "name": "CoffeeMachine",
+    "desc": "[us] [is] a coffee machine.",
+    "zhName": "咖啡机",
+    "zhDesc": "[us]是咖啡机。"
+  },
+  {
+    "id": "IsCollectiveElectric",
+    "name": "Collective Electric",
+    "desc": "[us] [is] a Collective Electric brand product.",
+    "zhName": "联合电气",
+    "zhDesc": "[us]是联合电气牌产品。"
+  },
+  {
+    "id": "IsComfortable",
+    "name": "Comfortable",
+    "desc": "[us] [is] ergonomic, cosy, or easy on the body.",
+    "zhName": "舒适",
+    "zhDesc": "[us]符合人体工学，舒适贴身或用起来不费力。"
+  },
+  {
+    "id": "IsCommsKiosk",
+    "name": "CommsKiosk",
+    "desc": "[us] [is] a comms kiosk.",
+    "zhName": "通信终端",
+    "zhDesc": "[us]是通信终端。"
+  },
+  {
+    "id": "IsEmbassyKiosk",
+    "name": "EmbassyKiosk",
+    "desc": "[us] [is] an embassy kiosk.",
+    "zhName": "大使馆终端",
+    "zhDesc": "[us]是大使馆终端。"
+  },
+  {
+    "id": "IsBCERVisaLocalSponsored",
+    "name": "Sponsored by GalCon Local",
+    "desc": "[us] [is] sponsored by a Galilean Confederacy local.",
+    "zhName": "伽利略邦联居民担保",
+    "zhDesc": "[us]由伽利略邦联当地居民提供担保。"
+  },
+  {
+    "id": "IsBCRSVisaLocalSponsored",
+    "name": "Sponsored by CCRE Local",
+    "desc": "[us] [is] sponsored by a CCRE local.",
+    "zhName": "CCRE 居民担保",
+    "zhDesc": "[us]由 CCRE 当地居民提供担保。"
+  },
+  {
+    "id": "IsOKLGVisaAuthoritySponsored",
+    "name": "Sponsored by an OKLG authority",
+    "desc": "[us] [is] sponsored by an OKLG authority.",
+    "zhName": "OKLG 官方担保",
+    "zhDesc": "[us]由 OKLG 当局提供担保。"
+  },
+  {
+    "id": "IsVENCVisaAuthoritySponsored",
+    "name": "Sponsored by a VENC authority",
+    "desc": "[us] [is] sponsored by a VENC authority.",
+    "zhName": "VENC 官方担保",
+    "zhDesc": "[us]由 VENC 当局提供担保。"
+  },
+  {
+    "id": "IsVNCAVisaAuthoritySponsored",
+    "name": "Sponsored by a VENC authority",
+    "desc": "[us] [is] sponsored by a VNCA authority.",
+    "zhName": "VNCA 官方担保",
+    "zhDesc": "[us]由 VNCA 当局提供担保。"
+  },
+  {
+    "id": "IsVENCVisaLocalSponsored",
+    "name": "Sponsored by VENC Local",
+    "desc": "[us] [is] sponsored by a VENC local.",
+    "zhName": "VENC 居民担保",
+    "zhDesc": "[us]由 VENC 当地居民提供担保。"
+  },
+  {
+    "id": "IsVNCAVisaLocalSponsored",
+    "name": "Sponsored by VNCA Local",
+    "desc": "[us] [is] sponsored by a VNCA local.",
+    "zhName": "VNCA 居民担保",
+    "zhDesc": "[us]由 VNCA 当地居民提供担保。"
+  },
+  {
+    "id": "IsComponent",
+    "name": "Component",
+    "desc": "[us] [is] a component of larger devices.",
+    "zhName": "零部件",
+    "zhDesc": "[us]是较大型设备中的零部件。"
+  },
+  {
+    "id": "IsComputer",
+    "name": "Computer",
+    "desc": "[us] [is] a computer.",
+    "zhName": "计算机",
+    "zhDesc": "[us]是计算机。"
+  },
+  {
+    "id": "IsContainer",
+    "name": "Container",
+    "desc": "[us] [is] a container.",
+    "zhName": "容器",
+    "zhDesc": "[us]是容器。"
+  },
+  {
+    "id": "IsControlPanel",
+    "name": "Control Panel",
+    "desc": "[us] [is] a control panel.",
+    "zhName": "控制面板",
+    "zhDesc": "[us]是控制面板。"
+  },
+  {
+    "id": "IsCooler",
+    "name": "Cooler",
+    "desc": "[us] [is] a cooler.",
+    "zhName": "冷却器",
+    "zhDesc": "[us]是冷却器。"
+  },
+  {
+    "id": "IsCrate",
+    "name": "Crate",
+    "desc": "[us] [is] a cargo crate.",
+    "zhName": "储物箱",
+    "zhDesc": "[us]是货物储存箱。"
+  },
+  {
+    "id": "IsCrooked",
+    "name": "Crooked",
+    "desc": "[us] [is] corrupt or working at odds with their official position.",
+    "zhName": "徇私舞弊",
+    "zhDesc": "[us]贪污腐败，或做着有悖职守的事。"
+  },
+  {
+    "id": "IsCross",
+    "name": "Cross",
+    "desc": "[us] [is] cross-patterned.",
+    "zhName": "十字图案",
+    "zhDesc": "[us]带有十字形图案。"
+  },
+  {
+    "id": "IsCursedMariner",
+    "name": "Mariner's Curse",
+    "desc": "[us] [is] a cursed Mariner item.",
+    "zhName": "水手的诅咒",
+    "zhDesc": "[us]是“水手”留下的受诅咒物品。"
+  },
+  {
+    "id": "IsCushion",
+    "name": "Cushion",
+    "desc": "[us] [is] cushioning.",
+    "zhName": "缓冲垫",
+    "zhDesc": "[us]具有缓冲作用。"
+  },
+  {
+    "id": "IsCustomizableCeilingLight1x0",
+    "name": "Customizable Overhead Light",
+    "desc": "[us] [is] an overhead light with customizable color.",
+    "zhName": "可调色顶灯",
+    "zhDesc": "[us]是可自定义灯光颜色的顶灯。"
+  },
+  {
+    "id": "IsCustomizableWallLight1x0",
+    "name": "Customizable Wall Light",
+    "desc": "[us] [is] a wall light with customizable color.",
+    "zhName": "可调色壁灯",
+    "zhDesc": "[us]是可自定义灯光颜色的壁灯。"
+  },
+  {
+    "id": "IsDamaged",
+    "name": "Damaged",
+    "desc": "[us] [is] damaged.",
+    "zhName": "损坏",
+    "zhDesc": "[us]已损坏。"
+  },
+  {
+    "id": "IsDataCard",
+    "name": "Data Card",
+    "desc": "[us] [is] a data card.",
+    "zhName": "数据卡",
+    "zhDesc": "[us]是数据卡。"
+  },
+  {
+    "id": "IsDataBIN",
+    "name": "Binary File",
+    "desc": "[us] [is] a binary file.",
+    "zhName": "二进制文件",
+    "zhDesc": "[us]是二进制文件。"
+  },
+  {
+    "id": "IsDataBINNAV",
+    "name": "NAV Data File",
+    "desc": "[us] [is] a NAV Data file for Polaris Standard Navigation Consoles.",
+    "zhName": "导航数据文件",
+    "zhDesc": "[us]是供北极星标准导航控制台使用的导航数据文件。"
+  },
+  {
+    "id": "IsDataIMG",
+    "name": "Image File",
+    "desc": "[us] [is] an image file.",
+    "zhName": "图像文件",
+    "zhDesc": "[us]是图像文件。"
+  },
+  {
+    "id": "IsDataSND",
+    "name": "Audio File",
+    "desc": "[us] [is] an audio file.",
+    "zhName": "音频文件",
+    "zhDesc": "[us]是音频文件。"
+  },
+  {
+    "id": "IsDataTXT",
+    "name": "Text File",
+    "desc": "[us] [is] a text file.",
+    "zhName": "文本文件",
+    "zhDesc": "[us]是文本文件。"
+  },
+  {
+    "id": "IsDataVID",
+    "name": "Video File",
+    "desc": "[us] [is] a video file.",
+    "zhName": "视频文件",
+    "zhDesc": "[us]是视频文件。"
+  },
+  {
+    "id": "IsDataPDACracker",
+    "name": "R3N-B00",
+    "desc": "[us] [is] Renbao PDA cracking software.",
+    "zhName": "R3N-B00",
+    "zhDesc": "[us]是仁宝 PDA 破解软件。"
+  },
+  {
+    "id": "IsDataRobotCracker",
+    "name": "B43-B-G0N3",
+    "desc": "[us] [is] Beydat drone OS cracking software.",
+    "zhName": "B43-B-G0N3",
+    "zhDesc": "[us]是贝达特无人机操作系统破解软件。"
+  },
+  {
+    "id": "IsDecor",
+    "name": "Decor",
+    "desc": "[us] [is] a decorative item.",
+    "zhName": "装饰品",
+    "zhDesc": "[us]是装饰品。"
+  },
+  {
+    "id": "IsDead",
+    "name": "Dead",
+    "desc": "[us] [is] dead.",
+    "zhName": "死亡",
+    "zhDesc": "[us]已死亡。"
+  },
+  {
+    "id": "IsDeltec",
+    "name": "Deltec",
+    "desc": "[us] [is] a Deltec brand product.",
+    "zhName": "德尔泰克",
+    "zhDesc": "[us]是德尔泰克牌产品。"
+  },
+  {
+    "id": "IsDestructable",
+    "name": "Destructable",
+    "desc": "[us] [is] a destructable item.",
+    "zhName": "可破坏",
+    "zhDesc": "[us]是可被破坏的物品。"
+  },
+  {
+    "id": "IsDirty",
+    "name": "Dirty",
+    "desc": "[us] [is] dirty.",
+    "zhName": "肮脏",
+    "zhDesc": "[us]很脏。"
+  },
+  {
+    "id": "IsDisinfectant",
+    "name": "Disinfectant",
+    "desc": "[us] [is] a disinfectant.",
+    "zhName": "消毒剂",
+    "zhDesc": "[us]是消毒剂。"
+  },
+  {
+    "id": "IsDNDGroup",
+    "name": "DND Group",
+    "desc": "[us] [is] a DND Group brand product.",
+    "zhName": "DND 集团",
+    "zhDesc": "[us]是 DND 集团的产品。"
+  },
+  {
+    "id": "IsDockSys",
+    "name": "Dock System",
+    "desc": "[us] [is] a docking system.",
+    "zhName": "对接系统",
+    "zhDesc": "[us]是对接系统。"
+  },
+  {
+    "id": "IsDolly",
+    "name": "Dolly",
+    "desc": "[us] [is] a dolly or hand truck.",
+    "zhName": "手推车",
+    "zhDesc": "[us]是搬运货物用的平台车或手推车。"
+  },
+  {
+    "id": "IsDoor01",
+    "name": "Interior Airlock",
+    "desc": "[us] [is] an interior airlock.",
+    "zhName": "内部气闸舱",
+    "zhDesc": "[us]是内部气闸舱。"
+  },
+  {
+    "id": "IsDoorInt",
+    "name": "Interior Door",
+    "desc": "[us] [is] an interior door.",
+    "zhName": "舱内门",
+    "zhDesc": "[us]是舱内门。"
+  },
+  {
+    "id": "IsDrafted",
+    "name": "Drafted",
+    "desc": "[us] [is] under direct player control.",
+    "zhName": "已征召",
+    "zhDesc": "[us]正由玩家直接控制。"
+  },
+  {
+    "id": "IsDroneDecoy01",
+    "name": "Drone Decoy",
+    "desc": "[us] [is] a drone decoy.",
+    "zhName": "无人机诱饵",
+    "zhDesc": "[us]是无人机诱饵。"
+  },
+  {
+    "id": "IsDroneDecoy01Active",
+    "name": "Attracting Drones",
+    "desc": "[us] [is] an active drone decoy attracting drone attention.",
+    "zhName": "正在吸引无人机",
+    "zhDesc": "[us]是已启动的无人机诱饵，正在吸引无人机的注意。"
+  },
+  {
+    "id": "IsDrug",
+    "name": "Drug",
+    "desc": "[us] [is] a drug.",
+    "zhName": "药物",
+    "zhDesc": "[us]是一种药物。"
+  },
+  {
+    "id": "IsEdged",
+    "name": "Edged",
+    "desc": "[us] [has] a prominent edge or corner.",
+    "zhName": "有棱角",
+    "zhDesc": "[us]有明显的棱边或尖角。"
+  },
+  {
+    "id": "IsEdible",
+    "name": "Edible",
+    "desc": "[us] [is] edible.",
+    "zhName": "可食用",
+    "zhDesc": "[us]可以食用。"
+  },
+  {
+    "id": "IsElectronic",
+    "name": "Electronic",
+    "desc": "[us] [is] electronic in nature.",
+    "zhName": "电子设备",
+    "zhDesc": "[us]是电子类物品。"
+  },
+  {
+    "id": "IsEmergencyO2",
+    "name": "Emergency Oxygen",
+    "desc": "[us] [is] an emergency oxygen provider.",
+    "zhName": "应急供氧",
+    "zhDesc": "[us]是应急供氧设备。"
+  },
+  {
+    "id": "IsEmpty",
+    "name": "Empty",
+    "desc": "[us] [is] empty.",
+    "zhName": "空",
+    "zhDesc": "[us]是空的。"
+  },
+  {
+    "id": "IsEnvManual",
+    "name": "Environmental Certification Guide",
+    "desc": "[us] [is] an Environmental Control Systems Certification Guide.",
+    "zhName": "环境控制认证指南",
+    "zhDesc": "[us]是《环境控制系统认证指南》。"
+  },
+  {
+    "id": "IsStudyMaterialAdmin",
+    "name": "Business Admin Study Media",
+    "desc": "[us] [is] business administration study material.",
+    "zhName": "工商管理学习资料",
+    "zhDesc": "[us]是工商管理学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngConstruction",
+    "name": "Construction Study Media",
+    "desc": "[us] [is] construction study material.",
+    "zhName": "建筑施工学习资料",
+    "zhDesc": "[us]是建筑施工学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngCivil",
+    "name": "Civil Engineering Study Media",
+    "desc": "[us] [is] civil engineering study material.",
+    "zhName": "土木工程学习资料",
+    "zhDesc": "[us]是土木工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngCombat",
+    "name": "Combat Engineering Study Media",
+    "desc": "[us] [is] combat engineering study material.",
+    "zhName": "战地工程学习资料",
+    "zhDesc": "[us]是战地工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngElectronic",
+    "name": "Electronic Engineering Study Media",
+    "desc": "[us] [is] electical engineering study material.",
+    "zhName": "电气工程学习资料",
+    "zhDesc": "[us]是电气工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngExcavation",
+    "name": "Excavation Study Media",
+    "desc": "[us] [is] excavation study material.",
+    "zhName": "太空采矿学习资料",
+    "zhDesc": "[us]是太空采矿学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngMechanical",
+    "name": "Mechanical Engineering Study Media",
+    "desc": "[us] [is] mechanical engineering study material.",
+    "zhName": "机械工程学习资料",
+    "zhDesc": "[us]是机械工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngRobotics",
+    "name": "Robotics Engineering Study Media",
+    "desc": "[us] [is] robotics engineering study material.",
+    "zhName": "机器人工程学习资料",
+    "zhDesc": "[us]是机器人工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngSoftware",
+    "name": "Software Engineering Study Media",
+    "desc": "[us] [is] software engineering study material.",
+    "zhName": "软件工程学习资料",
+    "zhDesc": "[us]是软件工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialEngSpaceship",
+    "name": "Spaceship Engineering Study Media",
+    "desc": "[us] [is] spaceship engineering study material.",
+    "zhName": "飞船工程学习资料",
+    "zhDesc": "[us]是飞船工程学习资料。"
+  },
+  {
+    "id": "IsStudyMaterialHacking",
+    "name": "Hacking Study Media",
+    "desc": "[us] [is] hacking study material.",
+    "zhName": "黑客技术学习资料",
+    "zhDesc": "[us]是黑客技术学习资料。"
+  },
+  {
+    "id": "IsEquipmentTowing",
+    "name": "Towing Equipment",
+    "desc": "[us] [is] industrial towing equipment.",
+    "zhName": "拖曳设备",
+    "zhDesc": "[us]是工业拖曳设备。"
+  },
+  {
+    "id": "IsTowingSecured",
+    "name": "Towed Vessel Secured",
+    "desc": "[us] [is] secured to another vessel.",
+    "zhName": "被拖船已固定",
+    "zhDesc": "[us]已固定在另一艘船上。"
+  },
+  {
+    "id": "IsEVAHelmet",
+    "name": "EVA Helmet",
+    "desc": "[us] [is] an EVA helmet.",
+    "zhName": "舱外头盔",
+    "zhDesc": "[us]是舱外头盔。"
+  },
+  {
+    "id": "IsEVASuit",
+    "name": "EVA Suit",
+    "desc": "[us] [is] an EVA suit.",
+    "zhName": "舱外宇航服",
+    "zhDesc": "[us]是舱外宇航服。"
+  },
+  {
+    "id": "IsExerciseGear",
+    "name": "Exercise Gear",
+    "desc": "[us] [is] gear used for exercising.",
+    "zhName": "健身器材",
+    "zhDesc": "[us]是锻炼身体用的器材。"
+  },
+  {
+    "id": "IsExtinguished",
+    "name": "Extinguished",
+    "desc": "[us] [is] extinguished.",
+    "zhName": "已扑灭",
+    "zhDesc": "[us]已被扑灭。"
+  },
+  {
+    "id": "IsFallingAway",
+    "name": "Falling",
+    "desc": "[us] [is] falling away from the ship.",
+    "zhName": "正在飘离",
+    "zhDesc": "[us]正在飘离飞船。"
+  },
+  {
+    "id": "IsFan3FC",
+    "name": "3FC Fan",
+    "desc": "[us] [is] a fan of the sport Freefall Fighting Champtionship.",
+    "zhName": "3FC 格斗迷",
+    "zhDesc": "[us]是自由落体格斗锦标赛的粉丝。"
+  },
+  {
+    "id": "IsFanBreakoutDragons",
+    "name": "Dragons Fan",
+    "desc": "[us] [is] a fan of the New Xian Dragons Breakout team.",
+    "zhName": "新西安龙队球迷",
+    "zhDesc": "[us]是突围赛新西安龙队的球迷。"
+  },
+  {
+    "id": "IsFanBreakoutGods",
+    "name": "Gods of Olympus Fan",
+    "desc": "[us] [is] a fan of the Gods of Olympus Breakout team.",
+    "zhName": "奥林匹斯众神队球迷",
+    "zhDesc": "[us]是突围赛奥林匹斯众神队的球迷。"
+  },
+  {
+    "id": "IsFanBreakoutRioters",
+    "name": "Rioters Fan",
+    "desc": "[us] [is] a fan of the Ceres Rioters Breakout team.",
+    "zhName": "谷神星暴徒队球迷",
+    "zhDesc": "[us]是突围赛谷神星暴徒队的球迷。"
+  },
+  {
+    "id": "IsFanBreakoutShooters",
+    "name": "Shooters Fan",
+    "desc": "[us] [is] a fan of the Ceres Shooters Breakout team.",
+    "zhName": "谷神星射手队球迷",
+    "zhDesc": "[us]是突围赛谷神星射手队的球迷。"
+  },
+  {
+    "id": "IsFanBreakoutTimberWolves",
+    "name": "Tharsis Timber Wolves Fan",
+    "desc": "[us] [is] a fan of the Tharsis Timber Wolves Breakout team.",
+    "zhName": "塔尔西斯森林狼队球迷",
+    "zhDesc": "[us]是突围赛塔尔西斯森林狼队的球迷。"
+  },
+  {
+    "id": "IsFanBreakoutWarriors",
+    "name": "Warriors Fan",
+    "desc": "[us] [is] a fan of the Ganymede Warriors Breakout team.",
+    "zhName": "木卫三勇士队球迷",
+    "zhDesc": "[us]是突围赛木卫三勇士队的球迷。"
+  },
+  {
+    "id": "IsFanDamaskRose",
+    "name": "Likes Damask Rose",
+    "desc": "[us] prefers smoking Damask Rose cigarettes.",
+    "zhName": "偏爱大马士革玫瑰",
+    "zhDesc": "[us]偏爱抽大马士革玫瑰香烟。"
+  },
+  {
+    "id": "IsFanViceroys",
+    "name": "Likes Viceroys",
+    "desc": "[us] prefers smoking Viceroy cigarettes.",
+    "zhName": "偏爱总督牌",
+    "zhDesc": "[us]偏爱抽总督牌香烟。"
+  },
+  {
+    "id": "IsFemale",
+    "name": "Female",
+    "desc": "[us] [is] female.",
+    "zhName": "女性",
+    "zhDesc": "[us]是女性。"
+  },
+  {
+    "id": "IsFerryKiosk",
+    "name": "Ferry Kiosk",
+    "desc": "[us] [is] a ferry services.",
+    "zhName": "渡船终端",
+    "zhDesc": "[us]提供渡船服务。"
+  },
+  {
+    "id": "IsFilterCO2",
+    "name": "CO2 Filter",
+    "desc": "[us] [is] a CO2 filter.",
+    "zhName": "CO2 过滤器",
+    "zhDesc": "[us]是 CO2 过滤器。"
+  },
+  {
+    "id": "IsFirearm",
+    "name": "Firearm",
+    "desc": "[us] [is] a projectile firearm.",
+    "zhName": "枪械",
+    "zhDesc": "[us]是发射弹丸的枪械。"
+  },
+  {
+    "id": "IsReligionBantu",
+    "name": "Bantu",
+    "desc": "[us] [practices] the Bantu religion.",
+    "zhName": "班图教徒",
+    "zhDesc": "[us]信奉班图教。"
+  },
+  {
+    "id": "IsReligionBuddhist",
+    "name": "Buddhist",
+    "desc": "[us] [practices] the Buddhist religion.",
+    "zhName": "佛教徒",
+    "zhDesc": "[us]信奉佛教。"
+  },
+  {
+    "id": "IsReligionChristian",
+    "name": "Christian",
+    "desc": "[us] [practices] the Christian religion.",
+    "zhName": "基督徒",
+    "zhDesc": "[us]信奉基督教。"
+  },
+  {
+    "id": "IsReligionHindu",
+    "name": "Hindu",
+    "desc": "[us] [practices] the Hindu religion.",
+    "zhName": "印度教徒",
+    "zhDesc": "[us]信奉印度教。"
+  },
+  {
+    "id": "IsReligionMuslim",
+    "name": "Muslim",
+    "desc": "[us] [practices] the Muslim religion.",
+    "zhName": "穆斯林",
+    "zhDesc": "[us]信奉伊斯兰教。"
+  },
+  {
+    "id": "IsRenbao",
+    "name": "Renbao",
+    "desc": "[us] [is] a Renbao brand item.",
+    "zhName": "仁宝",
+    "zhDesc": "[us]是仁宝牌产品。"
+  },
+  {
+    "id": "IsFire",
+    "name": "Fire",
+    "desc": "[us] [is] a fire.",
+    "zhName": "火焰",
+    "zhDesc": "[us]是一团火。"
+  },
+  {
+    "id": "IsFireproof",
+    "name": "Fireproof",
+    "desc": "[us] [is] fireproof.",
+    "zhName": "防火",
+    "zhDesc": "[us]具有防火性能。"
+  },
+  {
+    "id": "IsFixture",
+    "name": "Fixture",
+    "desc": "[us] [is] a ship fixture.",
+    "zhName": "固定装置",
+    "zhDesc": "[us]是船上的固定装置。"
+  },
+  {
+    "id": "IsFixtureExt",
+    "name": "External Fixture",
+    "desc": "[us] [is] an external ship fixture.",
+    "zhName": "船外固定装置",
+    "zhDesc": "[us]是船体外部的固定装置。"
+  },
+  {
+    "id": "IsFlammable",
+    "name": "Flammable",
+    "desc": "[us] [is] easily ignitable.",
+    "zhName": "易燃",
+    "zhDesc": "[us]很容易被点燃。"
+  },
+  {
+    "id": "IsFlexible",
+    "name": "Flexible",
+    "desc": "[us] [is] flexible or springy.",
+    "zhName": "柔韧",
+    "zhDesc": "[us]柔韧或富有弹性。"
+  },
+  {
+    "id": "IsFloor",
+    "name": "Floor",
+    "desc": "[us] [is] a floor tile.",
+    "zhName": "地板",
+    "zhDesc": "[us]是一块地板。"
+  },
+  {
+    "id": "IsFloorGrate",
+    "name": "Floor",
+    "desc": "[us] [is] a floor item.",
+    "zhName": "地板",
+    "zhDesc": "[us]是地板类物品。"
+  },
+  {
+    "id": "IsFloorLabel",
+    "name": "Floor Label",
+    "desc": "[us] [is] a floor label.",
+    "zhName": "地板标识",
+    "zhDesc": "[us]是地板标识。"
+  },
+  {
+    "id": "IsFloorLabelDormInstall",
+    "name": "FloorLabelDormInstall",
+    "desc": "[us] [is] a dorm install floor label.",
+    "zhName": "宿舍安装地板标识",
+    "zhDesc": "[us]是宿舍安装用的地板标识。"
+  },
+  {
+    "id": "IsFloorSealed",
+    "name": "Floor Sealed",
+    "desc": "[us] [is] a sealed floor tile preventing air escape.",
+    "zhName": "密封地板",
+    "zhDesc": "[us]是能够阻止空气外泄的密封地板。"
+  },
+  {
+    "id": "IsFloorWindow",
+    "name": "Window Floor",
+    "desc": "[us] [is] a window floor.",
+    "zhName": "舷窗地板",
+    "zhDesc": "[us]是带舷窗的地板。"
+  },
+  {
+    "id": "IsFood",
+    "name": "Food",
+    "desc": "[us] [is] nourishing.",
+    "zhName": "食物",
+    "zhDesc": "[us]可提供营养。"
+  },
+  {
+    "id": "IsFoodCart",
+    "name": "Food Trader",
+    "desc": "[us] [is] an automated food vendor.",
+    "zhName": "食品售货机",
+    "zhDesc": "[us]是自动食品售货机。"
+  },
+  {
+    "id": "IsFoodPrepared",
+    "name": "Prepared Food",
+    "desc": "[us] [is] warm, tasty, and beats Trenchers any day.",
+    "zhName": "热食",
+    "zhDesc": "[us]热乎又美味，绝对比 Trenchers 口粮强。"
+  },
+  {
+    "id": "IsFridge01",
+    "name": "Fridge",
+    "desc": "[us] [refrigerates] food and drink for longer storage.",
+    "zhName": "冰箱",
+    "zhDesc": "[us]可冷藏食品和饮料，延长保质期。"
+  },
+  {
+    "id": "IsFurnishingsKiosk",
+    "name": "Furnishings Kiosk",
+    "desc": "[us] [is] a furnishings kiosk.",
+    "zhName": "家具终端",
+    "zhDesc": "[us]是家具终端。"
+  },
+  {
+    "id": "IsFusionManual",
+    "name": "Fusion Reactor Guide",
+    "desc": "[us] [is] a Fusion Reactor Certification Guide.",
+    "zhName": "聚变反应堆指南",
+    "zhDesc": "[us]是《聚变反应堆认证指南》。"
+  },
+  {
+    "id": "IsFusionCorePump",
+    "name": "Core Pump",
+    "desc": "[us] [is] a fusion-grade core pump for vacuum chambers.",
+    "zhName": "堆芯抽气泵",
+    "zhDesc": "[us]是用于真空腔的聚变级堆芯抽气泵。"
+  }
+]

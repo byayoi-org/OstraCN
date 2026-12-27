@@ -1,0 +1,100 @@
+[
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockERTH",
+    "field": "strTitle",
+    "en": "Somewhere outside Detroit, Michigan",
+    "zh": "密歇根州，底特律郊外某处"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockERTH",
+    "field": "strDesc",
+    "en": "You shouldn't be here. The old world died in 2059, as the Kessler Syndrome lit the sky.\n\nWhile the ablation cascade wreaked havok on humanity off-world, those remaining on the surface have suffered worse. The population here is ambitious, clamoring, and uneasy. Pragmatic scavengers proclaiming a New Earth Ostracon holds answers about what is lost, and what is to come.",
+    "zh": "你不该来这儿。2059 年，凯斯勒效应点燃了整片天空，旧世界就此死去。\n\n轨道碎片接连相撞，给地外的人类带来了一场浩劫，留在地表的人却更惨。这里的人野心勃勃，吵嚷不休，惶惶不安。讲究实际的拾荒者们四处宣称，一块“新地球陶片”里藏着答案，能告诉人们究竟失去了什么，往后又会迎来什么。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockHQCH",
+    "field": "strTitle",
+    "en": "Qincheng Station, Mercury",
+    "zh": "水星，秦城空间站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockHQCH",
+    "field": "strDesc",
+    "en": "Welcome to Qincheng Station. If you have business with Mercury and Prokofiev Penal Colony, conduct it at Qincheng. If not, be on your way.\n\nQincheng's existence relies on thriving via stability and maintaining an unruffled status quo, even in the face of scarcity, aging infrastructure, and ever more one-way immigrants bound for the surface. The population here is ambitious, clamoring, and uneasy.\n\nPerhaps in time, visitors will be welcome to participate in more than simply port and trade activities.",
+    "zh": "欢迎来到秦城空间站。凡涉及水星和普罗科菲耶夫流放地的业务，请在秦城办理。无事请勿逗留。\n\n秦城靠安稳日子吃饭。哪怕物资日益匮乏，基础设施渐渐老化，奔赴水星地表、有去无回的移民越来越多，这里也得维持一切如常的局面。这里的人野心勃勃，吵嚷不休，惶惶不安。\n\n也许再过些日子，访客除了在港口办事、做买卖，也能获准参与些别的活动。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL",
+    "field": "strTitle",
+    "en": "Atlantis Landing Zone, Europa",
+    "zh": "木卫二，亚特兰蒂斯着陆区"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL",
+    "field": "strDesc",
+    "en": "The Atlantis Landing Zone is small and clean and surprisingly well lit by a cold white light slanting through the huge windows that comprise the exterior hull. Before these, rows of seats offer a view of the moon's surface and sky.\n\nIt's a strange scene: the sky is pitch black, even in full daylight, and below it the hardened ice surface stretches out in hues of brownish-red and blue-gray. Huge fissures cross and recross, and where the largest cracks collide they produce the thermal vents that decades ago alerted the Voyager to warm waters below.",
+    "zh": "亚特兰蒂斯着陆区小巧整洁，出人意料地明亮。一扇扇巨窗构成了外壳，冷白的光线从窗外斜照进来。窗前排着一行行座椅，坐在那里，木卫二的地表和天空尽收眼底。\n\n眼前的景象颇为奇异。纵然是大白天，天幕依旧漆黑一片。天幕下，坚硬的冰面交织着红褐与蓝灰，一直铺到远方。巨大的裂隙纵横交错，最宽的几道裂隙在交会处形成了热液喷口。几十年前，正是这些喷口让“旅行者号”探测器发现了冰层下有温水的迹象。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL01",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL01",
+    "field": "strDesc",
+    "en": "You see one now, a few dozen kilometers away. A faint white spray of icy particles dwarfed in apparent significance by the enormous vision of Jupiter looming beyond. But to judge significance by scale is here, as ever, a failure. Because the distant white mirage already evaporating before you is in fact a signal that this icy wasteland is home to the most important force in the system: Life. The first ever discovered outside of Earth, where the systems of life have become so chaotic as to be unrecognizable.\n\nIn 2035, the American research expedition Nereus-3 saw the same thing, and established here a research outpost named Point Mosman. The mission: to drill through 60 kilometers of water ice and reach the subsurface ocean that is warmed by the constant squashing and stretching of the moon's metallic core. The search was successful. Aquatic ROV's found a complex biomarine ecosystem of long, thin sea life, now known as \"Lusca.\"\n\nThis discovery and others has produced a network of self-sustaining industries whose surface headquarters you see now, scattered across the dense water-ice surface like lily pads on a still pond. Below them, the long tendrils of elevator shafts descend to warm waters, where an even more complex network of habitation, sea farms, and power generators are anchored between interspersed submersible docks.",
+    "zh": "几十公里外，眼下就有这么一处喷口。一缕冰粒喷薄而出，泛着淡淡的白。远处木星庞大的身影压来，衬得这道白雾微不足道。要凭大小来衡量重要性，在这里也一样会看走眼。眼前那一抹远得像幻影、转瞬就要消散的白，恰恰告诉你，这片冰封的荒原上栖息着太阳系里最重要的力量——生命。这是人类第一次在地球以外发现生命，而地球上的生态系统早已乱得面目全非。\n\n2035 年，美国“涅柔斯 3 号”科考队看到了同样的景象，在这里建起一座名叫莫斯曼角的科考前哨。他们的任务是钻穿 60 公里厚的水冰，抵达冰下海洋。木卫二的金属内核不断受到挤压和拉伸，产生的热量温暖着那片海。科考队如愿以偿。遥控潜水器（ROV）在水下发现了一套复杂的海洋生态系统，其中生活着一种细长的海洋生物，如今人们称之为“卢斯卡”。\n\n从这项发现开始，一连串新发现催生了一个自给自足的产业网络。你眼前就是它们设在地表的总部，散落在致密的水冰上，像静静的池塘里漂着的睡莲叶。下方，电梯井如长须般垂入温暖的海水。一座座潜航器码头错落其间，居住区、海洋农场和发电设施锚定在码头之间，织成一张更加繁复的网。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL_SUB",
+    "field": "strTitle",
+    "en": "Lemuria Terminal, Europa",
+    "zh": "木卫二，利莫里亚总站"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL_SUB",
+    "field": "strDesc",
+    "en": "Descending the long elevator through the hardened ice surface of Europa, you begin to experience a sensation of oppressive closeness far too novel to be described as mere claustrophobia. The simple fact is that for your entire life, even in the most crowded of ships and stations, the world beyond you has been empty, infinite, and so light as to be nearly indiscernible to the senses of your body.\n\nHere, you find the stark opposite of vacuum: every space filled, pressurized, condensed. All around you water molecules compress and descend towards a shared center with a weight so profound that without the strength of the walls beside you, you'd be crushed in an instant.",
+    "zh": "电梯穿过木卫二坚硬的表层冰壳，久久地往下沉。你开始觉得四面八方有什么东西在紧紧压过来。那感觉太陌生，光说是幽闭恐惧，远远不足以形容。道理倒也简单。打从你出生起，就算置身于最拥挤的飞船和空间站，舱壁外的世界也一直空空荡荡，无边无际，轻得让你的身体几乎感觉不到它的存在。\n\n而这里，处处都跟真空截然相反。每一寸空间都被填满、加压、压实。你周围的水分子挤在一起，朝同一个中心沉去。那分量沉重得可怕，要不是身边这几面坚固的井壁撑着，你眨眼间就会被压扁。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL_SUB01",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL_SUB01",
+    "field": "strDesc",
+    "en": "That intense paranoia seems like a distant memory, however, the moment you step off of the elevator and into the terminal proper. You're struck first by the sound: a constant rush and bubble of water growling like low thunder that never finds crescendo. Within the din, light and shadow both present in various shades of blue that pass through ocean facing windows.\n\nGenial seeming spacers walk with confidence and gather in small circles of conversation. Though you can see their mouths moving, and even their heads tilting back in bursts of laughter, the sound reaches you as faint and unaccountable murmurs, like radio chatter from distant frequencies.",
+    "zh": "然而，等你迈出电梯，真正走进总站，刚才那阵强烈的恐慌仿佛已经是很久以前的事了。最先撞上来的是声音。水流奔涌，气泡翻腾，汇成一阵持续不断的低吼，像一声迟迟不肯炸响的闷雷。喧响中，光和影透过朝向大海的窗户，在你眼前染上深浅不一的蓝。\n\n看起来和和气气的太空人步履从容，三三两两围成小圈子聊天。你看得见他们的嘴唇在动，甚至看得见他们一阵阵仰头大笑。可声音传到你耳边，只剩下隐隐约约、听不出所以然的嘀咕，像从遥远的无线电频段里漏过来的交谈声。"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL_SUB02",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/interactions_encounters.json",
+    "id": "ENCFirstDockJATL_SUB02",
+    "field": "strDesc",
+    "en": "Peering through the windows you see the huge submersible docks that form the building blocks of the underwater colony. You're shocked that they appear as cityscapes, complete with the oceanic equivalent of skylines composed of towering power plants that surround sea farms and small residential clusters. ROVs travel from point to point, swinging their headlamp beams in long arcs as they make slow turns in the blue-black.\n\nThe docks descend down and down into that dark abyss, towards the thermal core of the moon, into warmer waters where Lusca make their home. You'd love to see one someday. You imagine it would bring you some hope. Proof that the universe isn't so cruel as to designate Earthers as her sole occupants. Proof that things thrive elsewhere. Things indifferent to the appetite of humanity, which has grown so large and unwieldy as to compromise itself to an uncertain end.",
+    "zh": "你隔窗向外望去，看见一座座巨大的潜航器码头。整座海底殖民地就是以它们为基础建起来的。出乎你意料，眼前竟是一片片城市的景观，连海底的天际线都有。高耸的发电厂环绕着海洋农场和一小片一小片的住宅区。遥控潜水器（ROV）往来穿梭，在一片蓝黑中缓缓转向，前灯的光束随之划出长长的弧线。\n\n码头沿着黑暗的深渊一层层向下延伸，越来越接近木卫二炽热的内核，伸进更温暖的水域。那是卢斯卡的家。你真想有一天能亲眼见上一只。你想，那大概能给你带来一点希望。证明宇宙还不至于那么残忍，让地球人成为她唯一的住客。证明别处也有生命在繁衍生息，对人类那无穷无尽的欲求漠不关心。人类的胃口已经大到自己都管不住，到头来，连自己会落个什么下场都说不准。"
+  }
+]

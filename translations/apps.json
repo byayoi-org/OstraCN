@@ -1,0 +1,135 @@
+[
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "home",
+    "field": "strFriendlyName",
+    "en": "HOME",
+    "zh": "首页"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "inventory",
+    "field": "strFriendlyName",
+    "en": "ITEMS",
+    "zh": "物品栏"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "zones",
+    "field": "strFriendlyName",
+    "en": "ZONES",
+    "zh": "区域"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "goals",
+    "field": "strFriendlyName",
+    "en": "GOALS",
+    "zh": "目标"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "roster",
+    "field": "strFriendlyName",
+    "en": "ROSTER",
+    "zh": "船员名册"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "socials",
+    "field": "strFriendlyName",
+    "en": "SOCIAL",
+    "zh": "社交"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "gigs",
+    "field": "strFriendlyName",
+    "en": "GIGS",
+    "zh": "零工"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "bounties",
+    "field": "strFriendlyName",
+    "en": "BOUNTIES",
+    "zh": "悬赏"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "ferry",
+    "field": "strFriendlyName",
+    "en": "P.A.S.S",
+    "zh": "PASS 渡船"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "files",
+    "field": "strFriendlyName",
+    "en": "FILES",
+    "zh": "文件"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "navmap",
+    "field": "strFriendlyName",
+    "en": "NAVMAP",
+    "zh": "导航图"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "navlink",
+    "field": "strFriendlyName",
+    "en": "NAVLINK",
+    "zh": "导航连接"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "build",
+    "field": "strFriendlyName",
+    "en": "INSTALL",
+    "zh": "安装"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "orders",
+    "field": "strFriendlyName",
+    "en": "ORDERS",
+    "zh": "指令"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "tasks",
+    "field": "strFriendlyName",
+    "en": "TASKS",
+    "zh": "任务"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "notes",
+    "field": "strFriendlyName",
+    "en": "NOTES",
+    "zh": "笔记"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "timer",
+    "field": "strFriendlyName",
+    "en": "TIMER",
+    "zh": "计时器"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "standings",
+    "field": "strFriendlyName",
+    "en": "FACTION TIES",
+    "zh": "阵营关系"
+  },
+  {
+    "file": "pda_apps/pda_apps.json",
+    "id": "exit",
+    "field": "strFriendlyName",
+    "en": "CLOSE",
+    "zh": "关闭"
+  }
+]

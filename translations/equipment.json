@@ -1,0 +1,1983 @@
+[
+  {
+    "file": "condowners/condowners.json",
+    "id": "Robot01",
+    "field": "strDesc",
+    "en": "A mainstay in off-world construction projects, Beydat drones are tireless laborers capable of precision work, without any of the overhead costs associated with wages or occupational safety and health compliance.\n\nThey are, however, saddled with a reputation as being extremely easy to damage. Something often exploited for sport by humans whom the drones replace.",
+    "zh": "贝达特无人机是地外工程建设的主力。它们不知疲倦，能干精细活儿，既不用发工资，又能省下满足职业安全与健康法规要求的开销。\n\n不过，它们出了名的容易损坏。被抢了饭碗的人类常常利用这点找乐子。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Robot02",
+    "field": "strDesc",
+    "en": "Developed as something of a reaction to \"Weaver\" drones being vandalized all the time, Beydat sought to broaden the scope of their automated worker offering.\n\nBy redesigning the chassis to accommodate more weight, replacing fragile legs with tread housings, adding armor and a weapons platform, and tacking \"Security\" onto the drone's operating purview, Beydat has succeeded in creating a drone loathed to an even greater degree.",
+    "zh": "“织工”无人机老是遭人破坏，贝达特决定借此机会拓展自动化劳工的业务范围。\n\n他们重新设计底盘以承受更大的重量，用履带组件替换脆弱的腿部，加装装甲和武器平台，最后再把“安保”写进无人机的职责范围。贝达特终于成功造出了一款更招人恨的无人机。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyfootLA",
+    "field": "strDesc",
+    "en": "A human left foot. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的左脚。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyfootRA",
+    "field": "strDesc",
+    "en": "A human right foot. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的右脚。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyhandLA",
+    "field": "strDesc",
+    "en": "A human left hand. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的左手。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyRobothandL",
+    "field": "strDesc",
+    "en": "A robots left hand",
+    "zh": "机器人的左手。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyRobothandR",
+    "field": "strDesc",
+    "en": "A robots right hand",
+    "zh": "机器人的右手。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyhandRA",
+    "field": "strDesc",
+    "en": "A human right hand. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的右手。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmLowerLA",
+    "field": "strDesc",
+    "en": "A human lower left arm. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的左前臂。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmLowerRA",
+    "field": "strDesc",
+    "en": "A human lower right arm. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的右前臂。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmUpperLA",
+    "field": "strDesc",
+    "en": "A human upper left arm. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的左上臂。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodyarmUpperRA",
+    "field": "strDesc",
+    "en": "A human upper right arm. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的右上臂。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegLowerLA",
+    "field": "strDesc",
+    "en": "A human lower left leg. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的左小腿。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegLowerRA",
+    "field": "strDesc",
+    "en": "A human lower right leg. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的右小腿。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegUpperLA",
+    "field": "strDesc",
+    "en": "A human upper left leg. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的左大腿。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "RobotBodyMovementUnit",
+    "field": "strDesc",
+    "en": "A Robots movement unit",
+    "zh": "机器人移动单元。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "BodylegUpperRA",
+    "field": "strDesc",
+    "en": "A human upper right leg. Usually not a good sign if this is found with nothing attached to it.",
+    "zh": "人的右大腿。发现它孤零零地躺在那儿，通常不是好兆头。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAirPump02OnG",
+    "field": "strDesc",
+    "en": "The Kang UT Series gas pump, commonly found on ships as part of the life support system. Will draw gas from any enclosed container or room, and pump those contents into the target area. Can link to relevant alarms to maintain safe cabin pressure.",
+    "zh": "康氏 UT 系列气泵，常见于飞船的生命维持系统。能从任意密闭容器或舱室抽取气体，泵入目标区域。可与相应的报警器联动，将舱压维持在安全范围内。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmCO2OnR",
+    "field": "strDesc",
+    "en": "A mass market Kang Industrial carbon dioxide sensor and alarm. With proper wiring and placement, this sensor can detect dangerous environmental mixtures that exceed 1kpa of CO2.",
+    "zh": "康氏工业量产的二氧化碳传感报警器。正确布线和安装后，能在超过 1 kPa 的 CO2 分压危及舱内安全时报警。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmContaminantsOnR",
+    "field": "strDesc",
+    "en": "A mass market Kang Industrial contaminants sensor and alarm. With proper wiring and placement, this sensor can detect dangerous environmental mixtures that exceed 0.001kpa of contaminants such as H2SO4 or particulates.",
+    "zh": "康氏工业量产的污染物传感报警器。正确布线和安装后，若污染物分压超过 0.001 kPa，设备就会报警。可检测的污染物包括 H2SO4 和颗粒物等。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2Off",
+    "field": "strDesc",
+    "en": "A nitrogen alarm manufactured by Kang Industrial. Tracks and alerts when N2 content in a falls below 80kPa. Typically used in environments where the atmosphere is modeled after Earth-normal.",
+    "zh": "康氏工业制造的氮气报警器。持续监测舱内 N2 分压，低于 80 kPa 时报警。常用于模拟地球标准大气的环境。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmN2OnR",
+    "field": "strDesc",
+    "en": "A nitrogen alarm manufactured by Kang Industrial. Tracks and alerts when N2 content in a cabin falls below 80kPa. Typically used in environments where the atmosphere is modeled after Earth-normal.",
+    "zh": "康氏工业制造的氮气报警器。持续监测舱内 N2 分压，低于 80 kPa 时报警。常用于模拟地球标准大气的环境。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmO2OnR",
+    "field": "strDesc",
+    "en": "The Kang Industrial automated oxygen sensor and alarm, vital to maintaining safe and breathable environments. When properly installed and wired, this alarm will sound if O2 levels dip below 16kpa.",
+    "zh": "康氏工业自动氧气传感报警器，是保障舱内空气安全、适宜呼吸的重要设备。正确安装并接线后，O2 分压低于 16 kPa 时就会响起警报。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAlarmSmokeOnR",
+    "field": "strDesc",
+    "en": "A mass market Halvorson smoke detector and alarm. An luxury for spacers who prefer their environments breathable and untoasted. Just be sure to deactivate manually before smoke breaks.",
+    "zh": "霍尔沃森量产的烟雾探测报警器。对那些既想有空气可呼吸、又不想被烤熟的太空人来说，算是件奢侈品。记得抽烟前手动关掉。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna01DmgLoose",
+    "field": "strDesc",
+    "en": "Polaris's 1090MHz outboard antenna for transponder (XPDR) transmission. Requires an active transponder as a signal source. More fragile than options protected by fuselage casing, this common antenna trades ruggedness for affordability and simple maintenance.",
+    "zh": "北极星出品的 1090 MHz 舱外天线，用于发射应答器（XPDR）信号，需接入已开启的应答器。比起有船体外壳保护的型号，这种常见天线更容易损坏，换来的好处是便宜、好维护。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntenna02OnG",
+    "field": "strDesc",
+    "en": "As a defense contractor for the Titan naval shipyards, Langdon-Phillips produces much of the sought-after equipment for interplanetary travel. This ruggedized, 1090MHz XPDR (transponder) transmitter antenna is designed to continue operation in challenging environments.\n\nRequires exterior installation and signal from an active transponder to function.",
+    "zh": "作为土卫六海军造船厂的防务承包商，兰登-菲利普斯生产的许多行星际航行装备都十分抢手。这款加固型 1090 MHz XPDR（应答器）发射天线能在恶劣环境下持续工作。\n\n须安装在船体外部，并接入已开启的应答器才能工作。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiGravPen01",
+    "field": "strDesc",
+    "en": "This Van Buren-engineered injection offers a short-term boost to high-G tolerance, delivered through a single-use subcutaneous injector pen that works through clothes and thin spacesuits.\n\nThe medication primarily works to maintain adequate cardiac output and alertness to reduce G-LOC and injury under high-G strain.\n\nLiability labels assert the drug is most effective in healthier bodies, but proprietary additives Adrenolux and Hemofoam claim to provide even micro-G adapted bodies some protection, with acceptable levels of post-exposure side effects.",
+    "zh": "范布伦研制的注射剂，能短时间提高人体对高过载的耐受力。配有一次性皮下注射笔，可隔着衣物和薄型宇航服注射。\n\n主要通过维持足够的心输出量和清醒程度，降低高过载下失去意识（G-LOC）和受伤的风险。\n\n免责标签声称，身体越健康，药效越好。不过，据称专利添加剂 Adrenolux 和 Hemofoam 也能为已适应微重力的人提供一定保护，事后副作用在可接受范围内。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiHypoVPen01",
+    "field": "strDesc",
+    "en": "This Brave New World-engineered experimental injection is intended to reduce the symptoms of micro-G hypovolemia for about 72 hours, and permanently after 5 doses, delivered through a single-use subcutaneous injector pen that works through clothes and thin spacesuits. Improves circulatory capacity and kidney and spleen function by encouraging cell growth in blood vessels and organs.",
+    "zh": "刚劲新世界公司研制的试验性注射剂，旨在缓解微重力引起的低血容量症状。药效约持续 72 小时，注射 5 剂后可永久生效。配有一次性皮下注射笔，可隔着衣物和薄型宇航服注射。药物通过促进血管和器官内的细胞生长，提高循环能力，改善肾脏和脾脏功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAntiRadPen01",
+    "field": "strDesc",
+    "en": "This Van Buren-engineered injection intended to reduce wide spectrum radiation in a living body, delivered through a single-use subcutaneous injector pen that works through clothes and thin spacesuits.\n\nThe medication is comprised of a cocktail of Prussian Blue (potassium ferric hexacyanoferrate) and DTPA (Diethylenetriamine pentaacetic acid) binding agents for bodily elimination, potassium iodide for thyroid protection, and the proprietary ChymAdd stem cell stabilizer for high energy exposures.\n\nTypically used daily after radiation exposure. Not effective against cancer and hair loss.",
+    "zh": "范布伦研制的注射剂，旨在减轻多种辐射对生物体的影响。配有一次性皮下注射笔，可隔着衣物和薄型宇航服注射。\n\n复方制剂中的普鲁士蓝（亚铁氰化铁钾）与 DTPA（二乙烯三胺五乙酸）可结合放射性物质，帮助其排出体外。另含保护甲状腺的碘化钾，以及应对高能辐射的专利干细胞稳定剂 ChymAdd。\n\n通常在受辐射照射后每天使用。对癌症和脱发无效。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmArcadeGame01DmgLoose",
+    "field": "strDesc",
+    "en": "The latest release in the Breakout 2K franchise, the system's premier Breakout simulation game. Experience the brutal, full contact action of Breakout in microgravity environments based on real OSBL and MBL arenas.\nControl contemporary super-stars including New Xian Dragon McClain Gordon, Tharsis Timber Wolf Anna 'The Freeze' Gosteva, and even the legendary Jose 'Breakneck' Odwalla, represented here in the Ganymede Warrior '27' jersey he was wearing when he tragically lost his life during the finals of the 2078 OSBL season.",
+    "zh": "《突围 2K》系列新作，太阳系首屈一指的 《突围》模拟游戏。赛场以真实的 OSBL 和 MBL 场馆为蓝本，让你在微重力下体验这项全接触运动的残酷对抗。\n你能操控当今的超级巨星，包括新西安龙队的麦克莱恩·戈登、塔尔西斯森林狼队的安娜·“冰封”·戈斯捷娃，甚至还有传奇球员何塞·“断颈”·奥德瓦拉。他身穿木卫三勇士队的 27 号球衣，正是他在 2078 赛季 OSBL 决赛中不幸丧生时所穿的那件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber01DmgLoose",
+    "field": "strDesc",
+    "en": "The Kang CDR Series atmosphere scrubber, commonly found on ships as part of the life support system. This device removes CO2 from air through a chemical exothermic reaction of the sorbent lithium hydroxide (LiOH) into lithium carbonate (Li2CO3) and water (H2O). While effective, the process requires nearly daily canister replacement per crew member.",
+    "zh": "康氏 CDR 系列空气净化器，常见于飞船的生命维持系统。它利用放热反应去除空气中的 CO2，吸收剂氢氧化锂（LiOH）会转化为碳酸锂（Li2CO3）和水（H2O）。效果虽好，但平均每名船员几乎每天都要换一罐吸收剂。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmAtmoScrubber02DmgLoose",
+    "field": "strDesc",
+    "en": "The Kang LCR Series contaminant scrubber, commonly found in structures and industries with dangerous atmospheric gasses, such as Venusian aerostats.\n\nThis device removes contaminants such as sulfuric acid from air through a condensation method involving cooling and sorbents such as sodium bicarbonate (NaHCO3) and water (H2O).",
+    "zh": "康氏 LCR 系列污染物净化器，常见于金星浮空城等大气中含有危险气体的建筑和工业设施。\n\n本设备结合冷却与冷凝技术，使用碳酸氢钠（NaHCO3）和水（H2O）等吸收剂，去除空气中的硫酸等污染物。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack01",
+    "field": "strDesc",
+    "en": "A large canvas backpack designed to carry everything a scavenger needs.",
+    "zh": "大号帆布背包，拾荒者的全套家当都装得下。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack02",
+    "field": "strDesc",
+    "en": "A large technical backpack designed to carry everything a scavenger needs.",
+    "zh": "大号专业背包，拾荒者的全套家当都装得下。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBackpack03",
+    "field": "strDesc",
+    "en": "An econo-size, apparently limited edition, corporate-branded shoulder bag, impeccably and impersonally crafted from lightweight, repurposed materials.\n\n\"Loyalty starts with you\"",
+    "zh": "印着公司标志的经济款单肩包，似乎还是限量版。轻质再生材料制成，工艺无可挑剔，也毫无个性。\n\n“忠诚，从你做起。”"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBartop03Loose",
+    "field": "strDesc",
+    "en": "A finely crafted piece of furniture. Cherry is coveted among woodworkers for its uniform grain and soft texture, and it has only grown in value after the ablation cascade rendered Earth unreachable.",
+    "zh": "做工考究的家具。樱桃木纹理均匀，质地柔和，深受木工喜爱。自从太空碎片连环碰撞让地球变得遥不可及，它的身价就一路看涨。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02DmgLoose",
+    "field": "strDesc",
+    "en": "A mass market, high capacity ship battery from Collective Electric. When charged and connected to an adjacent conduit, it can power devices throughout the ship.",
+    "zh": "联合电气量产的大容量船用电池。充电后接上相邻的电缆，就能为全船设备供电。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02bDmgLoose",
+    "field": "strDesc",
+    "en": "A compact version of the mass market, high capacity ship battery from Collective Electric. When charged and connected to an adjacent conduit, it can power devices throughout the ship.",
+    "zh": "联合电气量产的大容量船用电池，紧凑型号。充电后接上相邻的电缆，就能为全船设备供电。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery02cDmgLoose",
+    "field": "strDesc",
+    "en": "A miniaturized version of the mass market, high capacity ship battery from Collective Electric. When charged and connected to an adjacent conduit, it can power devices throughout the ship.",
+    "zh": "联合电气量产的大容量船用电池，迷你型号。充电后接上相邻的电缆，就能为全船设备供电。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryPortable01Dmg",
+    "field": "strDesc",
+    "en": "Jumper-Jack's portable ship battery, built to work without installation. When switched on and charged, its output port can deliver power to any connected devices throughout the ship, and it recharges from any generator connected to that port.",
+    "zh": "Jumper-Jack 便携式船用电池，免安装。有电时打开开关，输出端口就能为船上所有与之相连的设备供电。接在同一端口上的发电机也能给电池充电。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery03Dmg",
+    "field": "strDesc",
+    "en": "A power pack designed for the Bingham-12 EVA suit's custom requirements. Powers air circulation, vitals monitoring, and other attendant functions.",
+    "zh": "为宾厄姆-12 舱外宇航服定制的电池组，为空气循环、生命体征监测等功能供电。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDisp01",
+    "field": "strDesc",
+    "en": "An Azul-brand, disposable BB battery (or double-B battery). A standard size single cell cylindrical dry battery.",
+    "zh": "阿祖尔牌一次性 BB 电池，也叫双 B 电池。标准尺寸的单节圆柱形干电池。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery04",
+    "field": "strDesc",
+    "en": "A power pack designed to be durable and powerful enough to put out the energy required to operate an industrial laser.",
+    "zh": "坚固耐用的高功率电池组，能为工业激光器提供充足电力。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBattery04Dmg",
+    "field": "strDesc",
+    "en": "A damaged power pack designed to be durable and powerful enough to put out the energy required to operate an industrial laser.",
+    "zh": "已损坏的高功率电池组，原本设计得足够耐用，能为工业激光器供电。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDrill01",
+    "field": "strDesc",
+    "en": "A power pack for the Gott brand power drill and angle grinder.",
+    "zh": "戈特电钻和角磨机专用电池组。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryDrill01Dmg",
+    "field": "strDesc",
+    "en": "A damaged power pack for the Gott brand power drill and angle grinder.",
+    "zh": "已损坏的戈特电钻和角磨机专用电池组。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryWelder01",
+    "field": "strDesc",
+    "en": "A power pack for the Halvorson brand friction stir welder.",
+    "zh": "霍尔沃森搅拌摩擦焊机专用电池组。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBatteryWelder01Dmg",
+    "field": "strDesc",
+    "en": "A damaged power pack for the Halvorson brand friction stir welder.",
+    "zh": "已损坏的霍尔沃森搅拌摩擦焊机专用电池组。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed01DmgLoose",
+    "field": "strDesc",
+    "en": "A fixed-frame sleeping solution with alcove privacy, adjustable suspension, and modular options for internal amenities. Designed for comfort in both micro-g and under-thrust applications.",
+    "zh": "固定床架的凹入式铺位，能保护隐私，悬挂系统可调，内部设施可按模块选配。无论是微重力环境，还是飞船加速时，都能睡得舒服。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBed02Loose",
+    "field": "strDesc",
+    "en": "Great for sleeping. And napping. Not the most comfortable or private, but at least it can roll up for easy storage.",
+    "zh": "适合睡觉，也适合打盹。舒适度和私密性都差点意思，好在能卷起来收纳。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBedMedical01DmgLoose",
+    "field": "strDesc",
+    "en": "The best infirmary staple on the non-professional market, the \"Infirmaway\" is optimized to balance patient comfort with ease of medical intervention.\n\nVan Buren's proprietary nano-robotic autodoc attachment personalizes care in both weightless and high-G environments.",
+    "zh": "“Infirmaway”堪称非专业市场上医务室的首选，既让病人躺得舒服，也方便医护人员施治。\n\n范布伦专利纳米机器人自动诊疗组件能在失重和高过载环境下提供个性化护理。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookEnvManual01",
+    "field": "strDesc",
+    "en": "An informational text published by Testudo that provides instruction on building safe, temperate, and breathable environments.",
+    "zh": "特斯图多出版的实用手册，介绍如何营造安全、温度适宜、空气可供呼吸的环境。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookFusionManual01",
+    "field": "strDesc",
+    "en": "An Approved Operations Manual published by Sulaiman that provides instruction on safely operating their \"X[x] TW\" inertial confinement fusion reactor.",
+    "zh": "苏莱曼出版的认证操作手册，介绍如何安全操作该公司的“X[x] TW”惯性约束聚变反应堆。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookPolarisNavManual01",
+    "field": "strDesc",
+    "en": "A text published by Polaris that provides information on piloting and docking spacecraft.",
+    "zh": "北极星出版的飞船驾驶与对接指南。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBookStudyEngElectronic01",
+    "field": "strDesc",
+    "en": "An interactive textbook, assisting readers in developing skills in electrical engineering.\n\nFFWD ACTIVE BENEFIT: Study Electronic Engineering.",
+    "zh": "交互式教材，帮助读者提升电气工程技能。\n\n快进（FFWD）期间的主动效果：学习电气工程。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmBoxAntiNausea01",
+    "field": "strDesc",
+    "en": "Van Buren's most popular over-the-counter remedy for nausea.",
+    "zh": "范布伦最畅销的非处方止吐药。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanister01Loose",
+    "field": "strDesc",
+    "en": "A generic compressed gas canister, capable of holding mixed gasses at high pressurization. Particularly useful for temporary and waste gas storage.",
+    "zh": "通用压缩气罐，能在高压下储存混合气体。尤其适合临时储气和收集废气。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLH02Loose",
+    "field": "strDesc",
+    "en": "A large tank for storing Deuterium Oxide, also known as heavy water. D2O is one half of the two-part fuel mixture that powers an Inertial Confinement Fusion Reactor.",
+    "zh": "储存氧化氘（俗称重水）的大型储罐。D2O 是惯性约束聚变反应堆所用混合燃料的两种成分之一。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLH03Loose",
+    "field": "strDesc",
+    "en": "A smaller tank for storing Deuterium Oxide, also known as heavy water. D2O is one half of the two-part fuel mixture that powers an Inertial Confinement Fusion Reactor.",
+    "zh": "储存氧化氘（俗称重水）的小型储罐。D2O 是惯性约束聚变反应堆所用混合燃料的两种成分之一。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterLHe02Loose",
+    "field": "strDesc",
+    "en": "A large tank for storing Helium-3, a stable isotope of helium. He3 is one half of the two-part fuel mixture that powers an Inertial Confinement Fusion Reactor.",
+    "zh": "储存氦-3 的大型储罐。它是氦的稳定同位素。He3 是惯性约束聚变反应堆所用混合燃料的两种成分之一。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterN2BigLoose",
+    "field": "strDesc",
+    "en": "A large compressed gas tank for storing Nitrogen. These are typically installed in bulk gas carriers and, more rarely, as an interplanetary reaction mass store on non-torch ships.",
+    "zh": "储存氮气的大型压缩气罐。通常装在散装气体运输船上，少数没有火炬引擎的飞船也用它储存行星际航行所需的推进工质。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterO2Small",
+    "field": "strDesc",
+    "en": "A small canister used by Bingham EVA suits. Designed to contain oxygen, a gas consumed by humans, highly prized due to its rarity in solar colonies.\n\nAs it's also a critical component of fire, water, and - you guessed it - ice, oxygen is a versatile gas with much to recommend it.",
+    "zh": "宾厄姆舱外宇航服使用的小型氧气瓶。人类呼吸离不开氧气，而它在太阳系各殖民地又十分稀缺，因此格外珍贵。\n\n燃烧、水，还有——你猜对了——冰，都少不了氧。用途这么广的气体，实在值得推荐。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCanisterO2SmallDmg",
+    "field": "strDesc",
+    "en": "A small canister used by EVA suits. Designed to contain oxygen, a gas consumed by humans, highly prized due to its rarity in solar colonies.\n\nAs it's also a critical component of fire, water, and - you guessed it - ice, oxygen is a versatile gas with much to recommend it.",
+    "zh": "舱外宇航服使用的小型氧气瓶。人类呼吸离不开氧气，而它在太阳系各殖民地又十分稀缺，因此格外珍贵。\n\n燃烧、水，还有——你猜对了——冰，都少不了氧。用途这么广的气体，实在值得推荐。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPod",
+    "field": "strDesc",
+    "en": "A standardized truss framework for loading and securing cargo.",
+    "zh": "装载和固定货物的标准化桁架。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodDmgLoose",
+    "field": "strDesc",
+    "en": "Components for installing a standardized system for cargo loading and securing.",
+    "zh": "用于安装标准化货物装载和固定系统的组件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodDmg",
+    "field": "strDesc",
+    "en": "A standardized framework system for cargo loading and securing.",
+    "zh": "装载和固定货物的标准化框架系统。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimate",
+    "field": "strDesc",
+    "en": "A climate-controlled standardized truss framework for loading and securing cargo.",
+    "zh": "带温控功能的标准化桁架，用于装载和固定货物。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimateDmgLoose",
+    "field": "strDesc",
+    "en": "Components for installing a climate-controlled standardized system for cargo loading and securing.",
+    "zh": "用于安装标准化货物装载和固定系统的组件，带温控功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodClimateDmg",
+    "field": "strDesc",
+    "en": "A climate-controlled standardized framework system for cargo loading and securing.",
+    "zh": "带温控功能的标准化框架系统，用于装载和固定货物。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRad",
+    "field": "strDesc",
+    "en": "A standardized truss and pod framework for rad-shielded loading and securing cargo.",
+    "zh": "由标准化桁架和货舱组成的框架，装载和固定货物时可提供辐射防护。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRadDmgLoose",
+    "field": "strDesc",
+    "en": "Components for installing a standardized system for rad-shielded cargo loading and securing.",
+    "zh": "用于安装标准化防辐射货物装载和固定系统的组件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodRadDmg",
+    "field": "strDesc",
+    "en": "A standardized framework system for rad-shielded cargo loading and securing.",
+    "zh": "标准化框架系统，用于装载和固定货物，具备辐射防护功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpec",
+    "field": "strDesc",
+    "en": "A standardized truss and pod framework for loading and securing cargo with special handling (including both rad-shielded and climate control).",
+    "zh": "由标准化桁架和货舱组成的框架，用于装载和固定需要特殊处理的货物，兼具辐射防护和温控功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpecLoose",
+    "field": "strDesc",
+    "en": "Components for installing a standardized system for cargo loading and securing with special handling (including both rad-shielded and climate control).",
+    "zh": "用于安装标准化特种货物装载和固定系统的组件，兼具辐射防护和温控功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoPodSpecDmgLoose",
+    "field": "strDesc",
+    "en": "A standardized framework system for cargo loading and securing with special handling (including both rad-shielded and climate control).",
+    "zh": "标准化框架系统，用于装载和固定需要特殊处理的货物，兼具辐射防护和温控功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoD2O01",
+    "field": "strDesc",
+    "en": "A transport cartridge containing D2O (deuterium oxide) heavy water in liquid form.",
+    "zh": "装有液态重水 D2O（氧化氘）的运输罐。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoHE301",
+    "field": "strDesc",
+    "en": "A transport cartridge containing He-3 (helium-3) in liquid form.",
+    "zh": "装有液态 He-3（氦-3）的运输罐。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoOre01",
+    "field": "strDesc",
+    "en": "Space ore is mined in abundance (laboriously and dangerously) among asteroids and rocky moons. Most is processed by the metallurgical industries of the Ring Station near Ceres to supply the System's metal demand.",
+    "zh": "太空矿石大量开采自小行星和岩质卫星，开采过程既艰辛又危险。大部分矿石送往谷神星附近的环形空间站，由当地冶金企业加工，供应整个太阳系的金属需求。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoScience01",
+    "field": "strDesc",
+    "en": "Scientific materials include specimens, samples, tissues, engineering prototypes, rare elements, research documentation texts, datafiles, software, or lab equipment.",
+    "zh": "科研物资包括标本、样品、组织、工程原型、稀有元素、研究文献、数据文件、软件或实验室设备。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoVolatiles01",
+    "field": "strDesc",
+    "en": "Volatiles are materials that phase shift to gas in ambient atmosphere. They are abundant in space mining and crucial for colony life support and industry, though can be difficult to capture and transport.\n\nExamples include regolith (heated to emit chemically bonded hydrogen, water, He4, etc.), ices (H2O, CO2, or ammonia ice) and liquids (liquid methane or liquid ethane).",
+    "zh": "挥发物是在周围大气条件下会变为气态的物质。太空采矿时随处可见，对殖民地的生命维持和工业至关重要，却往往难以收集和运输。\n\n例如风化层物质（加热会释放以化学键结合的氢、水、He4 等）、各类冰（H2O 冰、CO2 冰或氨冰）和液体（液态甲烷或液态乙烷）。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01",
+    "field": "strDesc",
+    "en": "Halvorson's \"Charlotte\" cargo webbing provides a hardy web of vinyl straps designed for light-weight, rapid deployment cargo solutions, or as commonly used on K-Leg, economic personnel transport.\n\nNot recommended for use with cargo vulnerable to radiation exposure and unplanned hyper-velocity impact.",
+    "zh": "霍尔沃森“夏洛特”货网由结实的乙烯基带编成，轻便且易于快速展开装货。在 K-LEG，人们还常用它廉价运送乘客。\n\n若货物经不起辐射照射或意外的超高速撞击，不建议使用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01Loose",
+    "field": "strDesc",
+    "en": "Halvorson's \"Charlotte\" cargo web provides a hardy web of vinyl straps designed for rapid, extensible cargo solutions, or as they are commonly used on K-Leg, impromptu, uninsured personnel transport solutions.\n\nNot recommended for use with cargo vulnerable to radiation exposure and unplanned hyper-velocity impact.",
+    "zh": "霍尔沃森“夏洛特”货网由结实的乙烯基带编成，能快速展开，按需扩充载货空间。在 K-LEG，人们还常用它临时运送乘客，保险就别指望了。\n\n若货物经不起辐射照射或意外的超高速撞击，不建议使用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCargoWeb01DmgLoose",
+    "field": "strDesc",
+    "en": "Halvorson's \"Charlotte\" cargo web provides a hardy web of vinyl straps designed for rapid deployment cargo solutions, or as commonly used on K-Leg, economic personnel transport.\n\nNot recommended for use with cargo vulnerable to radiation exposure and unplanned hyper-velocity impact.",
+    "zh": "霍尔沃森“夏洛特”货网由结实的乙烯基带编成，可快速展开装货。在 K-LEG，人们还常用它廉价运送乘客。\n\n若货物经不起辐射照射或意外的超高速撞击，不建议使用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair01DmgLoose",
+    "field": "strDesc",
+    "en": "A simple, fixed-mount stool with footholds allowing flexible, space-saving seating in various gravitational contexts.",
+    "zh": "简易固定凳，带有脚蹬。在各种重力环境下都能灵活落座，还不占地方。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChair02DmgLoose",
+    "field": "strDesc",
+    "en": "Composed of machine-cut brushed aluminum, these chairs are great for sitting and not much besides.",
+    "zh": "机加工切割的拉丝铝椅子。坐起来挺好，别的用处就不多了。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairCube01bDmgLoose",
+    "field": "strDesc",
+    "en": "Designed for CCRE's second Ring Station, in collaboration with architect Gideon Pruitt himself, this splendidly modular mainstay for corporate lobby seating helped Testudo make a mint.",
+    "zh": "特斯图多与建筑师吉迪恩·普鲁伊特本人合作，为 CCRE 的第二座环形空间站设计了这套精巧的模块化座椅。它后来成了公司大堂的标配，也让特斯图多赚得盆满钵满。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmChairStrap01DmgLoose",
+    "field": "strDesc",
+    "en": "Economy sized seating with five-point belts and high-g cushioning is designed keep a body safe during long flights, not comfortable.",
+    "zh": "节省空间的座椅，配有五点式安全带和抗过载缓冲垫。长途飞行时能保你平安，至于舒不舒服就另说了。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAN2Loose",
+    "field": "strDesc",
+    "en": "A compressed gas canister for holding pressurized Nitrogen. Used in ship navigation as a remass agent in RCS Intake Regulator systems, and within air pumps in environment systems. ",
+    "zh": "储存压缩氮气的气筒。可接入飞船的 RCS 进气调节器，为航行提供推进工质，也可装进环境控制系统的气泵。 "
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTAO2Loose",
+    "field": "strDesc",
+    "en": "A compressed gas canister for holding pressurized Oxygen. Used within air pumps to create safe breathable environments with O2 levels above 16kpa. ",
+    "zh": "储存压缩氧气的气罐。装进气泵后，可将 O2 分压维持在 16 kPa 以上，营造安全、适宜呼吸的环境。 "
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmConduit00DmgLoose",
+    "field": "strDesc",
+    "en": "Fixed cabling raceway capable of transmitting power between shipboard components. Any engineer worth their salt knows the importance of a good cable run, especially when salvaging damaged starships.",
+    "zh": "固定式电缆槽，在船载部件之间传输电力。称职的工程师都知道布好电缆有多重要，尤其是在受损飞船上拆解回收时。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCooler01DmgLoose",
+    "field": "strDesc",
+    "en": "A Sokol cooling unit, consisting of an internal air conditioner connected to radiator panels on the external hull. Safe cabin temperatures fall between 290 and 300 degrees Kelvin. Can be linked to a thermostat.",
+    "zh": "索科尔制冷机组，由舱内空调和与之相连的船体外部散热板组成。安全舱温为 290 至 300 开尔文。可连接恒温器。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate01Lock",
+    "field": "strDesc",
+    "en": "A durable and secure storage solution, the Rakow Smart Crate features a digital combination lock.",
+    "zh": "拉科夫智能储物箱，配有数字密码锁，安全耐用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmCrate02_PLOT_Ceres_Brain_Case",
+    "field": "strDesc",
+    "en": "A black box forty centimetres a side. It houses life support equipment for a disembodied human brain.",
+    "zh": "一个边长四十厘米的黑色方盒，装着为离体人脑维持生命的设备。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDataCard01",
+    "field": "strDesc",
+    "en": "A radiation-tolerant memory card for data storage applications in space. Features a redundant NAND array with EDAC and low SEU rate, built into a hot-swappable compact card format.\n\nAccess stored files remotely using a nearby computer or PDA.",
+    "zh": "专为太空数据存储设计的耐辐射存储卡。采用具备检错纠错（EDAC）能力的冗余 NAND 阵列，单粒子翻转（SEU）率低。卡身紧凑，支持热插拔。\n\n用附近的计算机或 PDA 即可远程访问卡内文件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPDACart00",
+    "field": "strDesc",
+    "en": "Renbao PDA augmentation cartridge. Contains special hardware designed to enable new functionality within the PDA.",
+    "zh": "仁宝 PDA 扩展卡带，内置可为 PDA 增添新功能的专用硬件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster00Loose",
+    "field": "strDesc",
+    "en": "A mysterious poster with only the words \"New Earth Ostracon\" scribbled on the back.",
+    "zh": "一张神秘的海报，背面只潦草地写着“新地球陶片”几个字。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDecorPoster01Loose",
+    "field": "strDesc",
+    "en": "A cloud racing poster glorifying the greatest annual event in the dangerous and distinctly Venusian sport that thrills the hearts of many who can't imagine atmosphere, let alone racing among beautiful clouds.\n\"Gentlefolk, start your engines.\"",
+    "zh": "一张云海竞速海报，歌颂这项危险而又独具金星特色的运动一年一度的顶级赛事。许多人连大气层是什么样子都难以想象，更别说在绚丽的云海间竞速了，光是想想就令人心潮澎湃。\n“各位，请启动引擎。”"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDockSys02Open",
+    "field": "strDesc",
+    "en": "Precision engineered by Bieler, this airlock is hermetically sealed to hold gasses against the vacuum of hard space.\n\nWarning: Gas pressures and temperatures can vary significantly on either side of the airlock.",
+    "zh": "比勒精密制造的气闸舱，采用气密结构，能在太空真空环境中防止气体外泄。\n\n警告！气闸舱两侧的气压和温度可能相差很大。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentOgiso01Loose",
+    "field": "strDesc",
+    "en": "An Ogiso's Register Work Safety poster.",
+    "zh": "奥吉索船籍登记处的作业安全海报。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01",
+    "field": "strDesc",
+    "en": "A bottom-tier 24-hour Ayotimiwa Ship Breaking Co. Salvage Permit. Unexpired permits allow scavengers to salvage derelicts in the OKLG Boneyard without interference from Ayotimiwa Security.",
+    "zh": "阿尤提米瓦拆船公司的回收许可证（基础级，24 小时）。在有效期内，拾荒者可在 OKLG 废船场拆解回收废弃飞船，阿尤提米瓦的安保人员不会干涉。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01b",
+    "field": "strDesc",
+    "en": "A low-tier 72-hour  Ayotimiwa Ship Breaking Co. Salvage Permit. Unexpired permits allow scavengers to salvage derelicts in the OKLG Boneyard without interference from Ayotimiwa Security.",
+    "zh": "阿尤提米瓦拆船公司的回收许可证（初级，72 小时）。在有效期内，拾荒者可在 OKLG 废船场拆解回收废弃飞船，阿尤提米瓦的安保人员不会干涉。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01c",
+    "field": "strDesc",
+    "en": "A mid-tier 7-day  Ayotimiwa Ship Breaking Co. Salvage Permit. Unexpired permits allow scavengers to salvage derelicts in the OKLG Boneyard without interference from Ayotimiwa Security.",
+    "zh": "阿尤提米瓦拆船公司的回收许可证（中级，7 天）。在有效期内，拾荒者可在 OKLG 废船场拆解回收废弃飞船，阿尤提米瓦的安保人员不会干涉。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01d",
+    "field": "strDesc",
+    "en": "A high-tier 30-day  Ayotimiwa Ship Breaking Co. Salvage Permit. Unexpired permits allow scavengers to salvage derelicts in the OKLG Boneyard without interference from Ayotimiwa Security.",
+    "zh": "阿尤提米瓦拆船公司的回收许可证（高级，30 天）。在有效期内，拾荒者可在 OKLG 废船场拆解回收废弃飞船，阿尤提米瓦的安保人员不会干涉。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentPermitOKLG01e",
+    "field": "strDesc",
+    "en": "A premium-tier 300-day Ayotimiwa Ship Breaking Co. Salvage Permit. Unexpired permits allow scavengers to salvage derelicts in the OKLG Boneyard without interference from Ayotimiwa Security.",
+    "zh": "阿尤提米瓦拆船公司的回收许可证（尊享级，300 天）。在有效期内，拾荒者可在 OKLG 废船场拆解回收废弃飞船，阿尤提米瓦的安保人员不会干涉。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocumentWhodunnit01",
+    "field": "strDesc",
+    "en": "Notes about a death you are investigating. Carrying this item in inventory enables case-related interactions.",
+    "zh": "与正在调查的死亡事件有关的笔记。带在物品栏里就能解锁与本案有关的交互。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDocument01_PLOT_Ceres_Ben_Notebook",
+    "field": "strDesc",
+    "en": "A graphed ledger penned in a neat hand. Names, dates, and a final column, unlabeled at the top, but with entries behind each name.\n\n<i>John Wayne (GalCon)\n\nFrancisco Ortega (Xinhua)\n\nHan Xiaoli (GalCon Double)\n\nLawrence Masterson (GalCon)\n\nPan Tao (GalCon)</i>\n\nFlipping to the very back page of the notebook, you find two additional lines\n\n<i>cw GalGon: Q: Where is true West? A: Follow the evening redness.\ncw Xinhua: Q: Have you ever grown nightshades? A: Only in borrowed soil.</i>",
+    "zh": "一本用方格纸写成的账册，字迹工整。上面记着姓名和日期。最后一栏没有标题，每个人名后面却都填了内容。\n\n<i>约翰·韦恩（GalCon）\n\n弗朗西斯科·奥尔特加（新华）\n\n韩晓丽（GalCon 双面间谍）\n\n劳伦斯·马斯特森（GalCon）\n\n潘涛（GalCon）</i>\n\n翻到笔记本最后一页，你又发现了两行字。\n\n<i>暗语 GalGon：问：真正的西方在哪里？答：循着晚霞的红光走。\n暗语 新华：问：你种过茄科植物吗？答：只在借来的土里种过。</i>"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly01Dmg",
+    "field": "strDesc",
+    "en": "Essential to any efficient salvage operation, this dolly can hold large, cumbersome items and transport them with ease.",
+    "zh": "高效拆解回收必备的手推车，能轻松装载和运输又大又笨重的物品。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDolly02Dmg",
+    "field": "strDesc",
+    "en": "The top-line tool for any maximally efficient salvage operation, this dolly can hold large, cumbersome, and even oversized items and transport them with ease.",
+    "zh": "追求极致回收效率的首选手推车，能轻松装载和运输笨重的大件，连超大件也不在话下。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle01",
+    "field": "strDesc",
+    "en": "Bismertnaya brand vodka, created by the Soyuzneft oil company. Made from wheat, this vodka was created when Soyuzneft began supplying it to the Russian Armed Forces in 2024.",
+    "zh": "联盟石油公司出品的 “不朽”牌伏特加，以小麦酿制。2024 年，该公司开始向俄罗斯武装部队供酒，这款伏特加也由此诞生。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle01Dmg",
+    "field": "strDesc",
+    "en": "Once a container for liquid courage, now an ad hoc sharp edge with a tolerable grip.",
+    "zh": "从前装的是壮胆的液体，如今成了临时凑合的利器，握着还算顺手。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkBottle02",
+    "field": "strDesc",
+    "en": "One of Testudo Corp's diverse products, this fragrant rice wine is a bit of an in-joke with early shipbreakers.",
+    "zh": "这款芳香的米酒是特斯图多公司众多产品之一，也是早年拆船人之间才懂的一个梗。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkFlask01",
+    "field": "strDesc",
+    "en": "An \"Oasis\"-series all-purpose metal liquid flask by Testudo Corp., holding up to 4L. Designed for dispensing in micro-g and vacuum by use of a compressing internal bladder to prevent contents mixing with returning air.",
+    "zh": "特斯图多公司“绿洲”系列多用途金属水壶，容量达 4 L。利用可压缩内胆防止液体混入回流空气，在微重力和真空中也能出水。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkFlask02",
+    "field": "strDesc",
+    "en": "An \"Oasis\"-series all-purpose metal liquid flask by Testudo Corp., holding up to 8L. Designed for dispensing in micro-g and vacuum by use of a compressing internal bladder to prevent contents mixing with returning air.",
+    "zh": "特斯图多公司“绿洲”系列多用途金属水壶，容量达 8 L。利用可压缩内胆防止液体混入回流空气，在微重力和真空中也能出水。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDrinkPouch01",
+    "field": "strDesc",
+    "en": "A drink pouch for rehydrating thirsty spacers on the go. For optimal results, Future Foods recommends consumption while stationary.",
+    "zh": "饮料袋，方便口渴的太空人在赶路时补水。为获得最佳体验，未来食品公司建议停下来喝。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDroneDecoy01",
+    "field": "strDesc",
+    "en": "A Smartlink-brand single-use electronic device that, once activated emits electronic signals spoofing behaviors on which drones are often trained to focus attention. Remains active only a minute or two.",
+    "zh": "智联牌一次性电子设备。启动后会发出电子信号，模拟无人机经过训练会重点关注的行为。只能维持一两分钟。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmDroneDecoy01On",
+    "field": "strDesc",
+    "en": "A Smartlink-brand single-use electronic device which, once activated, emits electronic signals spoofing anomalous behaviors designed to attract drone attention.\n\nRemains active only a minute or two.",
+    "zh": "智联牌一次性电子设备。启动后会发出电子信号，模拟异常行为以吸引无人机的注意。\n\n只能维持一两分钟。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSignalBeacon01DmgLoose",
+    "field": "strDesc",
+    "en": "The SB-03a Microsatellite Beacon is the third generation of Aphrodite Satellite Corp.'s fixed buoy line, used for broadcasting perimeter and navigation data in microgravity environments. The beacon is based on two modules, namely the power module and the broadcast module, that contain all necessary components for long-term autonomy.\n\nIn order to increase the overall system reliability, redundancy is implemented for both primary subsystems.",
+    "zh": "SB-03a 微型卫星信标是阿芙罗狄忒卫星公司第三代固定式浮标，用于在微重力环境下广播边界和导航数据。信标由电源模块和广播模块组成，配齐了长期自主运行所需的全部部件。\n\n为提高整套系统的可靠性，两大子系统都采用了冗余设计。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTransponder01OnR",
+    "field": "strDesc",
+    "en": "The legal face and heart of a ship, a transponder (XPDR) transmits identifying signals to other ships, and differentiates friends from foes. Penalties are steep for civilian craft failing to maintain a single active transponder identifying the vessel. This is in part due to the danger of collisions with other vessels, but also since pirates often \"fly dark\" to avoid notice.\n\nExtremely prone to damage from uninstalling or tampering. Ship must also have a powered 1090MHz antenna installed separately.",
+    "zh": "应答器（XPDR）是飞船的法定身份证，也是身份识别系统的核心。它向其他飞船发送身份信号，帮助区分敌我。民用飞船必须始终开启且只开启一台应答器来表明身份，否则将面临重罚。原因之一是要避免撞船，另一个原因是海盗常靠“静默飞行”躲避耳目。\n\n拆卸或擅自改动时极易损坏。船上还须另外安装一根已通电的 1090 MHz 天线。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherAcceptableAlgae",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents. 'Trenchers: The joy of eating... replaced by the necessity of sustenance.'\n\nThis one is styled 'Acceptable Algae'. It's not just good, It's 'Acceptable'.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。“Trencher：把进食的乐趣……换成维持生计的必要。”\n\n这款叫“还算能吃的藻类”。它不只是能吃，甚至“还算能吃”。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherChipotlePorkCheeseSpread",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents. 'Trenchers: The joy of eating... replaced by the necessity of sustenance.'\n\nThis one is styled 'Chipotle Pork with Cheese Spread'. 3 out of 5 taste-testers agree this is what pork and cheese was described as tasting like in an Old Earth book.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。“Trencher：把进食的乐趣……换成维持生计的必要。”\n\n这款叫“烟熏辣椒猪肉配奶酪酱”。有 3 名试吃员（共 5 名）认为，这就是旧地球某本书里描述的猪肉和奶酪的味道。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherKungPaoChicken",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents.\n\nThis one is styled 'Kung Pao Chicken', though it couldn't be further from either of those things.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。\n\n这款叫“宫保鸡丁”，既不像宫保，也不像鸡丁。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherMysteryMeatInSurpriseSauce",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents.\n\nThis one is styled 'Mystery Meat in Surprise Sauce', which among the line's labelling is probably the most honest.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。\n\n这款叫“惊喜酱汁神秘肉”，大概是整个系列里最诚实的品名。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherNachoFiesta",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents.\n\nThis one is styled 'Nacho Fiesta', though it is hard to imagine anything less like a fiesta than its contents.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。\n\n这款叫“玉米片盛宴”。真想不出还有什么比袋子里的东西更没有盛宴的气氛了。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherPizzaPouch",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents. 'Trenchers: Almost too easy.'\n\nThis one is styled 'Pizza Pouch', a disheartening attempt at encapsulating the Old Earth classic into a space-friendly format. The imitation pineapple doesn't help.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。“Trencher：简单得几乎过了头。”\n\n这款叫“披萨口袋饼”。有人试图把旧地球的经典美食改成适合太空的样子，结果令人沮丧。仿制菠萝也没帮上忙。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherSpicyBuffaloWings",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents. 'Trenchers: The joy of eating... replaced by the necessity of sustenance.'\n\nThis one is styled 'Spicy Buffalo Wings with Ranch Dip'. It claims to be bone-in but still 100% edible (naturally).",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。“Trencher：把进食的乐趣……换成维持生计的必要。”\n\n这款叫“香辣鸡翅配牧场酱”。据称带骨，当然，仍然 100% 可以食用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTrencherSweetPotatoCakeGardenSalad",
+    "field": "strDesc",
+    "en": "The Future Foods Trencher (tm) is a space food staple renowned for its long life and unique flavour. The packaging is a biosolid which is just as technically edible as the contents. 'Trenchers: The joy of eating... replaced by the necessity of sustenance.'\n\nThis one is styled 'Sweet Potato Cake and Garden Salad', a gastronomic paradox that confounds the palate more than it pleases.",
+    "zh": "未来食品的 Trenchers™ 口粮 是太空主食，以保质期长、风味独特著称。包装用的是生物固体材料，从技术上说，和里面装的东西一样能吃。“Trencher：把进食的乐趣……换成维持生计的必要。”\n\n这款叫“红薯饼配田园沙拉”。这道自相矛盾的佳肴，给味蕾带来的困惑远多于愉悦。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFridge01DmgLoose",
+    "field": "strDesc",
+    "en": "Capable of keeping food and other perishables at low temperature, the fridge (when full) is a favorite feature of the ship's galley.",
+    "zh": "冰箱能让食物和其他易腐物品保持低温，是船上厨房最受欢迎的设施之一（前提是里面装满了）。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot01",
+    "field": "strDesc",
+    "en": "\"Peppercorn\" is a misnomer, of course, being a meticulously dried berry of the prickly ash tree.\n\nMost famous for its málà flavor profile combining a tingling sensation with spicy numbness, this mystical flavor experience is a decadent, welcomed Hangzhou export.",
+    "zh": "叫它“胡椒粒”当然是叫错了。这是花椒树的果实，经过精心干燥而成。\n\n最出名的就是那股麻辣味，舌尖发颤，又麻又辣。这种奇妙的味觉享受是杭州出口的奢侈品，颇受欢迎。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot02",
+    "field": "strDesc",
+    "en": "Nigerian-style pepper soup is a spice-forward dish supporting nearly any protein (in this case textured algae).\n\nThe spice mix may vary, but the aromatic power comes from roasting the seeds before crushing them.",
+    "zh": "尼日利亚式辣椒汤以香料为主角，几乎能配上任何蛋白质食材（这碗用的是组织化藻类蛋白）。\n\n香料配方千变万化，香味浓郁的秘诀在于先烘烤种子，再捣碎。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot03",
+    "field": "strDesc",
+    "en": "Carbon fiber suya skewers of protein morsels bathed in a classic peanut-based, smoky spice rub.\n\nThey're most definitely not chicken, but the best vendors can be surprisingly convincing.",
+    "zh": "用碳纤维签子串起一口大小的蛋白块，裹满以花生为底、带有烟熏味的经典香料，做成苏亚烤串。\n\n这绝对不是鸡肉。不过，手艺最好的摊主能把它做得以假乱真。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot04",
+    "field": "strDesc",
+    "en": "Hot and delicious spot prawn stir fry in suya curry, wrapped in translucent, edible biosolid foil for convenient carrying and disposal.",
+    "zh": "热腾腾的苏亚咖喱炒斑点虾，鲜香可口。外裹半透明的可食用生物固体薄膜，携带和处理都很方便。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot05",
+    "field": "strDesc",
+    "en": "Nothing beats good noodles, except maybe noodles made from single cell protein and mealworm powder topped with a dash of Nestégg's famous Herb-and-Dairy Flakes.\n\nNestégg vehemently disapproves of such a pedestrian use of its flavoring, but that has only reinforced the practice.",
+    "zh": "世上没什么比一碗好面更香，除非那面是用单细胞蛋白和黄粉虫粉做的，再撒上一点 Nestégg 著名的香草奶片。\n\nNestégg 极力反对把自家调味料用在这么普通的食物上。结果，大家反倒更爱这么吃了。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFoodHot06",
+    "field": "strDesc",
+    "en": "These flour-like powder balls rolled with fish-flavored flakes are fried and often smothered in your choice of sweet, sour, spicy, or a mix of sauces.\n\nThe chili vinegar sauce is a particular favorite among K-Leg's shipbreakers.",
+    "zh": "把面粉状的粉料搓成球，滚上鱼味薄片后油炸，再按喜好浇上甜酱、酸酱、辣酱，或几样混着来。\n\nK-LEG 的拆船人尤其喜欢辣椒醋汁。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHatch01Loose",
+    "field": "strDesc",
+    "en": "The Ryokka XS Series access hatches, are commonly found on ships as part of the engineering crawlspaces. While high mass, slow to open and close, hatches are used to enable manual or emergency crew access to hard-to-reach or seldom visited areas.",
+    "zh": "凉花 XS 系列检修舱口常见于飞船的维修通道。舱口虽然沉重，开关缓慢，却能让船员手动进入难以抵达或平时少去的区域，紧急时也派得上用场。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeater01DmgLoose",
+    "field": "strDesc",
+    "en": "A heating unit manufactured by Sokol. Converts electricity into energy that radiates warmth into a cabin. A safe cabin temperature falls between 290 and 300 degrees Kelvin. Can be linked to a thermostat.",
+    "zh": "索科尔生产的加热器，将电能转化为热能，通过热辐射为舱室供暖。安全舱温为 290 至 300 开尔文。可连接恒温器。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01OnWheel",
+    "field": "strDesc",
+    "en": "A Heavy Lift Rotor blade",
+    "zh": "重型升力旋翼的一片桨叶。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeavyLiftRotor01DmgLoose",
+    "field": "strDesc",
+    "en": "A powerful rotor that provides extra lift and propulsion, enhancing maneuverability within an atmosphere.",
+    "zh": "动力强劲的旋翼，能提供额外的升力和推力，提高大气层内的机动性。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHullPatch01",
+    "field": "strDesc",
+    "en": "A Halvorson kit consisting of sealant and semisolid hull substitute. Patch jobs will restore a damaged compartment's means to retain pressure.",
+    "zh": "霍尔沃森出品的修补套件，内含密封剂和半固态船体替代材料。打好补片后，受损舱室就能重新保持气压。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmJukebox01Loose",
+    "field": "strDesc",
+    "en": "An analog sealed-unit jukebox manufactured with 5 starter tracks and room for expansion (by certified Beydat technicians only). Only three tracks work, the other two produce either silence with a repetitive metronomic tick or a painful hissing with periodic faint impressions of far-off and possibily inhuman spoken words.",
+    "zh": "密封式模拟点唱机，出厂自带 5 首曲目，还可扩充曲库（仅限贝达特认证技师操作）。只有三首能正常播放，另外两首要么寂静无声，只有节拍器般的滴答声反复响起，要么发出刺耳的嘶嘶声，偶尔隐约传来远处的话语，听着还不一定像是人说的。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKiosk01",
+    "field": "strDesc",
+    "en": "A spacecraft refuel station operated by Ayotimiwa Corp. and OKLG Port Authority. Can refill most onboard resources, including O2, N2, and fusion reactor remass (He3 and Heavy Water)",
+    "zh": "阿尤提米瓦公司与 OKLG 港务局合营的飞船补给站。可补充大多数船载资源，包括 O2、N2 和聚变反应堆工质（He3 和重水）。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskCargo01",
+    "field": "strDesc",
+    "en": "A kiosk operated by local trade corporations offering an array of bulk-scale trade goods prepared for freight hauling in appropriate cargo pods.",
+    "zh": "当地贸易公司运营的终端，供应各种大宗商品，可装入相应的货舱进行货运。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskEmbassy01VENC",
+    "field": "strDesc",
+    "en": "A bureaucratically verified embassy recognized System-wide, allowing legal status applications through a variety of programs.",
+    "zh": "手续齐全、获整个太阳系承认的使馆，可通过多种途径申请合法身份。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFerry01",
+    "field": "strDesc",
+    "en": "A ferry request kiosk operated by Pacific Airlines Space Service. For a price, users can request a shuttle to a variety of local destinations, including legally-owned ships.",
+    "zh": "太平洋航空太空服务公司运营的渡船终端。付费即可叫接驳船前往本地多处目的地，包括自己合法持有的飞船。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskGenericScrap01",
+    "field": "strDesc",
+    "en": "A resale vending machine full of bits of hull, scrap, nuts, bolts, and cable pulled together for marked up re-sale. Whoever is responsible for operating this kiosk is doing a subpar job, but at least it runs.",
+    "zh": "一台转售旧货的自动售货机。有人把船体碎片、废料、螺母、螺栓和电缆凑在一起，加价出售。负责打理这台终端的人实在不怎么称职，好歹机器还能用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskFurnishings01",
+    "field": "strDesc",
+    "en": "A kiosk offering retail sales of ship equipment and niceities for the discerning spacer: Furniture, lighting, decor, consumer electronics, storage solutions, and more.\n\nIn the void, life support may keep your body alive, but it's lifestyle goods that let you live.",
+    "zh": "面向讲究生活的太空人的零售终端，供应飞船设备和各类好物，包括家具、照明、装饰、消费电子产品、收纳用品等。\n\n在茫茫太空中，生命维持系统让你活着，生活用品才让你过上日子。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskHealth01",
+    "field": "strDesc",
+    "en": "A kiosk operated by Van Buren Pharmaceuticals offering medical supplies (acute and preventative), surgical or pharmaceutical treatment of scars and some chronic ailments, and outpatient treatments such as nanorobotic first aid to assist general healing.",
+    "zh": "范布伦制药运营的终端，提供急救和预防用医疗物资，可通过手术或药物治疗疤痕及部分慢性病，也提供纳米机器人急救等促进康复的门诊服务。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskJobs03",
+    "field": "strDesc",
+    "en": "A work distribution platform managed by Agile Workforce Solutions. Jobs are posted by verified employers and then priced according to a proprietary algorithm. Freelancers pay costs up front to accept a gig.",
+    "zh": "敏捷人力资源公司管理的工作分派平台。通过认证的雇主发布工作，由专有算法定价。自由职业者须先支付费用才能接下零工。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGFoodCart01",
+    "field": "strDesc",
+    "en": "A semi-automated provider of fresh-prepared meals that nourish your soul as much or more than your belly.\n\nThis cart claims to offer the vibrant Martian flavors of Xinhua to spacers who may never know Martian gravity.",
+    "zh": "供应现做餐点的半自动餐车。既能填饱肚子，也能慰藉心灵，没准儿后者的效果还更好。\n\n这辆餐车号称能让那些也许永远感受不到火星重力的太空人，尝到火星新华地区的浓郁风味。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGFoodCart02",
+    "field": "strDesc",
+    "en": "A semi-automated provider of fresh-prepared meals that nourish your soul as much or more than your belly.\n\nThis cart claims to provide the Nigerian flavor profiles and unique spice mixes popularized decades ago by the Ogiso space elevator on old Earth and more recently by K-Leg's infamous asteroid colony and ship graveyard.",
+    "zh": "供应现做餐点的半自动餐车。既能填饱肚子，也能慰藉心灵，没准儿后者的效果还更好。\n\n这辆餐车主打尼日利亚风味和独特的混合香料。几十年前，它们随着旧地球的奥吉索太空电梯风靡一时。近些年，K-LEG 臭名昭著的小行星殖民地和飞船坟场又带火了这些味道。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskOKLGShipBroker01",
+    "field": "strDesc",
+    "en": "A kiosk operated by Ogiso's Registry and Ogiso Bank allowing clients to buy and sell spacecraft, view spacecraft ratings, and replacement transponders for legally registered vessels. Alternate kiosk functions are available to the right and left of the main access panel.",
+    "zh": "奥吉索船籍登记处与奥吉索银行合营的终端，可买卖飞船、查看飞船评级，还能为合法登记的飞船补办应答器。主操作面板左右两侧另有其他功能。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskResBroker01VENC",
+    "field": "strDesc",
+    "en": "A kiosk operated by real estate corporations and local landlords, allowing clients with legal status to buy and sell residential spaces. Permanent residency or citizenship required.",
+    "zh": "房地产公司和当地房东运营的终端，供有合法身份的客户买卖住宅。须持有永久居留权或公民身份。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskVORBScrap01",
+    "field": "strDesc",
+    "en": "A kiosk operated by Venus Reclamation Corp, allowing visiting haulers to buy and sell any salvage and wares.\n\nVenus always has a steady demand for hull parts, scrap materials, replacement components, used cargo pods, and anything else a visiting ship can spare.",
+    "zh": "金星回收公司运营的终端，来访的货运船长可在此买卖各类回收物资和商品。\n\n金星一直需要船体部件、废料、替换零件、二手货舱，以及来访飞船能腾出的几乎任何东西。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies01",
+    "field": "strDesc",
+    "en": "A kiosk operated by Ayotimiwa Corp. offering an array of small-scale essentials to bolster the productivity of shipbreakers and visiting traders. On offer are maintenance tools, provisions, cargo dollies, replacement spacesuits, hull patches, clothing, and other basics of work and survival.",
+    "zh": "阿尤提米瓦公司运营的终端，提供各种小型必需品，帮助拆船人和来访商人提高工作效率。供应维修工具、给养、货运手推车、备用宇航服、船体补片、衣物等工作和生活用品。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies02",
+    "field": "strDesc",
+    "en": "A kiosk operated by Ayotimiwa Corp. allowing shipbreakers to buy and sell any low-value salvage and wares.\n\nWatchful pickers can find a steady supply of hull segments from various manufacturers stocked daily, as well as scrap metals, specialty replacement components, and the actual nuts and bolts of ship work.\n\nTo sell high-value parts, visit the License Kiosk nearby.",
+    "zh": "阿尤提米瓦公司运营的终端，拆船人可在此买卖各类低价回收物资和商品。\n\n眼尖的淘货人每天都能发现来自不同厂商的船体部件，还有废金属、专用替换件，以及修船真正离不开的螺母和螺栓。\n\n要出售高价值部件，请前往附近的持证交易终端。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskSupplies03",
+    "field": "strDesc",
+    "en": "Owned and operated by the Ayotimiwa Corporation, this kiosk will buy high value salvage obtained in local space. Requires a temporary license, which can also be purchased at this kiosk.",
+    "zh": "阿尤提米瓦公司拥有并运营的终端，收购在本地空域取得的高价值回收物资。须持有临时回收许可证，本终端也可购买。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskGovt01",
+    "field": "strDesc",
+    "en": "A kiosk operated by local corporations offering an array of small-scale essentials to bolster the productivity of laborers, spacers, and visiting traders. On offer are maintenance tools, provisions, cargo dollies, replacement spacesuits, hull patches, clothing, and other basics of work and survival.",
+    "zh": "当地公司运营的终端，提供各种小型必需品，帮助工人、太空人和来访商人提高工作效率。供应维修工具、给养、货运手推车、备用宇航服、船体补片、衣物等工作和生活用品。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskTransit03b",
+    "field": "strDesc",
+    "en": "Owned and operated by the local corporation to serve the bustling colony's needs, this kiosk allows unlimited, free access to any connected locations currently available.",
+    "zh": "当地公司为满足繁忙殖民地的出行需求而设立并运营的终端。所有已连通且目前开放的地点，都可以免费前往，不限次数。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskAerostatScrap01",
+    "field": "strDesc",
+    "en": "A vending machine always demanding valuable and proprietary aerostat parts. It also offers hull, scrap, and basc spacefaring ship parts.",
+    "zh": "这台自动售货机常年收购昂贵的浮空城专用零件，也供应船体部件、废料和常用航天飞船零件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmKioskRacingVenus",
+    "field": "strDesc",
+    "en": "Access local racing leagus and results",
+    "zh": "查看当地竞速联赛和比赛结果。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLeggings01",
+    "field": "strDesc",
+    "en": "Lightweight, body-hugging compression pants that can be worn under space suits.\n\nA staple garment for those expecting high-G maneuevers, this design provides slight resistance to G-LOC and strain by preventing blood pooling in the lower extremities while under high-Gs.",
+    "zh": "轻便贴身的压缩裤，可穿在宇航服里面。\n\n预计要做高过载机动时，少不了这件衣物。它能防止高过载下血液淤积在下肢，略微降低过载性意识丧失（G-LOC）和身体受损的风险。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmLeggings02",
+    "field": "strDesc",
+    "en": "Lightweight, body-hugging pants that can be worn under space suits.\n\nA staple spacer garment, this pair includes a small pocket and expressive designs (but no anti-G benefits).",
+    "zh": "轻便贴身的长裤，可穿在宇航服里面。\n\n太空人的日常穿搭。这条裤子有个小口袋，图案个性十足（不过没有抗过载效果）。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO201Dmg",
+    "field": "strDesc",
+    "en": "A LiOH cartridge designed for use in shipboard atmosphere scrubbers for life support. In an exothermic reaction, LiOH bonds with CO2 from the air to produce lithium carbonate and H2O. Ships require about one cartridge per day for each crew member.",
+    "zh": "船载生命维持系统中空气净化器使用的 LiOH 滤芯。LiOH 与空气中的 CO2 发生放热反应，生成碳酸锂和 H2O。每名船员每天约需一枚滤芯。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmFilterCO202Dmg",
+    "field": "strDesc",
+    "en": "A CO2 filter designed for the Bingham-12 EVA suit's custom requirements.",
+    "zh": "这款 CO2 过滤器是为宾厄姆-12 舱外宇航服定制的。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmComponentMotor01",
+    "field": "strDesc",
+    "en": "These variable frequency drive induction motors are commonly used to repair equipment that is damaged. They have a standardized mounting pattern cast as an integral part of the motor shell.",
+    "zh": "变频驱动的感应电机，常用于修理受损设备。标准化安装座与电机外壳一体铸成。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmHeatSink01",
+    "field": "strDesc",
+    "en": "These passive heat exchangers are commonly used to repair damaged equipment that requires significant temperature regulation. Typically made from aluminum or copper, they have a standardized mounting pattern cast as an integral part of the protrusion body.",
+    "zh": "被动式换热器，常用于修理对温控要求较高的设备。通常由铝或铜制成，标准化安装座与散热片主体一体铸成。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmComponentMobo01",
+    "field": "strDesc",
+    "en": "A printed circuitboard used in computers and other devices requiring more complex logic circuitry. While variations exist between manufacturers, almost all motherboards come with a standard set of integrated peripherals for controlling processing, I/O, and other functions, and fit an industry-standard form factor.",
+    "zh": "计算机等需要复杂逻辑电路的设备所用的印刷电路板。各厂商的设计虽有差异，但几乎所有主板都集成了控制数据处理、输入输出等功能的标准外设，外形尺寸也符合行业标准。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOssifexPen01",
+    "field": "strDesc",
+    "en": "'Osteoclasts are a thing of the past!' This Van Buren-engineered cocktail of bioactive peptides, growth factors, and tailored nanoparticles stimulates both osteoblast activity and protein synthesis and mitochondrial function (to counter atrophy from zero-g living), delivered through a single-use subcutaneous injector pen that works through clothes and thin spacesuits.\n\nOne use per day keeps the atrophy away, replacing the need for dedicated daily exercise.",
+    "zh": "“让破骨细胞成为历史！”范布伦将生物活性肽、生长因子与定制纳米颗粒制成复方药剂，促进成骨细胞活动和蛋白质合成，增强线粒体功能，以对抗失重生活造成的肌肉萎缩。配有一次性皮下注射笔，可隔着衣物和薄型宇航服注射。\n\n每天一针，远离萎缩，省去每天专门锻炼的麻烦。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOxygenCandle01",
+    "field": "strDesc",
+    "en": "An emergency, single-use device that, once activated by a spring-actuated hammer, chemically generates oxygen from Lithium perchlorate (LiClO4). Most effective in small, stable compartments.",
+    "zh": "一次性应急制氧装置。弹簧击锤触发后，高氯酸锂（LiClO4）会通过化学反应释放氧气。在环境稳定的小型舱室内效果最佳。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmOxygenCandle01On",
+    "field": "strDesc",
+    "en": "An emergency, single-use device that, once activated by a spring-actuated hammer, chemically generates oxygen from Lithium perchlorate (LiClO4), with an added light for a comforting cosmetic effect. Most effective in small, stable compartments.",
+    "zh": "一次性应急制氧装置。弹簧击锤触发后，高氯酸锂（LiClO4）会通过化学反应释放氧气。另配一盏让人安心的小灯，纯属装饰。在环境稳定的小型舱室内效果最佳。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPants01",
+    "field": "strDesc",
+    "en": "Once a definitive garment of the laborer, and later a staple of casual wear, these denim trousers are now something of a luxury item off-Earth.",
+    "zh": "牛仔裤一度是工人的标志，后来成了休闲装的常客。如今到了地球之外，倒有几分奢侈品的意思了。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPantsCargo01",
+    "field": "strDesc",
+    "en": "Roomy pants with bonus pockets.",
+    "zh": "宽松长裤，多缝了几个口袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPantsCargoStrapped01",
+    "field": "strDesc",
+    "en": "Roomy pants with bonus pockets and harness straps.",
+    "zh": "宽松长裤，多缝了几个口袋，还配有吊带。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsElecSmall01",
+    "field": "strDesc",
+    "en": "A varied collection of parts essential to repairing most powered equipment, including wires, resisters, fuses, LEDs, diodes, and similar.\n\nProne to fall through cracks, they store well in pouches or small containers.",
+    "zh": "维修大多数用电设备必备的各类零件，包括电线、电阻、保险丝、LED、二极管等。\n\n这些小东西很容易掉进缝隙里，最好装在小袋或小容器里。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsMechSmall01",
+    "field": "strDesc",
+    "en": "A varied collection of parts essential to repairing most equipment, including nuts, bolts, springs, gears, tubes, tape, and similar.\n\nProne to fall through cracks, they store well in pouches or small containers.",
+    "zh": "维修大多数设备必备的各类零件，包括螺母、螺栓、弹簧、齿轮、管子和胶带等。\n\n这些小东西很容易掉进缝隙里，最好装在小袋或小容器里。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPartsScreen01",
+    "field": "strDesc",
+    "en": "A display screen used in repairing damaged equipment. Designed to be temperature resistant and high light-transmittance for use in space applications.",
+    "zh": "维修受损设备用的显示屏。专为太空环境设计，耐受温度变化，透光率高。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle01",
+    "field": "strDesc",
+    "en": "A common over-the-counter pain reliever in pill format.",
+    "zh": "常见的非处方止痛药片。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle02",
+    "field": "strDesc",
+    "en": "A prescription pain reliever in pill format. Rated \"most likely to be stolen from a party host's medicine cabinet\" by OWNG's \"Redline\" news program.",
+    "zh": "处方止痛药片。被 OWNG 的《红线》新闻节目评为“最容易在派对上从主人家药柜里失窃的药品”。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmPillBottle03",
+    "field": "strDesc",
+    "en": "A prescription antibiotic in pill format. Annoyingly perpetuating the myth that antibiotics work on viral infections since 2034.",
+    "zh": "处方抗生素药片。自 2034 年以来，一直助长着“抗生素能治病毒感染”这个恼人的误解。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRack2x2C01DmgLoose",
+    "field": "strDesc",
+    "en": "Rakow's \"Replete\"-series of vertical aluminum shelving: A utilitarian staple in semi-secure micro-g stowage and lading.",
+    "zh": "拉科夫“Replete”系列立式铝货架。微重力下存放和装载货物的实用之选，能起到一定的固定作用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01",
+    "field": "strDesc",
+    "en": "Rakow's \"Silo\" storage bay lets fastidious spacers secure their valuables out of sight underfoot.\n\nWARNING: Bay acts as sealed flooring, so uninstalling exposes ship interior to vacuum.",
+    "zh": "拉科夫“Silo”储物舱，让讲究的太空人把贵重物品稳妥藏在脚下，外人看不见。\n\n警告！储物舱兼作气密地板，拆卸会使舱内直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01DmgLoose",
+    "field": "strDesc",
+    "en": "Rakow's \"Silo\" storage bay lets fastidious spacers secure their valuables out of sight underfoot.",
+    "zh": "拉科夫“Silo”储物舱，让讲究的太空人把贵重物品稳妥藏在脚下，外人看不见。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRackUnder01Dmg",
+    "field": "strDesc",
+    "en": "Rakow's \"Silo\" storage bay lets fastidious spacers secure their valuables out of sight underfoot.\n\nWARNING: Bay acts as sealed flooring, so damage exposes ship interior to vacuum.",
+    "zh": "拉科夫“Silo”储物舱，让讲究的太空人把贵重物品稳妥藏在脚下，外人看不见。\n\n警告！储物舱兼作气密地板，损坏会使舱内直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x2C01DmgLoose",
+    "field": "strDesc",
+    "en": "Rakow's \"Vanilla\" series of bulkhead storage bins are not as voluminous as free-standing storage options, but they tuck away, a premium on crowded vessels.",
+    "zh": "拉科夫“Vanilla”系列舱壁储物箱，容量虽比不上独立式储物柜，胜在能嵌入舱壁。在拥挤的飞船上，能省出这点地方可不容易。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin2x2C04DmgLoose",
+    "field": "strDesc",
+    "en": "Rakow's \"Reserve\" series of bulkhead storage bins are not as voluminous as free-standing storage options, but they tuck away, a premium on crowded vessels.",
+    "zh": "拉科夫“Reserve”系列舱壁储物箱，容量虽比不上独立式储物柜，胜在能嵌入舱壁。在拥挤的飞船上，能省出这点地方可不容易。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBin3x101_Titan",
+    "field": "strDesc",
+    "en": "Munitions depot, courtesy of Titan's Navy. Resupplies every 24h.",
+    "zh": "土卫六海军提供的弹药库。每 24 小时补给一次。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101",
+    "field": "strDesc",
+    "en": "Rakow's \"Vanilla\" series of subfloor storage bins extend storage below the floor.\n\nWARNING: Subfloor bins act as sealed flooring, so uninstalling exposes ship interior to vacuum.",
+    "zh": "拉科夫“Vanilla”系列地板储物箱，充分利用地板下的空间。\n\n警告！储物箱兼作气密地板，拆卸会使舱内直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101Patch",
+    "field": "strDesc",
+    "en": "Rakow's \"Vanilla\" series of  subfloor storage bins extend storage below the floor.\n\nWARNING: Subfloor bins act as sealed flooring, so uninstalling exposes ship interior to vacuum.",
+    "zh": "拉科夫“Vanilla”系列地板储物箱，充分利用地板下的空间。\n\n警告！储物箱兼作气密地板，拆卸会使舱内直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStorageBinFloor1x101Dmg",
+    "field": "strDesc",
+    "en": "Rakow's \"Vanilla\" series of  subfloor storage bins extend storage below the floor.\n\nWARNING: Subfloor bins act as sealed flooring, so damaged bins expose ship interior to vacuum.",
+    "zh": "拉科夫“Vanilla”系列地板储物箱，充分利用地板下的空间。\n\n警告！储物箱兼作气密地板，损坏会使舱内直接暴露在真空中。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster01DmgLoose",
+    "field": "strDesc",
+    "en": "The Testudo \"S-Lift\" RCS thruster assembly is near-ubiquitous on ships in the System, owing to their balance of affordability, performance, and ease of maintenance. In conjunction with a ship's intake regulator, it can produce blasts of cold compressed gas (usually N2) to create thrust and adjust the ship's attitude under vacuum.",
+    "zh": "特斯图多“S-Lift”RCS 推进器组件兼顾价格、性能和维护便利性，在太阳系的飞船上随处可见。配合飞船的进气调节器，可喷射低温压缩气体（通常为 N2）产生推力，在真空中调整飞船姿态。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster02DmgLoose",
+    "field": "strDesc",
+    "en": "A popular choice for racing enthusiasts, the Havlorson \"Washburne\" RCS thruster assembly boasts a higher thrust and lower installed mass and power draw, at the expense of lower remass efficiency. In conjunction with a ship's intake regulator, it can produce blasts of cold compressed gas (usually N2) to create thrust and adjust the ship's attitude under vacuum.",
+    "zh": "霍尔沃森“Washburne”RCS 推进器组件深受竞速爱好者青睐。推力更大，装机质量和耗电量更低，代价是更费推进工质。配合飞船的进气调节器，可喷射低温压缩气体（通常为 N2）产生推力，在真空中调整飞船姿态。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster03DmgLoose",
+    "field": "strDesc",
+    "en": "The Ryokka \"CL-03\" is an industrial-grade RCS thruster assembly ruggedized to withstand abuse and provide ample power, at the expense of mass and size. In conjunction with a ship's intake regulator, it can produce blasts of cold compressed gas (usually N2) to create thrust and adjust the ship's attitude under vacuum.",
+    "zh": "凉花“CL-03”工业级 RCS 推进器组件经过加固，结实耐用、动力充沛，缺点是又大又重。配合飞船的进气调节器，可喷射低温压缩气体（通常为 N2）产生推力，在真空中调整飞船姿态。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSCluster04DmgLoose",
+    "field": "strDesc",
+    "en": "The \"Chimera\" is an RCS thruster assembly once manufactured by the now-defunct Miura LLC. Its unusual corner-mount layout and repair complexity can deter all but the most zealous captains, but its unrivaled performance and efficiency mean it still commands a pretty penny in aftermarket circles.\n\nIn conjunction with a ship's intake regulator, it can produce blasts of cold compressed gas (usually N2) to create thrust and adjust the ship's attitude under vacuum.",
+    "zh": "“奇美拉”是已倒闭的三浦有限责任公司曾经生产的 RCS 推进器组件。独特的角装布局和复杂的维修流程足以让大多数船长望而却步，但凭借无可匹敌的性能和效率，它在改装市场依然身价不菲。\n\n配合飞船的进气调节器，可喷射低温压缩气体（通常为 N2）产生推力，在真空中调整飞船姿态。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01DmgLoose",
+    "field": "strDesc",
+    "en": "A rare and valuable after-market intake regulator once manufactured by Miura. Produces thrust by taking cold compressed gas (usually N2) from an installed canister and passing it to onboard thrusters.",
+    "zh": "三浦曾经生产的一款改装用进气调节器，稀有而昂贵。从已安装的气罐中抽取低温压缩气体（通常为 N2），输送到船载推进器以产生推力。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro01",
+    "field": "strDesc",
+    "en": "The Hydra, a rare and valuable after-market intake regulator once manufactured by Miura. Produces thrust by taking cold compressed gas (usually N2) from an installed canister and passing it to onboard thrusters.",
+    "zh": "“九头蛇”是三浦曾经生产的一款改装用进气调节器，稀有而昂贵。从已安装的气罐中抽取低温压缩气体（通常为 N2），输送到船载推进器以产生推力。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRCSDistro02DmgLoose",
+    "field": "strDesc",
+    "en": "A mass market Reaction Control System (RCS) intake regulator by Kang. Produces thrust by taking cold compressed gas (usually N2) from an installed canister and passing it to onboard thrusters.",
+    "zh": "康氏量产的反作用控制系统（RCS）进气调节器。从已安装的气罐中抽取低温压缩气体（通常为 N2），输送到船载推进器以产生推力。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmReactorIC03DmgLoose",
+    "field": "strDesc",
+    "en": "An Inertial Confinement Fusion Reactor. Takes fuel in the form of He3 and D2O. A functioning reactor is capable of producing an immense amount of power, and can be used as part of a \"torch drive\" for interplanetary travel.",
+    "zh": "惯性约束聚变反应堆，以 He3 和 D2O 为燃料。正常运行时能提供极其庞大的功率，还可作为“火炬引擎”的组成部分，用于行星际航行。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmRTG01DmgLoose",
+    "field": "strDesc",
+    "en": "An RC-5 radioisotope thermoelectric generator (RTG) from Collective Electric. Using thermoelectric couples to convert heat from a Plutonium module stack, this device can provide continuous low-level power to shipboard devices over an operational period measured in decades.\n\nWhile extremely useful in vessels unable to fit a reactor, its waste heat generation, and risk of radiation exposure when damaged, can deter some captains.\n\nThe RC-5 is a high-output model often seen deployed in Lunamax and larger vessels.",
+    "zh": "联合电气生产的 RC-5 放射性同位素温差发电机（RTG）。它利用热电偶将钚模块堆产生的热量转化为电能，可连续数十年为船载设备提供小功率电力。\n\n对装不下反应堆的飞船来说，它极其实用。不过，运行时的余热和损坏时的辐射风险也让一些船长望而却步。\n\nRC-5 是高功率型号，常见于 Lunamax 级及更大的飞船。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapAluminum",
+    "field": "strDesc",
+    "en": "Some scraps of aluminum suitable for use in repairs.",
+    "zh": "可用于维修的铝材边角料。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapCarbonFiber",
+    "field": "strDesc",
+    "en": "Some scraps of carbon fiber suitable for use in repairs.",
+    "zh": "可用于维修的碳纤维碎料。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapClothClean",
+    "field": "strDesc",
+    "en": "Some scrap of clean cloth or other fabric.",
+    "zh": "干净的碎布或其他织物边角料。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapClothDirty",
+    "field": "strDesc",
+    "en": "Some scrap of dirty cloth or other fabric.",
+    "zh": "脏污的碎布或其他织物边角料。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapPlastic",
+    "field": "strDesc",
+    "en": "Some scraps of a proprietary, corrosion-resistant plastic.",
+    "zh": "专利耐腐蚀塑料的边角料。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapSteel",
+    "field": "strDesc",
+    "en": "Some scraps of steel suitable for use in repairs.",
+    "zh": "可用于维修的钢材边角料。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmScrapTrash",
+    "field": "strDesc",
+    "en": "Unusable trash with no inherent value.",
+    "zh": "毫无用处、一文不值的垃圾。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSealTemp01Loose",
+    "field": "strDesc",
+    "en": "When you're on the hunt for air in a hurry, you need the \"Ripley\" instant pressure-seal from Halvorson. Installs from a bag in minutes as a floor-to-ceiling wall, this one-use blister seal kit is engineered to retain integrity for an hour, but becomes ruined when uninstalled. \"Ripley: The Clear Solution\"",
+    "zh": "急着保住最后几口空气时，你需要霍尔沃森的“雷普利”快速密封套件。从袋中取出，几分钟就能架起一面从地板直抵天花板的密封墙。这款一次性泡罩式密封装置按设计可维持一小时，拆下即报废。“雷普利，解决方案，清晰可见。”"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShirt01",
+    "field": "strDesc",
+    "en": "A medium weight, long sleeve shirt. Available in an array of exciting colors, but this wasn't one of them.",
+    "zh": "中等厚度的长袖衫。这一款有许多亮眼的配色可选，可惜你拿到的这件不在其列。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShirtHoodie01",
+    "field": "strDesc",
+    "en": "A medium weight, long sleeve hoodie with a roomy front pocket. This one provides Ayotimiwa Corp. free advertisement whenever anyone wears it.",
+    "zh": "中等厚度的长袖连帽衫，前面有个大口袋。谁穿上它，谁就免费替阿尤提米瓦公司打广告。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmShoe01R",
+    "field": "strDesc",
+    "en": "An insulated, safety toe boot popular with shipping laborers.",
+    "zh": "有隔热层和防砸鞋头的靴子，很受货运工人欢迎。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSink01Starter",
+    "field": "strDesc",
+    "en": "A compact mirror and sink unit containing an internal 6L reservoir allowing water dispensing into appropriate containers. Clients are encouraged to discard empty units and purchase and install a new unit.",
+    "zh": "一体式小巧镜柜和洗手池。内置 6 L 储水箱，能往合适的容器里放水。厂商建议客户把用空的整套扔掉，再买一套新的装上。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmSplint01",
+    "field": "strDesc",
+    "en": "A rigid device used to immobilize a broken limb. Adjustable, and works on either arms or legs",
+    "zh": "固定骨折肢体的硬质夹板。尺寸可调，手臂和腿都能用。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStabilizerActive01DmgLoose",
+    "field": "strDesc",
+    "en": "A ship stabilizer is a component engineered to enhance the vessel's stability and minimize wear and tear during navigation. Using more than one has a diminishing effect.",
+    "zh": "船用稳定器能改善飞船的稳定性，减少航行中的磨损。装得越多，每多装一个带来的改善就越小。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStationNavOff",
+    "field": "strDesc",
+    "en": "The Polaris \"Standard Navigation Console\" (PSNC) is the user interface for a comprehensive navigation system to assist in flying and docking your spacecraft.\n\nThis is the console, consisting of a seat, mounting hardware, and a framework to accept one or more of Polaris's hot-swappable Modules.",
+    "zh": "北极星“标准型”导航台（PSNC）是一套综合导航系统的操作界面，辅助你驾驶飞船并完成对接。\n\n这是控制台本体，包括座椅、安装配件和一个框架，可装入一个或多个北极星热插拔模块。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01",
+    "field": "strDesc",
+    "en": "An installed Wyvern Co. SB-8011 Signal Box, versatile at connecting and controlling multiple electrial devices from afar.",
+    "zh": "已安装的飞龙公司 SB-8011 信号盒，能以多种方式连接并远程控制多台电气设备。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01Dmg",
+    "field": "strDesc",
+    "en": "An installed Wyvern Co. SB-8011 Signal Box, versatile at connecting and controlling multiple electrial devices from afar when powered.",
+    "zh": "已安装的飞龙公司 SB-8011 信号盒，通电后能以多种方式连接并远程控制多台电气设备。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmElectricalBox01DmgLoose",
+    "field": "strDesc",
+    "en": "A loose Wyvern Co. SB-8011 Signal Box, versatile at connecting and controlling multiple electrial devices from afar when installed properly.",
+    "zh": "尚未安装的飞龙公司 SB-8011 信号盒，正确安装后能以多种方式连接并远程控制多台电气设备。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTablet01",
+    "field": "strDesc",
+    "en": "A Renbao handheld smart tablet. Will interface with most electronic subsystems, like ship navstations.",
+    "zh": "仁宝手持智能平板电脑。可接入飞船导航台等大多数电子子系统。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolBox01",
+    "field": "strDesc",
+    "en": "A lightweight, but sturdy, steel-sided tool box. Favored by many workers due to its ruggedness, and its space for an expanded field tool set.",
+    "zh": "轻巧结实的钢板工具箱。经久耐用，能装下更齐全的外勤工具，因而深受工人喜爱。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolBox02",
+    "field": "strDesc",
+    "en": "A plastic carrying case. Like most Horang products, it is cheap and lightweight.",
+    "zh": "塑料手提箱。和霍朗的大多数产品一样，便宜又轻巧。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolCrowbar01",
+    "field": "strDesc",
+    "en": "A 24-inch Weber 'Prize' crowbar, useful for leveraging open doors, crates, and fighting a losing battle against incursions from an alien dimension.",
+    "zh": "韦伯“Prize”24 英寸撬棍。可以撬开舱门和储物箱，也能用来抵抗异次元入侵，尽管这仗注定要输。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolDrill01Dmg",
+    "field": "strDesc",
+    "en": "A Gott handheld power drill with micro-gravity torque compensator, necessary to install most shipboard components.",
+    "zh": "戈特手持电钻，配有微重力扭矩补偿器。安装大多数船载部件时都少不了它。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolFireEx01Dmg",
+    "field": "strDesc",
+    "en": "An Halvorson Class C portable fire extinguisher, rated for most shipboard emergencies.\n\nSuitable as a bludgeoning tool in some scenarios.",
+    "zh": "霍尔沃森 C 类便携式灭火器，适用于船上大多数紧急情况。\n\n某些情况下也可以当钝器使。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolGrinder02Dmg",
+    "field": "strDesc",
+    "en": "A Gott handheld angle grinder with torque compensator for use in micro-grav. Significantly speeds-up work that involves cutting and grinding, when powered.",
+    "zh": "戈特手持角磨机，配有适合微重力环境的扭矩补偿器。通电后能大幅加快切割和打磨工作。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolHacksaw01",
+    "field": "strDesc",
+    "en": "A compact Horang-brand keyhole hacksaw. The barest minimum cutting tool necessary to uninstall hull structures and scrap most shipboard components.",
+    "zh": "霍朗小型尖头钢锯。拆卸船体结构和拆解大多数船载部件，至少得有这么一件切割工具。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolLaserTorch01Dmg",
+    "field": "strDesc",
+    "en": "A Weber high-intensity optical tool with adjustable power, focus, and wand attachment. Perfect for a range of jobs from soldering to cutting and welding, in any environment, when powered.",
+    "zh": "韦伯高强度光学工具，功率和焦距可调，配有操作杆附件。只要有电，在任何环境下都能轻松胜任从锡焊到切割、焊接的各类工作。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolScrewDriver01",
+    "field": "strDesc",
+    "en": "A Horang handheld screwdriver, necessary to install most shipboard components.",
+    "zh": "霍朗手持螺丝刀。安装大多数船载部件时都少不了它。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolSolderingIron01",
+    "field": "strDesc",
+    "en": "A Gott handheld soldering iron, a cheap way to solder electronics.",
+    "zh": "戈特手持电烙铁，焊接电子元件的实惠之选。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolSolderingIron01Dmg",
+    "field": "strDesc",
+    "en": "A damaged Gott handheld soldering iron, a cheap way to solder electronics.",
+    "zh": "已损坏的戈特手持电烙铁，焊接电子元件的实惠之选。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWelder01",
+    "field": "strDesc",
+    "en": "A Halvorson handheld friction stir tool. Suitable for welding in pressurized and vacuum environments.",
+    "zh": "霍尔沃森手持搅拌摩擦焊机。可在有气压的环境和真空中焊接。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWelder01Dmg",
+    "field": "strDesc",
+    "en": "A damaged Halvorson handheld friction stir tool. Suitable for welding in pressurized and vacuum environments.",
+    "zh": "已损坏的霍尔沃森手持搅拌摩擦焊机。可在有气压的环境和真空中焊接。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToolWorkLamp01On",
+    "field": "strDesc",
+    "en": "An ubiquitous Phoebus-brand industrial floodlight. Comes with magnetic grip feet.\n\nCrucial to any would-be salvager.",
+    "zh": "随处可见的福玻斯牌工业泛光灯，配有磁吸底脚。\n\n想干拆解回收这行，少不了它。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToothbrush01",
+    "field": "strDesc",
+    "en": "Testudo's AstroBristle Classic: \"Spacers' choice for a cosmic clean that's out of this world!\"\n\nA proven tool that needs neither bells nor whistles, featuring nothing but good old, original AstroBristle engineering, colors, and packaging.",
+    "zh": "特斯图多 “经典太空刷”：“太空人的选择，洁净得超凡脱俗！”\n\n这件久经考验的工具用不着花里胡哨的功能。从工艺到配色再到包装，都是原汁原味的 太空刷。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01DmgSecured",
+    "field": "strDesc",
+    "en": "Engineered by Ryokka to couple with all Bieler airlock docking systems, this quadlateral buttress and smart-winch system secures mass between docked vessels, minimizing wear and torsion during low-G towing maneuvers.\n\nWarning: Docking clamps cannot be disengaged while towing brace is secured.",
+    "zh": "凉花 专为比勒全系列气闸舱对接系统设计的四边支撑架与智能绞盘组合。它能稳固连接已对接的飞船，减轻低过载拖航机动时的磨损和扭转。\n\n警告！拖曳支架固定时无法松开对接夹。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTowingBrace01DmgLoose",
+    "field": "strDesc",
+    "en": "Two Loose Braces are required for installation.\n\nEngineered by Ryokka to couple with all Bieler airlock docking systems, this quadlateral buttress and smart-winch system secures mass between docked vessels, minimizing wear and torsion during low-G towing maneuvers.\n\nWarning: Docking clamps cannot be disengaged while towing brace is secured.",
+    "zh": "安装需要两件已拆下的支架。\n\n凉花 专为比勒全系列气闸舱对接系统设计的四边支撑架与智能绞盘组合。它能稳固连接已对接的飞船，减轻低过载拖航机动时的磨损和扭转。\n\n警告！拖曳支架固定时无法松开对接夹。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmToyDinosaur02",
+    "field": "strDesc",
+    "en": "An articulated dinosaur from the popular \"This Land...Before Time\" series.",
+    "zh": "热门系列《这片土地……在时间之前》出品的可动关节恐龙玩具。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmStrengthTrainer01Loose",
+    "field": "strDesc",
+    "en": "Utilizing advanced adaptive force technology, the Halvorson Functional Load Exercise eXosystem (FLEX) simulates Earth-like gravity to deliver efficient, targeted workouts that help preserve muscle mass in microgravity environments, making it an essential ship add-on for spacers across the solar system who prefer some meat on their bones.\n\nAt least one hour of daily exercise is recommended for most spacers.\n\n<b>FFWD Active Benefit:</b> Exercise (Train Strong or remove Feeble).",
+    "zh": "霍尔沃森功能负荷训练外骨骼系统（FLEX）采用先进的自适应阻力技术模拟地球重力。高效、有针对性的训练有助于在微重力下保持肌肉量。太阳系里凡是希望身上多长点肉的太空人，都少不了这套船载设备。\n\n建议大多数太空人每天至少锻炼一小时。\n\n<b>快进期间的主动效果：</b>锻炼（练出“强壮”或消除“体弱无力”）。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTreadmill01Loose",
+    "field": "strDesc",
+    "en": "The Halvorson \"Ibn Battuta\" treadmill is adapted to provide artificial load for cardio fitness training in micro-gravity.\n\nUseful for preventing muscle atrophy and bone density loss. Vibration isolation chassis prevents user's motion from shaking hull.\n\nAt least one hour of daily exercise is recommended for most spacers.\n\n<b>FFWD Active Benefit:</b> Exercise (Train Fit or remove Unfit).",
+    "zh": "霍尔沃森“伊本·白图泰”跑步机经过改装，能在微重力下提供人工负荷，供人锻炼心肺功能。\n\n有助于预防肌肉萎缩和骨密度下降。隔振底盘能防止跑步动作带动船体晃动。\n\n建议大多数太空人每天至少锻炼一小时。\n\n<b>快进期间的主动效果：</b>锻炼（练出“体格健壮”或消除“体能不佳”）。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmTShirt01",
+    "field": "strDesc",
+    "en": "A lightweight, body-hugging t-shirt. T-shirts are one of the few fashion statements you can make under a space suit.",
+    "zh": "轻便贴身的 T 恤。穿上宇航服后，还能用来彰显时尚品味的衣物没几件，T 恤算是一件。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmUbiqWISPNode01Hacked",
+    "field": "strDesc",
+    "en": "Ubiq WISP telecom nodes act as miniature orbital or surface signal relays that self-organize into mesh networks when a critical mass share reasonable proximity.\n\nUbiq markets and deploys WISP clouds as a rapid, easy to maintain, and relatively inexpensive method of expanding telecom access in new areas.",
+    "zh": "Ubiq WISP 通信节点是微型轨道或地面信号中继器。当足够多的节点聚集在彼此附近时，就会自动组成网状网络。\n\nUbiq 推广并部署 WISP 节点云，用于迅速将通信网络扩展到新地区。维护简单，成本也相对较低。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent01Loose",
+    "field": "strDesc",
+    "en": "The Kang FF Series air vents, commonly found on ships as part of the life support system. Used to control free flow of gas between compartments.",
+    "zh": "康氏 FF 系列通风口，常见于飞船的生命维持系统。用来控制气体在舱室间的自由流通。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent02Loose",
+    "field": "strDesc",
+    "en": "The Kang VF Series air vents, commonly found on higher-end ships as part of the life support system, controlling free flow of gas between compartments. When powered, this advanced model will automatically seal closed when sensing unsafe Oxygen pressure on either side and will require manual opening.",
+    "zh": "康氏 VF 系列通风口，常见于高端飞船的生命维持系统，用于控制舱室间的气体流通。这款高级型号在通电时若检测到任一侧氧分压不安全，就会自动密闭，之后须手动开启。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmVent03Loose",
+    "field": "strDesc",
+    "en": "The Sokol powered air vents allow free flow of gas between compartments only when powered, but seal closed when unpowered; they cannot be manually opened or closed. Unlike Kang's emergency-shutoff vents, Sokol has designed these vents for scalable control through switch circuits or signal boxes.",
+    "zh": "索科尔电动通风口通电时允许气体在舱室间自由流通，断电时密闭，无法手动开关。与康氏的应急关闭型通风口不同，索科尔的设计便于通过开关电路或信号盒成组控制。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x1SqLoose",
+    "field": "strDesc",
+    "en": "Aerodynamic fuselage including shapes that minimize drag and offer lift and directionality in atmosphere. May employ wing, fin, elevator, or rudder forms.",
+    "zh": "符合空气动力学的船体外壳，外形可减小阻力，在大气中提供升力和方向控制。可采用机翼、尾翼、升降舵或方向舵等造型。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x3SlantLoose",
+    "field": "strDesc",
+    "en": "Right-hand aerodynamic fuselage including shapes that minimize drag and offer lift and directionality in atmosphere. May employ wing, fin, elevator, or rudder forms.",
+    "zh": "符合空气动力学的右侧船体外壳，外形可减小阻力，在大气中提供升力和方向控制。可采用机翼、尾翼、升降舵或方向舵等造型。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallAero1x3SlantBLoose",
+    "field": "strDesc",
+    "en": "Left-hand aerodynamic fuselage including shapes that minimize drag and offer lift and directionality in atmosphere. May employ wing, fin, elevator, or rudder forms.",
+    "zh": "符合空气动力学的左侧船体外壳，外形可减小阻力，在大气中提供升力和方向控制。可采用机翼、尾翼、升降舵或方向舵等造型。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallThin1x1Loose",
+    "field": "strDesc",
+    "en": "A non-airtight, rapid-assembly strut framework providing partial whipple shielding and structural support, but little else.",
+    "zh": "不气密的快装支柱框架，能提供部分惠普尔式防护和结构支撑，除此之外用处不大。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1SqDmg",
+    "field": "strDesc",
+    "en": "Transparent aluminum panel wall. Aluminium oxynitride (ALON) is a polycrystalline ceramic made from pressurized, heat-treated powder, polished to an optical finish for a robust material resistant to oxidation, corrosion, and radiation.",
+    "zh": "透明铝板舱壁。氮氧化铝（ALON）是将粉末加压并热处理，再抛光至光学级表面制成的多晶陶瓷，坚固且抗氧化、耐腐蚀、耐辐射。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWallWindow1x1Loose",
+    "field": "strDesc",
+    "en": "Transparent aluminum panel wall. Aluminium oxynitride is a polycrystalline ceramic made from pressurized, heat-treated powder polished to an optical finish for decently sturdy material resistant to oxidation and radiation.",
+    "zh": "透明铝板舱壁。氮氧化铝是将粉末加压并热处理，再抛光至光学级表面制成的多晶陶瓷，颇为坚固，抗氧化且耐辐射。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "ItmWristPDA01Dmg",
+    "field": "strDesc",
+    "en": "A Renbao handheld smart PDA. A ubiquitous personal item that can be used to store contacts, manage crew and to do lists, take photos, etc. Will interface with most electronic subsystems, like ship navstations, or other personal computers.",
+    "zh": "仁宝手持智能 PDA，人手一件的随身用品，可保存联系人、管理船员和待办事项、拍照等。可接入飞船导航台等大多数电子子系统，也能连接其他个人计算机。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidCoffee",
+    "field": "strDesc",
+    "en": "A 6 oz serving of rich Moretti Coffee, a space-adapted drink famous throughout The System. Often enjoyed from bulbs designed for zero-G drinking with proper aromatics.\n\nNot as hydrating as water, and prone to impose caffeine effects.\n\n<i>Rich, dark, the way you like it</i>.\n<i>Have more. Have Moretti.</i>",
+    "zh": "一份 6 盎司的浓郁莫雷蒂咖啡。这款适合太空饮用的饮品名扬整个太阳系，常用专为失重环境设计的球形饮具盛装，喝起来也能闻到应有的香气。\n\n补水效果不及清水，还容易受到咖啡因的影响。\n\n<i>浓郁，深醇，正合你意</i>。\n<i>想再来一杯？来杯莫雷蒂。</i>"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidRiceWine",
+    "field": "strDesc",
+    "en": "A shot serving of one of Testudo Corp's diverse products, this fragrant rice wine is a bit of an in-joke with early shipbreakers. Passably useful for disinfecting wounds.",
+    "zh": "一小杯芳香的米酒。特斯图多公司众多产品之一，也是早年拆船人之间才懂的一个梗。勉强能给伤口消毒。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidVodka",
+    "field": "strDesc",
+    "en": "A shot serving of Bismertnaya brand vodka, created by the Soyuzneft oil company. Made from wheat, this vodka was created when Soyuzneft began supplying it to the Russian Armed Forces in 2024. Useful for disinfecting wounds.",
+    "zh": "一小杯联盟石油公司出品的 “不朽”牌伏特加，以小麦酿制。2024 年，该公司开始向俄罗斯武装部队供酒，这款伏特加也由此诞生。可用于伤口消毒。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "LiquidWater",
+    "field": "strDesc",
+    "en": "A 1/4 L ration of life-giving water. What most of human bodies and humans' inaccessible homeworld is made of.\n\nHumans need to drink at least 5 of these water units per day, more if exerting, sweaty, or ill.",
+    "zh": "一份 1/4 L 的水，生命之源。人体的大部分是水，人类如今无法重返的家园也大半被水覆盖。\n\n人每天至少要喝 5 份水，用力干活、出汗或生病时需要更多。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit01",
+    "field": "strDesc",
+    "en": "Despite efforts to quash this trend by an alliance of fashion moguls, these brown coats just seem to keep cropping up.",
+    "zh": "时尚巨头们结成同盟，想把这股潮流扼杀在摇篮里。可这种棕色大衣就是隔三岔五地冒出来。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit02",
+    "field": "strDesc",
+    "en": "A loose fitting garment covering the whole body, also known as a boilersuit. Wearing one will protect your modesty and little else.\n\nYellow is sometimes associated with optimism and gaiety; in Xinhua it is the color of prestige. It is also associated with high-visibility maintenance work.",
+    "zh": "宽松的全身连体服，也叫连体工作服。穿上它能遮羞，别的就指望不上了。\n\n黄色有时象征乐观和欢乐，在新华则代表尊贵。需要醒目标识的维修工作也常用这种颜色。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit03",
+    "field": "strDesc",
+    "en": "A loose fitting garment covering the whole body, also known as a boilersuit. Wearing one will protect your modesty and little else.\n\nRed is a bold colour, often associated with danger and fire, but also with celebrations and luck. Many spacers are phobic towards red due to a long-standing memetic tradition concerning new crew members.",
+    "zh": "宽松的全身连体服，也叫连体工作服。穿上它能遮羞，别的就指望不上了。\n\n红色鲜明大胆，常让人想到危险与火焰，也象征喜庆和好运。拜一个有关新船员的老梗所赐，许多太空人一见红色就发怵。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit04",
+    "field": "strDesc",
+    "en": "A loose fitting garment covering the whole body, also known as a boilersuit. Wearing one will protect your modesty and little else.\n\nGreen is synonymous with envy, but also fertility and health. It is not a creative color.",
+    "zh": "宽松的全身连体服，也叫连体工作服。穿上它能遮羞，别的就指望不上了。\n\n绿色代表嫉妒，也代表生机与健康。这颜色可没什么创意。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit05",
+    "field": "strDesc",
+    "en": "A loose fitting garment covering the whole body, also known as a boilersuit. Wearing one will protect your modesty and little else.\n\nTan is a light brown color tone. Its most noteworthy element is its lack of noteworthiness.",
+    "zh": "宽松的全身连体服，也叫连体工作服。穿上它能遮羞，别的就指望不上了。\n\n黄褐色是一种浅棕色。它最显眼的特点，就是毫不起眼。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit06",
+    "field": "strDesc",
+    "en": "A loose fitting garment covering the whole body, also known as a boilersuit. Wearing one will protect your modesty and little else.\n\nGray is often situated at a midpoint between the Manichaean light and dark, black and white, a morally neutral or ambivalent color. Grey is unsuitable for a wedding, unless you attend planning to kill someone.",
+    "zh": "宽松的全身连体服，也叫连体工作服。穿上它能遮羞，别的就指望不上了。\n\n在非黑即白、光暗对立的世界里，灰色常常居于中间地带，道德上既可中立，也可暧昧不明。灰色不适合去参加婚礼，除非你打算在婚礼上杀人。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "OutfitSuit07",
+    "field": "strDesc",
+    "en": "A loose fitting garment covering the whole body, also known as a boilersuit. Wearing one will protect your modesty and little else.\n\nPurple is an auspicious color...",
+    "zh": "宽松的全身连体服，也叫连体工作服。穿上它能遮羞，别的就指望不上了。\n\n紫色是个吉利的颜色……"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketBattDisp01",
+    "field": "strDesc",
+    "en": "A battery compartment for the BB type disposable battery.",
+    "zh": "供 BB 型一次性电池使用的电池舱。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketClipPoint02",
+    "field": "strDesc",
+    "en": "A loop for affixing items by snaplinks. Useful for easy access to tools or tethers.",
+    "zh": "可用弹簧扣挂上物品的挂环，方便随手取用工具或系绳。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketBreast01",
+    "field": "strDesc",
+    "en": "A breast pocket on jackets or coveralls.",
+    "zh": "夹克或连体工作服上的胸袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketCoat01",
+    "field": "strDesc",
+    "en": "A coat pocket on jackets or coats.",
+    "zh": "夹克或外套上的口袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketPDACarts01",
+    "field": "strDesc",
+    "en": "A cart container.",
+    "zh": "PDA 卡带槽。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVABatt01",
+    "field": "strDesc",
+    "en": "A battery compartment in a Bingham-12 EVA suit.",
+    "zh": "宾厄姆-12 舱外宇航服的电池舱。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVACO201",
+    "field": "strDesc",
+    "en": "A CO2 filter compartment in a Bingham-12 EVA suit.",
+    "zh": "CO2 滤芯槽，位于宾厄姆-12 舱外宇航服内。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketEVAO201",
+    "field": "strDesc",
+    "en": "An O2 bottle compartment in a space suit.",
+    "zh": "宇航服上的 O2 瓶舱。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketHip01",
+    "field": "strDesc",
+    "en": "A hip pocket on pants or coveralls.",
+    "zh": "长裤或连体工作服臀部的口袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketPouchSmall01",
+    "field": "strDesc",
+    "en": "A small pouch.",
+    "zh": "小袋子。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketCargo01",
+    "field": "strDesc",
+    "en": "A roomy pocket on cargo pants or bags.",
+    "zh": "工装裤或背包上的大口袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketHoodie01",
+    "field": "strDesc",
+    "en": "A roomy pocket on hoodies or jackets.",
+    "zh": "连帽衫或夹克上的大口袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "PocketSmall01",
+    "field": "strDesc",
+    "en": "A small pocket on stretch pants.",
+    "zh": "弹力裤上的小口袋。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "Compartment",
+    "field": "strDesc",
+    "en": "Any room or exterior space in the world counts as a Compartment, and each will have their own tracked gas pressures and temperatures.\n\nAny Compartment with an opening to the exterior of the ship will gradually match the temperature and pressure outside.",
+    "zh": "游戏中的每个房间和每片外部空间都算作一个舱室。系统会分别追踪每个舱室的气压和温度。\n\n任何与船外相通的舱室，温度和气压都会逐渐与外界趋于一致。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "DataFile",
+    "field": "strDesc",
+    "en": "A digital representation of data. Able to be moved between devices.",
+    "zh": "以数字形式保存的数据，可在设备之间移动。"
+  },
+  {
+    "file": "condowners/condowners.json",
+    "id": "SysFire",
+    "field": "strDesc",
+    "en": "Fire.\n\nOne of mankind's oldest, and most powerful, tools.\n\nGenerally, you don't want to see this sort of thing on a spacecraft.",
+    "zh": "火。\n\n人类最古老、最强大的工具之一。\n\n一般来说，你不会希望在飞船上看见这东西。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA01AOff",
+    "field": "strDesc",
+    "en": "A hermetically sealed suit capable of protecting the user from hard vacuum with its own onboard air rebreather and O2 tank. Even unpowered it's better than nothing, by about four layers of insulation.",
+    "zh": "这套气密舱外宇航服自带循环呼吸器和 O2 储罐，能在真空环境下保护穿戴者。即便没电，也比什么都不穿强，足足强了四层隔热材料。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA01ADmg",
+    "field": "strDesc",
+    "en": "A damaged hermetically sealed suit capable of protecting the user from hard vacuum with its own onboard air rebreather and O2 tank. Even unpowered it's better than nothing, by about four layers of insulation.",
+    "zh": "这套气密舱外宇航服已损坏。它自带循环呼吸器和 O2 储罐，能在真空环境下保护穿戴者。即便没电，也比什么都不穿强，足足强了四层隔热材料。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitEVA11Dmg",
+    "field": "strDesc",
+    "en": "A full-environmental protection suit designed by Céu Dourado Ateliê (CDA) for use in the hostile conditions of Venus. The Bastião do Céu EVA suit features extreme temperature tolerance, recycled O2 system with built-in contaminant scrubbing, and is the only fire-rated EVA suit on the market.\n\nThe increased protection comes at a cost of limited mobility, but it is a cost nearly every Venusian is willing to pay for peace of mind.",
+    "zh": "金穹工坊（CDA）专为金星的恶劣环境设计的全环境防护服。“天穹堡垒”舱外宇航服能耐受极端温度，O2 循环系统内置污染物净化装置，也是市面上唯一通过防火认证的舱外宇航服。\n\n防护更周全，行动自然没那么灵便。不过，为了这份安心，几乎每个金星人都愿意付出这点代价。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet02",
+    "field": "strDesc",
+    "en": "The counterpart to the Pathfinder respirator suit. The helmet attaches at the neck with seals rated 'Acceptable' by at least one System standards organisation.",
+    "zh": "与“探路者”呼吸防护服配套的头盔。头盔在颈部连接，密封件至少得到了太阳系内一家标准机构的“合格”评级。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet02Dmg",
+    "field": "strDesc",
+    "en": "Damaged Pathfinder respirator suit helmet. The helmet attaches at the neck with seals rated 'Acceptable' by at least one System standards organisation.",
+    "zh": "受损的“探路者”呼吸防护服头盔。头盔在颈部连接，密封件至少得到了太阳系内一家标准机构的“合格”评级。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitHelmet03Dmg",
+    "field": "strDesc",
+    "en": "It should go without saying that a hermetically sealed EVA suit is significantly less useful without its helmet. And yet, the ISSB reports that in 55 years of recorded space colonisation, 37 users have entered vacuum without their helmet, in all cases fatally.",
+    "zh": "气密舱外宇航服要是没戴头盔，防护效果就得大打折扣。这本该是常识。然而据 ISSB 统计，在有记录的 55 年太空殖民史中，已有 37 人没戴头盔就进入真空，无一生还。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS03Dmg",
+    "field": "strDesc",
+    "en": "A Pathfinder protective suit which will insulate the wearer from hard vacuum, and little else. The limited O2 supply is vented, not recirculated, significantly reducing operating time as compared to a full EVA suit.",
+    "zh": "“探路者”防护服能保护穿戴者免受真空之害，别的基本就指望不上了。有限的 O2 用过就排出，不会循环利用，所以续航时间比全套舱外宇航服短得多。"
+  },
+  {
+    "file": "condowners/condowners_suits.json",
+    "id": "OutfitPS05Dmg",
+    "field": "strDesc",
+    "en": "The 月食盔甲 (Lunar Eclipse Armor) respirator suit was designed by the Xinhua defense manufacturer, Guanghan Group, as a balanced tactical suit for use in its navies and ground forces. The suit combines light armor and short O2 supply, while maintaining good mobility, and is notable for its signature sword clasp and shoulder lamp.\n\nThe limited O2 supply is vented, not recirculated, significantly reducing operating time as compared to a full EVA suit.",
+    "zh": "“月食盔甲”呼吸防护服由新华防务企业广寒集团为海军和地面部队设计，是一套性能均衡的战术服。它兼有轻型装甲和短时 O2 供应，行动也很灵便，最醒目的标志是佩剑扣和肩灯。\n\n有限的 O2 用过就排出，不会循环利用，所以续航时间比全套舱外宇航服短得多。"
+  }
+]

@@ -1,0 +1,1787 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_StartTrigger",
+    "field": "strTitle",
+    "en": "Trigger for the Meat Plot Start Beat",
+    "zh": "永续蛋白计划 · 序幕"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_StartTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] started thinking lonesome thoughts.",
+    "zh": "[us]心里泛起一阵孤独。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFoundTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's Whispers Found Beat",
+    "zh": "永续蛋白计划 · 神秘低语"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFoundTrigger",
+    "field": "strDesc",
+    "en": "[us] noticed mention of a secretive experiment.",
+    "zh": "[us]留意到有人提起一项秘密实验。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's Signs Discussed Beat",
+    "zh": "永续蛋白计划 · 异常迹象"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] discussed signs of a secretive experiment.",
+    "zh": "[us]和人聊起种种异象，线索都指向一项秘密实验。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngagedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's Meat Engaged Beat",
+    "zh": "永续蛋白计划 · 初遇肉团"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngagedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] encountered products of a secretive experiment.",
+    "zh": "[us]遇到了一项秘密实验的产物。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnownTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's Meat Known Beat",
+    "zh": "永续蛋白计划 · 探查肉团"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnownTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] risked harm to engage products of a secretive experiment.",
+    "zh": "[us]冒着受伤的风险，接触了一项秘密实验的产物。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_RitualPreparedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's Ritual Prepared Beat",
+    "zh": "永续蛋白计划 · 筹备仪式"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_RitualPreparedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] collected and prepared a ritual related to a secretive experiment.",
+    "zh": "[us]集齐了所需物品，准备举行一场与秘密实验有关的仪式。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_RitualCompletedTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's Ritual Completed Beat",
+    "zh": "永续蛋白计划 · 仪式结束"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_RitualCompletedTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] met a conclusion of a secretive experiment.",
+    "zh": "[us]亲眼见识了那项秘密实验的结局。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_EndTrigger",
+    "field": "strTitle",
+    "en": "Trigger for advancing to Meat Plot's End Beat",
+    "zh": "永续蛋白计划 · 尾声"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_EndTrigger",
+    "field": "strDesc",
+    "en": "[us] [has] ended the Meat plot.",
+    "zh": "[us]为永续蛋白的故事画上了句号。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound01",
+    "field": "strTitle",
+    "en": "Long for Better Food",
+    "zh": "想吃顿好的"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound01",
+    "field": "strDesc",
+    "en": "[us] wistfully [imagines] tasting real Earth food: grass-fed meat, fresh-caught fish, field-grown produce.",
+    "zh": "[us]出神地想着，要是能尝尝地球上那些货真价实的食物该多好。草饲牛羊肉，刚捕上来的鲜鱼，还有地里长出来的瓜果蔬菜。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound02",
+    "field": "strTitle",
+    "en": "Ponder \"Mystery Meat\"",
+    "zh": "琢磨“神秘肉”的来历"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound02",
+    "field": "strDesc",
+    "en": "[us] [inspects] [them], indulging in imagining what \"mystery meat\" really is. A station terminal or food authority would probably know more.",
+    "zh": "[us]端详着[them]，忍不住琢磨起来。所谓的“神秘肉”，到底是什么肉？也许能在空间站的终端上查到，或者去问问管食品的人。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound03",
+    "field": "strTitle",
+    "en": "Remove \"Mystery Meat\" Bits",
+    "zh": "挑出“神秘肉”碎块"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound03",
+    "field": "strDesc",
+    "en": "[us] [inspects] [them] closely, removing all visible chunks of \"mystery meat\" possible to improve the eating experience.",
+    "zh": "[us]仔细翻了翻[them]，把看得见的“神秘肉”碎块尽量都挑了出来。这下吃起来应该能顺口些。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04",
+    "field": "strTitle",
+    "en": "Look Up \"Mystery Meat\"",
+    "zh": "查询“神秘肉”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04",
+    "field": "strDesc",
+    "en": "[us] tries looking up info about Trenchers' \"Mystery Meat\" using [them].",
+    "zh": "[us]试着用[them]查查 Trenchers 口粮里的“神秘肉”到底是什么。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04Reply",
+    "field": "strDesc",
+    "en": "[them] [finds] info using [them] about Trenchers' parent company being the megacorp Future Foods, famous in recent years for its tongue-twisting \"Futures Feud\" scandal.\nThere is understandably not much information about its \"mystery meat\" product, but there are many questions. Some competitors in the space appear to be Brave New World's bioengineering researchers at Voltaire, Deimos, who have done some work on goats in the past. There is more info out there to find, surely. Maybe hacking skills could find more from more official terminals.",
+    "zh": "[them]查到，Trenchers 背后的东家是未来食品。前些年，“期货起纷争”那桩丑闻让这家巨企出了名，连丑闻的名字都绕口。\n果然，关于“神秘肉”的资料没几行，疑问倒是一大堆。[them]还发现，刚劲新世界似乎也想分一杯羹。他们在火卫二伏尔泰园区有一批生物工程研究员，以前拿山羊做过实验。线索肯定不止这些。懂黑客技术的话，也许能从权限更高的官方终端里再挖出点什么。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04b",
+    "field": "strTitle",
+    "en": "Ask about \"Mystery Meat\"",
+    "zh": "打听“神秘肉”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04b",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] for more info about Trenchers' \"Mystery Meat\".",
+    "zh": "[us]向[them]打听 Trenchers 口粮里那种“神秘肉”的来历。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04bReply",
+    "field": "strTitle",
+    "en": "Discuss \"Mystery Meat\"",
+    "zh": "聊聊“神秘肉”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound04bReply",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] what they've heard about the secrecy maintained by Trenchers' parent company, Future Foods.\nThey reluctantly indicate that other companies are also working on \"mystery meat\" products, such as Brave New World's bioengineering researchers at Voltaire, Deimos, Prokofiev Penal Colony on Mercury, or even Hyun Lee Petware. [us-subj] [is] hesitant and superstitious about the topic. There is more to learn, surely.",
+    "zh": "[us]把听来的消息告诉了[them]。据说 Trenchers 的母公司未来食品一直对这件事守口如瓶。\n[us-subj]犹豫了好一会儿，才透露还有几家也在研究“神秘肉”。火卫二伏尔泰园区有刚劲新世界的生物工程团队，水星有普罗科菲耶夫流放地，连 Hyun Lee Petware 都掺了一脚。听那吞吞吐吐的口气，像是怕说多了会招来什么不干净的东西。这事肯定还有下文。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound05",
+    "field": "strTitle",
+    "en": "View News: Perpetual Food Source",
+    "zh": "收看报道：吃不完的粮食"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound05",
+    "field": "strDesc",
+    "en": "[us] [watches] [them] more closely to find out more about uber-corp experiments pursuing a supposed infinite source of food.",
+    "zh": "[us]目不转睛地盯着[them]，想听清那些巨企究竟在搞什么实验。据说，它们想找到取之不尽的食物来源。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound05Reply",
+    "field": "strTitle",
+    "en": "View News about Perpetual Food Source",
+    "zh": "查看关于永续食物来源的报道"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound05Reply",
+    "field": "strDesc",
+    "en": "[them] [learns] of a failed bioengineering lab outside of Tharsis Landing on Mars where Brave New World, LLC was experimenting on goats.",
+    "zh": "[them]听说火星塔寺津郊外有座生物工程实验室出了事。刚劲新世界有限公司曾在那里用山羊做实验。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06",
+    "field": "strTitle",
+    "en": "Ask about Diet",
+    "zh": "问问最近吃得怎么样"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06",
+    "field": "strDesc",
+    "en": "[us] [asks] [them] how [them-contractIs] been eating recently. Food scarcity is common among the colonies, especially on crowded stations, and complaining about Trenchers is basically spacer tradition.",
+    "zh": "[us]问起[them]，想知道[them-subj]最近吃得怎么样。殖民地缺粮是常事，人挤人的空间站上尤其如此。抱怨 Trenchers 口粮难吃，差不多都成了太空人的老传统。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06ReplyManager",
+    "field": "strTitle",
+    "en": "Discuss Food",
+    "zh": "谈谈吃的"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06ReplyManager",
+    "field": "strDesc",
+    "en": "[us] happily [shares] with [them] [us-pos] most recent decadent meal. Unlike the rest of humanity, corporate managers often enjoy the gourmet, Earth-like produce from Hangzhou Orbital, or bioengineered food coming out of Voltaire, Deimos.",
+    "zh": "[us]兴致勃勃地跟[them]聊起了[us-pos]上一顿大餐。公司高管三天两头就能吃上杭州宫出产的地球风味蔬果，或是火卫二伏尔泰园区培育的生物工程食品。普通人哪有这口福？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06ReplyHangzhou",
+    "field": "strTitle",
+    "en": "Discuss Agriculture",
+    "zh": "谈谈农业"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06ReplyHangzhou",
+    "field": "strDesc",
+    "en": "[us] merrily [recounts] stories for [them] about growing up on Hangzhou Orbital, with its Earth-like conditions, gravity, even lakes and an artificial sunlight cycle. Hangzhou, in orbit around Mars, is one of the few places in the Solar System that doesn't know constant food scarcity.",
+    "zh": "[us]笑着给[them]讲起在杭州宫长大的往事。那里的环境跟地球差不多，有重力，有湖泊，连日升日落都用人造阳光模拟出来了。杭州宫环绕火星运行，整个太阳系没几个地方能像它那样，不用常年为缺粮发愁。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06Reply",
+    "field": "strTitle",
+    "en": "Discuss Hunger",
+    "zh": "谈谈挨饿的日子"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_WhispersFound06Reply",
+    "field": "strDesc",
+    "en": "[us] [thanks] them for asking and [tells] [them] the perennial story of spacers' rations stretched too thin. Food just doesn't grow well enough in space to feed everybody. They say the Hangzhou Orbital has Earth-like agriculture, but controls supply and gouges the rest of the colonies for its dream food products.",
+    "zh": "[us]谢过对方的关心，又跟[them]说起太空人的老难题。就那么点口粮，怎么省也不够。太空里庄稼长不好，养不活所有人。听说杭州宫那边种地跟在地球上一样，可他们偏要卡着供货量，仗着别的殖民地都馋这口，漫天要价。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed01",
+    "field": "strTitle",
+    "en": "Discuss News of Infinite Food",
+    "zh": "聊聊永不缺粮的传闻"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed01",
+    "field": "strDesc",
+    "en": "[us] [discusses] with [them] about rumored news of corporate experiments in the Martian system seeking infinite food sources.",
+    "zh": "[us]和[them]聊起一则传闻。据说有公司在火星一带做实验，想找到取之不尽的食物来源。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed02",
+    "field": "strTitle",
+    "en": "Discuss Hunger Injustices",
+    "zh": "抱怨粮食分配不公"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed02",
+    "field": "strDesc",
+    "en": "[us] [discusses] with [them] the injustices of spacers' incessant hunger, corporations' role in scarcities, and hopes for technological breakthroughs in food production and distribution.",
+    "zh": "[us]跟[them]聊起太空人常年挨饿的事。凭什么大家都得饿肚子？闹粮荒，那些大公司又该负多少责任？说到最后，两人都盼着早点有新技术，能多产些粮食，也能把粮食送到缺粮的人手里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed03",
+    "field": "strTitle",
+    "en": "Hack Food Company Records",
+    "zh": "侵入食品公司的档案库"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed03",
+    "field": "strDesc",
+    "en": "[us] [hacks] the records of various ubercorporations, seeking info about research into infinite food sources.",
+    "zh": "[us]侵入几家巨企的档案库，查找相关研究资料，看它们打算怎么让粮食取之不尽。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed03ReplyLEOShip",
+    "field": "strDesc",
+    "en": "[them] [unearths] some juicy police records via the local authority terminal's access: Highly redacted incident reports about deaths and missing person cases have an unsettling pattern of leading to ships and derelicts reported to be infested with rapidly growing, disembodied, meat. Some reports marked for psychological review even say the meat was possibly breathing, and speaking. There is more to this rabbit trail. But where?",
+    "zh": "[them]借当地执法部门终端的权限，翻出了一批警方内部档案。死亡和失踪案件的报告大半都被涂黑了，却仍能看出一个令人不安的规律。线索总是指向同一类飞船和废船，据报上面长满了不知从哪儿冒出来的肉团，长得飞快。有几份报告甚至说，那些肉团好像会呼吸，还会说话。这几份都被标了出来，要送去做心理评估。线索还没断。可接下来该上哪儿查？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed03ReplyBIZ",
+    "field": "strDesc",
+    "en": "[them] [finds] revealing records using the more official access granted by the business terminal: Brave New Worlds LLC has gone to great lengths to quash inquiry into its \"Perpetual Protein\" project, mostly to avoid bad publicity. Some of its efforts have included smearing the reputation of The Fishers of Men, a religious activist group on Kapyong station, as well as Future Foods Inc, their top competitor. There has to be still more out there.",
+    "zh": "商业终端的查阅权限更高，[them]从里面翻出了几份内幕资料。刚劲新世界有限公司怕闹出负面新闻，想方设法阻挠外界调查“永续蛋白计划”。他们抹黑过加平空间站上的宗教团体“得人渔夫”，连头号竞争对手未来食品公司也没放过。肯定还有别的内幕。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed03Reply",
+    "field": "strDesc",
+    "en": "[them] [finds] rumors of investment pitches involving corporate genetic food science experimentation intended to lucratively bolster station and colony nutrition by creating protein from thin air. It seems improbable: the pitches probably went nowhere or were shut down by Xinhua's dominant agricultural ubercorporations. Terminals with more official access would allow more fruitful hacking. There has to be still more out there.",
+    "zh": "[them]查到一则传闻。有几家公司四处拉投资，声称能靠基因技术凭空变出蛋白质，既给空间站和殖民地的居民补充营养，又能大赚一笔。听着就不大靠谱。那些提案多半没了下文，也可能是被把持新华农业的几家巨企压了下去。想再挖点内幕，恐怕得找一台权限更高的官方终端下手。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed04",
+    "field": "strTitle",
+    "en": "Inspect Packaging",
+    "zh": "检查包装"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed04",
+    "field": "strDesc",
+    "en": "[us] [inspects] [them] that once wrapped what appears to be a prototype for a Perpetual Protein Project.",
+    "zh": "[us]仔细查看[them]。里面原先装的东西，似乎是“永续蛋白计划”的试制品。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed04Reply",
+    "field": "strTitle",
+    "en": "Inspected Packaging",
+    "zh": "包装检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed04Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: Runny globules of fat and blood are left behind on the inside while corporate jargon and miniscule nutrition liability data covers the outside. Unfamiliar branding shows the Brave New World, LLC logo over the Voltaire University skyline silhouetted against a Mars-rise, with a slogan: Don't ask why. Ask 'why don't I have one?'",
+    "zh": "[us]内侧还沾着油珠和血滴，正一点点往下淌。外面印满了企业套话，还有一份字小得几乎看不清的营养免责声明。这个牌子从没见过。画面上，火星冉冉升起，映出伏尔泰大学的建筑剪影。上方印着刚劲新世界有限公司的标志，旁边还有句广告语：“别问为什么。问问自己，怎么我还没有？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed05",
+    "field": "strTitle",
+    "en": "Inspect Unusual Blood",
+    "zh": "检查异常血迹"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed05",
+    "field": "strDesc",
+    "en": "[us] [looks] closer at what appears to be chunky blood.",
+    "zh": "[us]凑近一看，那摊血里似乎还混着一块块东西。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed05Reply",
+    "field": "strTitle",
+    "en": "Inspected Blood",
+    "zh": "血迹检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed05Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: It is congealed, darker than usual, with a thick viscous texture, and possibly slightly pulsing. It appears neither of human origin, nor healthy.",
+    "zh": "[us]已经凝结，颜色比平常的血更暗，又浓又黏，似乎还在微微搏动。看着不像人血。流出这种血的东西，恐怕也健康不到哪儿去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06",
+    "field": "strTitle",
+    "en": "Ask about Strange Blood",
+    "zh": "打听怪异血迹的来历"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06",
+    "field": "strDesc",
+    "en": "[us] [describes] strange blood [us-contractHas] seen, and [seeks] [them-pos] opinion.",
+    "zh": "[us]描述了[us-subj]见过的那摊怪血，想听听[them-pos]看法。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06Cont",
+    "field": "strTitle",
+    "en": "Ask about Strange Blood Shim",
+    "zh": "追问怪异血迹的来历"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06ReplyCultist",
+    "field": "strTitle",
+    "en": "Eagerly Listen",
+    "zh": "听得入迷"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06ReplyCultist",
+    "field": "strDesc",
+    "en": "[us] [devours] every detail [them] [is] willing to provide. [us-subj] [finds] [us-reflexive] drawn to the idea of the weird blood.",
+    "zh": "[us]听得入了迷，[them]肯讲的细节，一个也不想漏掉。[us-subj]这才发觉，那怪异的血竟对[us-reflexive]有股说不出的吸引力。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06ReplyAntiGMO",
+    "field": "strTitle",
+    "en": "Renounce",
+    "zh": "痛斥基因改造"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06ReplyAntiGMO",
+    "field": "strDesc",
+    "en": "[us] [stops] [them] before [them-subj] [finishes]. [us-subj] [renounces] evidence of genetic modification as diabolical, \"playing God\", and various other pronouncements.",
+    "zh": "[us]打断了[them]，没让[them-subj]把话说完。[us-subj]认定这是基因改造留下的痕迹，一会儿骂这是魔鬼的行径，一会儿又说有人妄想当上帝，越说越激动。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06ReplyModerate",
+    "field": "strTitle",
+    "en": "Share Scientific Optimism",
+    "zh": "建议深入调查"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06ReplyModerate",
+    "field": "strDesc",
+    "en": "[us] [interprets] [them-pos] story as something to investigate further. Science can find a way to address the needs of humanity.",
+    "zh": "[us]觉得[them-pos]这番话值得深究。人类缺什么，科学总有办法解决。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06Reply",
+    "field": "strTitle",
+    "en": "Shrugs",
+    "zh": "耸耸肩"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_SignsDiscussed06Reply",
+    "field": "strDesc",
+    "en": "[us] [shrugs] and [asks] [them] if [us-subj] [looks] like a doctor or scientist.",
+    "zh": "[us]耸耸肩，反问[them]，难道[us-subj]看起来像医生或科学家吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged01",
+    "field": "strTitle",
+    "en": "Inspect Meat",
+    "zh": "检查肉团"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged01",
+    "field": "strDesc",
+    "en": "[us] [looks] more closely at [them], trying to make sense of what it is.",
+    "zh": "[us]凑近端详[them]，想弄清这究竟是个什么东西。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged01Reply",
+    "field": "strTitle",
+    "en": "Inspected Meat",
+    "zh": "肉团检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged01Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: Raw, pinkish, veiny meat, quivering where it is not hardened by vacuum or radiation. Tufts of brown and gray bristly hair emerge here and there directly from the muscle, viscera, and veins.",
+    "zh": "[us]是一团粉红色的生肉，表面爬满血管。没被真空或辐射弄硬的部分还在微微颤动。棕灰相间的硬毛东一簇、西一簇，竟直接从肌肉、内脏和血管里长了出来。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged02",
+    "field": "strTitle",
+    "en": "Listen to Meat",
+    "zh": "倾听肉团的声音"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged02",
+    "field": "strDesc",
+    "en": "[us] [inclines] toward the quivering mass to try listening to the strange susurrations that seem to emanate from within it.",
+    "zh": "[us]朝那团颤动的肉俯下身去，想听清那阵奇异的窸窣声。声音似乎来自肉团深处。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged02Reply",
+    "field": "strDesc",
+    "en": "[them] [hears] [us]: The murmurs sound like longing and certainty, pronouncements bleating about deeper truth, and that which separates good and evil, in many languages simultaneously, and yet in none.",
+    "zh": "[them]听见了[us]的低语。那声音满是渴望，却又笃定得不容置疑。咩咩的羊叫声中，有什么在宣告更深的真理，诉说善恶的分界。仿佛有无数种语言同时响起，可仔细一听，哪一种都不像。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03",
+    "field": "strTitle",
+    "en": "Discuss Unusual Meat",
+    "zh": "谈谈怪异的肉团"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03",
+    "field": "strDesc",
+    "en": "[us] [mentions] living meat masses [us-contractHas] seen around, inviting [them-pos] opinion.",
+    "zh": "[us]说起[us-subj]近来在各处见到的活肉团，想听听[them-pos]看法。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03ReplyCultist",
+    "field": "strTitle",
+    "en": "Embrace the Meat",
+    "zh": "接纳肉团"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03ReplyCultist",
+    "field": "strDesc",
+    "en": "[us] [engages] eagerly about the essence and significance of this meat. [us-subj] [asks] if it has spoken to [them] and [us-insists] that coincidence cannot explain its emergence here and now, right?",
+    "zh": "[us]兴冲冲地谈起那团肉究竟是什么，现身又有何深意。[us-subj]问那团肉有没有跟[them]说过话。它偏偏挑这个时候、在这个地方出现，总不可能是巧合吧？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03ReplyAntiGMO",
+    "field": "strTitle",
+    "en": "Renounce the Meat",
+    "zh": "主张铲除肉团"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03ReplyAntiGMO",
+    "field": "strDesc",
+    "en": "[us] [responds] as if [them] is speaking of demons, or worse. Surely, such an abomination should be purged wherever it may be found. [doesn't] [them] agree?",
+    "zh": "[us]听完大惊失色，仿佛[them]说的是恶魔，甚至是比恶魔更可怕的东西。这种孽障，碰见一团就该铲除一团。[them]难道不这么想吗？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03ReplyModerate",
+    "field": "strTitle",
+    "en": "Harness the Meat",
+    "zh": "提议采样研究"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03ReplyModerate",
+    "field": "strDesc",
+    "en": "[us] [expresses] optimism that science could harness something like that into a useful resource. [us-subj] [recommends] harvesting and studying it.",
+    "zh": "[us]倒是很看好这东西，相信靠科学能把它变成有用的资源。[us-subj]建议采些样本来研究。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03Reply",
+    "field": "strTitle",
+    "en": "Shrugs",
+    "zh": "不以为意"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged03Reply",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] that sounds pretty gross and weird, but [us-subj] [has] heard other people debating similar topics.",
+    "zh": "[us]告诉[them]，这事听着怪瘆人的，也够恶心。不过，[us-subj]确实听过别人争论类似的事。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged04",
+    "field": "strTitle",
+    "en": "Talk to Meat",
+    "zh": "与肉团交谈"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged04",
+    "field": "strDesc",
+    "en": "[us] [speaks] to the meat mass, certain that it is listening.",
+    "zh": "[us]对着那团肉说起话来，深信它在听。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged04Reply",
+    "field": "strTitle",
+    "en": "Speaking Truths",
+    "zh": "道出求赐之法"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged04Reply",
+    "field": "strDesc",
+    "en": "[them] [hears] [us]: If one is bold and pure of heart, [us-subj] may ask and the King without End may give gifts to those deserving.",
+    "zh": "[them]听见了[us]的声音。[us-subj]说：“若你心怀勇气、灵魂纯净，尽可开口祈求。无终之王或会赐福于配得上这份恩典的人。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged05",
+    "field": "strTitle",
+    "en": "Ask Meat for Gifts",
+    "zh": "向肉团求取恩赐"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged05",
+    "field": "strDesc",
+    "en": "[us] [asks] meekly whether the King without End is willing to grant his good gifts to one such as [us-obj].",
+    "zh": "[us]恭恭敬敬地问，像[us-obj]这样的凡人，可有幸蒙无终之王赐福？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged05Reply",
+    "field": "strTitle",
+    "en": "The King is Willing",
+    "zh": "王应允了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged05Reply",
+    "field": "strDesc",
+    "en": "[them] [watches] the mass quiver and shiver into separate segments.",
+    "zh": "[them]看着肉团一阵抽搐，颤抖着分裂成了好几块。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged05ReplyNo",
+    "field": "strTitle",
+    "en": "The King is Unwilling",
+    "zh": "王不愿应允"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatEngaged05ReplyNo",
+    "field": "strDesc",
+    "en": "[us] [pulsates] but does not change. Perhaps the King without End is unwilling at this time. Perhaps later.",
+    "zh": "[us]一下一下地搏动着，除此之外毫无变化。或许无终之王此刻不愿赐福。过些时候再试吧。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ACTMeleeMeat",
+    "field": "strDesc",
+    "en": "[them] [quivers] woefully and [us] [hears] an angry bleating sound.",
+    "zh": "[them]痛苦地颤抖起来，[us]听见了一声愤怒的羊叫。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ACTRangedMeat",
+    "field": "strDesc",
+    "en": "[them] [quivers] woefully and [us] [hears] an angry bleating sound.",
+    "zh": "[them]痛苦地颤抖起来，[us]听见了一声愤怒的羊叫。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ACTMeleeMeatCrush",
+    "field": "strTitle",
+    "en": "Meat Melee Crush",
+    "zh": "肉团近身碾压"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ACTMeleeMeatCrush",
+    "field": "strDesc",
+    "en": "[us] [expands], attempting to subsume [them].",
+    "zh": "[us]膨胀开来，试图把[them]整个吞进去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ACTMeleeMeatCrush",
+    "field": "strTooltip",
+    "en": "Attempt to subsume a target by expanding into them.",
+    "zh": "膨胀身体，试图吞没目标。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown01",
+    "field": "strTitle",
+    "en": "Inspect Hoof",
+    "zh": "检查羊蹄"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown01",
+    "field": "strDesc",
+    "en": "[us] [looks] more closely at [them].",
+    "zh": "[us]凑近端详[them]。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown01Reply",
+    "field": "strTitle",
+    "en": "Inspected Hoof",
+    "zh": "羊蹄检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown01Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: It's a goat hoof attached to a large, muscular goat leg that exceeds both animal and human proportions. Its hair is matted with gore, off-color blood, and congealed fat.",
+    "zh": "[us]是一只山羊蹄，连着一条肌肉虬结的羊腿。不管是长在人身上还是长在牲畜身上，这条腿都大得出奇。碎肉、颜色古怪的血和凝结的油脂把皮毛黏成了一绺一绺。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown02",
+    "field": "strTitle",
+    "en": "Inspect Horn",
+    "zh": "检查羊角"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown02",
+    "field": "strDesc",
+    "en": "[us] [looks] more closely at [them].",
+    "zh": "[us]凑近端详[them]。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown02Reply",
+    "field": "strTitle",
+    "en": "Inspected Horn",
+    "zh": "羊角检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown02Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: It's a large, spiral-ridged goat horn with dark brown and red coloration. It seems to thrum with a sense of infinitude and possibility.",
+    "zh": "[us]是一根巨大的山羊角，深棕中透着暗红，表面的凸棱盘旋而上。角里仿佛传来一阵低鸣，震颤之间，隐约能感到无穷无尽的可能。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown03",
+    "field": "strTitle",
+    "en": "Inspect Eye",
+    "zh": "检查羊眼"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown03",
+    "field": "strDesc",
+    "en": "[us] [looks] more closely at [them].",
+    "zh": "[us]凑近端详[them]。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown03Reply",
+    "field": "strTitle",
+    "en": "Inspected Eye",
+    "zh": "羊眼检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown03Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: It's a giant goat eye, complete with horizontal rectangular pupil that seems to track its observer's gaze. It trails stringy nerves and veins from its partial socket bounded by skinless bands of orbicularis oculi muscle.",
+    "zh": "[us]是一只巨大的山羊眼。瞳孔呈横长的矩形，你往哪儿看，它似乎就跟着往哪儿转。残缺的眼眶周围，眼轮匝肌裸露在外，一缕缕神经和血管从眼眶后面拖了出来。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04",
+    "field": "strTitle",
+    "en": "Discuss Goat Parts",
+    "zh": "打听山羊各部位的用处"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04",
+    "field": "strDesc",
+    "en": "[us] [discusses] the items [us-subj] [has] retrieved from within the meat, seeking info about what to do with them.",
+    "zh": "[us]提到[us-subj]从肉团里取出的山羊肢体和器官，想打听这些东西有什么用。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04ReplyCultist",
+    "field": "strTitle",
+    "en": "Embrace It",
+    "zh": "传授筑坛之法"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04ReplyCultist",
+    "field": "strDesc",
+    "en": "[us] [raves] about the glorious threshold on which [them] stands. [us-subj] [reveals] whispers of old dictating that the eternal embrace of the Goat Without End can be called by assembling and kneeling at an altar:\nFour cloven hooves, standing sentinel as the pillars of the universe, shall bear the weight of enlightenment.\nFrom these, twin unblemished horns, shall ascend, reaching for the heavens.\nAnd, as a guardian of the celestial gates, pierced upon the horns shall rest a vigilant eye, forever observing, spanning the horizon.\nKneel in reverence, O Seeker, and the Goat Without End shall reveal the veiled mysteries.",
+    "zh": "[us]狂热地宣称，[them]离无上的荣光只差一步了。[us-subj]道出一句古老的密语。筑起祭坛，在坛前跪拜，便能投入无终之羊永恒的怀抱。\n四只羊蹄分趾而立，如擎天之柱，承负启示之重。\n其上竖起一对无瑕的羊角，直指苍穹。\n双角上串起一只永不闭合的眼睛，镇守天门，目光遍及天际。\n跪下吧，虔诚的求道者。无终之羊将为你揭开奥秘的面纱。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04ReplyAntiGMO",
+    "field": "strTitle",
+    "en": "Purge It",
+    "zh": "传授净除之法"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04ReplyAntiGMO",
+    "field": "strDesc",
+    "en": "[us] [responds] with grim seriousness: Know this, the corrupted spawn of hubris that plagues our universe must be cleansed, and the keys to salvation have been laid bare to the true believers.\nAssemble four limbs, representing its mobility, two horns to represent its power, and one eye representing its defilement, and stack them like a pyre.\nWith conviction in thy heart, strike down upon this unholy assembly and watch as righteousness strikes its heart, the infernal corruption withers, and the puppet masters who birthed it tremble.",
+    "zh": "[us]神情冷峻，语气郑重：“听好，傲慢所生的污秽孽种正荼毒我们的宇宙，必须将它净除。真正的信徒已经得知了救赎之法。\n取四条腿，象征它的行动力。再取两根角，象征它的力量。最后取一只眼，象征它的污秽。像堆柴薪一样，把它们垒在一起。\n坚定信念，朝这堆不洁之物猛击下去。你将亲眼看见正义直贯它的心脏，地狱的污秽随之消散。那些造出它、躲在幕后操纵一切的家伙，也将为之战栗。”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04ReplyModerate",
+    "field": "strTitle",
+    "en": "Shrugs",
+    "zh": "建议分析样本"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04ReplyModerate",
+    "field": "strDesc",
+    "en": "[us] [says] that to fully exploit this organism's potential, a comprehensive extraction and analysis are required.\nFrom a sample of muscles from four distinct limbs, study the unique cellular metabolism mechanisms. Extract keratin and growth factors from at least two horns, which likely regulate and support enhanced metabolic processes in the absence of skeletal structure. From the eye, extract the photoreceptive retinal compounds, potentially acting as a light-driven catalyst for rapid growth. By synthesizing these principles and intact physical components, we may unlock safe means to harness an endless, regenerative food supply.",
+    "zh": "[us]说，要弄清这种生物到底有什么用，就得全面提取和分析它的组织成分。\n先从四条不同的腿上取肌肉样本，研究细胞独特的代谢机制。再从至少两根角中提取角蛋白和生长因子。没有骨骼支撑，代谢却如此旺盛，很可能就是这些物质在起作用。还要从一只眼球的视网膜上提取感光物质，看看它们能否借助光照促进生长。弄清这些原理，再把完好的器官组合起来，兴许就能安全地利用这种不断再生、取之不尽的食物了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04Reply",
+    "field": "strTitle",
+    "en": "Getting Scared",
+    "zh": "心里发毛"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown04Reply",
+    "field": "strDesc",
+    "en": "[us] [tells] [them] [us-subj] [is] freaked out that so many people are debating this creepy meat.",
+    "zh": "[us]告诉[them]，那团肉本来就够瘆人的了。居然还有这么多人在争论它，想想都让[us-subj]心里发毛。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown05",
+    "field": "strTitle",
+    "en": "Inspect Assembly",
+    "zh": "检查拼装物"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown05",
+    "field": "strDesc",
+    "en": "[us] [looks] more closely at [them].",
+    "zh": "[us]凑近端详[them]。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown05Reply",
+    "field": "strTitle",
+    "en": "Inspected Assembly",
+    "zh": "拼装物检查结果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_MeatKnown05Reply",
+    "field": "strDesc",
+    "en": "Inspecting [us]: It's a strange altar-like assembly consisting of a giant goat eye, two giant curved horns, and four oversized goat-like legs.",
+    "zh": "[us]看上去像座古怪的祭坛。顶上是一只硕大的山羊眼和两根弯曲的巨角，底下是四条大得离谱、形似羊腿的肢体。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_RitualPrepared02",
+    "field": "strTitle",
+    "en": "Commence Ritual",
+    "zh": "开始仪式"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_RitualPrepared02",
+    "field": "strDesc",
+    "en": "[us] [approaches] the grisly assembly with intent.",
+    "zh": "[us]打定了主意，朝那堆血淋淋的东西走去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPLOT_Meat_GoatBossStart",
+    "field": "strTitle",
+    "en": "Dark Breathing Center",
+    "zh": "黑暗深处的呼吸"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPLOT_Meat_GoatBossStart",
+    "field": "strDesc",
+    "en": "As you stare down at the strange assemblage of harvested organs, the world around you begins to quiver and bend. A dark shadow beneath the idol grows and spreads, like ink dropped in a pool of still water, until everything around you but your body and the makeshift totem is black.\n\nThe shadow recedes and you find yourself standing in the cramped central deck of a ship whose design escapes your understanding. Every surface is covered in a sinewy tangle of conduits and wiring of varying thickness, behind which a reddish glow casts faint light and long shadows. The air here is free from the sterile chemical smell of recycled oxygen. Instead it is warm and moist, like breath exhaled from a living body.\n\nBefore you, where the idol once sat, you find a long-dead Nav station. It is covered in narrow wires that run from the ground like overgrown weeds. Visible through the tangle of wires is a plate on which the ship's name is stenciled: The Lesser Key of Solomon.\n\nBranching from the central deck you find three corridors leading to deeper cabins of specialized design. To your left there is a laboratory, to your right a crew quarters, and ahead of you, down the longest corridor, is the reactor room.",
+    "zh": "你低头凝视着眼前那些摘取下来、拼凑成型的怪异器官，周围的世界开始颤动、扭曲。神像底下生出一片黑影，像一滴墨落进静止的水潭，越洇越远。到最后，除了你自己的身体和这尊临时拼成的图腾，四下里只剩一片漆黑。\n\n黑影退去。你发现自己正站在一艘飞船狭窄的中央甲板上，完全看不懂这船是怎么造的。粗细不一的管线筋腱般纠缠在一起，覆满了每一寸表面。管线背后隐隐透出红光，光线微弱，影子却拖得老长。空气里没有循环供氧时那股消毒药水味。这里的空气温热而潮湿，像是刚从一具活生生的躯体里呼出来的。\n\n眼前，神像原先所在的地方，如今立着一座早已死寂的导航台。无数细线从地板上冒出来，像疯长的野草，爬满了台面。透过纠缠的线丛，你看见一块铭牌，上面用镂空字模喷着船名。所罗门的小钥匙号。\n\n三条走廊从中央甲板分岔，通往飞船深处各有用途的舱室。左边是实验室，右边是船员住舱。正前方那条走廊最长，尽头便是反应堆舱。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_GoLab",
+    "field": "strTitle",
+    "en": "Examine the Lab",
+    "zh": "查探实验室"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_GoLab",
+    "field": "strDesc",
+    "en": "Inside the lab you find an array of rusting genetic and surgical equipment. The swollen conduits from the walls run to broken specimen tanks and now-vacant operating tables. Every surface drips with a warm, viscous liquid.\n\nOne operating table in particular catches your eye. In fact, it appears to be several tables, all of them set side by side and welded together at the center to create one overlarge surface. The arrangement sits in the center of the room, and is surrounded with crude scaffolding reaching nearly to the ceiling. Platforms are set into the scaffolding and dozens of hand lamps are clipped to it, all of them pointing down at the assembly.\n\nTerminals line the right side of the room. One flickers to life then dies out again as a conduit beside it sparks.",
+    "zh": "实验室里摆着各式各样的遗传学研究设备和手术器械，锈迹斑斑。从墙上伸出来的管线根根鼓胀，一路接到破碎的标本罐和早已空无一物的手术台上。到处都往下滴着温热黏稠的液体。\n\n有一张手术台格外扎眼。仔细一看，那其实是好几张手术台，紧挨着排成一片，从中间焊死，拼出一个大得出奇的台面。整套装置坐落在房间正中央，一圈粗陋的脚手架围着它，几乎顶到天花板。架子上搭了几层平台，还夹着几十盏手提灯，灯头全都朝下，对准了拼起来的手术台。\n\n房间右侧排着一溜终端。旁边的管线爆出一点火花，其中一台随之闪了几下，亮了，又灭了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Terminal",
+    "field": "strTitle",
+    "en": "Browse the Terminals",
+    "zh": "翻查终端"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Terminal",
+    "field": "strDesc",
+    "en": "Rifling through the data files on the last remaining operational terminal, you discover the personal journal, trial results, and various experimental notations of one Professor Park Hyun Lee.\n\nIt's a name you recognize. Professor Lee is a notorious figure in the system, a once constant presence in the tabloid media. Formerly a renowned academic at the Korean School for Biotechnology on Kapyong Station in the Martian system, Lee's doctorate was revoked when he published a manifesto on the benefits of gene splicing between and among species.\n\nAfter losing his post, Professor Lee moved on to work in various high level corporate roles, including as Chief Development Officer of Hyun Lee Petware and Chief Research Specialist at Brave New Worlds, LLC.",
+    "zh": "你在最后一台还能运作的终端里翻找数据文件，发现了一位教授的私人日记、试验结果和各种实验笔记。教授名叫 Park Hyun Lee。\n\n这名字你认得。Lee 教授在整个太阳系都臭名昭著，曾经是小报上的常客。他原是火星一带加平空间站上韩国生物技术学院的知名学者。后来，他发表了一篇宣言，鼓吹在同一物种内部和不同物种之间进行基因拼接的种种好处，博士学位也因此被撤销。\n\n丢了教职以后，Lee 教授转而在几家企业担任高管，先后出任 Hyun Lee Petware 首席开发官和刚劲新世界有限公司首席研究专家。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_GoQuarters",
+    "field": "strTitle",
+    "en": "Examine Crew Quarters",
+    "zh": "查探船员住舱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_GoQuarters",
+    "field": "strDesc",
+    "en": "What you find here is, on first impression, a standard small crew quarters: two bunks, several storage lockers, a single sink and toilet. Personal effects lay on end tables in haphazard arrangements: eyeglasses, reading material, photographs of friends and family pinned to the walls. Four lab coats, long ago white, hang on the wall beside each bed.\n\nAs your eyes adjust to the reddish darkness, however, the scene resolves into something far more strange. The mass of conduits on every surface run towards the bunks and up into the beds. There, they disappear into a long form under  age-browned sheets, spotted with rust colored stains.",
+    "zh": "乍看之下，这就是一间标准的小型船员住舱。两张铺位，几个储物柜，洗手池和马桶各一个。床头柜上凌乱地摊着眼镜、读物一类的私人物品，墙上钉着亲友的照片。每张床边的墙上都挂着四件实验服。很久以前，它们大概是白的。\n\n可等你的眼睛适应了这片泛红的昏暗，眼前的景象渐渐清晰，变得古怪得多了。爬满四壁的成团管线都朝铺位汇去，一路爬上床。床单年深日久，已经泛褐，还溅着一块块铁锈色的污迹。床单底下卧着一道长长的身影。所有管线都没入了那道身影里。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_LabSheets",
+    "field": "strTitle",
+    "en": "Remove The Sheets",
+    "zh": "揭开床单"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_LabSheets",
+    "field": "strDesc",
+    "en": "You peel back the sodden sheets to find a sleeping malformed creature whose proportions are the only element you could reasonably describe as human.\n\nThey are nude save for the snaking conduits that run from the nest beneath them into port-like sores on their chest, arms and legs. Bristly fur covers their body in thick patches at the abdomen and upper thigh. Their jawbone is elongated and distends into a respirator of original design. Two horns poke through the matted, filthy hair at the front of their skull.\n\nChasing a sick sense of curiosity, you draw back the sheet further and find beneath it more hair in which nest genitals beyond your recognition. Two long, unguligrade legs bend down to a pair of cloven hooves.",
+    "zh": "你揭开浸得透湿的床单，底下睡着一头畸形的生物。浑身上下，勉强还能说像人的地方，就只有身材比例了。\n\n它一丝不挂，身上唯有蜿蜒缠绕的管线。从它身下盘成一窝的线团里，一根根管子探出来，插进胸膛和四肢上形似接口的溃疮。粗硬的毛发覆着身子，在腹部和大腿根处长成厚厚的几丛。它的颌骨拉得很长，向外鼓起，末端伸进一副造型前所未见的呼吸器。额前又脏又结块的头发里，冒出两只角。\n\n一股病态的好奇心驱使你把床单再往下揭了些。底下还有更多毛发，丛中藏着某种你辨认不出的生殖器官。两条修长的腿向下屈折，末端是一双分趾的蹄子。看这腿形，它走路时该是以蹄尖着地的。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_LabSheetsFail",
+    "field": "strTitle",
+    "en": "Remove The Sheets",
+    "zh": "揭开床单"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_LabSheetsFail",
+    "field": "strDesc",
+    "en": "You are too terrified to dare peel back the sodden sheets, but you think you spot a pair of cloven hooves protruding from the bottom.",
+    "zh": "你怕得不敢揭开那床湿透的床单。不过就在床尾，你好像看见一双分趾的蹄子从床单底下露了出来。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_GoReactor",
+    "field": "strTitle",
+    "en": "Examine Reactor Room",
+    "zh": "查探反应堆舱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_GoReactor",
+    "field": "strDesc",
+    "en": "The environment around you grows hotter and more humid with every step you take down the long corridor into the deepest bowels of the ship. As the world behind you recedes from both memory and view, the one ahead defies your understanding.\n\nBefore long, you find that a reddish musculature has begun to grow on the snaking conduits beneath you. Viscous blood pools around your feet with every soft step. Deeper in, the meat gives way for portions of skin and, deeper still, patches of bristly hair.\n\nAfter what feels like more steps than the corridor demanded, you enter a darkened engineering chamber. Before you on the far wall, where the reactor should be, you instead find a massive throne of viscera, muscle, conduit, and bone.\n\nSitting perfectly still upon it is a human-shaped creature of monstrous scale. Though it appears to be sleeping, you can sense it is very alive. The creature is breathing in time with the ship, and all the conduits run to its throne like arteries to a beating heart.\n\nMingled with its more human form, the creature shows the unmistakable features of a goat: a distended snout, unguligrade legs with cloven hooves, and two huge horns on its head that suggest a casual lethality. Its meaty muscles are obscene in their size and proportion. Bristly hair gathers at its otherwise nude waist and upper thighs. The hair fails to conceal the creature's overly large phallus, the upward curve of which produces in you an unsettling mixture of emotions.\n\nSitting beside the throne is a scepter of spine leading to an ornamental goat's skull. From it sprouts a pair of shattered horns, forming many sharp points.",
+    "zh": "你沿着漫长的走廊朝飞船最深处走去。每走一步，周遭便更热一分，也更潮湿一分。身后的世界渐渐淡出视野，也淡出记忆。至于前方的世界，你已无法理解。\n\n没走多远，你就发现脚下那些蜿蜒的管线上开始长出暗红的肌肉。每一步都踩得软绵绵的，黏稠的血在脚边积成小洼。再往深处走，裸露的肉上渐渐覆了一块块皮。又走了一段，皮上生出一丛丛硬毛。\n\n你觉得自己走的步数早该超过这条走廊的长度了，才终于踏进一间昏暗的轮机舱。正对面那堵墙边，本该是反应堆的位置，如今矗立着一座巨大的王座，由内脏、肌肉、管线和骨骼盘结而成。\n\n一头有着人形的庞然巨物端坐其上，纹丝不动。看似正在沉睡，你却能感觉到它体内那股旺盛的生机。它和整艘船以同一个节奏呼吸，所有管线都汇向它的王座，像无数条动脉汇向一颗跳动的心脏。\n\n那副近似人形的躯体上，又分明长着山羊的特征。向前凸出的口鼻，靠蹄尖支撑的双腿，末端一双分趾蹄。头上那对巨角，仿佛随便一摆就能取人性命。大块肌肉的尺寸和比例夸张得近乎猥亵。赤裸的腰间和大腿根处聚着一丛丛硬毛，仍遮不住那根大得过分的阴茎。它向上弯起的弧度让你心里涌起一阵说不清道不明的不安。\n\n王座旁倚着一柄脊骨权杖，顶端饰着一颗山羊头骨。头骨上伸出一对破碎的角，断口处参差错落，尽是尖刺。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneApproach",
+    "field": "strTitle",
+    "en": "Approach with Caution",
+    "zh": "小心靠近"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneApproach",
+    "field": "strDesc",
+    "en": "You take a few halting steps towards the center of the chamber, where the reddish glow has pooled before the throne like a spotlight. Before you reach the throne, the creature's eyes flick open and find your own. The eyes are wide set, golden yellow, with a long black rectangular pupil that runs parallel to the ground.\n\nYou stand in the spotlight and meet the creature's gaze for what feels like an eternity. As you do, a terror builds in your mind like static. A wave of noise, growing in volume, through which you can distantly discern a voice breaking through. Like a transmission from far away. The voice merges and coalesces, breaks through the static, and before long, is as clear to you as if it were spoken. The words present to you in a warm, syrupy tenor, but are laced with the shiver of a panicked animal being led to slaughter.",
+    "zh": "你走走停停，朝舱室中央挪了几步。那片红光在王座前聚成一团，像舞台上打下来的一束聚光灯。还没走到王座跟前，巨兽的眼睛倏地睁开，一下就盯住了你。那双眼睛相隔很远，金黄的眼珠里，各有一道黑色的长方形瞳孔，与地面平行。\n\n你站在那束光里，和它对视，仿佛过了永恒。恐惧在你脑海中一点点积聚，像电台里的静电杂音。一波噪声愈来愈响，透过噪声，你隐约听见一个声音正从远处往外钻。像是从很远很远的地方发来的信号。那声音渐渐汇聚成形，冲破杂音，没过多久，清晰得就像有人在你耳边开口。那是一道温暖的男高音，像糖浆般甜而稠密。可每一个字里，都带着牲畜被牵往屠宰场时惊惶的颤音。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneFlee",
+    "field": "strTitle",
+    "en": "You've Seen Enough: Flee",
+    "zh": "看够了，快逃"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneFlee",
+    "field": "strDesc",
+    "en": "Terrified by the sight of the Goat King, you flee from the reactor room in a blind panic, your vision bleary as you run. As you tear through the corridors, the shadows again begin to grow and bend to black until, finally, they overtake your vision completely.\n\nYou jolt awake sucking air into your lungs. Before you sits the idol you were so arrogant and foolish to assemble.\n\nThe possibility you abandoned today will likely haunt you in private moments of reflection. Weeks and even years later, the Goat King will speak to you in dreams.",
+    "zh": "山羊王的模样吓破了你的胆。你慌不择路地逃出反应堆舱，跑着跑着，眼前一片模糊。你狂奔着穿过一条条走廊，阴影又开始蔓延、扭曲，黑得越来越浓，终于将你的视野整个吞没。\n\n你猛地惊醒，大口大口往肺里吸气。面前摆着的，还是那尊你先前不知天高地厚、愚蠢至极地拼起来的神像。\n\n往后每当独处静思，今天亲手放弃的那种可能，大概都会缠着你不放。几个星期以后，甚至多年以后，山羊王仍会在梦里对你说话。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneCharge",
+    "field": "strTitle",
+    "en": "Charge in Unprepared and Strike it Down",
+    "zh": "贸然冲上去，试图杀死它"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneCharge",
+    "field": "strDesc",
+    "en": "You reach your target when The Goatman extends a hand and touches you. You feel your muscles shiver off your bones as the meat of your heart spasms.",
+    "zh": "你刚冲到近前，山羊人就伸出一只手，碰了碰你。心肌骤然痉挛。你感觉到浑身的肌肉都在颤抖，一块块从骨头上震落。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneChargeCont",
+    "field": "strTitle",
+    "en": "Death comes.",
+    "zh": "死亡降临"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ThroneChargeCont",
+    "field": "strDesc",
+    "en": "As darkness and pain without end envelope you, all you can see, hear, and smell is Him.",
+    "zh": "无尽的黑暗与痛苦将你裹住。此刻，你眼中所见、耳中所闻、鼻中所嗅，唯有祂。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Flee",
+    "field": "strTitle",
+    "en": "Flee This Cursed Ship",
+    "zh": "逃离这艘受诅咒的船"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Flee",
+    "field": "strDesc",
+    "en": "You make your way back to the shimmering distortion near the Nav station and slip through. It vanishes behind you, leaving an acrid taste in your mouth and the nagging weight of unanswered questions.",
+    "zh": "你沿原路回到导航台附近，那里有一片微光闪烁、扭曲不定的空间。你侧身穿了过去。它随即在你身后消失，只留下满嘴辛辣的苦味，还有一桩桩悬而未决的疑问，沉甸甸地压在心头。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1",
+    "field": "strTitle",
+    "en": "Purge It",
+    "zh": "彻底清除"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1",
+    "field": "strDesc",
+    "en": "The voice asks you who you are and why you've come. The question resonates in your mind against a deep and primal fear that gives way to rage. How dare this monstrosity question your intention? You, an enlightened and evolved creature, being challenged by an atavistic freak of science or hell. One even lower than any terrestrial beast.\n\nAnd yet there remains a similarity between you and the monster. The congruity is more awful and terrifying than anything you've ever felt.",
+    "zh": "那声音问你是谁，为何而来。问话在脑海深处回荡，激起一阵源于本能的恐惧，随即让位给了暴怒。这怪物怎么敢质问你的来意？你是开了灵智、历经进化的生灵，竟让一个返祖的怪胎当面挑衅。管它是科学造的孽，还是地狱里爬出来的东西，它连地上随便哪头牲畜都不如。\n\n可你和这怪物之间，偏又有几分相似。那种契合带来的惊骇与恐怖，你这辈子从未尝过。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1a",
+    "field": "strTitle",
+    "en": "Hide",
+    "zh": "躲起来"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1a",
+    "field": "strDesc",
+    "en": "Terrified by the voice and familiar gaze of the creature, you slink from view and seek a darkened corner of the engineering room where you crouch and wait.",
+    "zh": "巨兽的声音和那似曾相识的目光吓坏了你。你悄悄溜出它的视野，在轮机舱里找了个背光的角落，蹲下身子，静静等着。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1b",
+    "field": "strTitle",
+    "en": "Challenge it",
+    "zh": "向它挑战"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1b",
+    "field": "strDesc",
+    "en": "Staring at the fiend in its terrible eyes you say that you've come to challenge it, to match your own human capacity against a grotesque power that should never have entered this world in the first place.",
+    "zh": "你直视着恶魔那双骇人的眼睛，告诉它，你是来下战书的。你要凭自己身为人类的本事，会一会这股本不该降临世间的畸形力量。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1c",
+    "field": "strTitle",
+    "en": "Attack Directly",
+    "zh": "直接进攻"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1c",
+    "field": "strDesc",
+    "en": "Before the fiend can seduce you further, you strike out at it with great prejudice, hoping to remove it from this world forever.",
+    "zh": "趁恶魔还没来得及进一步蛊惑你，你就毫不留情地朝它猛攻过去，只盼能让它永远从这世上消失。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1d",
+    "field": "strTitle",
+    "en": "Set Up a Trap",
+    "zh": "布下陷阱"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z1d",
+    "field": "strDesc",
+    "en": "Breaking free of the freakish gaze of the fiend, you dart past the being into a shadowy corner of the room in search of abandoned materials with which to build a trap. Maybe you can lure it into a position of weakness?",
+    "zh": "你挣脱恶魔那诡异的目光，从它身边飞快地掠过，钻进舱室一角的阴影里，想找点废弃材料做个陷阱。说不定能把它诱到一处施展不开的地方？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2",
+    "field": "strTitle",
+    "en": "It has minions!",
+    "zh": "它还有爪牙！"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2",
+    "field": "strDesc",
+    "en": "You hear a terrible bleating behind you accompanied by the clatter of hooves beating the ground. You turn just in time to see three nimble, snarling satyrs charging headlong into the room. Their eyes are bloodshot and crazed and they close upon you with impossible speed.\n\nJust before they reach you the piercing command of the Goat King rings out in your mind, so loud that you wince in pain and are forced down to the ground. When you open your eyes the three smaller beasts staring down at you, stock still, with expressions of hatred.",
+    "zh": "身后传来一阵可怕的羊叫，夹杂着蹄子敲击地面的急促脆响。你猛地回头，正撞见三头身手矫健的半羊人咆哮着，一头冲进舱来。它们双眼充血，目光癫狂，快得不像话，转瞬就逼到你跟前。\n\n就在它们要扑到你身上的前一刻，山羊王尖厉的号令在你脑海里炸响。声音大得让你痛得脸都皱了起来，硬生生把你压倒在地。等你睁开眼，那三头小些的野兽正一动不动地低头盯着你，满脸恨意。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2a",
+    "field": "strTitle",
+    "en": "Cut them down",
+    "zh": "把它们砍倒"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2a",
+    "field": "strDesc",
+    "en": "You stand to engage the vicious beasts, and launch into a tangle of sinewy limbs. Hard hooves trample upon you and sharp horns stab at your chest and neck as you strike out at anything in your sight.",
+    "zh": "你起身迎战这几头凶兽，一头扎进纠缠成团的强健肢体之间。硬蹄在你身上践踏，尖角朝你的胸口和脖子猛刺。只要有东西落进视野，你就朝它打去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2a_Part2a",
+    "field": "strTitle",
+    "en": "Finish them off",
+    "zh": "解决掉它们"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2a_Part2a",
+    "field": "strDesc",
+    "en": "You have a distant impression of clutching a skull and bashing it against the wall beside you before burying your knee so deep into the belly of one beast that it instantly pukes a long string of bile and falls to the floor.\n\nAs you stand you see the final of the three minor satyrs before you clutching at its arm which is bent at an odd angle. Still staring you in the eyes, it backs into the darkened corridor, no doubt seeking a quiet place to nurse its many wounds.",
+    "zh": "记忆有些恍惚。你依稀记得自己扣住了一颗脑袋，往身边的舱壁上狠砸。接着，你一膝盖深深顶进一头野兽的肚子。它当场喷出一长串胆汁，倒在地上。\n\n等你站直身子，三头小半羊人里只剩最后一头还站在面前。它抱着自己的一条胳膊，那胳膊弯成了一个怪异的角度。它仍死死盯着你的眼睛，一步步退进昏暗的走廊，多半是要找个清静地方，舔舐这一身的伤口。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2a_Part2b",
+    "field": "strTitle",
+    "en": "Succomb to the satyrs",
+    "zh": "倒在半羊人蹄下"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2a_Part2b",
+    "field": "strDesc",
+    "en": "The rain of blows from the satyrs is too much, however. Cracks of bone sound in your skull, hooves shove through your flesh, and bursts of warm liquid spill through your body as it crumples limply to the floor.",
+    "zh": "半羊人的拳脚雨点般落下来，你终究没能撑住。你听见颅内响起骨裂的脆响，蹄子踏穿了皮肉。温热的液体一股股涌遍全身，你的身体软软地瘫倒在地。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2b",
+    "field": "strTitle",
+    "en": "Appeal to Reason",
+    "zh": "试着讲道理"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2b",
+    "field": "strDesc",
+    "en": "You stand and stare down the three beasts before you. On closer inspection, you see remnants of their former humanity: tattered clothes, the soft curve of an earlobe, four fingers on each hand beside a dirty thumb.\n\nYou ask them who they were before and why they are here. They stare back at you with impressions impossible to discern. You tell them who you are, where you've come from.\n\nYou see no change in their expressions. But one of the creatures tilts its head at an odd angle as you speak. Soon, it turns around and walks down the long corridor, no doubt returning to the crew quarters to rest.\n\nEnough. The word enters your mind in the Goat King's voice, and you turn to face him.",
+    "zh": "你站了起来，毫不退让地盯着面前三头野兽。凑近一看，它们身上还残留着曾经为人的痕迹。有破烂的衣衫，有耳垂柔软的弧线。每只手上，脏兮兮的拇指旁边都还有四根手指。\n\n你问它们从前是谁，为什么会在这里。它们回望着你，脸上的神情叫人完全看不懂。你告诉它们你是谁，从哪里来。\n\n它们的表情丝毫没有变化。可你说话时，有一头把脑袋歪到了一个奇怪的角度。没过多久，它就转身沿着长长的走廊离开了。想必是回船员住舱休息去了。\n\n够了。山羊王的声音把这两个字送进你脑海。你转过身，面向祂。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2c",
+    "field": "strTitle",
+    "en": "Ignore Satyrs, Attack King",
+    "zh": "不理半羊人，直取山羊王"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2c",
+    "field": "strDesc",
+    "en": "You stand and turn to face the Goat King. Even sitting on the throne he towers above you, and you have to tilt your face to meet his terrible gaze. Imagining how you'll lunge at him through the satyrs, you tense.\n\nBut at the first sign of your movement, the satyrs pounce. They were ready, and reading you for any sign of hostility.\n\nThree beasts in prime physical condition pummel your body with hardened fists and hooves. Covering your body with every limb you can free, you try to withstand the blows, and look for any opportunity to counter.",
+    "zh": "你站起身，转向山羊王。哪怕端坐在王座上，祂也比你高出一大截。你得仰起脸，才能迎上那道可怕的目光。你在心里盘算着该怎么穿过半羊人扑向祂，浑身肌肉都绷紧了。\n\n可你身形刚动，半羊人便猛扑过来。它们早有准备，一直在留意你有没有露出半点敌意。\n\n三头正值壮年的野兽挥起坚硬的拳头和蹄子，劈头盖脸地朝你砸来。你竭力抽出能动的手脚护住身体，试图熬过这阵猛打，伺机还击。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2d",
+    "field": "strTitle",
+    "en": "Surrender: Beg for Release",
+    "zh": "投降，求它放你走"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z2d",
+    "field": "strDesc",
+    "en": "Learning you are not alone with the King changes the equation. If you had ever hoped to slay this horrible beast, that hope has curdled into a desperate need to escape this place with your life intact.\n\nYou make your way back to the shimmering distortion near the Nav station and slip through. It vanishes behind you, leaving an acrid taste in your mouth and the nagging weight of unanswered questions.",
+    "zh": "你这才知道，这里除了你和王，还有别的东西。局面全变了。如果说你先前还存过一丝杀死这头可怕巨兽的奢望，那点指望如今也已变了味。你满心只剩下一个近乎绝望的念头，活着逃出这里。\n\n你沿原路回到导航台附近，那里有一片微光闪烁、扭曲不定的空间。你侧身穿了过去。它随即在你身后消失，只留下满嘴辛辣的苦味，还有一桩桩悬而未决的疑问，沉甸甸地压在心头。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3",
+    "field": "strTitle",
+    "en": "Slay the Abomination",
+    "zh": "斩杀怪物"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3",
+    "field": "strDesc",
+    "en": "As the fiend sits before you, you know in your heart what must be done.",
+    "zh": "恶魔就坐在你面前。你心里清楚，自己必须做什么。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3a",
+    "field": "strTitle",
+    "en": "Hack and Slash",
+    "zh": "挥刃劈砍"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3a",
+    "field": "strDesc",
+    "en": "Steeling yourself against the fear, you remind yourself that you brought a weapon into the portal for this very purpose. As you retrieve it, the Goat King stands from his throne and picks up the spinal scepter beside him.\n\nThe swing comes immediately, and you almost don't have time to react. The Goat King's scepter smashes into the meaty ground, sending a huge splash of thickened blood up from where you were just a moment ago. As the blow rebounds, the entire ship contracts around it, and the Goat King himself staggers, clutching at his own stomach.\n\nSeeing your opening, you strike out with your weapon and deliver a wound to the Goat King's side, just below its exposed ribs. The King swings out again, this time connecting with your legs, which disappear from under you and you fall to the ground.\n\nAnother blow falls, and again you manage to escape it, this time rolling away as the scepter smashes down beside you. A cracking, like bone, is heard from deep within the hull of the ship. The Goat King cries out again, this time stumbling and clutching its own leg.\n\nYou stand and swing at the injured leg, a blow that sends the Goat King kneeling as if waiting to be knighted. With your last ounce of strength you bring your weapon down upon its filthy head. It splits open and the King collapses.\n\nThe ship continues to sputter and groan around you. Knowing your work here is done, pry the spinal scepter from the King's grasp, and return to the shimmering portal at the Nav station in the center of the ship. You step through it and return to the world you left behind. In your hand you find the scepter, the only evidence you'll ever have of the horrible encounter.",
+    "zh": "你强压住恐惧，提醒自己，当初带着武器穿过那道门，等的正是这一刻。你刚把武器取出来，山羊王从王座上站了起来，抄起身边那柄脊骨权杖。\n\n权杖当头挥来，你几乎来不及反应。山羊王的权杖砸进肉铺成的地面。就在你前一刻还站着的地方，一大片浓稠的血高高溅起。权杖弹起的瞬间，整艘船都朝着挨打的地方猛地一缩，连山羊王自己也捂住肚子，踉跄了一下。\n\n你看准空当，挥起武器，在山羊王的腰侧划开一道伤口，就在那排裸露的肋骨下方。王又挥出一杖。这一回，权杖扫中了你的双腿。你脚下一空，重重摔在地上。\n\n又是一杖落下。你又躲过了，这回是就地一滚，权杖几乎贴着你的身体砸在地上。船壳深处传来咔嚓一声，像是骨头断了。山羊王再次惨叫起来，这一次，祂脚步踉跄，双手死死抱住了自己的腿。\n\n你站起身，朝那条伤腿狠狠一击。山羊王应声跪倒，仿佛在等人册封祂为骑士。你使出最后一丝力气，把武器朝祂肮脏的脑袋劈了下去。头颅裂开，王倒了下去。\n\n周围的船体还在噼啪作响，呻吟不止。你知道该做的都已做完，便掰开王的手指，取出脊骨权杖，沿原路回到飞船中央导航台旁那道微光闪烁的门前。你跨过门槛，回到了先前离开的世界。低头一看，权杖还握在你手里。关于这场可怕的遭遇，你此生能拿出的证据，就只有这一件了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3b",
+    "field": "strTitle",
+    "en": "Improvised Tool Attack",
+    "zh": "抄起手边的工具迎战"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3b",
+    "field": "strDesc",
+    "en": "Steeling yourself against the fear, you remember that you have a tool on your person that might serve well in this instance. As you retrieve it, the Goat King stands from his throne and picks up the spinal scepter beside him.\n\nThe swing comes immediately, and you almost don't have time to react. The Goat King's scepter smashes into the meaty ground, sending a huge splash of thickened blood up from where you were just a moment ago. As the blow rebounds, the entire ship contracts around it, and the Goat King himself staggers, clutching at his own stomach.\n\nSeeing your opening, you strike out with your improvised weapon and deliver a wound to the Goat King's side, just below its exposed ribs. The King swings out again, this time connecting with your legs, which disappear from under you and you fall to the ground.\n\nAnother blow falls and again you manage to escape it, this time rolling away as the scepter smashes down beside you. The huge blow cracks a bone deep within the hull of the ship. The Goat King cries out again and stumbles back clutching its own leg.\n\nYou stand and swing at the injured leg, a blow that sends the Goat King kneeling before you like a night awaiting the touch of the sword upon his shoulders. With your last ounce of strength you bring your tool down upon its filthy head. The King's skull splits open and his body collapses.\n\nThe ship continues to sputter and groan around you. Knowing your work here is done, pry the spinal scepter from the King's grasp, and return to the shimmering portal at the Nav station in the center of the ship. You step through it and return to the world you left behind. In your hand you find the scepter, the only evidence you'll ever have of the horrible encounter.",
+    "zh": "你强压住恐惧，想起身上有件工具，眼下说不定正好能派上用场。你刚把工具取出来，山羊王从王座上站了起来，抄起身边那柄脊骨权杖。\n\n权杖当头挥来，你几乎来不及反应。山羊王的权杖砸进肉铺成的地面。就在你前一刻还站着的地方，一大片浓稠的血高高溅起。权杖弹起的瞬间，整艘船都朝着挨打的地方猛地一缩，连山羊王自己也捂住肚子，踉跄了一下。\n\n你看准空当，抡起手里这件临时充作武器的工具，在山羊王的腰侧打出一道伤口，就在那排裸露的肋骨下方。王又挥出一杖。这一回，权杖扫中了你的双腿。你脚下一空，重重摔在地上。\n\n又是一杖落下。你又躲过了，这回是就地一滚，权杖几乎贴着你的身体砸在地上。这一击力道之大，竟把船壳深处的一根骨头砸断了。山羊王再次惨叫起来，抱着自己的腿踉跄后退。\n\n你站起身，朝那条伤腿狠狠一击。山羊王应声跪倒在你面前，像个等候受封的骑士，静待剑刃轻点肩头。你使出最后一丝力气，把工具朝祂肮脏的脑袋砸了下去。王的颅骨从中裂开，身体瘫倒下来。\n\n周围的船体还在噼啪作响，呻吟不止。你知道该做的都已做完，便掰开王的手指，取出脊骨权杖，沿原路回到飞船中央导航台旁那道微光闪烁的门前。你跨过门槛，回到了先前离开的世界。低头一看，权杖还握在你手里。关于这场可怕的遭遇，你此生能拿出的证据，就只有这一件了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3c",
+    "field": "strTitle",
+    "en": "Unarmed Assault",
+    "zh": "赤手空拳上阵"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3c",
+    "field": "strDesc",
+    "en": "Steeling yourself against the fear, you remember that you've trained your body and fought enough to rise to this occasion. You move your feet into a stable brawling stance and watch as the Goat King stands from his throne and picks up the spinal scepter beside him.\n\nThe swing comes so fast that your body dodges it before your mind has a chance to react. The Goat King's scepter smashes into the meaty ground in a huge splash of thickened blood. As the blow falls, the entire ship contracts around it, and the Goat King himself staggers, clutching at his own stomach.\n\nSeeing your opening, you kick at the Goat King's side, striking it just below its exposed ribs. The King swings out again, this time connecting with your legs, which disappear from under you and you fall to the ground.\n\nAnother blow falls and again you manage to escape it, this time rolling away as the scepter smashes down beside you. The huge blow cracks a bone deep within the hull of the ship. The Goat King cries out again and stumbles back clutching its own leg.\n\nYou stand and swing at the injured leg, a blow that sends the Goat King kneeling before you like a knight awaiting the touch of the sword upon his shoulders. With your last ounce of strength you bring your hands together into a fist and bring it down on the creature's head. The King's skull splits open and his body collapses.\n\nThe ship continues to sputter and groan around you. Knowing your work here is done, pry the spinal scepter from the King's grasp, and return to the shimmering portal at the Nav station in the center of the ship. You step through it and return to the world you left behind. In your hand you find the scepter, the only evidence you'll ever have of the horrible encounter.",
+    "zh": "你强压住恐惧。你练了这么久的身手，打过那么多场架，今天这关你能过。你挪开双脚，摆稳迎战的架势，眼看着山羊王从王座上站了起来，抄起身边那柄脊骨权杖。\n\n权杖挥得太快，脑子还没来得及反应，身体已经闪开了。山羊王的权杖砸进肉铺成的地面，溅起一大片浓稠的血。重击落下的瞬间，整艘船都朝着挨打的地方猛地一缩，连山羊王自己也捂住肚子，踉跄了一下。\n\n你看准空当，一脚踹向山羊王的腰侧，正中那排裸露的肋骨下方。王又挥出一杖。这一回，权杖扫中了你的双腿。你脚下一空，重重摔在地上。\n\n又是一杖落下。你又躲过了，这回是就地一滚，权杖几乎贴着你的身体砸在地上。这一击力道之大，竟把船壳深处的一根骨头砸断了。山羊王再次惨叫起来，抱着自己的腿踉跄后退。\n\n你站起身，朝那条伤腿狠狠一击。山羊王应声跪倒在你面前，像个等候受封的骑士，静待剑刃轻点肩头。你使出最后一丝力气，双手交握成拳，朝巨兽的头顶砸了下去。王的颅骨从中裂开，身体瘫倒下来。\n\n周围的船体还在噼啪作响，呻吟不止。你知道该做的都已做完，便掰开王的手指，取出脊骨权杖，沿原路回到飞船中央导航台旁那道微光闪烁的门前。你跨过门槛，回到了先前离开的世界。低头一看，权杖还握在你手里。关于这场可怕的遭遇，你此生能拿出的证据，就只有这一件了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3d",
+    "field": "strTitle",
+    "en": "Open Fire from Range",
+    "zh": "拉开距离开火"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3d",
+    "field": "strDesc",
+    "en": "Steeling yourself against the fear, you remind yourself that you brought a firearm into the portal for this very purpose. As you retrieve it, the Goat King stands from his throne and picks up the spinal scepter beside him.\n\nThe swing comes immediately, and you almost don't have time to react. The Goat King's scepter smashes into the meaty ground, sending a huge splash of thickened blood up from where you were just a moment ago. As the blow rebounds, the entire ship contracts around it, and the Goat King himself staggers, clutching at his own stomach.\n\nSeeing your opening, you level your weapon and fire into the Goat King's side, just below its exposed ribs. The King stumbles but then swings out again, this time connecting with your legs, which disappear from under you. You fall to the ground and your gun tumbles away into the darkness.\n\nAnother blow falls and again you manage to escape it, this time rolling away as the scepter smashes down beside you. The huge blow cracks a bone deep within the hull of the ship. The Goat King cries out again and stumbles back clutching its own leg.\n\nYou roll further into the darkness and find your weapon. You stand, level it, and fire at the injured leg. The shot sends the Goat King kneeling down as if waiting to be knighted. With your last ounce of strength you aim at the creature's skull and squeeze the trigger. The King's head explodes in a rain of gore and its body collapses to the ground.\n\nThe ship continues to sputter and groan around you. Knowing your work here is done, pry the spinal scepter from the King's grasp, and return to the shimmering portal at the Nav station in the center of the ship. You step through it and return to the world you left behind. In your hand you find the scepter, the only evidence you'll ever have of the horrible encounter.",
+    "zh": "你强压住恐惧，提醒自己，当初带枪穿过那道门，等的正是这一刻。你刚拔出枪，山羊王从王座上站了起来，抄起身边那柄脊骨权杖。\n\n权杖当头挥来，你几乎来不及反应。山羊王的权杖砸进肉铺成的地面。就在你前一刻还站着的地方，一大片浓稠的血高高溅起。权杖弹起的瞬间，整艘船都朝着挨打的地方猛地一缩，连山羊王自己也捂住肚子，踉跄了一下。\n\n你看准空当，端平枪口，朝山羊王腰侧开了一枪，子弹就打在那排裸露的肋骨下方。王身子一晃，却又挥出一杖。这一回，权杖扫中了你的双腿。你脚下一空，重重摔在地上。枪也从手中脱出，翻滚着没入黑暗。\n\n又是一杖落下。你又躲过了，这回是就地一滚，权杖几乎贴着你的身体砸在地上。这一击力道之大，竟把船壳深处的一根骨头砸断了。山羊王再次惨叫起来，抱着自己的腿踉跄后退。\n\n你继续朝黑暗里翻滚，摸到了枪。你站起身，端平枪口，朝那条伤腿开了一枪。山羊王应声跪下，仿佛在等人册封祂为骑士。你使出最后一丝力气，瞄准巨兽的头颅，扣下扳机。王的脑袋炸开，血肉如雨，庞大的身躯轰然倒地。\n\n周围的船体还在噼啪作响，呻吟不止。你知道该做的都已做完，便掰开王的手指，取出脊骨权杖，沿原路回到飞船中央导航台旁那道微光闪烁的门前。你跨过门槛，回到了先前离开的世界。低头一看，权杖还握在你手里。关于这场可怕的遭遇，你此生能拿出的证据，就只有这一件了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3e",
+    "field": "strTitle",
+    "en": "Watch your Back",
+    "zh": "当心身后"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_Z3e",
+    "field": "strDesc",
+    "en": "TBD",
+    "zh": "待补充"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1",
+    "field": "strTitle",
+    "en": "Study It",
+    "zh": "研究它"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1",
+    "field": "strDesc",
+    "en": "Standing before the creature, you know what you're seeing is impossible by every metric. Biology, Physics, Anatomy: the vision lives in defiance of all the knowledge systems you've trusted for your entire life.\n\nAnd yet, here it sits. The impossible. While there have been rumors of rare and unique animals as long as there has been civilization, few have come face to face with something as horrific and strange as what appears before you now.",
+    "zh": "站在这头生物面前，你很清楚，无论拿什么标准来衡量，眼前的景象都不可能存在。生物学、物理学、解剖学……你这一生信赖的每一套知识体系，都不容许眼前这东西活着。\n\n可它就坐在那里。不可能存在的东西，偏偏就在眼前。自从有了文明，奇禽异兽的传闻就没断过。可又有几个人曾跟如此恐怖、如此怪异的东西面对面？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1a",
+    "field": "strTitle",
+    "en": "Marvel at the Novelty",
+    "zh": "惊叹于眼前的奇观"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1a",
+    "field": "strDesc",
+    "en": "In some ways, you are lucky to be here. Surely you're the first of mankind to see such a creature. You give yourself time to admire the specimen: the long snout, the rectangular pupils, the impossibly musculature of its hulking body.\n\nThe strangest feature by far, however, are the hulking unguligrade legs. You've never seen such a backwards bend on a bi-pedal creature in all your life.",
+    "zh": "从某种意义上说，能来到这里，你算是走运了。你一定是人类之中头一个见到这种生物的。你给自己留了点时间，好好欣赏这个样本。细长的口鼻，长方形的瞳孔，还有那具庞大身躯上一块块匪夷所思的肌肉。\n\n可要说最怪异的地方，还得数那双粗壮的、以蹄尖着地的腿。你这辈子都没见过哪种靠两条腿走路的生物，腿能向后弯成那副样子。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1b",
+    "field": "strTitle",
+    "en": "Pinch Yourself to Disbelieve",
+    "zh": "掐自己一把，看看是不是在做梦"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1b",
+    "field": "strDesc",
+    "en": "No. This simply cannot be. The only explanation is that you're in a dream.\n\nRemembering an old superstition, you grab at the flesh of your arm and pinch the skin, hard enough to make you wince.\n\nWhen you open your watering eyes the creature still sits before you, stone still, awaiting some reply.",
+    "zh": "不。不可能有这种事。唯一说得通的解释，就是你在做梦。\n\n你想起一个老说法，揪住自己胳膊上的肉，用力一掐，疼得直咧嘴。\n\n你睁开噙满泪水的眼睛。那头生物依旧石雕般坐在面前，等着你给个答复。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1c",
+    "field": "strTitle",
+    "en": "Harvest it for Resources",
+    "zh": "分解躯体，回收材料"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1c",
+    "field": "strDesc",
+    "en": "At the end of the day, meat is meat. It's something you've seen before, though admittedly in somewhat less anthropomorphic forms.\n\nYou retrieve the tools of your trade and prepare to break down the form for resources: skin from meat, meat from bone, organs from within, some more useful than others.",
+    "zh": "说到底，肉就是肉。你又不是没见过肉，尽管得承认，以前见过的都没这么像人。\n\n你取出吃饭的家伙，准备把眼前这副躯体分解成可用的材料。皮从肉上剥，肉从骨上剔，内脏从腹中取出。总有些部位比别的更有用。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1d",
+    "field": "strTitle",
+    "en": "Prepare for the Worst",
+    "zh": "做最坏的打算"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M1d",
+    "field": "strDesc",
+    "en": "You know that even in impossible situations, safety only comes to those who prepare for catastrophe. Regardless of how the creature before you pushes the boundaries of your sanity, you steel your mind against it.\n\nYou preempt disaster by imagining it in narrative detail: your maiming, your death, the wholesale destruction of the entire system; none if it is surprising when it is rehearsed and lived in your imagination enough. ",
+    "zh": "你知道，哪怕遇上再不可能的事，也只有提前做好大难临头的准备，才能保住自己的安全。眼前这头生物几乎要把你逼疯了，你还是稳住心神，准备应对。\n\n你抢在灾难之前，先在脑海里把它从头到尾细细演了一遍。你被弄残，你丢了性命，整个太阳系都毁于一旦。只要在想象中排演得够多，亲历得够多，真到那一刻，也就没什么好意外的了。 "
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2",
+    "field": "strTitle",
+    "en": "It Speaks",
+    "zh": "它开口了"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2",
+    "field": "strDesc",
+    "en": "Before you can continue, the creature's voice breaks through the noise in your mind and speaks to you with surprising clarity. The voice is sonorous and warbling, and it makes a compelling case that mankind has always been an evolving species.\n\nWhat began as a singular drive for a fish to pull itself out of warm waters of the sea has become, against all odds, a brilliant culture scattered across the entire solar system. What's more, each and every member within this culture holds fast to that self same drive to push further, to push for more, even if it means certain death.\n\nWhy, then, should we fear the next stage in our evolution? Why run from the chance to be faster, to be stronger, to be more resilient against the harsh realities of the cold, airless, and uncaring atmosphere in which humanity now finds itself?",
+    "zh": "还没等你继续下去，那头生物的声音便穿透脑海中的嘈杂，清晰得出人意料。它开口对你说话，声音浑厚，微微颤动。它说人类自始至终都是一个不断进化的物种，说得颇有道理。\n\n最初，不过是一条鱼生出一股执念，要把自己从温暖的海水里拖上岸去。历尽千难万险，那股执念竟孕育出了遍布整个太阳系的灿烂文明。更何况，这个文明中的每一个人，心里都牢牢守着同一股冲动。还要再往前一点，还要再多得一点，哪怕明知必死。\n\n既然如此，我们为什么要怕进化的下一步？如今人类身处的天地寒冷、无气、漠不关心。眼下就有个机会，能让我们更快、更强，也更经得起这片天地残酷的考验，为什么还要逃？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2a",
+    "field": "strTitle",
+    "en": "Offer Rebuttal",
+    "zh": "逐条反驳"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2a",
+    "field": "strDesc",
+    "en": "Drawn by the rationality of the case, you offer your own rebuttal. It addresses the creature's argument in all the particulars, and its totality rebuts the opposing case in the general. Your position pushes beyond the original and even surfaces edge cases the creature may not have considered.\n\nIt is a good argument and you're proud of it.",
+    "zh": "它这番话有理有据，倒勾起了你跟它辩一辩的兴致。你逐条驳斥它的论点，最后连它整套说法的根基都推翻了。你比它想得更远，还举出了几个它恐怕压根没考虑过的特例。\n\n这番反驳真漂亮。你心里颇为得意。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2b",
+    "field": "strTitle",
+    "en": "Ignore It like an Illusion",
+    "zh": "当成幻觉，不予理会"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2b",
+    "field": "strDesc",
+    "en": "You close your eyes and remind yourself once again that this is not happening. It is not happening because it cannot happen. Men do not become goats. If they did, they would not have the power to speak telepathically. Ships cannot live. If they did, they would not bleed, they would not breathe.",
+    "zh": "你闭上眼睛，再一次提醒自己，这一切都没有发生。没发生，因为压根就不可能。人不会变成山羊。就算变了，也不可能靠意念说话。飞船不可能活过来。就算活过来了，也不会流血，不会呼吸。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2c",
+    "field": "strTitle",
+    "en": "Listen and Discuss",
+    "zh": "听它说完，再谈谈你的看法"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2c",
+    "field": "strDesc",
+    "en": "You consider the argument. Frankly, the case is well made. It's hard to refute from a utilitarian perspective. And yet, like all utilitarian arguments, what it lacks is humanity. Of course on a grand scale the argument holds true. But what of the humans in the here, in the now? Are they to be made to suffer so that the species can expand? \n\nYou explain this, as well as you can to a freakish bi-pedal half man half goat. The creature appears to listen, but you can't be too sure.",
+    "zh": "你仔细想了想它的论点。说实话，它这番话讲得相当好。从功利主义的立场出发，很难反驳。可跟所有功利主义的论调一样，里头少了点人味。从大处着眼，道理当然说得通。可此时此地活着的这些人呢？为了让整个物种繁衍扩张，就该逼他们受苦吗？ \n\n你尽力把这些话讲明白了。毕竟，要把道理讲给一头用两条腿走路、半人半羊的怪物听，也只能做到这份上了。它看起来在听，你却不太敢肯定。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2d",
+    "field": "strTitle",
+    "en": "Submit to Evolution",
+    "zh": "顺从进化"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M2d",
+    "field": "strDesc",
+    "en": "It's true. Every word. Why limit the power of the species? What good is delaying change when change is inevitable?\n\nAwed to silence by the creature's logic, you kneel before him and submit yourself to its power. You volunteer your body to be the first among those chosen. You beg. Plead.\n\nYour new King stands and stares down at you. From the depths in the noise in your mind you hear a faint chuckle that grows into a snicker before becoming, finally a hideous choking laugh.\n\nAnd what, the King asks, makes you think you are worthy, hm? Because you found me? Here? And what? You believe yourself to be the first.\n\nNo, no no. You are not the first. Nor, I'm afraid, will you be the last.",
+    "zh": "说得对。每一句都对。为什么要给整个物种的力量设限？变化既然不可避免，拖延下去又有什么好处？\n\n它的逻辑令你震撼得说不出话。你跪倒在祂面前，向祂的力量俯首称臣。你自愿献出身体，愿做头一个被选中的人。你哀求。你苦苦恳求。\n\n你的新王站起身，低头凝视着你。脑海深处那团噪声里，传来一声极轻的笑。起初只是轻笑，继而变成窃笑，最后终于成了一阵可怖的、几乎要把自己呛住的狂笑。\n\n那么，王问，是什么让你觉得自己配得上，嗯？因为你找到了我？在这里？然后呢？你以为自己是头一个。\n\n不，不，不。你不是头一个。恐怕也不会是最后一个。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3",
+    "field": "strTitle",
+    "en": "Reluctant Harvest",
+    "zh": "勉强动手取材"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3",
+    "field": "strDesc",
+    "en": "You've indulged the creature for long enough. Why continue to chase insanity when a perfectly rational path lays before you?\n\nYou take a deep breath, step forward, and prepare to subdue the creature. As you do, it seems to shrink in size before your eyes. By the time you reach the throne and grasp it, you find it's far smaller even than you.\n\nThe tiny, bleating freak of nature puts up a worthy fight but in the end you manage to render it unconscious, hog tie it, and drag it down the corridor to the lab.\n\nNow to decide what to do with the thing.",
+    "zh": "你已经由着这头生物说得够久了。眼前明明有条再合理不过的路，何必继续追着疯话跑？\n\n你深吸一口气，迈步上前，准备制服它。就在你走近的时候，它似乎当着你的面一点点缩小了。等你走到王座前，一把抓住它，才发现它竟然比你还小得多。\n\n这只咩咩叫的小怪胎着实跟你恶斗了一番。到头来，你还是把它弄昏了过去，将四肢反绑在一起，顺着走廊拖进实验室。\n\n现在，该决定怎么处置这东西了。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3a",
+    "field": "strTitle",
+    "en": "Keep Clean and Harvest What you Can",
+    "zh": "清理干净，尽量多取些样本"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3a",
+    "field": "strDesc",
+    "en": "You start by scrubbing the lab down and creating a somewhat sanity working environment. Knowing your work here will be longer than just a day, you go to the crew quarters and do the same.\n\nYou gather tools, lay out the specimen on an operating table, and set to work.\n\nAfter a few long days of research and experimentation you've managed to extract the cuts of meat that show signs of hyper metastasizing. You lay these into a scratch-built incubator and hope for the best.\n\nYour work pays off in just a few more days. Just as you hypothesized, the assembly produces what appears to be safe and edible protein at an extremely rapid rate.\n\nWith your work here done, you bring the assembly to the portal near the Nav station at the center of the ship and return to where you came from, invention in hand.",
+    "zh": "你先把实验室从头到尾刷洗了一遍，弄出个还算卫生的工作环境。知道这活儿一天干不完，你又去船员住舱如法炮制了一番。\n\n你找齐工具，把样本平放在手术台上，开始工作。\n\n熬过几个漫长的日夜，几经研究和试验，你终于分离出几块显露出异常快速扩散迹象的肉。你把它们放进自己从零搭起的孵化箱，盼着能有个好结果。\n\n又过了短短几天，你的辛苦就有了回报。正如你先前的猜想，这套装置以惊人的速度产出蛋白质，而且看上去既安全又能吃。\n\n这里的工作告一段落。你带着装置来到飞船中央，找到导航台旁那道门，捧着自己的发明，回到了来时的地方。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3b",
+    "field": "strTitle",
+    "en": "Dice and Fry Liberally",
+    "zh": "切成肉丁，下锅煎个够"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3b",
+    "field": "strDesc",
+    "en": "Grabbing some cutting instruments from a locker in the lab you set about butchering the creature. In some respects it is not so different from working with any other animal. But when you are forced to remove the hands, your stomach does turn a bit.\n\nYou set aside a few cuts of meat for further study, and set to cooking and eating the rest. It doesn't taste so bad, all things considered. A bit gamey, perhaps, but far nicer than standard spacer fare.\n\nYou spend the next few days researching the extracted cuts of meat and find that they show signs of hyper metastasizing. You lay these into a scratch built incubator and hope for the best.\n\nYour work pays off in just a few more days. Just as you hypothesized, the assembly produces what appears to be safe and edible protein at an extremely rapid rate.\n\nWith your work here done, you bring the assembly to the portal near the Nav station at the center of the ship and return to where you came from, invention in hand.",
+    "zh": "你从实验室的柜子里取出几件切割器械，动手宰割这头生物。有些步骤跟处理其他动物也没多大差别。不过轮到非得切掉那双手的时候，你胃里还是有点翻腾。\n\n你留出几块肉供日后研究，把剩下的煎了吃。考虑到这肉的来路，味道还真不赖。兴许有点膻，可比太空人平常吃的东西强多了。\n\n接下来几天，你研究了留出来的那几块肉，发现它们显露出异常快速扩散的迹象。你把它们放进自己从零搭起的孵化箱，盼着能有个好结果。\n\n又过了短短几天，你的辛苦就有了回报。正如你先前的猜想，这套装置以惊人的速度产出蛋白质，而且看上去既安全又能吃。\n\n这里的工作告一段落。你带着装置来到飞船中央，找到导航台旁那道门，捧着自己的发明，回到了来时的地方。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3c",
+    "field": "strTitle",
+    "en": "Extract and Consume the Heart",
+    "zh": "取出心脏吃下去"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_M3c",
+    "field": "strDesc",
+    "en": "You retrieve a cutting instrument from a locker in the lab and set to removing the creature's heart. It's grisly work, but after cracking open the sternum you find a bi-valve human heart with cardiological features suggesting exceptional efficiency. You remove it, along with a few cuts of muscle, and reserve them for further study.\n\nAfter a few long days of research and experimentation on the heart you find first that you can reverse engineer a subcutaneous treatment paired with consuming parts of the heart to permanently improve your own cariovascular efficiency. Secondly, you find that the tissue shows signs of hyper metastasizing. You lay portions into a scratch-built incubator and hope for the best.\n\nYour work pays off in just a few more days. Just as you hypothesized, the assembly produces what appears to be safe and edible protein at an extremely rapid rate.\n\nWith your work here done, you bring the assembly to the portal near the Nav station at the center of the ship and return to where you came from, invention in hand.",
+    "zh": "你从实验室的柜子里取出一件切割器械，动手摘取这头生物的心脏。这活儿血腥得很。撬开胸骨后，你看到一颗有两道瓣膜的人类心脏。从构造上看，它的泵血效率高得出奇。你取出心脏，另切下几块肌肉，一起留待研究。\n\n熬过几个漫长的日夜，对这颗心脏的研究和试验让你有了两项发现。其一，你可以从中反推出一种皮下给药疗法，配合食用部分心脏组织，能永久提升自身心血管系统的效率。其二，这些组织显露出异常快速扩散的迹象。你取了一部分放进自己从零搭起的孵化箱，盼着能有个好结果。\n\n又过了短短几天，你的辛苦就有了回报。正如你先前的猜想，这套装置以惊人的速度产出蛋白质，而且看上去既安全又能吃。\n\n这里的工作告一段落。你带着装置来到飞船中央，找到导航台旁那道门，捧着自己的发明，回到了来时的地方。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1",
+    "field": "strTitle",
+    "en": "Embrace It",
+    "zh": "欣然接纳"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1",
+    "field": "strDesc",
+    "en": "Seated before you is the object of your seeking. A creature whose power is beyond any human imagination. A being whose name is heard only in darkened corners of the system, and even then, told only in whispers: The Goat Without End.\n\nIn his yellowed eyes you see knowledge of all the veiled mysteries in the universe. But how will you attain it?",
+    "zh": "你一直寻求的存在，此刻就端坐在面前。祂的力量超乎任何凡人的想象。只有在太阳系最阴暗的角落，才能听人提起祂的名号。即便在那里，也只敢悄声低语。无终之羊。\n\n在祂泛黄的眼中，你看见了宇宙间一切隐秘的答案。可要怎样才能把这份知识据为己有？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1a",
+    "field": "strTitle",
+    "en": "Cower in Fear",
+    "zh": "吓得俯伏在地"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1a",
+    "field": "strDesc",
+    "en": "The terror of the moment falls upon you like a sudden illness. The fever begins in your shoulders and creeps down the middle of your back and comes to rest at the bottom of your spine.\n\nYour body folds involuntarily: first at the knees, then at the waist, and finally at the neck. You press your forehead into the bloody sinew of the floor and hope, desperately, that the deity before you chooses not to strike you dead.",
+    "zh": "这一刻，恐惧像一场急病，猝然袭来。热意从双肩烧起，沿着脊背正中一点点向下爬，最后停在脊柱的尽头。\n\n你的身体不听使唤地一节节折了下去。先是双膝，再是腰，最后是脖颈。你把额头紧紧贴在地板血淋淋的筋腱上，拼命祈盼眼前的神明能开恩，别一击取了你的性命。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1b",
+    "field": "strTitle",
+    "en": "Offer Flattery",
+    "zh": "奉承几句"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1b",
+    "field": "strDesc",
+    "en": "You shower the deity with eloquent praise, some of which is genuine. You offer worship to his power, his poise, the clarity of his vision. You regale the King with rumors of his strength passed throughout the system.",
+    "zh": "你口若悬河地向神明献上赞美，其中有几句倒是发自真心。你礼赞祂的力量，祂的威仪，祂洞察万物的明澈目光。你把太阳系各处流传的、关于祂如何强大的传闻一一讲给王听，博祂欢心。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1c",
+    "field": "strTitle",
+    "en": "Offer Blood",
+    "zh": "献上鲜血"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1c",
+    "field": "strDesc",
+    "en": "You recall seeing a rusting workblade near the entrance of the chamber. You retrieve it, and in full view of The Goat Without End, you draw a long cut across your palm. A stinging pain gives way to an awful dull ache as hot blood runs down the length of your arm.",
+    "zh": "你记得舱室入口附近有把生了锈的工作刀。你把它取来，当着无终之羊的面，在掌心划开一道长长的口子。滚烫的血顺着整条手臂淌下去，最初的刺痛渐渐变成一股难以忍受的钝痛。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1d",
+    "field": "strTitle",
+    "en": "Seek Blessings",
+    "zh": "求取赐福"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C1d",
+    "field": "strDesc",
+    "en": "You kneel before The Goat Without End and ask for its discerning eyes upon you. Prostrating yourself against the living floor you beg to gain access to the knowledge that lies behind the veil of this paltry reality.",
+    "zh": "你跪在无终之羊面前，恳请祂垂青于你。你伏在那片有生命的地板上，求祂掀开眼前这层薄薄的现实，让你窥见帷幕后隐藏的知识。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2",
+    "field": "strTitle",
+    "en": "A Necessary Sacrifice",
+    "zh": "不可或缺的献祭"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2",
+    "field": "strDesc",
+    "en": "In the distance you hear an awful wailing. Slowly, the king raises its arm and extends a long finger towards the corridor behind you. You turn to face the sound and find, emerging from the gloom, two small and hideous satyrs holding between them a filthy shackled human with a bag over their head.\n\nThe creatures drag the prisoner towards the throne and toss them onto the ground between you and The King. Distracted as you are by the pitiful moans emanating from beneath the hood, it takes you a moment to see the ornate dagger lying on the ground before you.\n\nYou look up into the yellow, wide set eyes of The Goat Without End, and know beyond any doubt what the deity is asking of you.",
+    "zh": "远处传来一阵凄厉的哀号。王缓缓抬起手臂，伸出一根长长的手指，指向你身后的走廊。你循声转过身去，看见两头矮小丑陋的半羊人从暗处走来。它们中间架着一个人，浑身污秽，锁链加身，头上还套着个袋子。\n\n两头怪物把囚徒拖到王座前，往你和王之间的地上一扔。头套底下传来可怜的呻吟，你听得出了神，过了好一会儿才注意到，面前的地上躺着一柄装饰华美的匕首。\n\n你抬头望进无终之羊那双相隔甚远的黄色眼睛。神明要你做什么，你已再无半点疑问。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2a",
+    "field": "strTitle",
+    "en": "Strike as Commanded",
+    "zh": "奉命动手"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2a",
+    "field": "strDesc",
+    "en": "You grab the dagger and stab at the human form indiscriminately. It screams and writhes, trying desperately to roll away, but you continue the task with a crazed persistence.\n\nYou're shocked by how exhausted you are when the grisly work is through. Sweat drips down your face. Your forearms are covered in dark blood.",
+    "zh": "你抓起匕首，朝那具人形躯体胡乱刺去。那人尖叫着，扭动着，拼了命地想滚开。你却像着了魔，一下又一下，执意要把差事办完。\n\n等这桩血腥的差事办完，你才惊觉自己竟累到了这个地步。汗水顺着脸颊往下滴。两条小臂上沾满了暗沉的血。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2b",
+    "field": "strTitle",
+    "en": "Oppose the Sacrifice",
+    "zh": "拒绝献祭"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2b",
+    "field": "strDesc",
+    "en": "You can't. You won't. No matter how much you crave the knowledge that the King Without End can give, what the deity is asking for now is simply too much.\n\nYou stand and say nothing. After a long and awful silence, the satyrs retrieve the hooded prisoner and drag them back down the corridor.",
+    "zh": "你做不到。也绝不肯做。无论你多么渴求无终之王能赐予的知识，神明这回索要的代价，实在太高了。\n\n你站着，一言不发。漫长而可怕的沉默过后，半羊人上前架起蒙着头的囚徒，沿走廊把人拖了回去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2c",
+    "field": "strTitle",
+    "en": "Stay Out of It",
+    "zh": "置身事外"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2c",
+    "field": "strDesc",
+    "en": "This isn't what you signed up for and you'd rather not be involved. You tell this to the deity and his minions and hope for the best.\n\nYou stand patiently, awaiting a reply. After a long and awful silence, the satyrs retrieve the hooded prisoner and drag them back down the corridor.",
+    "zh": "你来的时候可没答应过这种事。你宁可别掺和。你把这番话告诉神明和祂的爪牙，剩下的只好听天由命。\n\n你耐着性子站在原地，等一个答复。漫长而可怕的沉默过后，半羊人上前架起蒙着头的囚徒，沿走廊把人拖了回去。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2d",
+    "field": "strTitle",
+    "en": "Correct Sloppy Ritual Details",
+    "zh": "纠正仪式中的疏漏"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C2d",
+    "field": "strDesc",
+    "en": "Looking down at the dagger and the wretched hooded figure before you, you can't help but feel a little embarrassed. Where is the altar? The ancient manuscript? The golden chalice in which to collect the sacrificial blood?\n\nYou point this out to the King, as well as a few other haphazard details, and suggest, politely, that you expected more from a being of such greatness and renown.\n\nThe goatman stares down at you, expressionless.",
+    "zh": "你低头看看匕首，又看看跟前那个蒙着头的可怜人，不由得有点替他们难为情。祭坛呢？古老的手抄本呢？盛接祭血的金杯又在哪儿？\n\n你把这些疏漏一一指给王看，顺带又提了几处草率的细节。你很客气地表示，以祂的伟大和声望，你原以为排场会比这讲究些。\n\n山羊人低头盯着你，面无表情。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3",
+    "field": "strTitle",
+    "en": "Selecting A Vessel",
+    "zh": "挑选承受恩赐之人"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3",
+    "field": "strDesc",
+    "en": "The voice of The King breaks through the static in your mind and calls you by your name.\n\nA vessel, it says in its warbling double voice. One who can receive The Gift.\n\nIs it you? How can I be sure?",
+    "zh": "王的声音穿透脑海里的杂音，唤出了你的名字。\n\n“我要一具容器。”祂开口了，两个声调重叠在一起，微微颤动。“一个能承受这份恩赐的人。”\n\n“会是你吗？我怎么才能确定？”"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3a",
+    "field": "strTitle",
+    "en": "Beg to be Chosen",
+    "zh": "恳求王选中你"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3a",
+    "field": "strDesc",
+    "en": "You prostrate yourself before your King and beg for The Gift. You grovel so deeply that you feel like you might sink into the floor.\n\nThe deity beckons you closer and you step towards the throne.You bow before him and the Goat Without End extends a huge hand that he places upon your head.\n\nIn an instant your mind is flooded with images you've never seen and thoughts you've never had. Possibility stretches before you as plains towards an infinitely receding horizon. For a brief moment you possess a knowledge so complete and wonderful it is as if you have become one with the universe itself.\n\nAnd then the pain arrives. An itching and then burning in your eyes that is so intense you cannot manage a single thought. You feel your eyeballs expand, your irises distend, and your pupils flatten before passing out from the pain.\n\nYou jolt awake sucking air into your lungs. Before you sits the idol you were so arrogant and foolish to assemble. Finally outside the living ship, you breathe the familiar atmosphere of recycled oxygen but it does nothing to dispel your deep sense of dread.\n\nSlowly you bring your hand to your face. You touch your mouth, your cheeks, and, cautiously, your eyes, to find what you already know to be true. The eyes of The Goat. It's a curse that will stay with you until the day that you die.",
+    "zh": "你匍匐在你的王面前，恳求祂赐下那份恩典。你把身子伏得那样低，低得仿佛要陷进地板里去。\n\n神明招手示意你靠近，你朝王座走去。你在祂面前俯身行礼，无终之羊伸出一只巨手，覆在你的头顶。\n\n一瞬间，无数从未见过的景象、从未有过的念头涌入脑海。种种可能在你面前铺展开来，像一片广袤的平原，一直伸向永远在后退的地平线。有那么短短一刻，你所知的一切如此完满，如此美妙，仿佛你已经与宇宙本身融为一体。\n\n接着，痛楚来了。眼睛先是发痒，随后像着了火。那股灼痛如此猛烈，你脑子里连一个念头都留不住。你感觉到眼球在膨胀，虹膜向外鼓起，瞳孔渐渐变扁。终于，你痛得昏死过去。\n\n你猛地惊醒，大口大口往肺里吸气。面前摆着的，还是那尊你先前不知天高地厚、愚蠢至极地拼起来的神像。你终于离开了那艘活船，又呼吸到了熟悉的循环氧气。可心底深处的恐惧，半分也没有消散。\n\n你慢慢把手抬到脸上。先摸到嘴，再摸到两颊，最后，小心翼翼地触碰双眼。指尖证实了你早已知晓的事实。那是山羊的眼睛。这道诅咒会伴随你，直到你死去的那一天。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3b",
+    "field": "strTitle",
+    "en": "Insist On Your Loyalty",
+    "zh": "宣誓永远效忠"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3b",
+    "field": "strDesc",
+    "en": "You offer the King your everlasting commitment. You promise a loyalty that begins now and will carry you to the grave and, you hope, far beyond.\n\nThe deity beckons you closer and you step towards the throne.You bow before him and the Goat Without End extends a huge hand that he places upon your head.\n\nIn an instant your mind is flooded with images you've never seen and thoughts you've never had. Possibility stretches before you as plains towards an infinitely receding horizon. For a brief moment you possess a knowledge so complete and wonderful it is as if you have become one with the universe itself.\n\nAnd then the pain arrives. An itching and then burning in your eyes that is so intense you cannot manage a single thought. You feel your eyeballs expand, your irises distend, and your pupils flatten before passing out from the pain.\n\nYou jolt awake sucking air into your lungs. Before you sits the idol you were so arrogant and foolish to assemble. Finally outside the living ship, you breathe the familiar atmosphere of recycled oxygen but it does nothing to dispel your deep sense of dread.\n\nSlowly you bring your hand to your face. You touch your mouth, your cheeks, and, cautiously, your eyes, to find what you already know to be true. The eyes of The Goat. It's a curse that will stay with you until the day that you die.",
+    "zh": "你向王献上永恒的承诺。你发誓从这一刻起尽忠，直到走进坟墓。你盼着，那份忠诚能延续到坟墓之外很远很远的地方。\n\n神明招手示意你靠近，你朝王座走去。你在祂面前俯身行礼，无终之羊伸出一只巨手，覆在你的头顶。\n\n一瞬间，无数从未见过的景象、从未有过的念头涌入脑海。种种可能在你面前铺展开来，像一片广袤的平原，一直伸向永远在后退的地平线。有那么短短一刻，你所知的一切如此完满，如此美妙，仿佛你已经与宇宙本身融为一体。\n\n接着，痛楚来了。眼睛先是发痒，随后像着了火。那股灼痛如此猛烈，你脑子里连一个念头都留不住。你感觉到眼球在膨胀，虹膜向外鼓起，瞳孔渐渐变扁。终于，你痛得昏死过去。\n\n你猛地惊醒，大口大口往肺里吸气。面前摆着的，还是那尊你先前不知天高地厚、愚蠢至极地拼起来的神像。你终于离开了那艘活船，又呼吸到了熟悉的循环氧气。可心底深处的恐惧，半分也没有消散。\n\n你慢慢把手抬到脸上。先摸到嘴，再摸到两颊，最后，小心翼翼地触碰双眼。指尖证实了你早已知晓的事实。那是山羊的眼睛。这道诅咒会伴随你，直到你死去的那一天。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3c",
+    "field": "strTitle",
+    "en": "Demonstrate Your Power",
+    "zh": "展示你的力量"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3c",
+    "field": "strDesc",
+    "en": "You regale the King with tales of your power. Stories in which you are a violent hero or else a brilliant villain, a force of nature worthy of trust and even enviable in your various abilities.\n\nThe deity beckons you closer and you step towards the throne.You bow before him and the Goat Without End extends a huge hand that he places upon your head.\n\nIn an instant your mind is flooded with images you've never seen and thoughts you've never had. Possibility stretches before you as plains towards an infinitely receding horizon. For a brief moment you possess a knowledge so complete and wonderful it is as if you have become one with the universe itself.\n\nAnd then the pain arrives. An itching and then burning in your eyes that is so intense you cannot manage a single thought. You feel your eyeballs expand, your irises distend, and your pupils flatten before passing out from the pain.\n\nYou jolt awake sucking air into your lungs. Before you sits the idol you were so arrogant and foolish to assemble. Finally outside the living ship, you breathe the familiar atmosphere of recycled oxygen but it does nothing to dispel your deep sense of dread.\n\nSlowly you bring your hand to your face. You touch your mouth, your cheeks, and, cautiously, your eyes, to find what you already know to be true. The eyes of The Goat. It's a curse that will stay with you until the day that you die.",
+    "zh": "你向王绘声绘色地讲述自己的威风事迹。故事里的你，时而是以暴制暴的英雄，时而是才智过人的恶徒。你如天威般势不可当，值得信赖，身上的种种本领甚至足以叫人眼红。\n\n神明招手示意你靠近，你朝王座走去。你在祂面前俯身行礼，无终之羊伸出一只巨手，覆在你的头顶。\n\n一瞬间，无数从未见过的景象、从未有过的念头涌入脑海。种种可能在你面前铺展开来，像一片广袤的平原，一直伸向永远在后退的地平线。有那么短短一刻，你所知的一切如此完满，如此美妙，仿佛你已经与宇宙本身融为一体。\n\n接着，痛楚来了。眼睛先是发痒，随后像着了火。那股灼痛如此猛烈，你脑子里连一个念头都留不住。你感觉到眼球在膨胀，虹膜向外鼓起，瞳孔渐渐变扁。终于，你痛得昏死过去。\n\n你猛地惊醒，大口大口往肺里吸气。面前摆着的，还是那尊你先前不知天高地厚、愚蠢至极地拼起来的神像。你终于离开了那艘活船，又呼吸到了熟悉的循环氧气。可心底深处的恐惧，半分也没有消散。\n\n你慢慢把手抬到脸上。先摸到嘴，再摸到两颊，最后，小心翼翼地触碰双眼。指尖证实了你早已知晓的事实。那是山羊的眼睛。这道诅咒会伴随你，直到你死去的那一天。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3d",
+    "field": "strTitle",
+    "en": "Unite the Gathered Host",
+    "zh": "号召众人一同效忠"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_C3d",
+    "field": "strDesc",
+    "en": "You are not the only one gathered here. Here, in this room, there is enough for a small, if motley, congregation. With words of encouragement you bring them together in shared praise for The King, and a commitment to do his bidding no matter what may come.\n\nThe deity beckons you closer and you step towards the throne.You bow before him and the Goat Without End extends a huge hand that he places upon your head.\n\nIn an instant your mind is flooded with images you've never seen and thoughts you've never had. Possibility stretches before you as plains towards an infinitely receding horizon. For a brief moment you possess a knowledge so complete and wonderful it is as if you have become one with the universe itself.\n\nAnd then the pain arrives. An itching and then burning in your eyes that is so intense you cannot manage a single thought. You feel your eyeballs expand, your irises distend, and your pupils flatten before passing out from the pain.\n\nYou jolt awake sucking air into your lungs. Before you sits the idol you were so arrogant and foolish to assemble. Finally outside the living ship, you breathe the familiar atmosphere of recycled oxygen but it does nothing to dispel your deep sense of dread.\n\nSlowly you bring your hand to your face. You touch your mouth, your cheeks, and, cautiously, your eyes, to find what you already know to be true. The eyes of The Goat. It's a curse that will stay with you until the day that you die.",
+    "zh": "聚在这里的还有别人。单是这间舱室里，就够凑起一个小小的教众团体了，虽然什么样的都有。你出言鼓舞，把他们聚拢在一起，齐声赞颂王，并立誓今后无论发生什么，都将遵行祂的旨意。\n\n神明招手示意你靠近，你朝王座走去。你在祂面前俯身行礼，无终之羊伸出一只巨手，覆在你的头顶。\n\n一瞬间，无数从未见过的景象、从未有过的念头涌入脑海。种种可能在你面前铺展开来，像一片广袤的平原，一直伸向永远在后退的地平线。有那么短短一刻，你所知的一切如此完满，如此美妙，仿佛你已经与宇宙本身融为一体。\n\n接着，痛楚来了。眼睛先是发痒，随后像着了火。那股灼痛如此猛烈，你脑子里连一个念头都留不住。你感觉到眼球在膨胀，虹膜向外鼓起，瞳孔渐渐变扁。终于，你痛得昏死过去。\n\n你猛地惊醒，大口大口往肺里吸气。面前摆着的，还是那尊你先前不知天高地厚、愚蠢至极地拼起来的神像。你终于离开了那艘活船，又呼吸到了熟悉的循环氧气。可心底深处的恐惧，半分也没有消散。\n\n你慢慢把手抬到脸上。先摸到嘴，再摸到两颊，最后，小心翼翼地触碰双眼。指尖证实了你早已知晓的事实。那是山羊的眼睛。这道诅咒会伴随你，直到你死去的那一天。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_MFinal",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_MFinal",
+    "field": "strDesc",
+    "en": "You continue playing",
+    "zh": "你继续游戏。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ZFinal",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_ZFinal",
+    "field": "strDesc",
+    "en": "You continue playing",
+    "zh": "你继续游戏。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_CFinal",
+    "field": "strTitle",
+    "en": "Continue",
+    "zh": "继续"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "ENCPlot_Meat_GoatBoss_CFinal",
+    "field": "strDesc",
+    "en": "You continue playing",
+    "zh": "你继续游戏。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_PrayAltar",
+    "field": "strTitle",
+    "en": "Pray for Meat",
+    "zh": "祈求赐肉"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_meat.json",
+    "id": "PLOT_Meat_PrayAltar",
+    "field": "strDesc",
+    "en": "[us] [prostrates] [us-reflexive] before the altar, and [begs] The Goat Without End for his gifts.",
+    "zh": "[us]俯伏在祭坛前，向无终之羊祷告，为[us-reflexive]求取恩赐。"
+  }
+]
