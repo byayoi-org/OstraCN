@@ -21,6 +21,7 @@ namespace OstraCN
             internal Messages(bool status){startup=status;}
             public string PreprocessText(string text)
             {
+                if (Language.English) return EnglishText.Show(text);
                 if(String.IsNullOrEmpty(text))return text;
                 return startup ? Status(text) : Log(text);
             }

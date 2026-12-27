@@ -39,6 +39,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return this == ShipCategory ? text : EnglishText.Show(text);
             if (String.IsNullOrEmpty(text) || text.Length > 8192) return text;
             if (text=="Release Build: 1.1.0.13") return "正式版 1.1.0.13";
             if (text==Table.CrewPlaceholder) return "正在载入船员日志…";
@@ -374,9 +375,13 @@ namespace OstraCN
             return hirePanel != null && label.GetComponentInParent(hirePanel) != null ? Labels.Hiring : Labels.Instance;
         }
 
+        void Update() { Language.Poll(); }
+        void OnGUI() { Language.Notice(); }
+
         void Awake()
         {
             log = Logger;
+            Language.Initialize(Config, Logger);
             hirePanel = Type.GetType("GUIHire, Assembly-CSharp", false);
             const string gui = "Ostranauts.ShipGUIs.";
             RegisterFields(gui+"ShipBroker.UsedShipListEntry",Labels.ShipCategory,"txtDesignation","txtPublicName","txtRegNr","txtMake","txtModel");
@@ -504,7 +509,7 @@ namespace OstraCN
 
         // Inspect the rendered copy so an English source can also request Chinese glyphs.
         static void LegacyEnabled(Text __instance) { LegacyChanged(__instance); }
-        static void LegacyChanged(Text __instance)
+        internal static void LegacyChanged(Text __instance)
         {
             if (legacyFailed || !__instance || !__instance.font || (legacy && __instance.font == legacy)) return;
             try

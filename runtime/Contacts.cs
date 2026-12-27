@@ -82,6 +82,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return text;
             if (String.IsNullOrEmpty(text) || text.Length > 32768) return text;
             if (text.StartsWith("<b>",StringComparison.Ordinal)) return Contact(text);
             string newline = text.Contains("\r\n") ? "\r\n" : "\n";

@@ -13,6 +13,20 @@ namespace OstraCN
     internal sealed class ReaderFit : MonoBehaviour
     {
         float lastWidth;
+        RawImage owner;
+        Texture page;
+        internal void Bind(RawImage image)
+        {
+            owner=image;
+            page=image?image.texture:null;
+            ApplyLanguage();
+        }
+        internal void ApplyLanguage()
+        {
+            // Hide the entire overlay, including its pointer target. Keep the
+            // user's choice of illustration or text for the current page.
+            gameObject.SetActive(!Language.English && owner && page && owner.texture==page);
+        }
         void OnEnable(){Refresh();}
         void OnRectTransformDimensionsChange(){if(isActiveAndEnabled)Refresh();}
         void Refresh()
@@ -116,6 +130,7 @@ namespace OstraCN
             var title=Box(tab,"Caption",.04f,.05f,.92f,.9f);
             Label(title,Color.white,TextAlignmentOptions.Center);
             button.onClick.AddListener(delegate {
+                if(Language.English)return;
                 bool chinese=!sheet.gameObject.activeSelf;
                 sheet.gameObject.SetActive(chinese);
                 title.GetComponent<TMP_Text>().text=chinese?"查看原图":"阅读中文";
@@ -153,7 +168,7 @@ namespace OstraCN
                 if(path==null || !image.texture || (!Table.Manuals.TryGetValue(path,out page) &&
                     (!scene || !Table.Artwork.TryGetValue(path,out page))))
                 {
-                    if(root)root.gameObject.SetActive(false);
+                    if(root)root.GetComponent<ReaderFit>().Bind(null);
                     return;
                 }
                 if(!root)root=Create(image);
@@ -167,11 +182,15 @@ namespace OstraCN
                 sheet.Find("Number").GetComponent<TMP_Text>().text=page[1];
                 root.Find("Switch/Caption").GetComponent<TMP_Text>().text="查看原图";
                 sheet.gameObject.SetActive(true);
-                root.gameObject.SetActive(true);
+                root.GetComponent<ReaderFit>().Bind(image);
             }
             catch(Exception ex)
             {
-                if(root)root.gameObject.SetActive(false);
+                if(root){
+                    var fit=root.GetComponent<ReaderFit>();
+                    if(fit)fit.Bind(null);
+                    else root.gameObject.SetActive(false);
+                }
                 log.LogError("Could not bind image "+path+": "+ex);
             }
         }

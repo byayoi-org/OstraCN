@@ -52,6 +52,7 @@ namespace OstraCN
         }
         public string PreprocessText(string text)
         {
+            if(Language.English)return EnglishText.Show(text);
             string original=previous==null?text:previous.PreprocessText(text);
             if(text!=source || !view || !view.texture || view.texture.name!=path)return original;
             return original+"\n\n"+caption;

@@ -10,6 +10,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return EnglishText.Show(text);
             if (String.IsNullOrEmpty(text) || text.Length>512) return text;
             if (text=="Loading...")return "正在加载…";
             string translated;

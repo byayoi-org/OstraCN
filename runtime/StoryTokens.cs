@@ -24,6 +24,7 @@ namespace OstraCN
 
         static void Start(TokenData __0,out int __state)
         {
+            if (Language.English) { __state=-1; return; }
             __state=((__0.alias=="us" && Table.StoryTokens.Contains(GrammarUtils.targetString)) ||
                 ((__0.alias=="them" || __0.alias=="us") && Table.ShipTokens.Contains(GrammarUtils.targetString)))
                 ? GrammarUtils.interactionOutput.Length : -1;

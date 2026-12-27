@@ -30,7 +30,7 @@ namespace OstraCN
         // floating progress label should distinguish their two templates.
         static string JobCaption(JsonInstallable job)
         {
-            return job.strJobType=="repair" && job.strInteractionTemplate=="ACTUndamageTEMP" ? "翻新" : job.strJobType;
+            return !Language.English && job.strJobType=="repair" && job.strInteractionTemplate=="ACTUndamageTEMP" ? "翻新" : job.strJobType;
         }
         static IEnumerable<CodeInstruction> ReadJob(IEnumerable<CodeInstruction> instructions)
         {

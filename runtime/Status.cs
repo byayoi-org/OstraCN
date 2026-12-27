@@ -52,6 +52,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return EnglishText.Show(text);
             if (String.IsNullOrEmpty(text) || text.Length>512) return text;
             if (this==Tooltip) return Pair(text) ?? Labels.Instance.PreprocessText(text);
             if (text.EndsWith(": ?",StringComparison.Ordinal))

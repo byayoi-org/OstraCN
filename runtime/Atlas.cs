@@ -47,6 +47,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return text;
             if (String.IsNullOrEmpty(text) || text.Length > 1024 || this == Identity) return text;
             if (registry != null) return MapName(registry,text);
             if (this == Faction) return Lookup(Table.Factions,text);

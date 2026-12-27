@@ -134,6 +134,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return EnglishText.Show(text);
             if(String.IsNullOrEmpty(text))return text;
             switch(panel){
                 case Panel.Caption:

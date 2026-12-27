@@ -27,6 +27,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return EnglishText.Show(text);
             if (String.IsNullOrEmpty(text) || text.Length>128) return text;
             if (text=="True") return "有";
             if (text=="False") return "无";

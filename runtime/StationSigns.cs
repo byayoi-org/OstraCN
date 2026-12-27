@@ -177,9 +177,10 @@ namespace OstraCN
         {
             target=renderer;stock=material;key=name;enabled=true;
         }
-        void LateUpdate()
+        void LateUpdate(){ApplyLanguage();}
+        internal void ApplyLanguage()
         {
-            if(!target || !target.enabled)return;
+            if(!target || (Language.English ? !previous : !target.enabled))return;
             try{
                 if(block==null)block=new MaterialPropertyBlock();
                 target.GetPropertyBlock(block);
@@ -190,6 +191,16 @@ namespace OstraCN
                         if(tex){block.SetTexture(main,tex);target.SetPropertyBlock(block);}
                     }
                     enabled=false;return;
+                }
+                if(Language.English){
+                    // Restore this renderer's original texture only if our
+                    // label is still installed. Preserve other block entries.
+                    if(current==previous && stock){
+                        var original=stock.GetTexture(main);
+                        if(original){block.SetTexture(main,original);target.SetPropertyBlock(block);}
+                    }
+                    previous=null;
+                    return;
                 }
                 if(current && current!=previous && current!=stock.GetTexture(main))return;
                 int turn=Mathf.RoundToInt(target.transform.eulerAngles.z/90f)&3;

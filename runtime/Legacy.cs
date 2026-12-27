@@ -47,7 +47,7 @@ namespace OstraCN
         // in the temporary settings used to generate the rendered mesh.
         static void FitMenu(Text __instance, ref UnityEngine.TextGenerationSettings __result)
         {
-            if (!enabled || !__instance) return;
+            if (!enabled || !__instance || Language.English) return;
             if (!__result.resizeTextForBestFit && __result.fontSize>=40 && StockMenu(__instance,ref __result))return;
             LegacyLayout.Fit(__instance,ref __result);
         }
@@ -99,6 +99,7 @@ namespace OstraCN
             try
             {
                 if (owner.GetComponentInParent<InputField>(true) || owner.GetComponentInParent<TMP_InputField>(true)) return text;
+                if (Language.English) return EnglishText.Show(text);
                 if (text==Table.AtcLeft) return text.Replace("<ATC UPLINK","<空管上行链路").Replace("<STATUS","<状态").Replace("<EMERG","<紧急呼叫");
                 if (text==Table.AtcRight) return text.Replace("NAV IDENT>","导航识别>").Replace("MESSAGE LOG>","消息日志>");
                 var start=StartPanels.Select(owner);

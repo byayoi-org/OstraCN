@@ -898,7 +898,7 @@ function generate(gameDir) {
   write('OstraCNPreview/mod_info.json',[{
     strName:'OstraCN 简体中文汉化',strAuthor:'月之神社同人社团',strModURL:'https://github.com/byayoi-org/OstraCN',
     strGameVersion:'1.1.0.13',strModVersion:version,
-    strNotes:'由月之神社同人社团开发维护。https://byayoi.org/　含主菜单、开场、角色创建、教程目标、手册、场景告示及海报、船员职责、随机遭遇、战斗日志、零工与剧情。需搭配 OstraCN 字体与显示插件。'
+    strNotes:'由月之神社同人社团开发维护。https://byayoi.org/　按 Shift+F10 切换中英文，左右 Shift 键均可。默认中文，游戏会记住上次选择。历史消息可能保留生成时的语言。含主菜单、角色创建、教程、手册、告示、船员职责、随机遭遇、战斗日志、零工与剧情。需搭配 OstraCN 字体与显示插件。'
   }]);
   const pairs = [...ui].map(([en,zh]) => '        { '+JSON.stringify(en)+', '+JSON.stringify(zh)+' },');
   write('Table.g.cs',[
@@ -921,7 +921,8 @@ function generate(gameDir) {
     ...[...loading].map(([en,zh])=>'        { '+JSON.stringify(en)+', '+JSON.stringify(zh)+' },'),'    };',
     '    internal static readonly HashSet<string> Items = new HashSet<string>(StringComparer.OrdinalIgnoreCase) {',
     ...labels.filter(e=>e.file.startsWith('condowners/')||overlayFiles.includes(e.file)).map(e=>'        '+JSON.stringify(e.en.trim())+','),
-    '    };',...dynamicTable(data),...mfdTable(),...shipsDisplay,...atlas,...speechCode(data,entries,labels,ui),...logCode(data,ui,entries),'} }',''
+    '    };',...dynamicTable(data),...mfdTable(),...shipsDisplay,...atlas,...speechCode(data,entries,labels,ui),...logCode(data,ui,entries),
+    ...require("./english-table.cjs")(entries,allStrings()),'} }',''
   ].join('\n'));
   console.log('Native records: %d, translated fields: %d, UI phrases: %d',count,entries.length,ui.size);
 }

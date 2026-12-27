@@ -114,6 +114,7 @@ $meta = Resolve-SafePath $PSScriptRoot 'checksums.json'
 $manifest = [IO.File]::ReadAllText($meta) | ConvertFrom-Json
 $package = Get-Digest $meta
 $previousVersions = @{
+    'DE7BCB5E2CDB1EE3D8D7DA50AE4E067168AAC8E31194D7F9938CE49FB4FD97A1' = '0.32'
     '62572AC21917F488095EBB4473CEDDC6824113E936EF630269DB839288539EFB' = '0.31'
     'A2214BDF3CA9867232D678FA157650BE9B0C5332D84D7A97798556BEBA82C835' = '0.28'
     '1495E1084A4F17ECABD1A033EE261C786F237A449A407D5BB53A94323AF37A3B' = '0.30'
@@ -130,7 +131,7 @@ $previousVersions = @{
     'F2097E26F0845DE534E89660DFD006D42F0AB1364E9BB25CC79943807E638CE1' = '0.18'
 }
 function Read-PreviousManifest([string]$previousDigest) {
-    if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0 和 0.31.0 升级。' }
+    if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0、0.31.0 和 0.32.0 升级。' }
     $previous = Resolve-SafePath $PSScriptRoot ("previous-" + $previousVersions[$previousDigest] + ".json")
     Assert-Digest $previous $previousDigest
     return ([IO.File]::ReadAllText($previous) | ConvertFrom-Json)
@@ -168,6 +169,35 @@ function Remove-EmptyFolders($created) {
     }
 }
 
+# The game syncs subscribed items into loading_order.json on startup. Only
+# accept this project's own installer, in this exact Steam library. Never
+# use paths supplied by the JSON for file operations.
+function Test-WorkshopOrder([bool]$installed) {
+    if ($root -notmatch '\\steamapps\\common\\Ostranauts$' -or ![IO.File]::Exists($order)) { return $false }
+    try {
+        $json = [IO.File]::ReadAllText($order)
+        if (!$json.TrimStart().StartsWith('[')) { return $false }
+        $rows = (('{"entries":' + $json + '}') | ConvertFrom-Json).entries
+        if ($rows.Count -ne 1) { return $false }
+        $row = $rows[0]
+        $apps = [IO.Path]::GetDirectoryName([IO.Path]::GetDirectoryName($root))
+        $itemPath = Join-Path $apps 'workshop\content\1022980\3864233910'
+        $items = $row.aLoadOrder
+        if ($items -isnot [array] -or $items[0] -cne 'core') { return $false }
+        if ($installed) {
+            if ($items.Count -ne 3 -or $items[1] -cne $mod) { return $false }
+        } elseif ($items.Count -ne 2) { return $false }
+        if ($items[-1] -isnot [string] -or $items[-1].Replace('/','\') -ine $itemPath) { return $false }
+        # Reject custom loading rules, comments and any extra mod.
+        if ($row.strName -cne 'Mod Loading Order' -or $row.CORE_MOD_NAME -cne 'core' -or
+            $row.aIgnorePatterns -isnot [array] -or $row.aIgnorePatterns.Count -ne 1 -or
+            $row.aIgnorePatterns[0] -cne 'StreamingAssets/data/names_full') { return $false }
+        return @($row.PSObject.Properties | Where-Object {
+            $_.Name -cnotin @('strName','aLoadOrder','aIgnorePatterns','CORE_MOD_NAME')
+        }).Count -eq 0
+    } catch { return $false }
+}
+
 if ($Action -eq 'Uninstall') {
     if (![IO.File]::Exists($state)) { throw '没有本次安装记录，已停止卸载。' }
     $record = [IO.File]::ReadAllText($state) | ConvertFrom-Json
@@ -181,7 +211,7 @@ if ($Action -eq 'Uninstall') {
         }
     }
     Assert-TargetExited
-    if ([IO.File]::Exists($order) -and (Get-Digest $order) -eq $record.order) {
+    if ([IO.File]::Exists($order) -and ((Get-Digest $order) -eq $record.order -or (Test-WorkshopOrder $true))) {
         if ($record.original) {
             Assert-Digest $backup $record.original
             [IO.File]::Replace($backup, $order, [NullString]::Value)
@@ -214,11 +244,16 @@ function Test-InstalledFiles($record) {
     foreach ($dir in $record.created) {
         if (!$dir -or !$dirs.ContainsKey($dir)) { throw "安装记录包含未知目录 $dir" }
     }
-    Assert-Digest $order $record.order
+    $observed = Get-Digest $order
+    $subscribed = Test-WorkshopOrder $true
+    if ($subscribed) {
+        # Check this digest again immediately before committing the upgrade.
+        $record.order = $observed
+    } else { Assert-Digest $order $record.order }
     $rows = @(Get-Content -LiteralPath $order -Raw -Encoding UTF8 | ConvertFrom-Json)
     $entries = @($rows | ForEach-Object { $_ })
     if ($entries.Count -ne 1 -or $entries[0].strName -cne 'Mod Loading Order' -or
-        $entries[0].aLoadOrder.Count -ne 2 -or $entries[0].aLoadOrder[0] -cne 'core' -or
+        (!$subscribed -and $entries[0].aLoadOrder.Count -ne 2) -or $entries[0].aLoadOrder[0] -cne 'core' -or
         $entries[0].aLoadOrder[1] -cne $mod) { throw '加载顺序与安装时不符。' }
     if ($record.original) { Assert-Digest $backup $record.original }
     elseif (Test-Path -LiteralPath $backup) { throw '检测到额外的加载顺序备份。' }
@@ -329,11 +364,11 @@ if (Test-Path -LiteralPath $order) {
     $rows = (('{"entries":' + $json + '}') | ConvertFrom-Json).entries
     if (!$json.TrimStart().StartsWith('[') -or $rows.Count -ne 1 -or
         $rows[0].strName -cne 'Mod Loading Order' -or $rows[0].aLoadOrder -isnot [array] -or
-        $rows[0].aLoadOrder.Count -ne 1 -or $rows[0].aLoadOrder[0] -cne 'core') {
+        ($rows[0].aLoadOrder.Count -ne 1 -and !(Test-WorkshopOrder $false)) -or $rows[0].aLoadOrder[0] -cne 'core') {
         throw '仅支持默认加载顺序 core。'
     }
     $row = $rows[0]
-    $row.aLoadOrder = @('core',$mod)
+    $row.aLoadOrder = @('core',$mod) + @($row.aLoadOrder | Select-Object -Skip 1)
 } else {
     $row = [ordered]@{strName='Mod Loading Order'; strNotes=''; aLoadOrder=@('core',$mod); aIgnorePatterns=@('StreamingAssets/data/names_full')}
 }

@@ -12,6 +12,7 @@ namespace OstraCN
         internal static readonly TaskStatus Instance=new TaskStatus();
         public string PreprocessText(string text)
         {
+            if (Language.English) return EnglishText.Show(text);
             if(String.IsNullOrEmpty(text) || text.Length>8192)return text;
             const string claimed="Claimed by ", attempted="Last attempt by ";
             if(text=="Unclaimed")return "无人接手";

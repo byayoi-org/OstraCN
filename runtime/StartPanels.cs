@@ -146,6 +146,14 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English)
+            {
+                // GUI_NAV_SWITCH and the destination come from separate sources.
+                const string prefixZh = "切换到 ";
+                if (this == Arrows && text != null && text.StartsWith(prefixZh, StringComparison.Ordinal))
+                    return "Switch To " + EnglishText.Show(text.Substring(prefixZh.Length));
+                return EnglishText.Show(text);
+            }
             if(String.IsNullOrEmpty(text)||text.Length>8192)return text;
             if(this==Play.Goal)return Play.Objective(text);
             if(this==Play.Nearby)return Play.ItemList(text);

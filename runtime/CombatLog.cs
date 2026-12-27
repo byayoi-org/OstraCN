@@ -65,7 +65,7 @@ namespace OstraCN
 
         static string Read(JsonLogMessage row)
         {
-            return Display(row.strMessage,row.strColor);
+            return Language.English ? EnglishText.Show(row.strMessage) : Display(row.strMessage,row.strColor);
         }
 
         internal static string LogLines(string text)

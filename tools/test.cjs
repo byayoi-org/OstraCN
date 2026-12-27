@@ -429,7 +429,17 @@ test('895 个非空 GUI 键只保留 7 条化学式、4 个结束标签、站名
 });
 test('PDA 标题、图标、显示状态、版本和运行时内部名称隔离',()=>{
   const output=path.join(dir,'build/generated/OstraCNPreview');
-  assert.equal(read(path.join(output,'mod_info.json'))[0].strModVersion,version);
+  const [metadata]=read(path.join(output,'mod_info.json'));
+  assert.equal(metadata.strModVersion,version);
+  assert.equal(metadata.strAuthor,'月之神社同人社团');
+  assert.equal(metadata.strModURL,'https://github.com/byayoi-org/OstraCN');
+  assert.match(metadata.strNotes,/Shift\+F10/);
+  const userGuide=fs.readFileSync(path.join(dir,'installer/README.txt'),'utf8');
+  assert.ok(userGuide.startsWith('OstraCN '+version+'　'));
+  assert.ok(userGuide.includes('OstraCN-Setup-'+version+'.exe'));
+  for (const note of ['Shift+F10','左 Shift','右 Shift','默认显示中文','沿用上次选择','历史消息']) {
+    assert.ok(userGuide.includes(note),'Missing language switch note '+note);
+  }
   const rows=read(path.join(output,'data/pda_apps/pda_apps.json'));
   const src=read(path.join(data,'pda_apps/pda_apps.json'));
   assert.equal(rows.find(r=>r.strName==='navmap').strFriendlyName,'导航图');

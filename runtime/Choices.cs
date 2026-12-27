@@ -214,6 +214,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return EnglishText.Show(text);
             if (String.IsNullOrEmpty(text) || text.Length>8192) return text;
             bool tooltip=this==Tooltips;
             if (tooltip)

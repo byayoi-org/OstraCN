@@ -28,6 +28,7 @@ namespace OstraCN
             internal Dial(string source,string caption){this.source=source;this.caption=caption;}
             public string PreprocessText(string text)
             {
+                if(Language.English)return text;
                 if(text==source)return caption;
                 if(text==source+"\n")return caption+"\n";
                 return Labels.Instance.PreprocessText(text);
@@ -128,12 +129,13 @@ namespace OstraCN
         {
             if(image)image.UnregisterDirtyMaterialCallback(Refresh);
         }
-        void Refresh()
+        internal void Refresh()
         {
             try
             {
-                var texture=image.texture;
-                if(!image.enabled || !texture || !String.Equals(texture.name,Path,StringComparison.OrdinalIgnoreCase))
+                var texture=image?image.texture:null;
+                if(Language.English || !isActiveAndEnabled || !texture || !image.enabled ||
+                    !String.Equals(texture.name,Path,StringComparison.OrdinalIgnoreCase))
                 {
                     if(sheet)sheet.gameObject.SetActive(false);
                     return;

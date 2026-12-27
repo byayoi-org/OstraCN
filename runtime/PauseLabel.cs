@@ -10,9 +10,21 @@ namespace OstraCN
 {
     // A caption baked into the HUD sprite. The original CanvasGroup continues
     // to handle pause flashes. Do not touch the time bar or its input targets.
-    internal static class PauseLabel
+    internal sealed class PauseLabel : MonoBehaviour
     {
         static ManualLogSource log;
+        Image original;
+        float alpha;
+        internal void ApplyLanguage()
+        {
+            if(!original)return;
+            var tint=original.color;
+            tint.a=Language.English?alpha:0f;
+            original.color=tint;
+            gameObject.SetActive(!Language.English);
+            if(!Language.English && Preview.ChineseFont)
+                GetComponentInChildren<TMP_Text>(true).font=Preview.ChineseFont;
+        }
         internal static void Install(ManualLogSource logger)
         {
             log=logger;
@@ -44,8 +56,8 @@ namespace OstraCN
                 aspect.aspectRatio=3.2f;
                 aspect.aspectMode=AspectRatioFitter.AspectMode.FitInParent;
                 var label=Child(frame,"Caption",.09f,.71f,0f).gameObject.AddComponent<TextMeshProUGUI>();
-                if(!Preview.ChineseFont)throw new InvalidOperationException("Pause font unavailable");
-                label.raycastTarget=false;label.font=Preview.ChineseFont;
+                if(!Preview.ChineseFont && !Language.English)throw new InvalidOperationException("Pause font unavailable");
+                label.raycastTarget=false;
                 label.text="暂停";label.color=tint;label.alignment=TextAlignmentOptions.Center;
                 label.textWrappingMode=TextWrappingModes.NoWrap;
                 label.fontSizeMin=4;label.fontSize=label.fontSizeMax=128;label.enableAutoSizing=true;
@@ -53,7 +65,10 @@ namespace OstraCN
                     var bar=Child(frame,"Bar"+i,.71f+i*.087f,.768f+i*.087f,.21f).gameObject.AddComponent<Image>();
                     bar.color=tint;bar.raycastTarget=false;
                 }
-                source.color=new Color(tint.r,tint.g,tint.b,0f);
+                var pause=root.AddComponent<PauseLabel>();
+                pause.original=source;
+                pause.alpha=tint.a;
+                pause.ApplyLanguage();
             }catch(Exception ex){
                 if(root)UnityEngine.Object.Destroy(root);
                 log.LogWarning("Pause indicator unavailable: "+ex.Message);

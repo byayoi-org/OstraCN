@@ -72,6 +72,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return tip ? EnglishText.Show(text) : text;
             if (String.IsNullOrEmpty(text) || text.Length>32768)return text;
             if(nearby){
                 var items=NearbyObjects.GetValue(nearby) as System.Collections.Generic.List<CondOwner>;
@@ -249,6 +250,7 @@ namespace OstraCN
 
         public string PreprocessText(string text)
         {
+            if (Language.English) return this == Identity || this == ItemTitle ? text : EnglishText.Show(text);
             if (String.IsNullOrEmpty(text) || text.Length>32768 || this==Identity)return text;
             if (this==ItemTitle) {
                 string gate=GateNames.Label(text);

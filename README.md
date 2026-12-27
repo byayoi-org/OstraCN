@@ -2,33 +2,38 @@
 
 # OstraCN · Ostranauts 简体中文汉化
 
-由月之神社同人社团开发维护
+**0.33.0 新增中英文切换。** 在主菜单或游玩时按 **Shift+F10** 即可切换，无需重启游戏。左右 Shift 都能用。首次启动默认中文，下次启动时沿用上次选择。历史消息和部分已经生成的动态文本可能保留原来的语言。
 
-**[下载免解压安装器 · 0.32.0](https://github.com/byayoi-org/OstraCN/releases/download/v0.32.0/OstraCN-Setup-0.32.0.exe)**　·　[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3864233910)　·　[社团官网](https://byayoi.org/)　·　[反馈问题](https://github.com/byayoi-org/OstraCN/issues)
+由月之神社同人社团开发维护 · [社团官网](https://byayoi.org/) · [GitHub 项目](https://github.com/byayoi-org/OstraCN) · [反馈问题](https://github.com/byayoi-org/OstraCN/issues)
 
-适用于 Windows x64 版 **Ostranauts 1.1.0.13**（Steam Build 27517461）。需要系统字体微软雅黑。包内已带 BepInEx 5.4.23.6 和 HarmonyX，无需单独安装。
+**[Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3864233910)**　·　[GitHub 备用下载 · 0.33.0 安装器](https://github.com/byayoi-org/OstraCN/releases/download/v0.33.0/OstraCN-Setup-0.33.0.exe)
 
-角色创建、新手教程、舱室与物品管理、导航、对接、零工、社交和剧情均有中文支持。游戏内部分手册与海报可以切换中文和原图。保留人名、编号、仪表缩写和原有双语标牌，部分图片和少见的动态组合仍可能出现英文。
+适用于 Windows x64 版 **Ostranauts 1.1.0.13**（Steam Build 27517461）。需要系统字体微软雅黑。安装器已包含 BepInEx 5.4.23.6 和 HarmonyX，无需另装。
+
+角色创建、新手教程、舱室与物品管理、导航、对接、零工、社交和剧情均有中文支持。部分手册与海报可以切换中文和原图。保留人名、编号、仪表缩写和原有双语标牌，部分图片和少见的动态组合仍可能出现英文。
 
 <br clear="right">
 
-## 安装和更新
+## 从 Steam 安装或更新
 
-1. 退出游戏，打开 [OstraCN-Setup-0.32.0.exe](https://github.com/byayoi-org/OstraCN/releases/download/v0.32.0/OstraCN-Setup-0.32.0.exe)。
-2. 点击 **安装汉化** 或 **更新汉化**。看到“汉化已就绪”后，从 Steam 启动游戏。
+1. 退出游戏，打开 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3864233910)，点击 **订阅**，等待下载完成。
+2. 在 Steam 库中右键 Ostranauts，选择 **管理 → 浏览本地文件**。在资源管理器中按两次 **Alt + ↑** 回到 `steamapps`，打开 `workshop\content\1022980\3864233910`。
+3. 双击 `OstraCN-Setup-0.33.0.exe`，点 **安装汉化** 或 **更新汉化**。看到“汉化已就绪”后，从 Steam 启动游戏。
 
-安装器会自动查找 Steam 游戏库。找不到游戏或有多个副本时，点“选择游戏”并选中 `Ostranauts.exe`。无需订阅、解压或在游戏里另行启用。
+订阅只负责下载安装包。每次更新都需要退出游戏并运行新版安装器。请勿在游戏的模组列表里额外启用工坊安装包。
 
-已安装 0.32.0 的玩家无需重装。**卸载**时退出游戏，重新打开同一安装器，点“卸载汉化”。
+**GitHub 备用下载**　也可以直接[下载安装器](https://github.com/byayoi-org/OstraCN/releases/download/v0.33.0/OstraCN-Setup-0.33.0.exe)，从第 3 步开始。两种渠道提供相同的安装器，任选其一即可。
+
+安装器会自动查找 Steam 游戏库。找不到游戏或有多个副本时，点“选择游戏”并选中 `Ostranauts.exe`。未改动的 0.18.0 至 0.32.0 可直接升级。游戏自动将本项目的工坊目录加入加载顺序时，也可直接安装或升级。
+
+**卸载**　退出游戏，重新打开当前版本的安装器，点“卸载汉化”。取消订阅不会卸载汉化。卸载会保留新增配置、日志和手动修改过的文件。
 
 <details>
 <summary>兼容性、校验和 ZIP 备用安装方式</summary>
 
-安装器离线运行，内含原版 0.32.0 汉化包，未做代码签名。可在[发布页](https://github.com/byayoi-org/OstraCN/releases/tag/v0.32.0)核对 SHA-256。请使用默认 Mods 目录，停用其他汉化、加载器及修改相同内容的模组。未改动的 0.18.0 至 0.31.0 可直接升级。校验失败时请保留报错内容，勿手动覆盖 DLL。
+安装器离线运行，未做代码签名。可在[发布页](https://github.com/byayoi-org/OstraCN/releases/tag/v0.33.0)核对 SHA-256。请使用默认 Mods 目录，停用其他汉化、加载器及修改相同内容的模组。校验失败时请保留报错内容，勿手动覆盖 DLL。
 
-也可[下载 ZIP 包](https://github.com/byayoi-org/OstraCN/releases/download/v0.32.0/OstraCN-0.32.0.zip)，或订阅创意工坊后，在游戏所在 Steam 库的 `steamapps/workshop/content/1022980/3864233910` 找到同一压缩包。完整解压到游戏目录和工坊目录以外，再运行 `install.cmd`。找不到游戏时把游戏文件夹拖入窗口，按回车。卸载用 `uninstall.cmd`。请勿下载 GitHub 自动生成的 Source code 压缩包来安装。
-
-订阅只负责下载安装包。取消订阅不会卸载已安装的汉化。卸载会保留新增配置、日志和手动修改过的文件。
+也可[下载 ZIP 包](https://github.com/byayoi-org/OstraCN/releases/download/v0.33.0/OstraCN-0.33.0.zip)，或在上述工坊目录中找到同一压缩包。完整解压到游戏目录和工坊目录以外，再运行 `install.cmd`。找不到游戏时把游戏文件夹拖入窗口，按回车。卸载用 `uninstall.cmd`。请勿下载 GitHub 自动生成的 Source code 压缩包来安装。
 
 </details>
 
@@ -45,7 +50,7 @@ pwsh -NoProfile -File .\tools\build.ps1 -GamePath "E:\SteamLibrary\steamapps\com
 pwsh -NoProfile -File .\desktop\build.ps1
 ```
 
-请替换为实际路径。第一条命令生成 `build/OstraCN-0.32.0.zip`，第二条将它打包为 `build/OstraCN-Setup-0.32.0.exe`。构建时会校验原版文件、生成模组数据、运行回归测试并编译界面插件。自行编译的插件有单独的模块标识，后续改用发布包时请先用自行编译的同一包卸载。
+请替换为实际路径。第一条命令生成 `build/OstraCN-0.33.0.zip`，第二条将它打包为 `build/OstraCN-Setup-0.33.0.exe`。构建时会校验原版文件、生成模组数据、运行回归测试并编译界面插件。自行编译的插件有单独的模块标识，后续改用发布包时请先用自行编译的同一包卸载。
 
 - [translations](translations) 保存译文和文本匹配规则。
 - [runtime](runtime) 提供字体、动态文本和界面排版支持。

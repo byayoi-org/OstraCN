@@ -178,6 +178,7 @@ namespace OstraCN
             internal static readonly CareerCaption Instance=new CareerCaption();
             public string PreprocessText(string text)
             {
+                if (Language.English) return EnglishText.Show(text);
                 var s=Labels.Instance.PreprocessText(text);
                 return s=="登记\n工作经历"?"登记工作经历":s;
             }

@@ -21,6 +21,7 @@ namespace OstraCN
             new Color(.48f,.96f,.35f),new Color(1f,.35f,.48f),new Color(.99f,.82f,.53f),
             new Color(.20f,.84f,.95f),new Color(.20f,.84f,.95f),new Color(.20f,.84f,.95f)};
         static readonly Texture2D[] caps=new Texture2D[12];
+        static readonly Texture2D[] original=new Texture2D[12];
         static ManualLogSource log;
         static TMP_FontAsset font;
         static Color32[] pixels;
@@ -49,17 +50,64 @@ namespace OstraCN
                 int w=i<3?85:i==3?94:84, h=i<3?64:i==3?45:42;
                 if(__result.width!=w || __result.height!=h) return;
                 int slot=i*2+(down?1:0);
-                try
-                {
-                    if (!caps[slot]) caps[slot]=Draw(i,down,w,h);
-                    __result=caps[slot];
-                }
-                catch(Exception ex)
-                {
-                    unavailable=true;
-                    log.LogWarning("Using original menu images: "+ex);
-                }
+                original[slot]=__result;
+                if(!Language.English)__result=Chinese(slot);
                 return;
+            }
+        }
+
+        static Texture2D Chinese(int slot)
+        {
+            if(caps[slot])return caps[slot];
+            var source=original[slot];
+            if(!source || unavailable)return source;
+            try {return caps[slot]=Draw(slot/2,(slot&1)!=0,source.width,source.height);}
+            catch(Exception ex){
+                unavailable=true;
+                log.LogWarning("Using original menu images: "+ex);
+                return source;
+            }
+        }
+
+        static Texture2D Swap(Texture current)
+        {
+            if(!current)return null;
+            var from=Language.English?caps:original;
+            for(int i=0;i<from.Length;i++)
+                if(current==from[i])return Language.English?original[i]:Chinese(i);
+            return null;
+        }
+
+        internal static void Refresh(MainMenu menu)
+        {
+            // The model caches both button states. Keep the exact up/down
+            // slots and refresh visible meshes without synthesizing input.
+            var map=AccessTools.Field(typeof(MainMenu),"dictTextures").GetValue(menu) as System.Collections.IDictionary;
+            if(map==null)return;
+            foreach(var key in Keys){
+                var pair=map["btn"+key] as Texture2D[];
+                if(pair==null)continue;
+                for(int i=0;i<pair.Length;i++){
+                    var replacement=Swap(pair[i]);
+                    if(replacement)pair[i]=replacement;
+                }
+            }
+            var block=new MaterialPropertyBlock();
+            int main=Shader.PropertyToID("_MainTex");
+            foreach(var r in ImagesLanguage.Views<Renderer>()){
+                if(!r || r.gameObject.scene!=menu.gameObject.scene)continue;
+                if(r.HasPropertyBlock()){
+                    r.GetPropertyBlock(block);
+                    var overrideTex=Swap(block.GetTexture(main));
+                    if(overrideTex){
+                        block.SetTexture(main,overrideTex);
+                        r.SetPropertyBlock(block);
+                    }
+                }
+                var m=r.sharedMaterial;
+                if(!m || !m.HasProperty(main))continue;
+                var tex=Swap(m.GetTexture(main));
+                if(tex)m.SetTexture(main,tex);
             }
         }
 

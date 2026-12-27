@@ -68,6 +68,7 @@ namespace OstraCN
             internal Option(TMP_Text label){this.label=label;}
             public string PreprocessText(string text)
             {
+                if (Language.English) return text;
                 if(String.IsNullOrEmpty(text) || !label)return text;
                 if(label.name=="Item Label" && !label.GetComponentInParent<ZoneListEntry>(true) &&
                     !label.GetComponentInParent<GUIZones>(true))return Labels.Instance.PreprocessText(text);
@@ -105,6 +106,7 @@ namespace OstraCN
             internal Summary(ZoneListEntry row){this.row=row;}
             public string PreprocessText(string text)
             {
+                if (Language.English) return text;
                 if(!row || zone==null || panel==null)return Labels.Instance.PreprocessText(text);
                 var data=zone.GetValue(row) as JsonZone;
                 var ui=panel.GetValue(row) as GUIZones;
@@ -156,6 +158,7 @@ namespace OstraCN
             }
             public string PreprocessText(string text)
             {
+                if (Language.English) return text;
                 if(editing || !input || input.isFocused || String.IsNullOrEmpty(text))return text;
                 string key=input.text;
                 if(key==null || key.Length<6 || key.Length>15 || !key.StartsWith("zone ",StringComparison.Ordinal) ||

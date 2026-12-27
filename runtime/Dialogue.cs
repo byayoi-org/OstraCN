@@ -30,7 +30,8 @@ namespace OstraCN
                         postfix:new HarmonyMethod(typeof(Dialogue),"Finish"));
                 }
                 hooks.Patch(AccessTools.DeclaredMethod(typeof(GrammarUtils),"GetInflectedString",
-                    new[]{typeof(string),typeof(object)}),postfix:new HarmonyMethod(typeof(Delivery),"AfterFormat"));
+                    new[]{typeof(string),typeof(object)}),prefix:new HarmonyMethod(typeof(EnglishText),"BeforeFormat"),
+                    postfix:new HarmonyMethod(typeof(Delivery),"AfterFormat"));
             }
             catch (Exception ex)
             {
@@ -42,6 +43,7 @@ namespace OstraCN
         static void Begin(TokenData __0,out Part __state)
         {
             __state=default(Part);
+            if (Language.English) return;
             string target=GrammarUtils.targetString;
             if (String.IsNullOrEmpty(target) || (!Table.Sentences.Contains(target) &&
                 !Delivery.IsFeed(target,GrammarUtils.currentIA)) ||
