@@ -15,7 +15,7 @@ namespace OstraCNSetup {
         readonly ToolTip tips = new ToolTip();
         readonly PictureBox art;
         string game, log, action;
-        bool busy, installed;
+        bool busy, installed, repair;
 
         Label Caption(string text, int left, int top, int w, int h, int px, Color color, bool bold) {
             var label=new Label { Text=text, UseMnemonic=false, Bounds=new Rectangle(left,top,w,h),
@@ -65,7 +65,7 @@ namespace OstraCNSetup {
             primary.Click+=delegate { if(action=="Choose") Pick(); else if(action=="Close") Close(); else Run(action); };
             remove.Click+=delegate {
                 if(MessageBox.Show(this,"确认卸载以下目录的 OstraCN 汉化？\n\n"+game+
-                    "\n\n游戏存档和手动修改过的文件将保留。","卸载汉化",MessageBoxButtons.YesNo,
+                    "\n\n将先核对文件，只移除能确认归属的汉化文件。\n游戏存档和手动修改过的文件将保留。","卸载汉化",MessageBoxButtons.YesNo,
                     MessageBoxIcon.Question, MessageBoxDefaultButton.Button2)==DialogResult.Yes) Run("Uninstall");
             };
             details.Click+=delegate { ShowDetails(); };
@@ -140,6 +140,7 @@ namespace OstraCNSetup {
 
         string FailureHint() {
             if (log.Contains("请先退出")) return "请先退出游戏，然后重试。";
+            if (log.Contains("未能确认")) return "无法确认文件归属，已停止操作。\n请查看详情，核对文件来源。";
             if (log.Contains("OstraCNPreview.order.bak") || log.Contains("加载顺序备份"))
                 return "OstraCNPreview.order.bak\n加载顺序备份异常，请查看详情。";
             if (log.Contains("loading_order.json") || log.Contains("加载顺序"))
@@ -159,12 +160,36 @@ namespace OstraCNSetup {
                         int middle=name.Length/2-1;
                         name=name.Substring(0,middle)+"…"+name.Substring(middle+2);
                     }
-                    return name+"\n"+(original ? "请在 Steam 验证游戏文件完整性。" : "文件校验失败，请查看详情。");
+                    return name+"\n"+(original ? "请在 Steam 验证游戏文件完整性。" :
+                        log.Contains("汉化文件缺失") ? "文件缺失，可点击“修复汉化”。" : "文件校验失败，请查看详情。");
                 }
             }
             if (log.Contains("仅支持干净安装")) return "发现已有加载器或模组。请先检查游戏目录。";
             if (log.Contains("系统字体")) return "请先安装系统字体微软雅黑。";
             return "请查看详情，确认游戏目录和文件状态。";
+        }
+
+        string ResultNotice() {
+            if (log.Contains("未启用")) return "汉化尚未启用，请查看详情。";
+            if (log.Contains("未能确认") || log.Contains("保留已修改"))
+                return "部分文件已保留，请查看详情。";
+            if (log.Contains("加载顺序备份缺失") || log.Contains("加载顺序备份已更改"))
+                return "加载顺序备份异常，请查看详情。";
+            if (log.Contains("加载顺序已变动") || log.Contains("保留原有备份"))
+                return "加载顺序或备份有变化，请查看详情。";
+            if (log.Contains("已保留共享加载器")) return "已保留共享加载器，请查看详情。";
+            if (log.Contains("已保留其他模组")) return "已保留其他模组，请查看详情。";
+            return null;
+        }
+
+        // Hints for presenting the repair actions only. The script verifies
+        // file ownership against its manifests before changing any files.
+        static bool HasTranslationFiles(string folder) {
+            string mod=Path.Combine(folder,@"Ostranauts_Data\Mods\OstraCNPreview");
+            return File.Exists(Path.Combine(mod,"mod_info.json")) ||
+                File.Exists(Path.Combine(folder,@"BepInEx\plugins\OstraCNPreview\OstraCNPreview.dll")) ||
+                File.Exists(Path.Combine(mod,@"data\ads\ads.json")) ||
+                File.Exists(Path.Combine(mod,@"data\careers\careers.json"));
         }
 
         void SelectGame(string root) {
@@ -174,7 +199,7 @@ namespace OstraCNSetup {
             log=null;
             state.ForeColor=white;
             bool current=false;
-            installed=false;
+            installed=repair=false;
             if(game!=null) {
                 string receipt=Path.Combine(game,"OstraCNPreview.install.json");
                 installed=File.Exists(receipt);
@@ -182,49 +207,58 @@ namespace OstraCNSetup {
                     current=installed && new FileInfo(receipt).Length<65536 &&
                         Regex.IsMatch(File.ReadAllText(receipt),"\"package\"\\s*:\\s*\""+Bundle.Manifest+"\"",RegexOptions.IgnoreCase);
                 } catch(IOException) {} catch(UnauthorizedAccessException) {}
+                if (!installed && HasTranslationFiles(game)) installed=repair=true;
             }
             ArrangeActions(false);
             action=game==null?"Choose":current?"Check":"Install";
-            primary.Text=game==null?"选择游戏":current?"校验安装":installed?"更新汉化":"安装汉化";
-            state.Text=game==null?"选择游戏位置":current?"本版已安装":installed?"更新简体中文汉化":"安装简体中文汉化";
+            primary.Text=game==null?"选择游戏":current?"校验安装":repair?"修复汉化":installed?"更新汉化":"安装汉化";
+            state.Text=game==null?"选择游戏位置":current?"本版已安装":repair?"安装记录缺失":installed?"更新简体中文汉化":"安装简体中文汉化";
             hint.Text=game==null?"选择 Ostranauts.exe，或把游戏文件夹拖到此窗口。":
-                current?"无需重复安装。请从 Steam 启动游戏。":
+                current?"如有文件缺失，请先校验安装。":
+                repair?"检测到汉化文件，请先退出游戏。\n修复或卸载前会先核对文件归属。":
                 installed?"请先退出游戏。更新会保留存档和原有配置。":"请先退出游戏。已包含字体插件和所需加载器，无需另行下载。";
         }
 
         async void Run(string op) {
             if (busy) return;
+            bool repairing=op=="Install" && repair;
             busy=true;
             bar.Visible=true;
             details.Visible=false;
             primary.Enabled=remove.Enabled=choose.Enabled=false;
             state.ForeColor=white;
-            state.Text=op=="Uninstall"?"正在卸载…":op=="Check"?"正在校验…":"正在校验并安装…";
+            state.Text=op=="Uninstall"?"正在卸载…":op=="Check"?"正在校验…":repairing?"正在校验并修复…":"正在校验并安装…";
             hint.Text="请稍候，完成后会在这里显示结果。";
             try {
                 string message=await Task.Run(()=>Package.Execute(op,game));
                 SelectGame(game);
                 log=message;
-                state.Text=op=="Uninstall"?"汉化已卸载":op=="Check"?"安装校验通过":"汉化已就绪";
+                state.Text=op=="Uninstall"?"汉化已卸载":op=="Check"?"安装校验通过":
+                    repairing || log.Contains("汉化已修复")?"汉化已修复":"汉化已就绪";
                 state.ForeColor=teal;
                 hint.Text=op=="Uninstall"?"已保留游戏存档和修改过的文件。":"现在可以关闭此窗口，从 Steam 启动游戏。";
-                if (log.Contains("保留已修改") || log.Contains("加载顺序已变动") ||
-                    log.Contains("加载顺序备份缺失") || log.Contains("加载顺序备份已更改")) {
-                    ArrangeActions(true);
-                    hint.Text=log.Contains("加载顺序备份") ? "加载顺序备份异常，请查看详情。" :
-                        "部分文件或加载顺序已修改并保留，请查看详情。";
-                }
+                // Modified files may survive an uninstall. Do not present a
+                // second uninstall action just because those files remain.
+                if (op=="Uninstall") installed=false;
+                string notice=ResultNotice();
+                ArrangeActions(notice!=null);
+                if (notice!=null) hint.Text=notice;
                 primary.Text="完成";action="Close";
             } catch(Exception e) {
                 SelectGame(game);
                 log=e.Message;
-                state.Text=op=="Check"?"校验未通过":op=="Uninstall"?"未能完成卸载":"未能完成安装";
+                state.Text=op=="Check"?"校验未通过":op=="Uninstall"?"未能完成卸载":repairing?"未能完成修复":"未能完成安装";
                 state.ForeColor=amber;
                 hint.Text=FailureHint();
                 ArrangeActions(true);
                 // Retrying an uninstall must still go through remove.Click's confirmation.
                 action=op=="Uninstall"?"Close":op;
                 primary.Text=action=="Close"?"关闭":"重试";
+                if (op=="Check" && installed && log.Contains("汉化文件缺失")) {
+                    repair=true;
+                    action="Install";
+                    primary.Text="修复汉化";
+                }
             } finally {
                 busy=false;
                 primary.Enabled=remove.Enabled=choose.Enabled=true;
