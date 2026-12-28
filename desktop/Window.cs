@@ -7,6 +7,7 @@ using System.Windows.Forms;
 
 namespace OstraCNSetup {
     public sealed class Window : Form {
+        const string InstallerName="OstraCN "+Bundle.DisplayVersion;
         readonly Color white=Color.FromArgb(243,244,238), pale=Color.FromArgb(178,201,213);
         readonly Color teal=Color.FromArgb(142,222,216), amber=Color.FromArgb(255,142,59);
         readonly Label state, hint, path;
@@ -38,7 +39,7 @@ namespace OstraCNSetup {
             SuspendLayout();
             AutoScaleDimensions=new SizeF(96,96);
             AutoScaleMode=AutoScaleMode.Dpi;
-            Text="OstraCN  ·  简体中文汉化";
+            Text=InstallerName+" · 简体中文汉化";
             Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
             BackColor=Color.FromArgb(12,20,34);
             FormBorderStyle=FormBorderStyle.FixedSingle;
@@ -49,7 +50,7 @@ namespace OstraCNSetup {
             using(var s=typeof(Window).Assembly.GetManifestResourceStream("Cover.png"))
             using(var image=Image.FromStream(s)) art.Image=new Bitmap(image);
             Controls.Add(art);
-            Caption("OstraCN   /   "+Bundle.Version+"      ·      游戏  1.1.0.13",362,19,328,26,14,teal,true);
+            Caption(InstallerName+"   ·   游戏 1.1.0.13",362,19,328,26,14,teal,true);
             state=Caption("",360,51,340,42,25,white,true);
             hint=Caption("",362,99,335,54,15,pale,false);
             Caption("游戏目录",362,158,250,24,13,pale,false);
@@ -65,7 +66,7 @@ namespace OstraCNSetup {
             primary.Click+=delegate { if(action=="Choose") Pick(); else if(action=="Close") Close(); else Run(action); };
             remove.Click+=delegate {
                 if(MessageBox.Show(this,"确认卸载以下目录的 OstraCN 汉化？\n\n"+game+
-                    "\n\n将先核对文件，只移除能确认归属的汉化文件。\n游戏存档和手动修改过的文件将保留。","卸载汉化",MessageBoxButtons.YesNo,
+                    "\n\n将先核对文件，只移除能确认归属的汉化文件。\n游戏存档和手动修改过的文件将保留。",InstallerName+" · 卸载汉化",MessageBoxButtons.YesNo,
                     MessageBoxIcon.Question, MessageBoxDefaultButton.Button2)==DialogResult.Yes) Run("Uninstall");
             };
             details.Click+=delegate { ShowDetails(); };
@@ -96,27 +97,30 @@ namespace OstraCNSetup {
         }
 
         void ShowDetails() {
-            using (var dialog=new Form { Text="OstraCN "+Bundle.Version+" · "+state.Text,
+            using (var dialog=CreateDetails()) dialog.ShowDialog(this);
+        }
+
+        Form CreateDetails() {
+            var dialog=new Form { Text=InstallerName+" · "+state.Text,
                 StartPosition=FormStartPosition.CenterParent, ShowInTaskbar=false,
-                ClientSize=new Size(ClientSize.Width*4/5,ClientSize.Height*3/4), Padding=new Padding(10) }) {
-                var text=new TextBox { Multiline=true,ReadOnly=true,WordWrap=true,ScrollBars=ScrollBars.Vertical,
-                    Dock=DockStyle.Fill,Font=hint.Font,Text=Regex.Replace(log,@"\r?\n","\r\n"),TabIndex=0 };
-                var buttons=new FlowLayoutPanel { Dock=DockStyle.Bottom,FlowDirection=FlowDirection.RightToLeft,
-                    AutoSize=true,Font=hint.Font };
-                var close=new Button { Text="关闭",AutoSize=true,DialogResult=DialogResult.Cancel };
-                var copy=new Button { Text="复制全部",AutoSize=true };
-                copy.Click+=delegate {
-                    text.Focus();
-                    text.SelectAll();
-                    text.Copy();
-                };
-                buttons.Controls.Add(close);
-                buttons.Controls.Add(copy);
-                dialog.Controls.Add(text);
-                dialog.Controls.Add(buttons);
-                dialog.CancelButton=close;
-                dialog.ShowDialog(this);
-            }
+                ClientSize=new Size(ClientSize.Width*4/5,ClientSize.Height*3/4), Padding=new Padding(10) };
+            var text=new TextBox { Multiline=true,ReadOnly=true,WordWrap=true,ScrollBars=ScrollBars.Vertical,
+                Dock=DockStyle.Fill,Font=hint.Font,Text=dialog.Text+"\r\n"+Regex.Replace(log??"", @"\r?\n","\r\n"),TabIndex=0 };
+            var buttons=new FlowLayoutPanel { Dock=DockStyle.Bottom,FlowDirection=FlowDirection.RightToLeft,
+                AutoSize=true,Font=hint.Font };
+            var close=new Button { Text="关闭",AutoSize=true,DialogResult=DialogResult.Cancel };
+            var copy=new Button { Text="复制全部",AutoSize=true };
+            copy.Click+=delegate {
+                text.Focus();
+                text.SelectAll();
+                text.Copy();
+            };
+            buttons.Controls.Add(close);
+            buttons.Controls.Add(copy);
+            dialog.Controls.Add(text);
+            dialog.Controls.Add(buttons);
+            dialog.CancelButton=close;
+            return dialog;
         }
 
         // Use scaled control bounds so diagnostics never displace the uninstall action.

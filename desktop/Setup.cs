@@ -177,7 +177,7 @@ namespace OstraCNSetup {
             bool created;
             using (var gate = new Mutex(true, @"Local\OstraCN.Setup", out created)) {
                 if (!created) {
-                    if (!cli) MessageBox.Show("已有一个安装器正在运行。", "OstraCN");
+                    if (!cli) MessageBox.Show("已有一个安装器正在运行。", "OstraCN "+Bundle.DisplayVersion);
                     return 2;
                 }
                 if (cli) {

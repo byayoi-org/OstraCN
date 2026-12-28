@@ -5,11 +5,18 @@ $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $version=(Get-Content -LiteralPath "$root/version.txt" -Raw).Trim()
 if ($version -notmatch '^\d+\.\d+\.\d+$') {throw 'Unexpected version'}
+# Installer releases can change without changing the payload or its ZIP prefix.
+$displayVersion=(Get-Content -LiteralPath "$PSScriptRoot/version.txt" -Raw).Trim()
+if ($displayVersion -cnotmatch ('^'+[regex]::Escape($version)+'(?:-fix([1-9][0-9]{0,4}))?$')) {
+    throw 'Installer version must match the payload version with an optional -fixN suffix'
+}
+$revision=[int]$Matches[1]
+if ($revision -gt 65534) {throw 'Installer revision exceeds the Windows file version limit'}
 if (!$Package){$Package="$root/build/OstraCN-$version.zip"}
 if (!$OutDir){$OutDir="$root/build"}
 $archive=(Resolve-Path -LiteralPath $Package).Path
 $directory=[IO.Directory]::CreateDirectory($OutDir).FullName
-$output=Join-Path $directory "OstraCN-Setup-$version.exe"
+$output=Join-Path $directory "OstraCN-Setup-$displayVersion.exe"
 $sha=(Get-FileHash -LiteralPath $archive).Hash
 $zip=[IO.Compression.ZipFile]::OpenRead($archive)
 try {
@@ -32,7 +39,10 @@ $meta=Join-Path $directory ('Bundle-'+[guid]::NewGuid().ToString('N')+'.cs')
 $ico=[IO.Path]::ChangeExtension($meta,'ico')
 try {
     $source='[assembly: System.Reflection.AssemblyVersion("'+$version+'.0")]'+
+        '[assembly: System.Reflection.AssemblyFileVersion("'+$version+'.'+$revision+'")]'+
+        '[assembly: System.Reflection.AssemblyInformationalVersion("'+$displayVersion+'")]'+
         'namespace OstraCNSetup { internal static class Bundle {'+
+        'internal const string DisplayVersion="'+$displayVersion+'";'+
         'internal const int LongestPath='+$longest+';'+
         'internal const string Version="'+$version+'", SHA256="'+$sha+'", Manifest="'+$manifest+'"; } }'
     [IO.File]::WriteAllText($meta,$source)
