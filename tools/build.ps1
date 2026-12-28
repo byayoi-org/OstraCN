@@ -70,6 +70,7 @@ $gameHashes = [ordered]@{
   'Ostranauts_Data/StreamingAssets/data/conditions_simple/conditions_simple.json' = 'C14F8B57547D62100B5CC494FB30BB3215FC3BA51859E56EEC35D25C09CD4193'
   'Ostranauts_Data/StreamingAssets/data/context/context.json' = '834DED39523987C976CD421DE7C13F7B84CDAA3825BBE1BC5B343D5C348FD82E'
   'Ostranauts_Data/StreamingAssets/data/interactions/plotIAs/interactions_plots_ceres_bc.json' = '73930D34342F9166E5EEB58389826C0AC66F9D51065AEACA4E77B6B4FA1D3634'
+  'Ostranauts_Data/StreamingAssets/data/interactions/plotIAs/interactions_plots_ceres_p5.json' = 'C533438ECA047B884145D25779D7207885EFD5421998659C424E28CC7823F96A'
   'Ostranauts_Data/StreamingAssets/data/interactions/plotIAs/interactions_plots_ceres_p4.json' = 'E54183091B9634E3D91334B04898A4BF039F75C90751585BA0E4922CA32CD6E9'
   'Ostranauts_Data/StreamingAssets/data/interactions/plotIAs/interactions_plots.json' = '61CAD1A091924F9F95C75DED7A8DEC1BA23B13AD965653DC85F093EDCFA65A91'
   'Ostranauts_Data/StreamingAssets/data/interactions/plotIAs/interactions_plots_whodunnit.json' = 'B389D2CA2D4754E41F0F5858C2EFAE3F0392F84DCACA31A54823F0346F36BC80'
@@ -209,7 +210,7 @@ foreach ($file in Get-ChildItem -LiteralPath $payload -File -Recurse -Force | So
 }
 $json = [ordered]@{ game=$gameHashes; payload=$hashes } | ConvertTo-Json -Depth 4
 [IO.File]::WriteAllText("$package\checksums.json",$json)
-foreach ($name in 'setup.ps1','install.cmd','uninstall.cmd','README.txt','previous-0.18.json','previous-0.19.json','previous-0.20.json','previous-0.21.json','previous-0.22.json','previous-0.23.json','previous-0.24.json','previous-0.25.json','previous-0.26.json','previous-0.27.json','previous-0.28.json','previous-0.29.json','previous-0.30.json','previous-0.31.json','previous-0.32.json','previous-0.33.json','previous-0.34.json') {
+foreach ($name in 'setup.ps1','install.cmd','uninstall.cmd','README.txt','previous-0.18.json','previous-0.19.json','previous-0.20.json','previous-0.21.json','previous-0.22.json','previous-0.23.json','previous-0.24.json','previous-0.25.json','previous-0.26.json','previous-0.27.json','previous-0.28.json','previous-0.29.json','previous-0.30.json','previous-0.31.json','previous-0.32.json','previous-0.33.json','previous-0.34.json','previous-0.35.json') {
     Copy-Item -LiteralPath "$base\installer\$name" -Destination $package
 }
 Add-Type -AssemblyName System.IO.Compression.FileSystem

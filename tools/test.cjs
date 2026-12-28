@@ -350,7 +350,7 @@ test('每条原生覆盖只改动指定显示字段，顺序、内部 ID 和其�
   assert.equal(files.get('info/infoNodes.json').size,68);
   assert.equal(files.get('tips/tips.json').size,23);
   assert.equal(files.get('pda_apps/pda_apps.json').size,19);
-  assert.equal(entries.length,19261);
+  assert.equal(entries.length,19266);
   assert.equal(entries.filter(e=>e.file===simpleFile).length,1705);
   for (const [file,records] of files) {
     const original = readGame(path.join(data,file));
@@ -753,7 +753,7 @@ test('原版交互目录含独立剧情共 6100 个 ID 跨表唯一，覆盖不�
 });
 
 const story=entries.filter(e=>storyFiles.includes(e.file)&&['strTitle','strDesc','strTooltip'].includes(e.field));
-test('剧情表与安装清单中的原版路径和摘要一致，未完成的原版模板不打包',()=>{
+test('剧情表与安装清单中的原版路径和摘要一致，三幕测试模板不打包',()=>{
   const build=fs.readFileSync(path.join(dir,'tools/build.ps1'),'utf8');
   const hashes=new Map([...build.matchAll(/'Ostranauts_Data\/StreamingAssets\/data\/(interactions\/plotIAs\/[^']+)' = '([0-9A-F]{64})'/g)]
     .map(([,file,digest])=>[file,digest]));
@@ -767,7 +767,7 @@ test('剧情表与安装清单中的原版路径和摘要一致，未完成的�
 });
 test('独立剧情十一张表逐项核对有效文本，纯占位符和分隔线留在原版',()=>{
   const edits=new Map(story.map(e=>[[e.file,e.id,e.field].join(':'),e]));
-  assert.equal(edits.size,3485);
+  assert.equal(edits.size,3490);
   let omitted=0, ids=0;
   for(const file of storyFiles){
     const original=readGame(path.join(data,file)), affected=new Set();
@@ -786,8 +786,15 @@ test('独立剧情十一张表逐项核对有效文本，纯占位符和分隔�
     assert.deepEqual(rows.map(r=>r.strName),[...affected],file);
     ids+=affected.size;
   }
-  assert.equal(ids,1797);
+  assert.equal(ids,1799);
   assert.equal(omitted,121);
+});
+test('谷神星尾声保留原版草稿标记及后续指向',()=>{
+  const rows=story.filter(e=>e.file.endsWith('_ceres_p5.json'));
+  assert.equal(rows.length,5);
+  assert.equal(rows.filter(e=>e.zh.startsWith('【原版草稿】')).length,3);
+  const dataRows=read(path.join(dir,'build/generated/OstraCNPreview/data',rows[0].file));
+  assert.deepEqual(dataRows.map(r=>r.aInverse),[['DenouementStart2'],['ENCFinish']]);
 });
 test('剧情金额、尺寸、数量、交货进度和段落首尾空白保持一致',()=>{
   const numbers=s=>(s.replace(/\[[^\]\n]+\]/g,'').match(/\$?\d+(?:[,.]\d+)*(?:%|k\b)?|\$/g)||[]).sort();
@@ -846,7 +853,7 @@ test('原始剧情中的字面换行和制表符可读取，生成结果只替�
     }
   }
   assert.equal(nonstandard,7);
-  assert.equal(branches,2254);
+  assert.equal(branches,2256);
 });
 test('谋杀线索、检验费用与失踪歌手的同名选项按记录区分',()=>{
   const zh=(id,k='strTitle')=>story.find(e=>e.id===id&&e.field===k).zh;

@@ -22,7 +22,7 @@ module.exports = function storyIds(data, ui, load, read, entries) {
       'story-whodunnit','story-79au','story-meat','story-merga','story-ceres-opening',
       'story-ceres-scholar','story-ceres-reform','story-quests','story-braincase-opening',
       'story-braincase-truth','story-braincase-finale','story-ceres-valkyrie',
-      'story-ceres-aftermath','negotiations','pda-events','extra-data16','events18'
+      'story-ceres-aftermath','story-ceres-epilogue','negotiations','pda-events','extra-data16','events18'
     ];
     entries = sources.flatMap(load);
     for (const e of ['actions','device-actions'].flatMap(load)) {

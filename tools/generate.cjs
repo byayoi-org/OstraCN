@@ -11,9 +11,9 @@ const encounterFiles=['embassy-events','first-docks','raam-events','earth-docks'
 const archiveFiles=['archives','wiki-colonies','wiki-history','wiki-brands'];
 const storySources=['story-whodunnit','story-79au','story-meat','story-merga','story-ceres-opening',
   'story-ceres-scholar','story-ceres-reform','story-quests','story-braincase-opening','story-braincase-truth',
-  'story-braincase-finale','story-ceres-valkyrie','story-ceres-aftermath'];
+  'story-braincase-finale','story-ceres-valkyrie','story-ceres-aftermath','story-ceres-epilogue'];
 const storyFiles=['','_whodunnit','_79au','_meat','_merga','_ceres_p1','_ceres_p2','_ceres_p3','_ceres_triggers',
-  '_ceres_bc','_ceres_p4']
+  '_ceres_bc','_ceres_p4','_ceres_p5']
   .map(s=>'interactions/plotIAs/interactions_plots'+s+'.json');
 const sourceFiles = ['native','tutorial','inventory','navigation','docking','apps','combat-actions','career-events','ship-comms','job-actions',
   'daily-actions','social-dialogue','social-events','port-social','plot-goals','plot-lines',...encounterFiles,

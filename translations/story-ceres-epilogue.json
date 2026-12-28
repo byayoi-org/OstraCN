@@ -1,0 +1,37 @@
+[
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p5.json",
+    "id": "DenouementStart",
+    "field": "strTitle",
+    "en": "Consider Ramifications",
+    "zh": "思考后果"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p5.json",
+    "id": "DenouementStart",
+    "field": "strDesc",
+    "en": "PLACEHOLDER: We're in uncharted territory. The player must be informed of the changes their actions have wrought, and also possibly begin working towards 79 AU. Where to from here?",
+    "zh": "【原版草稿】我们已经进入了未知领域。要让玩家知道自己的行动带来了哪些改变，或许还可以开始为前往 79 AU 做准备。接下来该往哪儿走？"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p5.json",
+    "id": "DenouementStart",
+    "field": "strTooltip",
+    "en": "PLACEHOLDER: The player clicks on something to begin the denouement.",
+    "zh": "【原版草稿】玩家点击某个对象，进入尾声。"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p5.json",
+    "id": "DenouementStart2",
+    "field": "strTitle",
+    "en": "Conclude Ramificating",
+    "zh": "结束回顾"
+  },
+  {
+    "file": "interactions/plotIAs/interactions_plots_ceres_p5.json",
+    "id": "DenouementStart2",
+    "field": "strDesc",
+    "en": "PLACEHOLDER: What choices did the player make? We'll need a vehicle to explore that, whether it's a character or exposition or some kind of action sequence!",
+    "zh": "【原版草稿】玩家做过哪些选择？得想个办法让玩家回顾一番。可以通过某个角色、一段旁白，甚至一连串行动来呈现！"
+  }
+]

@@ -114,6 +114,7 @@ $meta = Resolve-SafePath $PSScriptRoot 'checksums.json'
 $manifest = [IO.File]::ReadAllText($meta) | ConvertFrom-Json
 $package = Get-Digest $meta
 $previousVersions = @{
+    'C5ABABB6F5A288291FA27ECFE7127505247A5E5A56D82CCC469A3C6E5DC70B2F' = '0.35'
     'CEC21738A08F22867092433A65AB13871AC73BCA658B9F0994954A8836F47319' = '0.34'
     '8C58A3FE7D1908451566AC42551B0DC87A00BFF09A318429F76F8A96F6CC3F8B' = '0.33'
     'DE7BCB5E2CDB1EE3D8D7DA50AE4E067168AAC8E31194D7F9938CE49FB4FD97A1' = '0.32'
@@ -133,7 +134,7 @@ $previousVersions = @{
     'F2097E26F0845DE534E89660DFD006D42F0AB1364E9BB25CC79943807E638CE1' = '0.18'
 }
 function Read-PreviousManifest([string]$previousDigest) {
-    if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0、0.31.0、0.32.0、0.33.0 和 0.34.0 升级。' }
+    if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0、0.31.0、0.32.0、0.33.0、0.34.0 和 0.35.0 升级。' }
     $previous = Resolve-SafePath $PSScriptRoot ("previous-" + $previousVersions[$previousDigest] + ".json")
     Assert-Digest $previous $previousDigest
     return ([IO.File]::ReadAllText($previous) | ConvertFrom-Json)
@@ -144,6 +145,7 @@ $order = Resolve-SafePath $mods 'loading_order.json'
 $backup = Resolve-SafePath $root "$mod.order.bak"
 $stage = Resolve-SafePath $mods "$mod.order.tmp"
 $payload = Resolve-SafePath $PSScriptRoot 'payload'
+$epilogue = 'Ostranauts_Data/Mods/OstraCNPreview/data/interactions/plotIAs/interactions_plots_ceres_p5.json'
 $files = @{}
 $dirs = @{}
 foreach ($item in $manifest.payload.PSObject.Properties) {
@@ -205,6 +207,11 @@ if ($Action -eq 'Uninstall') {
     $record = [IO.File]::ReadAllText($state) | ConvertFrom-Json
     if ($record.package -ne $package) {
         $old = Read-PreviousManifest $record.package
+        # Versions before 0.36 never installed this file. Never remove a local
+        # file at the same path when uninstalling one of those versions.
+        if (!$old.payload.PSObject.Properties[$epilogue]) {
+            $files.Remove((Resolve-SafePath $root $epilogue))
+        }
         if (@($old.payload.PSObject.Properties).Count -ne $files.Count) { throw '旧版文件数量不符。' }
         foreach ($item in $old.payload.PSObject.Properties) {
             $dest = Resolve-SafePath $root $item.Name
@@ -267,7 +274,13 @@ function Test-InstalledFiles($record) {
     if ($record.package -ne $package) {
         $known = Read-PreviousManifest $record.package
     }
-    if (@($known.payload.PSObject.Properties).Count -ne $files.Count) { throw '新旧版本文件集合不一致。' }
+    $added = !$known.payload.PSObject.Properties[$epilogue] -and $manifest.payload.PSObject.Properties[$epilogue]
+    if (@($known.payload.PSObject.Properties).Count + [int]$added -ne $files.Count) { throw '新旧版本文件集合不一致。' }
+    if ($added) {
+        $dest = Resolve-SafePath $root $epilogue
+        if (Test-Path -LiteralPath $dest) { throw "新文件与现有文件冲突，已停止更新 $dest" }
+        [pscustomobject]@{Path=$dest; Source=$files[$dest].Source; Before=$null; After=$files[$dest].Hash}
+    }
     foreach ($item in $known.payload.PSObject.Properties) {
         $dest = Join-Path $root $item.Name
         if (!$files.ContainsKey($dest) -or $manifest.payload.PSObject.Properties[$item.Name].Name -cne $item.Name) {
@@ -283,6 +296,7 @@ function Test-InstalledFiles($record) {
 function Update-InstalledFiles($record, $changes, $before) {
     # Stage verified copies on the same volume. Commit the receipt last.
     $work = Resolve-SafePath $root ("$mod.update-"+[guid]::NewGuid().ToString('N'))
+    $createdFile = $null
     $record.package = $package
     $plan = @($changes) + @([pscustomobject]@{Path=$state; Source=$null; Before=$before; After=$null})
     $keep = $false
@@ -304,8 +318,14 @@ function Update-InstalledFiles($record, $changes, $before) {
         for ($i=0; $i -lt $plan.Count; $i++) {
             $op = $plan[$i]
             Assert-RegularPath $op.Path
-            Assert-Digest $op.Path $op.Before
-            [IO.File]::Replace("$work\$i.new",$op.Path,"$work\$i.old")
+            if ($null -eq $op.Before) {
+                # The two-argument Move never overwrites a racing destination.
+                [IO.File]::Move("$work\$i.new",$op.Path)
+                $createdFile = $op
+            } else {
+                Assert-Digest $op.Path $op.Before
+                [IO.File]::Replace("$work\$i.new",$op.Path,"$work\$i.old")
+            }
             Assert-Digest $op.Path $op.After
         }
     } catch {
@@ -323,6 +343,15 @@ function Update-InstalledFiles($record, $changes, $before) {
             } catch {
                 $keep = $true
                 Write-Warning "自动恢复失败，已保留备份 $saved。$_"
+            }
+        }
+        if ($null -ne $createdFile) {
+            try {
+                Assert-RegularPath $createdFile.Path
+                Assert-Digest $createdFile.Path $createdFile.After
+                [IO.File]::Delete($createdFile.Path)
+            } catch {
+                Write-Warning "无法回滚新增文件，已保留 $($createdFile.Path)。$_"
             }
         }
         throw $failure
