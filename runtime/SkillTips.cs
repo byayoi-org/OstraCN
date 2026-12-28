@@ -20,7 +20,7 @@ namespace OstraCN
                 m.Groups[1].Value.Replace("耗时","可退还")+" "+m.Groups[3].Value+" 年");
             return Opposite.Replace(text,m=>{
                 string translated;
-                return Table.CareerSkills.TryGetValue(m.Groups[2].Value,out translated)
+                return DisplayIds.Skill(m.Groups[2].Value,out translated)
                     ? m.Groups[1].Value+translated+m.Groups[3].Value : m.Value;
             });
         }
@@ -31,7 +31,7 @@ namespace OstraCN
             var match=Label.Match(line);
             if(!match.Success)return line;
             string raw=match.Groups[2].Value,zh;
-            if(!Table.CareerSkills.TryGetValue(raw,out zh)) {
+            if(!DisplayIds.Skill(raw,out zh)) {
                 if(Table.CareerSkills.ContainsValue(raw))name=raw;
                 return line;
             }

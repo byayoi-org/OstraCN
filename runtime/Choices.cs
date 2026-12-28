@@ -176,7 +176,11 @@ namespace OstraCN
             if (line.EndsWith(")",StringComparison.Ordinal))
             {
                 int p=line.IndexOf(" (",StringComparison.Ordinal);
-                if (p>0) return line.Substring(0,p+2)+Condition(line.Substring(p+2,line.Length-p-3))+")";
+                if (p>0) {
+                    string option, id=line.Substring(0,p);
+                    if(!Table.StoryIds.TryGetValue(id,out option))option=id;
+                    return option+" ("+Condition(line.Substring(p+2,line.Length-p-3))+")";
+                }
             }
             return Options(Score(line));
         }
@@ -235,7 +239,8 @@ namespace OstraCN
                 if (s.Length==0) { section=-1; stakes=false; continue; }
                 if (!tooltip)
                 {
-                    s=PreviewLine(raw);
+                    string option;
+                    s=Table.StoryIds.TryGetValue(raw,out option) ? option : PreviewLine(raw);
                     if (i>0 && s!=raw && (raw.StartsWith(Us,StringComparison.Ordinal)
                         || raw.StartsWith(Them,StringComparison.Ordinal) || raw.StartsWith(Dim+Them,StringComparison.Ordinal)))
                         scored=true;
@@ -243,7 +248,10 @@ namespace OstraCN
                 else
                 {
                     int header=Array.IndexOf(Headers,raw.TrimEnd(' '));
-                    if (i>0 && header>=0)
+                    string title;
+                    if(i==0 && raw.StartsWith("<b>",StringComparison.Ordinal) && raw.EndsWith("</b>",StringComparison.Ordinal) &&
+                        raw.Length>7 && DisplayIds.Caption(raw.Substring(3,raw.Length-7),out title)) s="<b>"+title+"</b>";
+                    else if (i>0 && header>=0)
                     {
                         section=header;
                         s=Headings[header]+raw.Substring(Headers[header].Length);

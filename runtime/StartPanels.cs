@@ -111,7 +111,7 @@ namespace OstraCN
         static string TranslateSkillRow(Match row)
         {
             string name=row.Groups[2].Value,zh;
-            if(!Table.CareerSkills.TryGetValue(name,out zh) &&
+            if(!DisplayIds.Skill(name,out zh) &&
                 (!Table.Conditions.Contains(name) || !Table.Labels.TryGetValue(name,out zh)))return row.Value;
             return row.Groups[1].Value+zh+row.Groups[3].Value;
         }
@@ -135,7 +135,7 @@ namespace OstraCN
                 for(int j=0;j<parts.Length;j++)
                 {
                     string zh;
-                    if(Table.CareerSkills.TryGetValue(parts[j],out zh) ||
+                    if(DisplayIds.Skill(parts[j],out zh) ||
                         (Table.Conditions.Contains(parts[j]) && Table.Labels.TryGetValue(parts[j],out zh)))
                         parts[j]=zh;
                 }
@@ -187,7 +187,7 @@ namespace OstraCN
             if(this==SkillBody)return SkillTips.Display(text,true) ?? Labels.Instance.PreprocessText(text);
             if(this==Skill){
                 string label;
-                if(Table.CareerSkills.TryGetValue(text,out label))return label;
+                if(DisplayIds.Skill(text,out label))return label;
                 return Labels.Instance.PreprocessText(text);
             }
             if(this==SkillChanges)return SkillRow.Replace(text,TranslateSkillRow);

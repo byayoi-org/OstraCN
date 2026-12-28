@@ -79,6 +79,8 @@ namespace OstraCN
                 var income=Regex.Match(text,@"\A收到款项，付款方：[ ]*Career Event: ([0-9.,]+) USD\z");
                 if(income.Success)return "生涯收入："+income.Groups[1].Value+" 美元";
             }
+            if(!String.IsNullOrEmpty(text) && !String.IsNullOrEmpty(color) &&
+                Table.EndColors.Contains(color) && Table.StatusIds.ContainsKey(text))return Ended(text);
             string visible=LogLines(text);
             if(visible!=text) return visible;
             if (String.IsNullOrEmpty(text) || String.IsNullOrEmpty(color) || text.Length>4096) return text;
@@ -105,7 +107,7 @@ namespace OstraCN
             if (original.StartsWith("状态已结束",StringComparison.Ordinal) ||
                 original.Contains("的状态已结束：")) return text;
             string title;
-            if (Table.ExpiredFixed.TryGetValue(original,out title))
+            if (Table.StatusIds.TryGetValue(original,out title) || Table.ExpiredFixed.TryGetValue(original,out title))
                 return text.Substring(0,prefix)+"状态已结束："+title+"。";
             // For [us] + a fixed sentence, match the longest suffix first.
             // If two states share the sentence, the generator omits its name.

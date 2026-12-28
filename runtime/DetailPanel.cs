@@ -128,7 +128,8 @@ namespace OstraCN
             string key=text.Substring(0,text.Length-1),zh;
             if (key=="Gas")return "气体：";
             if (key=="Smoke")return "烟雾：";
-            if ((key=="Mass" || Table.Conditions.Contains(key)) && Table.Labels.TryGetValue(key,out zh))
+            if (DisplayIds.StatusField(key,out zh) ||
+                (key=="Mass" || Table.Conditions.Contains(key)) && Table.Labels.TryGetValue(key,out zh))
                 return zh+"：";
             return text;
         }
@@ -175,7 +176,7 @@ namespace OstraCN
         {
             string zh;
             if (text=="None" || text=="n/a")return "无";
-            return Table.ContactTerms.TryGetValue(text,out zh) || Table.ContactStatus.TryGetValue(text,out zh) ? zh : text;
+            return Table.ContactTerms.TryGetValue(text,out zh) || Contacts.TryStatus(text,out zh) ? zh : text;
         }
 
         static string PersonField(string line)

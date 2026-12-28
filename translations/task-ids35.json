@@ -1,0 +1,9 @@
+[
+  {"id":"ALL_NoShip_Harmless","zh":"悬赏：无船目标"},
+  {"id":"ALL_Civ_Harmless","zh":"悬赏：民用船目标"},
+  {"id":"ALL_Pirate_Moderate","zh":"悬赏：海盗目标"},
+  {"id":"ALL_Navy_High","zh":"悬赏：海军目标"},
+  {"id":"JOBDeadBody1DoAliveFinish","zh":"记录目标的健康状况"},
+  {"id":"JOBDeadBody1DoDeadFinish","zh":"记录推测的死因"},
+  {"id":"FloorGrate04Undamage","zh":"翻新：地板"}
+]

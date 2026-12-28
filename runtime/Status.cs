@@ -19,7 +19,7 @@ namespace OstraCN
             // Broken describes equipment, so this reading stays in this view.
             if (text=="Broken") return "骨折";
             string zh;
-            if (Table.ContactStatus.TryGetValue(text,out zh)) return zh;
+            if (DisplayIds.StatusField(text,out zh) || Table.ContactStatus.TryGetValue(text,out zh)) return zh;
             if ((Table.Conditions.Contains(text) || text=="PDA Cartridge") &&
                 Table.Labels.TryGetValue(text,out zh)) return zh;
             return null;

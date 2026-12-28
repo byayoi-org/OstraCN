@@ -98,7 +98,7 @@ namespace OstraCN
         internal static string JobTitle(string text)
         {
             Match m=JobName.Match(text);
-            if(!m.Success)return Labels.Instance.PreprocessText(text);
+            if(!m.Success)return DisplayIds.Job(text) ?? Labels.Instance.PreprocessText(text);
             string label;
             switch(m.Groups[1].Value) {
                 case "install":label="安装";break;
@@ -132,7 +132,7 @@ namespace OstraCN
         internal static string Objective(string text)
         {
             string value;
-            if(Table.Objectives.TryGetValue(text,out value))return value;
+            if(DisplayIds.Goal(text,out value))return value;
             foreach(string[] parts in Table.ObjectiveKeys)
             {
                 if(parts.Length==6){

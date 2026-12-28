@@ -24,7 +24,7 @@ namespace OstraCN
                 return "上次尝试："+(at<0?text.Substring(attempted.Length):
                     text.Substring(attempted.Length,at-attempted.Length+1)+LogMessages.Display(text.Substring(at+1)));
             }
-            return LogMessages.Display(text);
+            return DisplayIds.Job(text) ?? LogMessages.Display(text);
         }
     }
 
@@ -382,7 +382,7 @@ namespace OstraCN
                 case "Broken":return "骨折";
             }
             string zh;
-            if(Table.ConditionDisplayById.TryGetValue(key,out zh))return zh;
+            if(DisplayIds.Condition(key,out zh))return zh;
             if(ConditionTitles.Contains(key))return key;
             if(Table.ContactStatus.TryGetValue(key,out zh))return zh;
             return Table.Conditions.Contains(key) && Table.Labels.TryGetValue(key,out zh) ? zh : null;
@@ -400,7 +400,7 @@ namespace OstraCN
             if(ids.Length>128)return null;
             for(int i=0;i<ids.Length;i++){
                 string translated;
-                if(ids[i].Length==0 || !Table.ConditionDisplayById.TryGetValue(ids[i],out translated))return null;
+                if(ids[i].Length==0 || !DisplayIds.Condition(ids[i],out translated))return null;
                 ids[i]=translated;
             }
             return String.Join("或",ids);
@@ -480,7 +480,7 @@ namespace OstraCN
             Match prefix=Objective.Match(text);
             if(prefix.Success && end>prefix.Length) {
                 string key=text.Substring(prefix.Length,end-prefix.Length), zh;
-                if(!Table.Objectives.TryGetValue(key,out zh)) {
+                if(!DisplayIds.Goal(key,out zh)) {
                     if(!Table.Objectives.ContainsValue(key)) return raw;
                     zh=key;
                 }
@@ -519,7 +519,10 @@ namespace OstraCN
 
         internal static string Display(string text)
         {
-            if(String.IsNullOrEmpty(text) || text.Length>32768 || !Candidate(text)) return text;
+            if(String.IsNullOrEmpty(text) || text.Length>32768) return text;
+            string caption;
+            if(DisplayIds.Caption(text,out caption))return caption;
+            if(!Candidate(text))return text;
             if(text.IndexOf('\n')<0) return TranslateLine(text);
             string[] lines=text.Split('\n');
             bool changed=false;

@@ -77,7 +77,7 @@ namespace OstraCN
         {
             // A hidden entry in the native social filter has no general label.
             if(name=="AntiHypo-V Course Complete"){zh="抗低血容量治疗完成";return true;}
-            return Table.ContactStatus.TryGetValue(name,out zh);
+            return DisplayIds.StatusField(name,out zh) || Table.ContactStatus.TryGetValue(name,out zh);
         }
 
         public string PreprocessText(string text)

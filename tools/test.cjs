@@ -18,6 +18,27 @@ const values = read(path.join(data,'strings/strings.json'))[0].aValues;
 const {speechTable,contactStatus,logTable}=require('./generate.cjs');
 const logUI=runtimeTable(data,values,ui,allLabels());
 const logs=logTable(data,logUI,entries);
+
+test('stock skill, status, task and story IDs resolve only as unambiguous display keys',()=>{
+  const {displayIds,itemIdTable}=require('./generate.cjs');
+  const {StatusIds,TaskIds,StoryIds}=displayIds(data,logUI,entries);
+  const {FallbackNames,ItemIds}=itemIdTable(data,logUI);
+  assert.equal(StatusIds.size,2357);
+  assert.equal(TaskIds.size,2490);
+  assert.ok(StoryIds.size>=3000);
+  for(const table of [StatusIds,TaskIds,StoryIds]) for(const [id,zh] of table) {
+    assert.ok(id.length<=160 && !ItemIds.has(id) && !FallbackNames.has(id),id);
+    assert.match(zh,/\p{Script=Han}/u,id);
+  }
+  assert.equal(StatusIds.get('SkillEngSpaceship'),'飞船工程');
+  assert.equal(StatusIds.get('DcWoundBlunt04'),'骨折');
+  assert.equal(TaskIds.get('GetDressed'),'穿好衣服');
+  assert.equal(TaskIds.get('Wall1x1Install'),'安装：舱壁');
+  assert.equal(StoryIds.get('PLOT_MedHeist_Persuade'),'请求参与劫药');
+  assert.equal(StoryIds.get('FFWDEventTendingShipParts'),'摆弄飞船零件');
+  for(const raw of ['Death','Greeted','Broken','Zoom','BlankTutorial','ModSkillEngSpaceship','getdressed','MooringPort','[us]'])
+    assert.ok(!StatusIds.has(raw) && !TaskIds.has(raw) && !StoryIds.has(raw),raw);
+});
 test('32 张遭遇图逐一核对，图注仅按图像路径匹配',()=>{
   const {captions}=require('./play-table.cjs'),rows=load('encounter-art18');
   const map=captions(data,rows);

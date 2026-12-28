@@ -679,7 +679,7 @@ function speechCode(data,entries,labels,ui){
     ...labels.filter(e=>e.file.startsWith('conditions/')).map(e=>'        '+quote(e.en.trim())+','),
     '    };',
     '    internal static readonly Dictionary<string,string> ConditionDisplayById = new Dictionary<string,string>(StringComparer.Ordinal) {',
-    ...conditionPairs.map(([id,zh])=>'        { '+quote(id)+', '+quote(zh)+' },'),'    };',
+    ...conditionPairs.map(([id,zh])=>[id,id==='DcWoundBlunt04'?'骨折':zh]).map(([id,zh])=>'        { '+quote(id)+', '+quote(zh)+' },'),'    };',
     '    internal static readonly Dictionary<string,string> ContactTerms = new Dictionary<string,string>(StringComparer.Ordinal) {',
     ...[...contacts].map(([en,zh])=>'        { '+quote(en)+', '+quote(zh)+' },'),'    };',
     '    internal static readonly Dictionary<string,string> ContactStatus = new Dictionary<string,string>(StringComparer.Ordinal) {',
@@ -841,6 +841,21 @@ function itemIdTable(data,ui) {
   return {FallbackNames:direct,ItemIds:scoped};
 }
 
+function displayIds(data,ui,entries) {
+  const ids = {
+    StatusIds:require('./status-ids.cjs')(data,ui,load,read),
+    TaskIds:require('./task-ids.cjs')(data,ui,load,read),
+    StoryIds:require('./story-ids.cjs')(data,ui,load,read,entries)
+  };
+  const used=new Set();
+  for (const table of Object.values(ids)) for (const [key,value] of table) {
+    assert.ok(!used.has(key) && !ui.has(key.toLowerCase()),'ambiguous display ID '+key);
+    assert.ok(value && value===value.trim() && !/[<>\[\]{}\r\n]/.test(value),key);
+    used.add(key);
+  }
+  return ids;
+}
+
 function generate(gameDir) {
   const data = path.resolve(gameDir,'Ostranauts_Data/StreamingAssets/data');
   const entries = allEntries(data);
@@ -928,7 +943,7 @@ function generate(gameDir) {
     '    internal const string AtcRight = '+JSON.stringify(scene.get(8377).en)+';',
     '    internal static readonly Dictionary<string,string> Labels = new Dictionary<string,string>(StringComparer.OrdinalIgnoreCase) {',
     ...pairs,'    };',
-    ...Object.entries(itemIdTable(data,ui)).flatMap(([name,table])=>[
+    ...Object.entries({...itemIdTable(data,ui),...displayIds(data,ui,entries)}).flatMap(([name,table])=>[
       '    internal static readonly Dictionary<string,string> '+name+' = new Dictionary<string,string>(StringComparer.Ordinal) {',
       ...[...table].map(([id,zh])=>'        { '+JSON.stringify(id)+', '+JSON.stringify(zh)+' },'),'    };'
     ]),
@@ -947,7 +962,7 @@ function generate(gameDir) {
   console.log('Native records: %d, translated fields: %d, UI phrases: %d',count,entries.length,ui.size);
 }
 if (require.main === module) generate(process.argv[2]);
-module.exports = {itemIdTable,nativeData,uiData,checkText,localizeStrings,runtimeTable,load,sourceFiles,interfaceEntries,allStrings,version,
+module.exports = {displayIds,itemIdTable,nativeData,uiData,checkText,localizeStrings,runtimeTable,load,sourceFiles,interfaceEntries,allStrings,version,
   dataFiles,dataFields,equipmentFiles,combatFiles,ships,careers,jobs,allLabels,allEntries,expandEntries,spliceRecords,
   encounters,encounterFiles,socialFiles,deviceFiles,plots,plotArrays,visibleArrayItem,sourceText,read,
   archives,archiveFiles,crimeFiles,pledgeFiles,pledgeActions,favors,storyFiles,storySources,

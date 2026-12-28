@@ -143,7 +143,8 @@ namespace OstraCN
             if (key.Length == 0) return null;
             bool known = itemOnly || itemCaption
                 ? TryItem(key, out result)
-                : Table.Labels.TryGetValue(key, out result) || Table.FallbackNames.TryGetValue(key, out result);
+                : Table.Labels.TryGetValue(key, out result) || Table.FallbackNames.TryGetValue(key, out result)
+                  || DisplayIds.Caption(key,out result);
             if (!known && (result = Composite(key, itemOnly, depth)) == null)
             {
                 if (depth >= 4) return null;

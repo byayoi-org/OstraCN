@@ -1,0 +1,74 @@
+[
+  {
+    "id": "FFWDEventTendingShipParts",
+    "zh": "摆弄飞船零件"
+  },
+  {
+    "id": "FFWDEventTendingAppearance",
+    "zh": "打理仪容"
+  },
+  {
+    "id": "FFWDEventTendingAppearanceSink",
+    "zh": "在洗手池前梳洗"
+  },
+  {
+    "id": "FFWDEventTendingAppearanceUgly",
+    "zh": "对镜打量自己"
+  },
+  {
+    "id": "PLOT_Messenger_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_Messenger_QuestionPayReply",
+    "zh": "回应报酬问题"
+  },
+  {
+    "id": "PLOT_Messenger02_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_Messenger02_QuestionPayReply",
+    "zh": "回应报酬问题"
+  },
+  {
+    "id": "PLOT_MessengerCorp_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_MessengerCorp_QuestionPayReply",
+    "zh": "回应报酬问题"
+  },
+  {
+    "id": "PLOT_MessengerFamily_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_MessengerFamily_QuestionPayReply",
+    "zh": "回应报酬问题"
+  },
+  {
+    "id": "PLOT_MessengerLegal_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_MessengerLegal_QuestionPayReply",
+    "zh": "回应报酬问题"
+  },
+  {
+    "id": "PLOT_MessengerRomantic_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_MessengerRomantic_QuestionPayReply",
+    "zh": "回应报酬问题"
+  },
+  {
+    "id": "PLOT_MessengerTechnical_QuestionLegalityReply",
+    "zh": "回应关于合法性的疑问"
+  },
+  {
+    "id": "PLOT_MessengerTechnical_QuestionPayReply",
+    "zh": "回应报酬问题"
+  }
+]
