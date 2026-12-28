@@ -457,7 +457,11 @@ test('PDA 标题、图标、显示状态、版本和运行时内部名称隔离'
   assert.match(metadata.strNotes,/Shift\+F10/);
   const userGuide=fs.readFileSync(path.join(dir,'installer/README.txt'),'utf8');
   assert.ok(userGuide.startsWith('OstraCN '+version+'　'));
-  assert.ok(userGuide.includes('OstraCN-Setup-'+version+'.exe'));
+  const setupName=userGuide.match(/OstraCN-Setup-(\d+\.\d+\.\d+(?:-fix[1-9]\d*)?)\.exe/);
+  assert.ok(setupName,'Missing installer filename');
+  assert.equal(setupName[1].split('-')[0],version);
+  const desktopVersion=path.join(dir,'desktop/version.txt');
+  if (fs.existsSync(desktopVersion)) assert.equal(setupName[1],fs.readFileSync(desktopVersion,'utf8').trim());
   for (const note of ['Shift+F10','左 Shift','右 Shift','默认显示中文','沿用上次选择','历史消息']) {
     assert.ok(userGuide.includes(note),'Missing language switch note '+note);
   }

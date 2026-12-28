@@ -144,11 +144,15 @@ namespace OstraCNSetup {
 
         string FailureHint() {
             if (log.Contains("请先退出")) return "请先退出游戏，然后重试。";
-            if (log.Contains("未能确认")) return "无法确认文件归属，已停止操作。\n请查看详情，核对文件来源。";
+            // An absent load order also reports that the order of other mods
+            // could not be confirmed. Diagnose that file before ownership.
+            if (log.Contains("加载顺序文件缺失") || log.Contains("loading_order.json 缺失"))
+                return "缺少 loading_order.json\n请恢复原文件，或在游戏中重新保存模组顺序。";
             if (log.Contains("OstraCNPreview.order.bak") || log.Contains("加载顺序备份"))
                 return "OstraCNPreview.order.bak\n加载顺序备份异常，请查看详情。";
             if (log.Contains("loading_order.json") || log.Contains("加载顺序"))
                 return "loading_order.json\n请查看详情，核对模组加载顺序。";
+            if (log.Contains("未能确认")) return "无法确认文件归属，已停止操作。\n请查看详情，核对文件来源。";
             if (log.Contains("OstraCNPreview.install.json") || log.Contains("安装记录") || log.Contains("未识别安装版本"))
                 return "OstraCNPreview.install.json\n请查看详情，核对汉化安装记录。";
             if (log.Contains("版本校验")) {

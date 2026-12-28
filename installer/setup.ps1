@@ -144,6 +144,7 @@ function Read-PreviousManifest([string]$previousDigest) {
 $state = Resolve-SafePath $root "$mod.install.json"
 $mods = Resolve-SafePath $root 'Ostranauts_Data/Mods'
 $order = Resolve-SafePath $mods 'loading_order.json'
+$generatedOrder = '[{"strName":"Mod Loading Order","strNotes":"","aLoadOrder":["core","OstraCNPreview"],"aIgnorePatterns":["StreamingAssets/data/names_full"]}]'
 $backup = Resolve-SafePath $root "$mod.order.bak"
 $stage = Resolve-SafePath $mods "$mod.order.tmp"
 $payload = Resolve-SafePath $PSScriptRoot 'payload'
@@ -240,11 +241,7 @@ function Read-LoadOrder {
             } elseif ($name.TrimEnd('\','/') -match '(^|[\\/])OstraCNPreview$') { throw $bad }
             elseif (!$ownItem -or $name.Replace('/','\') -ine $ownItem) { $foreign = $true }
         }
-        $stock = !$foreign -and $items.Count -eq 2 -and $index -eq 1 -and
-            !($fields | Where-Object { $_ -cnotin @('strName','aLoadOrder','aIgnorePatterns','CORE_MOD_NAME','strNotes') }) -and
-            ($fields -notcontains 'strNotes' -or $row.strNotes -ceq '') -and
-            ($fields -contains 'aIgnorePatterns' -and $row.aIgnorePatterns -is [array] -and
-             $row.aIgnorePatterns.Count -eq 1 -and $row.aIgnorePatterns[0] -ceq 'StreamingAssets/data/names_full')
+        $generated = [string]::Equals($raw,$generatedOrder,[StringComparison]::Ordinal)
         if ($index -gt 0) {
             $start = $list.Index + $tokens[$index-1].Index + $tokens[$index-1].Length
             $end = $list.Index + $tokens[$index].Index + $tokens[$index].Length
@@ -262,7 +259,7 @@ function Read-LoadOrder {
         for ($i=0; $i -lt $expected.Count; $i++) {
             if (![string]::Equals($check[$i],$expected[$i],[StringComparison]::Ordinal)) { throw $bad }
         }
-        [pscustomobject]@{ Hash=$hash; Active=($index -gt 0); Stock=$stock; Foreign=$foreign; Edited=$edited }
+        [pscustomobject]@{ Hash=$hash; Active=($index -gt 0); Generated=$generated; Foreign=$foreign; Edited=$edited }
     } catch { throw $bad }
 }
 
@@ -398,14 +395,25 @@ function Invoke-Changes {
     }
 }
 
+# Some older upgrades refreshed the active digest without refreshing the
+# backup. Compare the entire document minus our entry, allowing only legacy
+# JSON formatting differences. Keep spaces inside names and paths significant.
+function Test-OrderBackup {
+    $prior = [IO.File]::ReadAllText($backup)
+    $current = $layout.Edited.TrimStart([char]0xFEFF)
+    if ([string]::Equals($prior,$current,[StringComparison]::Ordinal)) { return $true }
+    $format = [regex]'("(?:[^"\\]|\\.)*")|[ \t\r\n]+'
+    return [string]::Equals($format.Replace($prior,'$1'),$format.Replace($current,'$1'),[StringComparison]::Ordinal)
+}
+
 function Add-OrderRemoval {
     if (!$layout -or !$layout.Active) { return }
     $verified = $record.original -and [IO.File]::Exists($backup) -and (Get-Digest $backup) -eq $record.original
     $unchanged = !$preserveOrder -and $layout.Hash -eq $record.order
-    if ($verified -and $unchanged) {
+    if ($verified -and $unchanged -and (Test-OrderBackup)) {
         Add-Change $order $layout.Hash $backup $record.original
         Add-Change $backup $record.original
-    } elseif (!$preserveOrder -and !$record.original -and $layout.Stock) {
+    } elseif ($unchanged -and !$record.original -and $layout.Generated) {
         Add-Change $order $layout.Hash
     } else {
         # Never replay a stale backup over changes made after installation.
@@ -437,10 +445,28 @@ if (Test-Path -LiteralPath $state) {
             $record.order -isnot [string] -or $record.order -notmatch '^[0-9A-F]{64}$' -or
             $record.original -isnot [string] -or ($record.original -and $record.original -notmatch '^[0-9A-F]{64}$') -or
             $record.created -isnot [array]) { throw 'Invalid receipt' }
-        foreach ($dir in $record.created) {
-            if ($dir -isnot [string] -or !$dirs.ContainsKey($dir)) { throw 'Unknown directory' }
-        }
         $preserveOrder = $record.PSObject.Properties['preserveOrder'] -and $record.preserveOrder
+        # Steam moves the entire game between libraries. Accept only one
+        # previous Steam root and exact known suffixes. Never probe the old path.
+        $previousRoot = $null
+        $record.created = @(foreach ($dir in $record.created) {
+            if ($dir -isnot [string]) { throw 'Invalid directory' }
+            if ($dirs.ContainsKey($dir)) {
+                $base = $root
+                $current = $dir
+            } else {
+                if ($root -notmatch '\\steamapps\\common\\Ostranauts$' -or
+                    $dir -match '[. ]\\' -or
+                    $dir -notmatch '^([a-z]:\\(?:[^\\/:*?"<>|\x00-\x1f]+\\)*steamapps\\common\\Ostranauts)\\(.+)\z') { throw 'Unknown library' }
+                $base = $Matches[1]
+                $current = "$root\$($Matches[2])"
+                if (!$dirs.ContainsKey($current)) { throw 'Unknown directory' }
+                $preserveOrder = $true
+            }
+            if ($previousRoot -and $previousRoot -ine $base) { throw 'Mixed library roots' }
+            $previousRoot = $base
+            $current
+        })
         $keepLoader = $record.PSObject.Properties['keepLoader'] -and $record.keepLoader
     } catch { throw "安装记录无效，已停止操作。请先备份该文件。$state" }
 } elseif ($hasOurs) {
@@ -538,8 +564,16 @@ if ($layout -and $layout.Foreign) { Write-Host '已保留其他模组的顺序�
 if ($fresh) {
     $original = ''
     $priorOrder = $null
-    if ($layout) {
-        if ($layout.Active) { throw '加载顺序中已有 OstraCNPreview，但未能确认原安装。请先检查模组目录。' }
+    if ($layout -and $layout.Active) {
+        # A legacy uninstall could leave a lone slot in a mixed order.
+        # The existing file/receipt checks must have found no private install.
+        foreach ($dir in $privateDirs) {
+            if (Test-Path -LiteralPath $dir) { throw "未能确认原安装，已保留现有目录 $dir" }
+        }
+        $preserveOrder = $true
+        $orderHash = $layout.Hash
+        Write-Host '沿用加载顺序中已有的 OstraCNPreview 位置。'
+    } elseif ($layout) {
         $priorOrder = $layout.Hash
         $nextOrder = $layout.Edited
         if (Test-Path -LiteralPath $backup) {
@@ -550,12 +584,14 @@ if ($fresh) {
             Add-Change $backup $null $order $original
         }
     } else {
-        $nextOrder = '[{"strName":"Mod Loading Order","strNotes":"","aLoadOrder":["core","OstraCNPreview"],"aIgnorePatterns":["StreamingAssets/data/names_full"]}]'
+        $nextOrder = $generatedOrder
     }
     if ($Action -eq 'Check') { Write-Host '游戏版本、安装包及目录检查通过。'; exit 0 }
-    Add-Change $order $priorOrder -Text $nextOrder
-    $stream = New-Object IO.MemoryStream(,$utf8.GetBytes($nextOrder))
-    try { $orderHash = (Get-FileHash -InputStream $stream -Algorithm SHA256).Hash } finally { $stream.Dispose() }
+    if (!$layout -or !$layout.Active) {
+        Add-Change $order $priorOrder -Text $nextOrder
+        $stream = New-Object IO.MemoryStream(,$utf8.GetBytes($nextOrder))
+        try { $orderHash = (Get-FileHash -InputStream $stream -Algorithm SHA256).Hash } finally { $stream.Dispose() }
+    }
     $record = [pscustomobject]@{package=$package;original=$original;order=$orderHash;created=@()}
 } else {
     if (!$layout) { throw "加载顺序文件缺失，未能确认其他模组的顺序，请先恢复 $order" }
@@ -577,7 +613,7 @@ if ($fresh) {
     }
     # Once an order has changed we may never restore stale entries over it.
     if ($record.order -ne $layout.Hash) {
-        if ($record.original -or !$layout.Stock) { $preserveOrder = $true }
+        $preserveOrder = $true
         $record.order = $layout.Hash
     }
 }
