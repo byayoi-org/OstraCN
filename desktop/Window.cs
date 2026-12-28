@@ -15,7 +15,7 @@ namespace OstraCNSetup {
         readonly ToolTip tips = new ToolTip();
         readonly PictureBox art;
         string game, log, action;
-        bool busy;
+        bool busy, installed;
 
         Label Caption(string text, int left, int top, int w, int h, int px, Color color, bool bold) {
             var label=new Label { Text=text, UseMnemonic=false, Bounds=new Rectangle(left,top,w,h),
@@ -68,7 +68,7 @@ namespace OstraCNSetup {
                     "\n\n游戏存档和手动修改过的文件将保留。","卸载汉化",MessageBoxButtons.YesNo,
                     MessageBoxIcon.Question, MessageBoxDefaultButton.Button2)==DialogResult.Yes) Run("Uninstall");
             };
-            details.Click+=delegate { MessageBox.Show(this,log,"操作详情"); };
+            details.Click+=delegate { ShowDetails(); };
             AllowDrop=true;
             DragEnter+=delegate(object sender,DragEventArgs e){
                 if(!busy && e.Data.GetDataPresent(DataFormats.FileDrop)) e.Effect=DragDropEffects.Copy;
@@ -95,14 +95,86 @@ namespace OstraCNSetup {
             }
         }
 
+        void ShowDetails() {
+            using (var dialog=new Form { Text="OstraCN "+Bundle.Version+" · "+state.Text,
+                StartPosition=FormStartPosition.CenterParent, ShowInTaskbar=false,
+                ClientSize=new Size(ClientSize.Width*4/5,ClientSize.Height*3/4), Padding=new Padding(10) }) {
+                var text=new TextBox { Multiline=true,ReadOnly=true,WordWrap=true,ScrollBars=ScrollBars.Vertical,
+                    Dock=DockStyle.Fill,Font=hint.Font,Text=Regex.Replace(log,@"\r?\n","\r\n"),TabIndex=0 };
+                var buttons=new FlowLayoutPanel { Dock=DockStyle.Bottom,FlowDirection=FlowDirection.RightToLeft,
+                    AutoSize=true,Font=hint.Font };
+                var close=new Button { Text="关闭",AutoSize=true,DialogResult=DialogResult.Cancel };
+                var copy=new Button { Text="复制全部",AutoSize=true };
+                copy.Click+=delegate {
+                    text.Focus();
+                    text.SelectAll();
+                    text.Copy();
+                };
+                buttons.Controls.Add(close);
+                buttons.Controls.Add(copy);
+                dialog.Controls.Add(text);
+                dialog.Controls.Add(buttons);
+                dialog.CancelButton=close;
+                dialog.ShowDialog(this);
+            }
+        }
+
+        // Use scaled control bounds so diagnostics never displace the uninstall action.
+        void ArrangeActions(bool withDetails) {
+            int width=choose.Right-primary.Left;
+            int gap=width/24;
+            int side=installed && withDetails ? (width-2*gap)/3 : width*140/328;
+            int right=choose.Right;
+            if (withDetails) {
+                details.SetBounds(right-side,primary.Top,side,primary.Height);
+                right=details.Left-gap;
+            }
+            if (installed) {
+                remove.SetBounds(right-side,primary.Top,side,primary.Height);
+                right=remove.Left-gap;
+            }
+            primary.Width=right-primary.Left;
+            remove.Visible=installed;
+            details.Visible=withDetails;
+        }
+
+        string FailureHint() {
+            if (log.Contains("请先退出")) return "请先退出游戏，然后重试。";
+            if (log.Contains("OstraCNPreview.order.bak") || log.Contains("加载顺序备份"))
+                return "OstraCNPreview.order.bak\n加载顺序备份异常，请查看详情。";
+            if (log.Contains("loading_order.json") || log.Contains("加载顺序"))
+                return "loading_order.json\n请查看详情，核对模组加载顺序。";
+            if (log.Contains("OstraCNPreview.install.json") || log.Contains("安装记录") || log.Contains("未识别安装版本"))
+                return "OstraCNPreview.install.json\n请查看详情，核对汉化安装记录。";
+            if (log.Contains("版本校验")) {
+                var match=Regex.Match(log,@"版本校验失败\s+([^\r\n]+)");
+                if (match.Success) {
+                    string file=match.Groups[1].Value.Trim().Replace('/',Path.DirectorySeparatorChar);
+                    string name=file.Substring(file.LastIndexOf(Path.DirectorySeparatorChar)+1);
+                    bool original=log.Contains("原版游戏文件") ||
+                        (file.IndexOf(@"\Ostranauts_Data\",StringComparison.OrdinalIgnoreCase)>=0 &&
+                         file.IndexOf(@"\Ostranauts_Data\Mods\",StringComparison.OrdinalIgnoreCase)<0);
+                    // Keep the second line for the next step, even for very long paths.
+                    while (name.Length>6 && TextRenderer.MeasureText(name,hint.Font).Width>hint.Width-6) {
+                        int middle=name.Length/2-1;
+                        name=name.Substring(0,middle)+"…"+name.Substring(middle+2);
+                    }
+                    return name+"\n"+(original ? "请在 Steam 验证游戏文件完整性。" : "文件校验失败，请查看详情。");
+                }
+            }
+            if (log.Contains("仅支持干净安装")) return "发现已有加载器或模组。请先检查游戏目录。";
+            if (log.Contains("系统字体")) return "请先安装系统字体微软雅黑。";
+            return "请查看详情，确认游戏目录和文件状态。";
+        }
+
         void SelectGame(string root) {
             game=root;
             path.Text=root??"未找到唯一的游戏安装位置";
             tips.SetToolTip(path,path.Text);
             log=null;
-            details.Visible=false;
             state.ForeColor=white;
-            bool installed=false, current=false;
+            bool current=false;
+            installed=false;
             if(game!=null) {
                 string receipt=Path.Combine(game,"OstraCNPreview.install.json");
                 installed=File.Exists(receipt);
@@ -111,8 +183,7 @@ namespace OstraCNSetup {
                         Regex.IsMatch(File.ReadAllText(receipt),"\"package\"\\s*:\\s*\""+Bundle.Manifest+"\"",RegexOptions.IgnoreCase);
                 } catch(IOException) {} catch(UnauthorizedAccessException) {}
             }
-            remove.Visible=installed;
-            primary.Width=installed ? remove.Left-primary.Left-(choose.Height*16/35) : choose.Right-primary.Left;
+            ArrangeActions(false);
             action=game==null?"Choose":current?"Check":"Install";
             primary.Text=game==null?"选择游戏":current?"校验安装":installed?"更新汉化":"安装汉化";
             state.Text=game==null?"选择游戏位置":current?"本版已安装":installed?"更新简体中文汉化":"安装简体中文汉化";
@@ -137,10 +208,11 @@ namespace OstraCNSetup {
                 state.Text=op=="Uninstall"?"汉化已卸载":op=="Check"?"安装校验通过":"汉化已就绪";
                 state.ForeColor=teal;
                 hint.Text=op=="Uninstall"?"已保留游戏存档和修改过的文件。":"现在可以关闭此窗口，从 Steam 启动游戏。";
-                if (op=="Uninstall" && (log.Contains("保留已修改") || log.Contains("加载顺序已变动"))) {
-                    details.Visible=true;
-                    primary.Width=details.Left-primary.Left-(choose.Height*16/35);
-                    hint.Text="部分文件或加载顺序已修改并保留，请查看详情。";
+                if (log.Contains("保留已修改") || log.Contains("加载顺序已变动") ||
+                    log.Contains("加载顺序备份缺失") || log.Contains("加载顺序备份已更改")) {
+                    ArrangeActions(true);
+                    hint.Text=log.Contains("加载顺序备份") ? "加载顺序备份异常，请查看详情。" :
+                        "部分文件或加载顺序已修改并保留，请查看详情。";
                 }
                 primary.Text="完成";action="Close";
             } catch(Exception e) {
@@ -148,16 +220,11 @@ namespace OstraCNSetup {
                 log=e.Message;
                 state.Text=op=="Check"?"校验未通过":op=="Uninstall"?"未能完成卸载":"未能完成安装";
                 state.ForeColor=amber;
-                hint.Text=log.Contains("请先退出")?"请先退出游戏，然后重试。":
-                    log.Contains("版本校验")?"文件或版本不匹配。请检查游戏版本和模组。":
-                    log.Contains("仅支持干净安装")?"发现已有加载器或模组。请先检查游戏目录。":
-                    log.Contains("系统字体")?"请先安装系统字体微软雅黑。":"请查看详情，确认游戏目录和文件状态。";
-                details.Visible=true;
-                remove.Visible=false;
-                primary.Width=details.Left-primary.Left-(choose.Height*16/35);
-                primary.Text="重试";
+                hint.Text=FailureHint();
+                ArrangeActions(true);
+                // Retrying an uninstall must still go through remove.Click's confirmation.
                 action=op=="Uninstall"?"Close":op;
-                if (action=="Close") primary.Text="关闭";
+                primary.Text=action=="Close"?"关闭":"重试";
             } finally {
                 busy=false;
                 primary.Enabled=remove.Enabled=choose.Enabled=true;

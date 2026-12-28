@@ -70,10 +70,11 @@ function Resolve-SafePath([string]$base, [string]$rel) {
 }
 
 function Get-Digest($p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
-function Assert-Digest($p, $hash) {
-    if (!(Test-Path -LiteralPath $p -PathType Leaf) -or (Get-Digest $p) -ne $hash) {
-        throw "文件缺失或版本校验失败 $p"
-    }
+function Assert-Digest($p, $hash, $kind = '文件', $advice = '') {
+    $exists = Test-Path -LiteralPath $p -PathType Leaf
+    if ($exists -and (Get-Digest $p) -eq $hash) { return }
+    $reason = if ($exists) { '已更改' } else { '缺失' }
+    throw ("{0}{1}，版本校验失败 {2}" -f $kind,$reason,$p) + [Environment]::NewLine + $advice
 }
 function Write-NewFile($p, $text) {
     $stream = [IO.File]::Open($p, 'CreateNew', 'Write', 'None')
@@ -137,7 +138,7 @@ $previousVersions = @{
 function Read-PreviousManifest([string]$previousDigest) {
     if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0、0.31.0、0.32.0、0.33.0、0.34.0、0.35.0 和 0.36.0 升级。' }
     $previous = Resolve-SafePath $PSScriptRoot ("previous-" + $previousVersions[$previousDigest] + ".json")
-    Assert-Digest $previous $previousDigest
+    Assert-Digest $previous $previousDigest '旧版校验清单' '请重新获取完整安装器。'
     return ([IO.File]::ReadAllText($previous) | ConvertFrom-Json)
 }
 $state = Resolve-SafePath $root "$mod.install.json"
@@ -174,33 +175,90 @@ function Remove-EmptyFolders($created) {
     }
 }
 
-# The game syncs subscribed items into loading_order.json on startup. Only
-# accept this project's own installer, in this exact Steam library. Never
-# use paths supplied by the JSON for file operations.
-function Test-WorkshopOrder([bool]$installed) {
-    if ($root -notmatch '\\steamapps\\common\\Ostranauts$' -or ![IO.File]::Exists($order)) { return $false }
+# The game can rewrite the stock order with or without the subscription.
+# Accept only our optional installer in this library, never another mod.
+function Test-GameOrder([bool]$installed) {
+    if (![IO.File]::Exists($order)) { return $false }
     try {
         $json = [IO.File]::ReadAllText($order)
         if (!$json.TrimStart().StartsWith('[')) { return $false }
         $rows = (('{"entries":' + $json + '}') | ConvertFrom-Json).entries
         if ($rows.Count -ne 1) { return $false }
         $row = $rows[0]
-        $apps = [IO.Path]::GetDirectoryName([IO.Path]::GetDirectoryName($root))
-        $itemPath = Join-Path $apps 'workshop\content\1022980\3864233910'
         $items = $row.aLoadOrder
-        if ($items -isnot [array] -or $items[0] -cne 'core') { return $false }
-        if ($installed) {
-            if ($items.Count -ne 3 -or $items[1] -cne $mod) { return $false }
-        } elseif ($items.Count -ne 2) { return $false }
-        if ($items[-1] -isnot [string] -or $items[-1].Replace('/','\') -ine $itemPath) { return $false }
+        if ($items -isnot [array] -or $items[0] -isnot [string] -or $items[0] -cne 'core') { return $false }
+        $count = 1 + [int]$installed
+        if ($installed -and ($items[1] -isnot [string] -or $items[1] -cne $mod)) { return $false }
+        if ($items.Count -ne $count) {
+            if ($items.Count -ne ($count + 1) -or $root -notmatch '\\steamapps\\common\\Ostranauts$') { return $false }
+            $apps = [IO.Path]::GetDirectoryName([IO.Path]::GetDirectoryName($root))
+            $itemPath = Join-Path $apps 'workshop\content\1022980\3864233910'
+            if ($items[-1] -isnot [string] -or $items[-1].Replace('/','\') -ine $itemPath) { return $false }
+        }
         # Reject custom loading rules, comments and any extra mod.
-        if ($row.strName -cne 'Mod Loading Order' -or $row.CORE_MOD_NAME -cne 'core' -or
+        if ($row.strName -cne 'Mod Loading Order' -or
             $row.aIgnorePatterns -isnot [array] -or $row.aIgnorePatterns.Count -ne 1 -or
             $row.aIgnorePatterns[0] -cne 'StreamingAssets/data/names_full') { return $false }
+        $fields = @($row.PSObject.Properties.Name)
+        if ($fields -ccontains 'CORE_MOD_NAME') {
+            if ($row.CORE_MOD_NAME -cne 'core') { return $false }
+        } elseif ($items.Count -ne $count) { return $false }
+        if ($fields -ccontains 'strNotes' -and ($row.strNotes -isnot [string] -or $row.strNotes -cne '')) { return $false }
         return @($row.PSObject.Properties | Where-Object {
-            $_.Name -cnotin @('strName','aLoadOrder','aIgnorePatterns','CORE_MOD_NAME')
+            $_.Name -cnotin @('strName','aLoadOrder','aIgnorePatterns','CORE_MOD_NAME','strNotes')
         }).Count -eq 0
     } catch { return $false }
+}
+
+# If the original backup is unavailable, remove only our exact entry from
+# an installer-verified or stock game order. Keep all other fields verbatim.
+function Get-OrderWithoutTranslation {
+    $json = [IO.File]::ReadAllText($order)
+    $prefix = [regex]'("aLoadOrder"\s*:\s*\[\s*"core")\s*,\s*"OstraCNPreview"(?=\s*[,\]])'
+    if ($prefix.Matches($json).Count -ne 1) { return }
+    $next = $prefix.Replace($json,'$1',1)
+    try {
+        $rows = (('{"entries":' + $next + '}') | ConvertFrom-Json).entries
+        if ($rows.Count -eq 1 -and $rows[0].aLoadOrder -is [array] -and
+            $rows[0].aLoadOrder[0] -ceq 'core' -and $rows[0].aLoadOrder -notcontains $mod) {
+            return $next
+        }
+    } catch { return }
+}
+
+function Restore-LoadOrder($record) {
+    if (![IO.File]::Exists($order)) {
+        Write-Warning "加载顺序已变动，当前文件不存在，保留已有备份。$order"
+        return
+    }
+    $observed = Get-Digest $order
+    if ($observed -ne $record.order -and !(Test-GameOrder $true)) {
+        Write-Warning "加载顺序已变动，保留原状和可能的备份。请在 MODS 中移除 $mod。"
+        return
+    }
+    if (!$record.original) {
+        Assert-Digest $order $observed
+        [IO.File]::Delete($order)
+        return
+    }
+    $exists = Test-Path -LiteralPath $backup
+    if ($exists -and [IO.File]::Exists($backup) -and (Get-Digest $backup) -eq $record.original) {
+        Assert-Digest $order $observed
+        [IO.File]::Replace($backup, $order, [NullString]::Value)
+        return
+    }
+    $reason = if ($exists) { '加载顺序备份已更改，原样保留。' } else { '加载顺序备份缺失。' }
+    $clean = Get-OrderWithoutTranslation
+    if (!$clean) {
+        Write-Warning "$reason 加载顺序已变动，未改写。请在 MODS 中移除 $mod。"
+        return
+    }
+    Write-NewFile $stage $clean
+    try {
+        Assert-Digest $order $observed
+        [IO.File]::Replace($stage, $order, [NullString]::Value)
+    } finally { [IO.File]::Delete($stage) }
+    Write-Warning "$reason 已从当前加载顺序中仅移除 $mod。无法还原安装前的文件。"
 }
 
 if ($Action -eq 'Uninstall') {
@@ -221,12 +279,7 @@ if ($Action -eq 'Uninstall') {
         }
     }
     Assert-TargetExited
-    if ([IO.File]::Exists($order) -and ((Get-Digest $order) -eq $record.order -or (Test-WorkshopOrder $true))) {
-        if ($record.original) {
-            Assert-Digest $backup $record.original
-            [IO.File]::Replace($backup, $order, [NullString]::Value)
-        } else { [IO.File]::Delete($order) }
-    } else { Write-Warning "加载顺序已变动，保留原状和可能的备份。请在 MODS 中移除 $mod。" }
+    Restore-LoadOrder $record
     foreach ($path in $files.Keys) {
         if (![IO.File]::Exists($path)) { continue }
         if ((Get-Digest $path) -eq $files[$path].Hash) { [IO.File]::Delete($path) }
@@ -244,7 +297,7 @@ if (!(Test-Path -LiteralPath (Join-Path $env:WINDIR 'Fonts\msyh.ttc') -PathType 
 $gameFiles = @($manifest.game.PSObject.Properties)
 if (!$gameFiles.Count) { throw '游戏校验清单为空。' }
 foreach ($item in $gameFiles) {
-    Assert-Digest (Resolve-SafePath $root $item.Name) $item.Value
+    Assert-Digest (Resolve-SafePath $root $item.Name) $item.Value '原版游戏文件' '请确认游戏版本与安装目录。若改过原版文件，先备份改动，再从 Steam 验证游戏文件完整性。'
 }
 
 # Upgrade only a complete, unchanged installation. The old payload allowlist
@@ -254,18 +307,27 @@ function Test-InstalledFiles($record) {
     foreach ($dir in $record.created) {
         if (!$dir -or !$dirs.ContainsKey($dir)) { throw "安装记录包含未知目录 $dir" }
     }
+    if (![IO.File]::Exists($order)) { throw "加载顺序文件缺失，版本校验失败 $order" }
     $observed = Get-Digest $order
-    $subscribed = Test-WorkshopOrder $true
-    if ($subscribed) {
+    $standard = Test-GameOrder $true
+    if ($standard) {
         # Check this digest again immediately before committing the upgrade.
         $record.order = $observed
-    } else { Assert-Digest $order $record.order }
+    } else { Assert-Digest $order $record.order '加载顺序' '请检查其他模组及自定义加载规则，恢复安装时的加载顺序再试。' }
     $rows = @(Get-Content -LiteralPath $order -Raw -Encoding UTF8 | ConvertFrom-Json)
     $entries = @($rows | ForEach-Object { $_ })
     if ($entries.Count -ne 1 -or $entries[0].strName -cne 'Mod Loading Order' -or
-        (!$subscribed -and $entries[0].aLoadOrder.Count -ne 2) -or $entries[0].aLoadOrder[0] -cne 'core' -or
+        (!$standard -and $entries[0].aLoadOrder.Count -ne 2) -or $entries[0].aLoadOrder[0] -cne 'core' -or
         $entries[0].aLoadOrder[1] -cne $mod) { throw '加载顺序与安装时不符。' }
-    if ($record.original) { Assert-Digest $backup $record.original }
+    if ($record.original) {
+        # An upgrade never writes the order or its backup. Keep the original
+        # digest so a recovered backup may still be used at uninstall time.
+        if (!(Test-Path -LiteralPath $backup) -and (Get-OrderWithoutTranslation)) {
+            Write-Warning "加载顺序备份缺失。更新会保留当前加载顺序，卸载时仅移除汉化项。$backup"
+        } else {
+            Assert-Digest $backup $record.original '加载顺序备份' '请先保留当前文件并恢复原备份。也可选择卸载汉化，卸载会保留已更改的备份。'
+        }
+    }
     elseif (Test-Path -LiteralPath $backup) { throw '检测到额外的加载顺序备份。' }
     if ((Test-Path -LiteralPath $stage) -or (Test-Path -LiteralPath (Join-Path $root 'MelonLoader')) -or
         (Get-ChildItem -LiteralPath $mods -Force | Where-Object { $_.Name -notin @('loading_order.json',$mod) })) {
@@ -287,7 +349,7 @@ function Test-InstalledFiles($record) {
         if (!$files.ContainsKey($dest) -or $manifest.payload.PSObject.Properties[$item.Name].Name -cne $item.Name) {
             throw "新旧版本文件名不一致 $($item.Name)"
         }
-        Assert-Digest $dest $item.Value
+        Assert-Digest $dest $item.Value '汉化文件' '请先备份自定义改动并恢复安装时的文件，或选择卸载汉化。卸载会保留已修改的文件。'
         if ($files[$dest].Hash -ne $item.Value) {
             [pscustomobject]@{Path=$dest; Source=$files[$dest].Source; Before=$item.Value; After=$files[$dest].Hash}
         }
@@ -370,7 +432,7 @@ function Update-InstalledFiles($record, $changes, $before) {
     }
 }
 
-foreach ($file in $files.Values) { Assert-Digest $file.Source $file.Hash }
+foreach ($file in $files.Values) { Assert-Digest $file.Source $file.Hash '安装包文件' '请重新下载完整安装器。' }
 if ([IO.File]::Exists($state)) {
     $before = Get-Digest $state
     $record = [IO.File]::ReadAllText($state) | ConvertFrom-Json
@@ -383,7 +445,30 @@ if ([IO.File]::Exists($state)) {
     exit 0
 }
 
-foreach ($p in @($state,$backup,$stage,(Join-Path $root 'BepInEx'),(Join-Path $root 'MelonLoader'),(Join-Path $root 'winhttp.dll'),(Join-Path $root 'doorstop_config.ini'),(Join-Path $root '.doorstop_version')) + @($files.Keys)) {
+# The game leaves these files behind after a normal uninstall. Allow the
+# residue, but never merge into a live loader or traverse an unknown tree.
+function Assert-LoaderResidue([string]$folder) {
+    $allowedDirs = @('config','cache','patchers','plugins','plugins\OstraCNPreview','core')
+    $allowedFiles = @('LogOutput.log','cache\chainloader_typeloader.dat','cache\harmony_interop_cache.dat',
+        'config\BepInEx.cfg','config\local.ostracn.preview.cfg')
+    if (!(Test-Path -LiteralPath $folder)) { return }
+    if (![IO.Directory]::Exists($folder)) { throw "仅支持干净安装，已存在 $folder" }
+    foreach ($relative in @('') + $allowedDirs) {
+        $dir = [IO.Path]::Combine($folder,$relative)
+        Assert-RegularPath $dir
+        if (![IO.Directory]::Exists($dir)) { continue }
+        foreach ($entry in Get-ChildItem -LiteralPath $dir -Force) {
+            $path = $entry.FullName.Substring($folder.Length+1)
+            if (($entry.Attributes -band [IO.FileAttributes]::ReparsePoint) -or
+                ($entry.PSIsContainer -and $path -notin $allowedDirs) -or
+                (!$entry.PSIsContainer -and $path -notin $allowedFiles)) {
+                throw "仅支持干净安装，检测到其他加载器或未知文件。请先确认文件来源并备份，未覆盖 $($entry.FullName)"
+            }
+        }
+    }
+}
+Assert-LoaderResidue (Resolve-SafePath $root 'BepInEx')
+foreach ($p in @($state,$backup,$stage,(Join-Path $root 'MelonLoader'),(Join-Path $root 'winhttp.dll'),(Join-Path $root 'doorstop_config.ini'),(Join-Path $root '.doorstop_version')) + @($files.Keys)) {
     if (Test-Path -LiteralPath $p) { throw "仅支持干净安装，已存在 $p" }
 }
 if ([IO.Directory]::Exists($mods) -and (Get-ChildItem -LiteralPath $mods -Force | Where-Object { $_.Name -ne 'loading_order.json' })) {
@@ -396,7 +481,7 @@ if (Test-Path -LiteralPath $order) {
     $rows = (('{"entries":' + $json + '}') | ConvertFrom-Json).entries
     if (!$json.TrimStart().StartsWith('[') -or $rows.Count -ne 1 -or
         $rows[0].strName -cne 'Mod Loading Order' -or $rows[0].aLoadOrder -isnot [array] -or
-        ($rows[0].aLoadOrder.Count -ne 1 -and !(Test-WorkshopOrder $false)) -or $rows[0].aLoadOrder[0] -cne 'core') {
+        ($rows[0].aLoadOrder.Count -ne 1 -and !(Test-GameOrder $false)) -or $rows[0].aLoadOrder[0] -cne 'core') {
         throw '仅支持默认加载顺序 core。'
     }
     $row = $rows[0]
