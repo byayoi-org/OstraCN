@@ -111,7 +111,8 @@ namespace OstraCN
                 if(!item && end>start && line[end-1]!=')')continue;
                 if(first<0)first=end;
                 if(!item || end-start>128)break;
-                if(Table.Items.Contains(line.Substring(start,end-start)))return end;
+                string translated;
+                if(Labels.TryItem(line.Substring(start,end-start),out translated))return end;
             }
             return first;
         }
@@ -141,7 +142,7 @@ namespace OstraCN
                     }
                     else
                     {
-                        if (Table.Items.Contains(value) && Table.Labels.TryGetValue(value,out zh)) value=zh;
+                        if (Labels.TryItem(value,out zh)) value=zh;
                         result.Append(i==0?"消耗：":"使用：").Append(value).Append(" ×1。");
                     }
                     start=end+1;

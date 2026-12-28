@@ -91,7 +91,7 @@ namespace OstraCN
         static bool ItemName(string key,out string zh)
         {
             zh=GateNames.Label(key);
-            return zh!=key || (Table.Items.Contains(key) && Table.Labels.TryGetValue(key,out zh));
+            return zh!=key || (Labels.TryItem(key,out zh));
         }
 
         // AttemptSubstitution can insert an explicit name before switching to

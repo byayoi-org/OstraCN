@@ -120,7 +120,7 @@ namespace OstraCN
         {
             if(!name.EndsWith(Suffix,StringComparison.Ordinal) || name.Length<=Suffix.Length)return null;
             string item=name.Substring(0,name.Length-Suffix.Length),zh;
-            return Table.Items.Contains(item) && Table.Labels.TryGetValue(item,out zh) ? Plan+"："+zh : null;
+            return Labels.TryItem(item,out zh) ? Plan+"："+zh : null;
         }
         static string Caption(string text)
         {
@@ -254,7 +254,7 @@ namespace OstraCN
             if (String.IsNullOrEmpty(text) || text.Length>32768 || this==Identity)return text;
             if (this==ItemTitle) {
                 string gate=GateNames.Label(text);
-                return gate!=text ? gate : Planned(text) ?? Labels.Instance.PreprocessText(text);
+                return gate!=text ? gate : Planned(text) ?? Labels.ItemCaption(text);
             }
             if (this==Number)return Caption(text);
             if (this==Description)return ItemDescription(text);

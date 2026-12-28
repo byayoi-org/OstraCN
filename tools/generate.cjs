@@ -825,6 +825,22 @@ function dynamicTable(data) {
     ...[...names].map(pair=>'        { '+list(pair)+' },'),'    };'
   ];
 }
+function itemIdTable(data,ui) {
+  const rows=file=>read(path.join(data,file));
+  const owners=[...equipmentFiles,'condowners/condowners_chargers.json'].flatMap(rows);
+  const {direct,scoped}=require('./item-ids.cjs')(owners,overlayFiles.flatMap(rows),ui,load('item-ids'));
+  const port=rows(simpleFile)[0].aValues;
+  const index=port.indexOf('IsMooringPort');
+  assert.ok(index>=0 && index%7===0 && port[index+1]==='Mooring Port');
+  direct.set(port[index+1],direct.get('MooringPort'));
+  for(const id of ['SysLootSpawner','SysLootSpawnerLot']) {
+    const short=owners.find(r=>r.strName===id).strNameShort;
+    assert.ok(short && !ui.has(short.toLowerCase()) && !direct.has(short));
+    direct.set(short,direct.get(id));
+  }
+  return {FallbackNames:direct,ItemIds:scoped};
+}
+
 function generate(gameDir) {
   const data = path.resolve(gameDir,'Ostranauts_Data/StreamingAssets/data');
   const entries = allEntries(data);
@@ -912,6 +928,10 @@ function generate(gameDir) {
     '    internal const string AtcRight = '+JSON.stringify(scene.get(8377).en)+';',
     '    internal static readonly Dictionary<string,string> Labels = new Dictionary<string,string>(StringComparer.OrdinalIgnoreCase) {',
     ...pairs,'    };',
+    ...Object.entries(itemIdTable(data,ui)).flatMap(([name,table])=>[
+      '    internal static readonly Dictionary<string,string> '+name+' = new Dictionary<string,string>(StringComparer.Ordinal) {',
+      ...[...table].map(([id,zh])=>'        { '+JSON.stringify(id)+', '+JSON.stringify(zh)+' },'),'    };'
+    ]),
     '    internal static readonly Dictionary<string,string[]> Manuals = new Dictionary<string,string[]>(StringComparer.Ordinal) {',
     ...[...pages].map(([key,values])=>'        { '+JSON.stringify(key)+', new string[]{'+values.map(s=>JSON.stringify(s)).join(', ')+'} },'),'    };',
     ...require('./play-table.cjs').generate(data,load,pages,read(path.join(data,'guipropmaps/guipropmaps.json'))),
@@ -927,7 +947,7 @@ function generate(gameDir) {
   console.log('Native records: %d, translated fields: %d, UI phrases: %d',count,entries.length,ui.size);
 }
 if (require.main === module) generate(process.argv[2]);
-module.exports = {nativeData,uiData,checkText,localizeStrings,runtimeTable,load,sourceFiles,interfaceEntries,allStrings,version,
+module.exports = {itemIdTable,nativeData,uiData,checkText,localizeStrings,runtimeTable,load,sourceFiles,interfaceEntries,allStrings,version,
   dataFiles,dataFields,equipmentFiles,combatFiles,ships,careers,jobs,allLabels,allEntries,expandEntries,spliceRecords,
   encounters,encounterFiles,socialFiles,deviceFiles,plots,plotArrays,visibleArrayItem,sourceText,read,
   archives,archiveFiles,crimeFiles,pledgeFiles,pledgeActions,favors,storyFiles,storySources,

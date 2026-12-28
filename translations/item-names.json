@@ -956,14 +956,14 @@
     "id": "ReservedTerminalOKLGPortAuthority",
     "field": "strNameShort",
     "en": "P.A. Terminal",
-    "zh": "公共广播终端"
+    "zh": "港务局终端"
   },
   {
     "file": "condowners/condowners.json",
     "id": "ReservedStationFlotillaOrganizer",
     "field": "strNameShort",
     "en": "Organizer Planter",
-    "zh": "收纳花槽"
+    "zh": "组织者的花槽"
   },
   {
     "file": "condowners/condowners.json",

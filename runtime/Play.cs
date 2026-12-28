@@ -173,7 +173,7 @@ namespace OstraCN
                 string gate=GateNames.Label(key);
                 if(gate!=key)zh=gate;
                 else if(isItem!=null && key=="Placeholder")zh=DetailText.Plan;
-                else if(!Table.Items.Contains(key) || !Table.Labels.TryGetValue(key,out zh)){
+                else if(!Labels.TryItem(key,out zh)){
                     zh=DetailText.Planned(key);
                     if(zh==null)continue;
                 }

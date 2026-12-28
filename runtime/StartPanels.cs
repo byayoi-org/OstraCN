@@ -206,7 +206,7 @@ namespace OstraCN
                 if(!text.StartsWith(prefix,StringComparison.OrdinalIgnoreCase))return text;
                 string destination=text.Substring(prefix.Length),zh;
                 if(Table.Panels.TryGetValue(destination,out zh))return "切换到"+zh;
-                return Table.Items.Contains(destination) && Table.Labels.TryGetValue(destination,out zh)
+                return Labels.TryItem(destination,out zh)
                     ? "切换到"+zh : text;
             }
             if(this==Flicker)

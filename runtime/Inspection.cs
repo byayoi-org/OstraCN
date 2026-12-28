@@ -40,7 +40,7 @@ namespace OstraCN
             string gate=GateNames.Label(name);
             if(gate!=name)return gate;
             string zh;
-            return Table.Items.Contains(name) && Table.Labels.TryGetValue(name,out zh) ? zh : DetailText.Planned(name) ?? name;
+            return Labels.TryItem(name,out zh) ? zh : DetailText.Planned(name) ?? name;
         }
 
         static bool ObjectInfo(string[] rows)

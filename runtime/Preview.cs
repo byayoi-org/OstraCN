@@ -122,16 +122,29 @@ namespace OstraCN
             return matched == fields.Length ? String.Join(newline, lines) : null;
         }
 
-        static string Translate(string text, bool itemOnly, int depth)
+        // Friendly names retain their usual case-insensitive matching. IDs
+        // must match the exact vanilla spelling and a whole display field.
+        internal static bool TryItem(string key, out string zh)
+        {
+            if (Table.ItemIds.TryGetValue(key,out zh) || Table.FallbackNames.TryGetValue(key,out zh)) return true;
+            if (key=="Fire") { zh="火焰"; return true; }
+            return Table.Items.Contains(key) && Table.Labels.TryGetValue(key,out zh);
+        }
+
+        internal static string ItemCaption(string text)
+        {
+            return Translate(text, false, 0, true) ?? Instance.PreprocessText(text);
+        }
+
+        static string Translate(string text, bool itemOnly, int depth, bool itemCaption=false)
         {
             string result;
             string key = text.Trim();
             if (key.Length == 0) return null;
-            if (Table.Labels.TryGetValue(key, out result))
-            {
-                if (itemOnly && !Table.Items.Contains(key)) return null;
-            }
-            else if ((result = Composite(key, itemOnly, depth)) == null)
+            bool known = itemOnly || itemCaption
+                ? TryItem(key, out result)
+                : Table.Labels.TryGetValue(key, out result) || Table.FallbackNames.TryGetValue(key, out result);
+            if (!known && (result = Composite(key, itemOnly, depth)) == null)
             {
                 if (depth >= 4) return null;
                 Match match = key[0] == '<' ? Wrapper.Match(key) : Match.Empty;
@@ -144,7 +157,7 @@ namespace OstraCN
                     itemOnly = true;
                 }
                 Group body = match.Groups["body"];
-                string inner = Translate(body.Value, itemOnly, depth + 1);
+                string inner = Translate(body.Value, itemOnly, depth + 1, itemCaption);
                 if (inner == null) return null;
                 result = key.Substring(0, body.Index) + inner + key.Substring(body.Index + body.Length);
             }
@@ -166,7 +179,7 @@ namespace OstraCN
                 while (end > start)
                 {
                     string item = text.Substring(start, end - start);
-                    if (Table.Items.Contains(item) && Table.Labels.TryGetValue(item, out translated)) break;
+                    if (TryItem(item, out translated)) break;
                     end = text.LastIndexOf(", ", end - 1, StringComparison.Ordinal);
                 }
                 if (translated == null) return null;
@@ -201,7 +214,7 @@ namespace OstraCN
                 {
                     string item = key.Substring(start, end - start);
                     string label;
-                    if (Table.Items.Contains(item) && Table.Labels.TryGetValue(item, out label))
+                    if (TryItem(item, out label))
                         return (starred ? "* " : "") + label + suffix;
                 }
             }

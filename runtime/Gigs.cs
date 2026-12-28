@@ -110,7 +110,7 @@ namespace OstraCN
                 {
                     handled=true;
                     string item=row.Substring(offset);
-                    if (Table.Items.Contains(item) && Table.Labels.TryGetValue(item,out zh))
+                    if (Labels.TryItem(item,out zh))
                         rows[i]=row.Substring(0,offset)+zh;
                     continue;
                 }

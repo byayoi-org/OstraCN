@@ -127,7 +127,7 @@ namespace OstraCN
                 for(int i=0;i<words.Length;i++)
                     if(words[i].Length>16 && words[i][14]=='-')words[i]=words[i].Remove(14,1);
                 string item=String.Join(" ",words),value;
-                if(Table.Items.Contains(item) && Table.Labels.TryGetValue(item,out value))return value;
+                if(Labels.TryItem(item,out value))return value;
             }
             return null;
         }
@@ -241,7 +241,7 @@ namespace OstraCN
                 var match=Bulk.Match(key);
                 if(match.Success){
                     string item=match.Groups[2].Value, zh;
-                    if(Table.Items.Contains(item) && Table.Labels.TryGetValue(item,out zh))item=zh;
+                    if(Labels.TryItem(item,out zh))item=zh;
                     return "大宗交易："+match.Groups[1].Value+" × "+item;
                 }
             }

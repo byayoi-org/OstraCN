@@ -209,7 +209,7 @@ foreach ($file in Get-ChildItem -LiteralPath $payload -File -Recurse -Force | So
 }
 $json = [ordered]@{ game=$gameHashes; payload=$hashes } | ConvertTo-Json -Depth 4
 [IO.File]::WriteAllText("$package\checksums.json",$json)
-foreach ($name in 'setup.ps1','install.cmd','uninstall.cmd','README.txt','previous-0.18.json','previous-0.19.json','previous-0.20.json','previous-0.21.json','previous-0.22.json','previous-0.23.json','previous-0.24.json','previous-0.25.json','previous-0.26.json','previous-0.27.json','previous-0.28.json','previous-0.29.json','previous-0.30.json','previous-0.31.json','previous-0.32.json') {
+foreach ($name in 'setup.ps1','install.cmd','uninstall.cmd','README.txt','previous-0.18.json','previous-0.19.json','previous-0.20.json','previous-0.21.json','previous-0.22.json','previous-0.23.json','previous-0.24.json','previous-0.25.json','previous-0.26.json','previous-0.27.json','previous-0.28.json','previous-0.29.json','previous-0.30.json','previous-0.31.json','previous-0.32.json','previous-0.33.json') {
     Copy-Item -LiteralPath "$base\installer\$name" -Destination $package
 }
 Add-Type -AssemblyName System.IO.Compression.FileSystem

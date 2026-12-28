@@ -83,6 +83,8 @@ namespace OstraCN
                 string name;
                 if(Table.Labels.TryGetValue(item,out name)) values.Add(name);
             }
+            values.UnionWith(Table.FallbackNames.Values);
+            values.UnionWith(Table.ItemIds.Values);
             return values;
         }
 
@@ -138,7 +140,7 @@ namespace OstraCN
 
         static bool Name(string key,out string zh)
         {
-            if(Table.Items.Contains(key) && Table.Labels.TryGetValue(key,out zh)) return true;
+            if(Labels.TryItem(key,out zh)) return true;
             zh=key;
             return ChineseNames.Contains(key);
         }

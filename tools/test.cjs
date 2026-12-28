@@ -481,6 +481,52 @@ test('新增文本保留首尾空白、金额、时间和数量，反应堆开�
   const ign=load('systems').find(x=>x.key==='GUI_REACTOR_IGNITION').zh;
   for(const name of ['PWR BUS','BATT','LAS ALIGN','PELL FEED','FUEL REG','CRYO']) assert.ok(ign.includes(name),name);
 });
+test('物品显示名回退覆盖全部原版定义，不改写对象、模板或文件名',()=>{
+  const files=dir=>fs.readdirSync(path.join(data,dir)).filter(f=>f.endsWith('.json')).sort().map(f=>dir+'/'+f);
+  const co=files('condowners'),ov=files('cooverlays');
+  assert.deepEqual(co,[...equipmentFiles,'condowners/condowners_chargers.json'].sort());
+  assert.deepEqual(ov,[...overlayFiles].sort());
+  const owners=co.flatMap(f=>readGame(path.join(data,f))), variants=ov.flatMap(f=>readGame(path.join(data,f)));
+  assert.deepEqual([owners.length,variants.length],[1157,1489]);
+  const records=[...owners,...variants], byId=new Map(owners.map(r=>[r.strName,r]));
+  assert.equal(new Set(records.map(r=>r.strName.trim())).size,2629);
+  const {FallbackNames:raw,ItemIds:scoped}=require('./generate.cjs').itemIdTable(data,logUI);
+  assert.deepEqual([raw.size,scoped.size],[199,2425]);
+  assert.equal(raw.get('MooringPort'),'系泊口');
+  assert.equal(raw.get('Mooring Port'),'系泊口');
+  assert.equal(raw.get('ItmWall1x1Loose'),'舱壁（已拆下）');
+  assert.equal(raw.get('ItmCanisterN2BigLooseEmpty'),'空氮气罐（已拆下）');
+  assert.equal(raw.get('ItmCargoPodRad11DmgLoose'),'防辐射货舱（损坏、已拆下）');
+  assert.equal(scoped.get('SysFire'),'火焰');
+  assert.equal(scoped.get('DataBINPDACracker'),'R3N-B00.BIN');
+  for(const id of ['[us]','Blank','Placeholder','ItmWall1x1LooseMod','mooringport','ItmWall1x1Loose_Placeholder'])
+    assert.ok(!raw.has(id)&&!scoped.has(id),id);
+  for(const id of ['Crew01','TIL','ShipCO','ItmBatteryDisp01','ItmDoor05Closed'])
+    assert.ok(!raw.has(id)&&scoped.has(id),id);
+  let bases=0,inherited=0;
+  for(const r of records){
+    const id=r.strName.trim();
+    if(['[us]','Blank','Placeholder'].includes(id))continue;
+    const zh=raw.get(id)??scoped.get(id)??logUI.get(id.toLowerCase());
+    assert.ok(zh&&!zh.includes(id),id);
+    if (!r.strNameFriendly && r.strCOBase) {
+      inherited++;
+      const title=byId.get(r.strCOBase).strNameFriendly;
+      if(id!=='ItmCanisterN2BigLooseEmpty')assert.equal(zh,logUI.get(title.toLowerCase()),id);
+    } else if (!r.strNameFriendly) bases++;
+    else if(logUI.has(r.strNameFriendly.trim().toLowerCase()))assert.equal(zh,logUI.get(r.strNameFriendly.trim().toLowerCase()),id);
+  }
+  assert.deepEqual([bases+3,inherited],[27,177]);
+});
+test('名称冲突、失效的基础名和过期的补译配置会在构建时被拦截',()=>{
+  const ids=require('./item-ids.cjs');
+  const sample=[{strName:'ItmWall1x1Loose'}],wall={id:'ItmWall1x1Loose',zh:'舱壁（已拆下）'};
+  assert.throws(()=>ids(sample,[],logUI,[]));
+  assert.throws(()=>ids(sample,[],logUI,[wall,wall]));
+  assert.throws(()=>ids(sample,[{strName:'ItmVariant',strCOBase:'Unknown'}],logUI,[wall]));
+  assert.throws(()=>ids(sample,[{strName:wall.id,strNameFriendly:'Wall'}],logUI,[wall]));
+  assert.throws(()=>ids([{strName:wall.id,strNameFriendly:'Wall'}],[],logUI,[wall]));
+});
 test('显示词典仅引用当前版本，验证装备、技能和体征',()=>{
   const labels=allLabels();
   const dictionary=runtimeTable(data,values,ui,labels);
