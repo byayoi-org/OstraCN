@@ -81,7 +81,7 @@ function Write-NewFile($p, $text) {
     try {
         $bytes = $utf8.GetBytes($text)
         $stream.Write($bytes, 0, $bytes.Length)
-        $stream.Flush()
+        $stream.Flush($true)
     } catch {
         $stream.Dispose()
         [IO.File]::Delete($p)
@@ -201,7 +201,8 @@ function Assert-LoaderResidue([string]$folder) {
 # Only inspect entries as text. Never use paths or IDs from loading_order.json
 # to find, copy, or remove any file. Splice a single token rather than
 # serializing the entire document (including third-party fields).
-function Read-LoadOrder {
+function Read-LoadOrder([string]$orderFile) {
+    if ($orderFile) { $order = $orderFile }
     if (![IO.File]::Exists($order)) {
         if (Test-Path -LiteralPath $order) { throw "加载顺序路径不是文件 $order" }
         return
@@ -259,7 +260,7 @@ function Read-LoadOrder {
         for ($i=0; $i -lt $expected.Count; $i++) {
             if (![string]::Equals($check[$i],$expected[$i],[StringComparison]::Ordinal)) { throw $bad }
         }
-        [pscustomobject]@{ Hash=$hash; Active=($index -gt 0); Generated=$generated; Foreign=$foreign; Edited=$edited }
+        [pscustomobject]@{ Hash=$hash; Active=($index -gt 0); Generated=$generated; Foreign=$foreign; Edited=$edited; Raw=$raw }
     } catch { throw $bad }
 }
 
@@ -319,17 +320,185 @@ function Find-LostPackage {
     return $id
 }
 
+# A failed process cannot run catch/finally. Record intent before the first
+# move. On restart, rebuild the requested operation against the live files.
+# No journal-supplied path is a copy source, destination or cleanup target.
+function Get-TextDigest([string]$text) {
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { return [BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes($text))).Replace('-','') }
+    finally { $sha.Dispose() }
+}
+function Write-Intent($work) {
+    $entries = @(foreach ($op in $plan) {
+        if ($null -ne $op.Text) { $op.After = Get-TextDigest $op.Text }
+        [pscustomobject]@{before=$op.Before;after=$op.After}
+    })
+    $enableOn = if ($pending) { $pending.enableOn }
+    foreach ($op in $plan) {
+        if ($op.Path -eq $order) {
+            # If an uninstall removed our entry, a subsequent repair can
+            # reinsert it only while that exact inactive order is still present.
+            $enableOn = if ($Action -eq 'Uninstall') { [string]$op.After } else { [string]$op.Before }
+        }
+    }
+    $info = [ordered]@{
+        format=1; package=$package; operation=$Action; receipt=$record
+        prior=$priorPackage; stateBefore=$stateHash; enableOn=$enableOn
+        previous=@($transactions | ForEach-Object { $_.Name }); entries=$entries
+    }
+    $body = ConvertTo-Json -InputObject $info -Depth 12 -Compress
+    $marker = ConvertTo-Json -InputObject @{body=$body; digest=(Get-TextDigest $body)} -Compress
+    Write-NewFile "$work\commit.tmp" $marker
+}
+function Read-Intent($folder,$stamps,$marker) {
+    $raw = [IO.File]::ReadAllText("$folder\$marker") | ConvertFrom-Json
+    if ($raw.body -isnot [string] -or $raw.digest -isnot [string] -or
+        (Get-TextDigest $raw.body) -cne $raw.digest) { throw '恢复记录校验失败' }
+    $info = $raw.body | ConvertFrom-Json
+    if ($info.format -ne 1 -or $info.package -cne $package -or $info.operation -cnotin 'Install','Uninstall' -or
+        $info.entries -isnot [array] -or $info.entries.Count -gt $files.Count+3 -or
+        $info.previous -isnot [array] -or $info.prior -isnot [string] -or
+        ($info.prior -and $info.prior -cne $package -and !$previousVersions.ContainsKey($info.prior)) -or
+        ($null -ne $info.enableOn -and $info.enableOn -cnotmatch '^(?:[A-F0-9]{64})?$')) { throw '恢复记录与安装包不匹配' }
+    if (!$info.entries.Count -or $info.receipt -is [array] -or $info.receipt.package -isnot [string]) { throw '缺少操作记录' }
+    foreach ($name in $stamps.Keys) {
+        if ($name -ceq $marker) { continue }
+        if ($name -cnotmatch '^([0-9]{1,3})\.(old|new)$' -or [int]$Matches[1] -ge $info.entries.Count) { throw '未知暂存文件' }
+        $entry = $info.entries[[int]$Matches[1]]
+        $expected = if ($Matches[2] -ceq 'old') { $entry.before } else { $entry.after }
+        if ($expected -isnot [string] -or $stamps[$name] -cne $expected) { throw '中断后暂存文件已更改' }
+    }
+    return $info
+}
+
+# fix2 through fix4 staged a full receipt last but had no commit marker.
+# Recognize a complete numbered set by the release digests and its receipt.
+# Unidentified files stay in place. Never adopt a loose DLL by name alone.
+function Read-LegacyIntent($folder,$stamps) {
+    $receipt = $null
+    $prior = ''
+    if ($stateHash) {
+        $receipt = [IO.File]::ReadAllText($state) | ConvertFrom-Json
+        $prior = $receipt.package
+    }
+    $names = @($stamps.Keys | Sort-Object { [int]($_.Split('.')[0]) })
+    $last = $names[-1]
+    $installing = $last.EndsWith('.new')
+    $lastFile = "$folder\$last"
+    $staged = $null
+    if ((Get-Item -LiteralPath $lastFile -Force).Length -le 65536) {
+        try {
+            $candidate = [IO.File]::ReadAllText($lastFile) | ConvertFrom-Json
+            if ($candidate.PSObject.Properties['package'] -and $candidate.created -is [array] -and
+                $candidate.order -cmatch '^[A-F0-9]{64}$') { $staged = $candidate }
+        } catch {}
+    }
+    if ($staged) {
+        if ($installing -and $staged.package -cne $package) { return }
+        if (!$receipt) { $receipt = $staged }
+        if (!$installing) { $prior = $staged.package }
+    } elseif (!$receipt) { return }
+    $knownHashes = @{}
+    foreach ($id in @($package,$prior)) {
+        if (!$id) { continue }
+        foreach ($file in (Get-InstalledManifest $id).payload.PSObject.Properties) { $knownHashes[$file.Value]=$true }
+    }
+    $matched = 0
+    $enableOn = $null
+    foreach ($name in $names) {
+        if ($name -ceq $last -and $staged) { continue }
+        $digest = $stamps[$name]
+        if ($knownHashes.ContainsKey($digest)) { $matched++; continue }
+        if ($digest -ceq $receipt.original -or $digest -ceq $receipt.order) { continue }
+        if ($staged -and ($digest -ceq $staged.original -or $digest -ceq $staged.order)) { continue }
+        # Uninstall can leave an order without our entry in .new, or
+        # the player's last active order in .old. Compare both sides.
+        if ($layout -and $layout.Active -and $name.EndsWith('.new') -and
+            $digest -ceq (Get-TextDigest $layout.Edited)) { continue }
+        if ($layout -and !$layout.Active -and $name.EndsWith('.old')) {
+            try { $previous = Read-LoadOrder "$folder\$name" } catch { return }
+            if ($previous.Active -and (Get-TextDigest $previous.Edited) -ceq $layout.Hash) {
+                $enableOn = $layout.Hash
+                continue
+            }
+        }
+        return
+    }
+    if (!$matched -and !$staged -and !($stateHash -and $layout -and $layout.Active -and
+        $names.Count -eq 1 -and $stamps[$last] -ceq $receipt.original)) { return }
+    if ($installing -and $staged -and !$stateHash) {
+        # On a fresh interrupted install every payload is present either
+        # at its final location or at the corresponding staging index.
+        $i = 0
+        foreach ($file in $manifest.payload.PSObject.Properties) {
+            if ($receipt.keepLoader -and !(Test-PrivateFile $file.Name)) { continue }
+            $path = Join-Path $root $file.Name
+            if ($stamps["$i.new"] -cne $file.Value -and
+                (![IO.File]::Exists($path) -or (Get-Digest $path) -cne $file.Value)) { return }
+            $i++
+        }
+    }
+    if ($layout -and !$layout.Active -and (Get-TextDigest $layout.Edited) -ceq $receipt.order) { $enableOn = $layout.Hash }
+    elseif (!$layout -and $receipt.order -ceq (Get-TextDigest $generatedOrder)) { $enableOn = '' }
+    return [pscustomobject]@{receipt=$receipt; prior=$prior; enableOn=$enableOn; previous=@()}
+}
+
+function Find-Transactions {
+    foreach ($item in Get-ChildItem -LiteralPath $root -Directory -Force -Filter "$mod.update-*") {
+        if ($item.Name -cnotmatch '^OstraCNPreview\.update-[0-9a-f]{32}$') { continue }
+        $folder = $item.FullName
+        Assert-RegularPath $folder
+        $stamps = @{}
+        $unknown = $false
+        foreach ($child in Get-ChildItem -LiteralPath $folder -Force) {
+            if ($child.PSIsContainer -or ($child.Attributes -band [IO.FileAttributes]::ReparsePoint) -or
+                $child.Name -cnotmatch '^(commit\.(json|tmp)|[0-9]{1,3}\.(old|new))$') { $unknown=$true; continue }
+            $stamps[$child.Name] = Get-Digest $child.FullName
+        }
+        $logged = $stamps.ContainsKey('commit.json')
+        if (!$logged -and $stamps.ContainsKey('commit.tmp')) {
+            # Nothing was committed. This is not evidence of an installation.
+            # Incomplete or unknown staging files must never be replayed.
+            if ($unknown -or ($stamps.Keys -match '\.old$')) { continue }
+            try { $null = Read-Intent $folder $stamps 'commit.tmp' }
+            catch { Write-Warning "保留未完成的暂存文件 $folder"; continue }
+            if ($Action -ne 'Check') { Clear-Transactions @([pscustomobject]@{Folder=$folder;Stamps=$stamps;Info=@{previous=@()}}) }
+            continue
+        }
+        if (!$logged -and (!$stamps.Count -or $unknown)) { continue }
+        if ($unknown) { throw '暂存目录中有其他文件' }
+        $info = if ($logged) { Read-Intent $folder $stamps 'commit.json' } else { Read-LegacyIntent $folder $stamps }
+        if ($info) { [pscustomobject]@{Name=$item.Name;Folder=$folder;Stamps=$stamps;Info=$info} }
+    }
+}
+function Clear-Transactions($list=$transactions) {
+    foreach ($tx in ($list | Sort-Object { $_.Info.previous.Count })) {
+        try {
+            Assert-RegularPath $tx.Folder
+            foreach ($name in @($tx.Stamps.Keys | Sort-Object)) {
+                $path = "$($tx.Folder)\$name"
+                Assert-RegularPath $path
+                Assert-Digest $path $tx.Stamps[$name]
+                [IO.File]::Delete($path)
+            }
+            [IO.Directory]::Delete($tx.Folder,$false)
+        } catch { Write-Warning "暂存目录已变更或被占用，已保留 $($tx.Folder)。" }
+    }
+}
+
 # Each operation has an expected preimage. Stage all writes first, including
 # the receipt. Retain deleted files on the same volume until the last commit.
 function Add-Change($path, $before, $source=$null, $after=$null, $text=$null) {
     [void]$plan.Add([pscustomobject]@{Path=$path; Before=$before; Source=$source; After=$after; Text=$text})
 }
 function Invoke-Changes {
+    if (!$plan.Count) { Clear-Transactions; return }
     $work = Resolve-SafePath $root ("$mod.update-"+[guid]::NewGuid().ToString('N'))
     [void](New-Item -ItemType Directory -Path $work)
     $keep = $false
     $done = 0
     try {
+        Write-Intent $work
         for ($i=0; $i -lt $plan.Count; $i++) {
             $op = $plan[$i]
             $tmp = "$work\$i.new"
@@ -338,12 +507,13 @@ function Invoke-Changes {
                 Assert-Digest $tmp $op.After
             } elseif ($null -ne $op.Text) {
                 Write-NewFile $tmp $op.Text
-                $op.After = Get-Digest $tmp
+                Assert-Digest $tmp $op.After
             }
         }
         Assert-TargetExited
         if ($layout) { Assert-Digest $order $layout.Hash }
         if ($stateHash) { Assert-Digest $state $stateHash }
+        [IO.File]::Move("$work\commit.tmp","$work\commit.json")
         for ($i=0; $i -lt $plan.Count; $i++) {
             $op = $plan[$i]
             Assert-RegularPath $op.Path
@@ -358,6 +528,7 @@ function Invoke-Changes {
             $done++
             if ($op.After) { Assert-Digest $op.Path $op.After }
         }
+        Clear-Transactions
     } catch {
         $failure = $_
         for ($i=$done-1; $i -ge 0; $i--) {
@@ -389,6 +560,8 @@ function Invoke-Changes {
                     [IO.File]::Delete("$work\$i.new")
                     [IO.File]::Delete("$work\$i.old")
                 }
+                [IO.File]::Delete("$work\commit.tmp")
+                [IO.File]::Delete("$work\commit.json")
                 [IO.Directory]::Delete($work,$false)
             } catch { Write-Warning "无法清理临时目录 $work。$_" }
         }
@@ -426,6 +599,13 @@ function Add-OrderRemoval {
     }
 }
 
+# The console installer can outlive its GUI parent. Serialise both the EXE
+# child and direct script invocations, including when a process is killed.
+$gate = New-Object Threading.Mutex($false,('Local\OstraCN.Script.'+(Get-TextDigest $root.ToUpperInvariant())))
+$locked = $false
+try {
+try { $locked = $gate.WaitOne(0) } catch [Threading.AbandonedMutexException] { $locked = $true }
+if (!$locked) { throw '此游戏目录已有安装操作正在运行，请稍后重试。' }
 $plan = New-Object 'System.Collections.Generic.List[object]'
 $newDirs = @()
 $stateHash = $null
@@ -437,10 +617,54 @@ $hasOurs = [IO.File]::Exists("$root\BepInEx\plugins\$mod\$mod.dll") -or
 $recovered = $false
 $preserveOrder = $false
 $keepLoader = $false
-if (Test-Path -LiteralPath $state) {
-    $stateHash = Get-Digest $state
+$pending = $null
+if (Test-Path -LiteralPath $state) { $stateHash = Get-Digest $state }
+try {
+    $transactions = @(Find-Transactions)
+    if ($transactions.Count) {
+        $heads = @(foreach ($tx in $transactions) {
+            $others = @($transactions | Where-Object { $_.Name -cne $tx.Name -and $_.Name -cnotin $tx.Info.previous })
+            if (!$others.Count) { $tx }
+        })
+        if ($heads.Count -ne 1) { throw '有多个未完成的操作' }
+        $head = $heads[0]
+        $pending = $head.Info
+        if ($head.Stamps.ContainsKey('commit.json')) {
+            if ($stateHash -and $stateHash -cne $pending.stateBefore -and
+                !($pending.operation -ceq 'Install' -and $stateHash -ceq $pending.entries[-1].after)) {
+                throw '中断后安装记录已更改'
+            }
+            if (!$stateHash -and $head.Stamps.Count -eq 1) {
+                # A completed uninstall can be interrupted during cleanup.
+                # An isolated marker cannot authorize removing a loader.
+                if ($pending.operation -cne 'Uninstall' -or [IO.File]::Exists("$root\BepInEx\plugins\$mod\$mod.dll")) {
+                    throw '找不到可核对的汉化文件'
+                }
+                $pending.receipt | Add-Member -Force -NotePropertyName keepLoader -NotePropertyValue $true
+            }
+            if (!$stateHash -and $pending.operation -ceq 'Install') {
+                $final = "$($pending.entries.Count-1).new"
+                if (!$head.Stamps.ContainsKey($final) -or $head.Stamps[$final] -cne $pending.entries[-1].after) {
+                    throw '缺少待写入的安装记录'
+                }
+                $proposed = [IO.File]::ReadAllText("$($head.Folder)\$final") | ConvertFrom-Json
+                if ((ConvertTo-Json $proposed -Compress -Depth 10) -cne (ConvertTo-Json $pending.receipt -Compress -Depth 10)) {
+                    throw '待写入的安装记录不一致'
+                }
+                # Respect an explicit disable after our order was already written.
+                if ($pending.entries.Count -ge 2 -and $pending.entries[-2].after -ceq $proposed.order -and
+                    !$head.Stamps.ContainsKey("$($pending.entries.Count-2).new")) { $pending.enableOn = $null }
+            }
+        }
+    }
+} catch { throw "无法安全恢复上次操作，请保留临时文件。$($_.Exception.Message)" }
+if ($pending) {
+    if ($Action -eq 'Check') { throw '检测到未完成的汉化操作，请退出游戏，选择修复或卸载汉化。' }
+    Write-Host '正在核对中断前的汉化文件。'
+}
+if ($stateHash -or $pending) {
     try {
-        $record = [IO.File]::ReadAllText($state) | ConvertFrom-Json
+        $record = if ($stateHash) { [IO.File]::ReadAllText($state) | ConvertFrom-Json } else { $pending.receipt }
         if ($record -is [array] -or $record.package -isnot [string] -or $record.package -notmatch '^[0-9A-F]{64}$' -or
             $record.order -isnot [string] -or $record.order -notmatch '^[0-9A-F]{64}$' -or
             $record.original -isnot [string] -or ($record.original -and $record.original -notmatch '^[0-9A-F]{64}$') -or
@@ -477,13 +701,21 @@ if (Test-Path -LiteralPath $state) {
             if ($dir -eq $base -or $dir.StartsWith("$base\",[StringComparison]::OrdinalIgnoreCase)) { $dir }
         }
     })
-    $record = [pscustomobject]@{package=$id; order=''; original=''; created=$created}
+    $observedOrder = if ($layout) { $layout.Hash } else { '0' * 64 }
+    $record = [pscustomobject]@{package=$id; order=$observedOrder; original=''; created=$created;keepLoader=$true;preserveOrder=$true}
     $preserveOrder = $true
     $keepLoader = $true
     $recovered = $true
     Write-Host '安装记录缺失，已按发行版文件指纹确认汉化。'
 }
 $known = if ($record) { Get-InstalledManifest $record.package } else { $manifest }
+$priorPackage = if ($record) { $record.package } else { '' }
+if ($pending) {
+    if ($pending.prior -and $pending.prior -cne $priorPackage -and $priorPackage -cne $package) {
+        throw '无法安全恢复上次操作，检测到不同版本的安装记录。'
+    }
+    if (!$stateHash) { $recovered = $true }
+}
 $otherPlugin = Find-LoaderUser
 $loaderFiles = @($manifest.payload.PSObject.Properties | Where-Object { !(Test-PrivateFile $_.Name) })
 $loaderPresent = 0
@@ -501,14 +733,22 @@ if ($otherPlugin -or (Test-Path -LiteralPath (Join-Path $root 'MelonLoader'))) {
 if ($Action -eq 'Uninstall') {
     if (!$record) { throw '没有本次安装记录，也未能确认汉化文件归属，已停止卸载。' }
     if ($keepLoader) { Write-Host '已保留共享加载器。其他插件可能仍需使用 BepInEx。' }
-    foreach ($f in $known.payload.PSObject.Properties) {
+    foreach ($f in $manifest.payload.PSObject.Properties) {
         if ($keepLoader -and !(Test-PrivateFile $f.Name)) { continue }
+        $old = $known.payload.PSObject.Properties[$f.Name]
+        if (!$old -and !$pending) { continue }
         $path = Join-Path $root $f.Name
         if (![IO.File]::Exists($path)) { continue }
-        if ((Get-Digest $path) -eq $f.Value) { Add-Change $path $f.Value }
+        $actual = Get-Digest $path
+        if (($old -and $actual -eq $old.Value) -or ($pending -and $actual -eq $f.Value)) { Add-Change $path $actual }
         else { Write-Warning "保留已修改的文件 $path" }
     }
     Add-OrderRemoval
+    if ($pending -and !$preserveOrder -and $layout -and !$layout.Active -and
+        $record.original -eq $layout.Hash -and $pending.enableOn -eq $layout.Hash -and
+        [IO.File]::Exists($backup) -and (Get-Digest $backup) -eq $layout.Hash) {
+        Add-Change $backup $layout.Hash
+    }
     if ($stateHash) { Add-Change $state $stateHash }
     Invoke-Changes
     Remove-EmptyFolders $record.created
@@ -553,6 +793,7 @@ foreach ($item in $manifest.payload.PSObject.Properties) {
         }
         Add-Change $path $null $files[$path].Source $item.Value
     } else {
+        if ($pending -and (Get-Digest $path) -eq $item.Value) { continue }
         if (!$record -or !$old) { throw "新文件与现有文件冲突，已停止安装 $path" }
         Assert-Digest $path $old.Value '汉化文件' '请先备份自定义改动并恢复安装时的文件，或选择卸载汉化。卸载会保留已修改的文件。'
         if ($old.Value -ne $item.Value) { Add-Change $path $old.Value $files[$path].Source $item.Value }
@@ -594,8 +835,35 @@ if ($fresh) {
     }
     $record = [pscustomobject]@{package=$package;original=$original;order=$orderHash;created=@()}
 } else {
-    if (!$layout) { throw "加载顺序文件缺失，未能确认其他模组的顺序，请先恢复 $order" }
-    if (!$layout.Active) { Write-Warning '汉化项未启用，保留当前加载顺序。可在游戏模组列表里启用 OstraCNPreview。' }
+    $reinsert = $pending -and $null -ne $pending.enableOn -and
+        (($layout -and !$layout.Active -and $pending.enableOn -ceq $layout.Hash) -or
+        (!$layout -and $pending.enableOn -ceq '' -and $record.order -ceq (Get-TextDigest $generatedOrder)))
+    if ($reinsert) {
+        $priorOrder = $null
+        $nextOrder = $generatedOrder
+        if ($layout) {
+            $priorOrder=$layout.Hash
+            $nextOrder=$layout.Edited
+            # If repair follows an interrupted uninstall, preserve our old
+            # position when every byte outside the removed entry agrees.
+            $tail = $head.Stamps.Keys | Where-Object { $_ -match '\.old$' } |
+                Sort-Object { [int]($_.Split('.')[0]) } | Select-Object -Last 3
+            foreach ($name in $tail) {
+                $candidate = "$($head.Folder)\$name"
+                try { $prior = Read-LoadOrder $candidate } catch { continue }
+                if ($prior.Active -and $prior.Hash -ceq $head.Stamps[$name] -and (Get-TextDigest $prior.Edited) -ceq $layout.Hash) {
+                    $nextOrder=$prior.Raw
+                    break
+                }
+            }
+        }
+        if ($record.original -and $priorOrder -ceq $record.original -and !(Test-Path -LiteralPath $backup)) {
+            Add-Change $backup $null $order $priorOrder
+        }
+        Add-Change $order $priorOrder -Text $nextOrder
+        $record.order = Get-TextDigest $nextOrder
+    } elseif (!$layout) { throw "加载顺序文件缺失，未能确认其他模组的顺序，请先恢复 $order" }
+    elseif (!$layout.Active) { Write-Warning '汉化项未启用，保留当前加载顺序。可在游戏模组列表里启用 OstraCNPreview。' }
     if ($record.original) {
         if (!(Test-Path -LiteralPath $backup)) {
             Write-Warning "加载顺序备份缺失。更新会保留当前加载顺序，卸载时仅移除汉化项。$backup"
@@ -603,7 +871,7 @@ if ($fresh) {
             Assert-Digest $backup $record.original '加载顺序备份' '请先保留当前文件并恢复原备份。也可选择卸载汉化，卸载会保留已更改的备份。'
         }
     }
-    if (!$recovered -and $record.package -eq $package -and !$count) {
+    if (!$pending -and !$recovered -and $record.package -eq $package -and !$count) {
         Write-Host '当前版本已安装，校验通过。'
         exit 0
     }
@@ -612,7 +880,7 @@ if ($fresh) {
         exit 0
     }
     # Once an order has changed we may never restore stale entries over it.
-    if ($record.order -ne $layout.Hash) {
+    if (!$reinsert -and $record.order -ne $layout.Hash) {
         $preserveOrder = $true
         $record.order = $layout.Hash
     }
@@ -623,6 +891,10 @@ $record | Add-Member -Force -NotePropertyName keepLoader -NotePropertyValue ([bo
 $record | Add-Member -Force -NotePropertyName preserveOrder -NotePropertyValue ([bool]$preserveOrder)
 Add-Change $state $stateHash -Text (ConvertTo-Json -InputObject $record -Depth 10)
 Invoke-Changes
-if ($recovered -or $missing) { Write-Host "汉化已修复，已补齐 $missing 个缺失文件，当前版本已安装。" }
+if ($pending -or $recovered -or $missing) { Write-Host "汉化已修复，已补齐 $missing 个缺失文件，当前版本已安装。" }
 elseif ($fresh) { Write-Host 'OstraCN 简体中文汉化已安装，请从 Steam 正常启动游戏。' }
 else { Write-Host "汉化已升级，更新了 $count 个文件，原有配置和加载顺序已保留。" }
+} finally {
+    if ($locked) { $gate.ReleaseMutex() }
+    $gate.Dispose()
+}

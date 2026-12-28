@@ -16,7 +16,7 @@ namespace OstraCNSetup {
         readonly ToolTip tips = new ToolTip();
         readonly PictureBox art;
         string game, log, action;
-        bool busy, installed, repair;
+        bool busy, installed, repair, interrupted;
 
         Label Caption(string text, int left, int top, int w, int h, int px, Color color, bool bold) {
             var label=new Label { Text=text, UseMnemonic=false, Bounds=new Rectangle(left,top,w,h),
@@ -144,6 +144,10 @@ namespace OstraCNSetup {
 
         string FailureHint() {
             if (log.Contains("请先退出")) return "请先退出游戏，然后重试。";
+            if (log.Contains("无法安全恢复上次操作"))
+                return "无法安全恢复上次操作。\n请保留临时文件，查看详情。";
+            if (log.Contains("检测到未完成的汉化操作"))
+                return "上次操作尚未完成，校验未改动文件。\n请退出游戏，选择修复或卸载汉化。";
             // An absent load order also reports that the order of other mods
             // could not be confirmed. Diagnose that file before ownership.
             if (log.Contains("加载顺序文件缺失") || log.Contains("loading_order.json 缺失"))
@@ -200,6 +204,26 @@ namespace OstraCNSetup {
                 File.Exists(Path.Combine(mod,@"data\careers\careers.json"));
         }
 
+        // A marker only offers recovery. Never read a transaction here or
+        // follow a link. Older installers only staged numbered files.
+        static bool HasPendingOperation(string folder) {
+            try {
+                var root=new DirectoryInfo(folder);
+                if (!root.Exists || (root.Attributes & FileAttributes.ReparsePoint)!=0) return false;
+                foreach (var stage in root.EnumerateDirectories("OstraCNPreview.update-*")) {
+                    if (!Regex.IsMatch(stage.Name,@"^OstraCNPreview\.update-[0-9a-f]{32}\z") ||
+                        (stage.Attributes & FileAttributes.ReparsePoint)!=0) continue;
+                    try {
+                        foreach (var file in stage.EnumerateFiles()) {
+                            if ((file.Attributes & FileAttributes.ReparsePoint)==0 &&
+                                Regex.IsMatch(file.Name,@"^(?:commit\.json|0\.old|[0-9]+\.new)\z")) return true;
+                        }
+                    } catch(IOException) {} catch(UnauthorizedAccessException) {}
+                }
+            } catch(IOException) {} catch(UnauthorizedAccessException) {}
+            return false;
+        }
+
         void SelectGame(string root) {
             game=root;
             path.Text=root??"未找到唯一的游戏安装位置";
@@ -208,7 +232,9 @@ namespace OstraCNSetup {
             state.ForeColor=white;
             bool current=false;
             installed=repair=false;
-            if(game!=null) {
+            interrupted=game!=null && HasPendingOperation(game);
+            if (interrupted) installed=repair=true;
+            else if(game!=null) {
                 string receipt=Path.Combine(game,"OstraCNPreview.install.json");
                 installed=File.Exists(receipt);
                 try {
@@ -220,8 +246,10 @@ namespace OstraCNSetup {
             ArrangeActions(false);
             action=game==null?"Choose":current?"Check":"Install";
             primary.Text=game==null?"选择游戏":current?"校验安装":repair?"修复汉化":installed?"更新汉化":"安装汉化";
-            state.Text=game==null?"选择游戏位置":current?"本版已安装":repair?"安装记录缺失":installed?"更新简体中文汉化":"安装简体中文汉化";
+            state.Text=game==null?"选择游戏位置":interrupted?"上次操作可能中断":current?"本版已安装":
+                repair?"安装记录缺失":installed?"更新简体中文汉化":"安装简体中文汉化";
             hint.Text=game==null?"选择 Ostranauts.exe，或把游戏文件夹拖到此窗口。":
+                interrupted?"请先退出游戏，再选择修复或卸载汉化。\n安装器会先核对文件和上次操作。":
                 current?"如有文件缺失，请先校验安装。":
                 repair?"检测到汉化文件，请先退出游戏。\n修复或卸载前会先核对文件归属。":
                 installed?"请先退出游戏。更新会保留存档和原有配置。":"请先退出游戏。已包含字体插件和所需加载器，无需另行下载。";
@@ -258,11 +286,13 @@ namespace OstraCNSetup {
                 state.Text=op=="Check"?"校验未通过":op=="Uninstall"?"未能完成卸载":repairing?"未能完成修复":"未能完成安装";
                 state.ForeColor=amber;
                 hint.Text=FailureHint();
+                if (op=="Check" && log.Contains("检测到未完成的汉化操作")) interrupted=installed=true;
                 ArrangeActions(true);
                 // Retrying an uninstall must still go through remove.Click's confirmation.
                 action=op=="Uninstall"?"Close":op;
                 primary.Text=action=="Close"?"关闭":"重试";
-                if (op=="Check" && installed && log.Contains("汉化文件缺失")) {
+                if ((op=="Check" && installed && log.Contains("汉化文件缺失")) ||
+                    (op!="Uninstall" && interrupted)) {
                     repair=true;
                     action="Install";
                     primary.Text="修复汉化";
