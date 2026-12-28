@@ -114,6 +114,7 @@ $meta = Resolve-SafePath $PSScriptRoot 'checksums.json'
 $manifest = [IO.File]::ReadAllText($meta) | ConvertFrom-Json
 $package = Get-Digest $meta
 $previousVersions = @{
+    '3C5629205FD98D33D9964DB8C77C0051C4D40353F0E3CAE8A1967352A7174117' = '0.36'
     'C5ABABB6F5A288291FA27ECFE7127505247A5E5A56D82CCC469A3C6E5DC70B2F' = '0.35'
     'CEC21738A08F22867092433A65AB13871AC73BCA658B9F0994954A8836F47319' = '0.34'
     '8C58A3FE7D1908451566AC42551B0DC87A00BFF09A318429F76F8A96F6CC3F8B' = '0.33'
@@ -134,7 +135,7 @@ $previousVersions = @{
     'F2097E26F0845DE534E89660DFD006D42F0AB1364E9BB25CC79943807E638CE1' = '0.18'
 }
 function Read-PreviousManifest([string]$previousDigest) {
-    if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0、0.31.0、0.32.0、0.33.0、0.34.0 和 0.35.0 升级。' }
+    if (!$previousVersions.ContainsKey($previousDigest)) { throw '未识别安装版本。请使用原安装包卸载。本包支持从未改动的 0.18.0、0.19.0、0.20.0、0.21.0、0.22.0、0.23.0、0.24.0、0.25.0、0.26.0、0.27.0、0.28.0、0.29.0、0.30.0、0.31.0、0.32.0、0.33.0、0.34.0、0.35.0 和 0.36.0 升级。' }
     $previous = Resolve-SafePath $PSScriptRoot ("previous-" + $previousVersions[$previousDigest] + ".json")
     Assert-Digest $previous $previousDigest
     return ([IO.File]::ReadAllText($previous) | ConvertFrom-Json)

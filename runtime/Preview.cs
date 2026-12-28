@@ -453,6 +453,7 @@ namespace OstraCN
                 Atlas.Install(Logger);
                 Dialogue.Install(Logger);
                 StoryTokens.Install(Logger);
+                StoryReplies.Install(Logger);
                 CombatLog.Install(Logger);
                 RestoreTutorial.Install(Logger);
                 NavigationNote.Install(Logger);
